@@ -59,6 +59,25 @@ def until(b, u, done):
     raise AssertionError("short journal")
 
 
+def record(b, idx, intern, *, include_peer):
+    """Keep the same target tickets and journal cut in both experiments."""
+    assert b.settled and not b.mask.any() and not b.remaining
+    ends = {
+        104: until(b, 0, lambda t: R["sends"](t, 0, 30)),
+        141: until(b, 141, lambda t: R["sends"](t, 0, 23)),
+        227: until(b, 227, lambda t: R["sends"](t, 0, 8)),
+        180: until(b, 180, lambda t: t["clock"]["credit"] == 41),
+    }
+    if include_peer:
+        ends[79] = until(b, 79, lambda t: t["clock"]["credit"] == 113)
+    else:
+        ends[192] = until(b, 192, lambda t: t["clock"]["credit"] == 25)
+    for u, journal in ends.items():
+        assert journal[0]["owner"] == b.a.address(int(idx[u]))
+    return ends, dict(books={str(u): intern(s) for u, s in ends.items()},
+                      tape=sha256(b.tape.tobytes()).hexdigest())
+
+
 def collect(src, idx, rev, early, path, intern):
     """Repeat with the entire exact budget reserved and clear it through settlement."""
     budget = dict(zip((52, 54), map(sum, zip(*path)), strict=True))
@@ -72,25 +91,26 @@ def collect(src, idx, rev, early, path, intern):
             assert b.credit[180] < 40
     assert issued is not None and not b.remaining and b.credit[180] >= 41
     step(b, reverse=rev)
-    assert b.settled and not b.mask.any()
-    assert prefix == until(b, 0, lambda t: R["sends"](t, 0, 30))
-    ends = {
-        104: prefix,
-        141: until(b, 141, lambda t: R["sends"](t, 0, 23)),
-        227: until(b, 227, lambda t: R["sends"](t, 0, 8)),
-        192: until(b, 192, lambda t: t["clock"]["credit"] == 25),
-        180: until(b, 180, lambda t: t["clock"]["credit"] == 41),
-    }
-    for u, journal in ends.items():
-        assert journal[0]["owner"] == b.a.address(int(idx[u]))
+    ends, run = record(b, idx, intern, include_peer=False)
+    assert prefix == ends[104]
     # No dates from the controller or the laboratory enter the reader.
     assert issued[-1] == R["observed"](ends)
-    return dict(grants=path, books={str(u): intern(s) for u, s in ends.items()},
-                tape=sha256(b.tape.tobytes()).hexdigest())
+    return dict(grants=path, **run)
+
+
+def control(src, idx, rev, early, site, intern):
+    """Keep the budget fixed. Move one unit outside the two-buyer family."""
+    extra = {int(idx[site]): 1}
+    b, _, _ = LAB["LAB"]["prepare"](src, idx, rev, early, {52: 1, 54: 1, **extra}, 51)
+    step(b, extra, limit=2, reverse=rev)
+    step(b, {52: 1, 54: 1}, reverse=rev)
+    _, run = record(b, idx, intern, include_peer=True)
+    return run
 
 
 def capture():
     data = {}
+    seen = set()
     objects = {}
 
     def intern(obj):
@@ -110,9 +130,14 @@ def capture():
                      for path in prefixes(cut, rev)]
             assert len(scans) == 152
             key = f"{name}/{early}"
-            panel = dict(cut=intern(fixture), runs=scans)
+            assert (key, rev) not in seen
+            seen.add((key, rev))
+            controls = {str(u): control(src, idx, rev, early, u, intern)
+                        for u in (7, 48, 81)}
+            panel = dict(cut=intern(fixture), runs=scans, controls=controls)
             assert data.setdefault(key, panel) == panel
             print(name, early, rev, len(scans), flush=True)
+    assert seen == set(product(data, (False, True)))
     return R["dump"](dict(panels=data, objects=objects))
 
 

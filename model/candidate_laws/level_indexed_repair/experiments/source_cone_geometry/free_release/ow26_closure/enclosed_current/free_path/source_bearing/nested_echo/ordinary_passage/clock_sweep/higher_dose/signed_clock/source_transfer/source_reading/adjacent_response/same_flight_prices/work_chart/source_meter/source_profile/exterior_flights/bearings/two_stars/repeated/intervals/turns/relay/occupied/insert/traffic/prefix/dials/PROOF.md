@@ -111,8 +111,8 @@ size of each intake at the following visit. A single early
 ticket therefore gives one intervening issue. When both tickets
 come together, priority puts 141 first.
 
-Give the first case in the [reading table](README.md) sign −1,
-the last +1 and a grouped receipt zero. The sign is
+In the [reading table](README.md) use sign −1 when 141 arrives
+one visit earlier, +1 when 227 does and zero for a group. The sign is
 
 \[
   XZ-Y=(X-Y)Z=\min(P-1,\mathbf{1}_{L>3}).
@@ -154,11 +154,46 @@ fails on 69 of the 152 representatives when the grants stop
 with the listed sequence. Six of the eight distinct complete
 prefixes at 104 through issue 30 admit both answers at 192.
 
+## What one more buyer changes
+
+Give each of 52 and 54 one unit just before its second visit.
+Give one more unit at the cut to a single station. Keep the
+budget and all other instructions fixed. Each [control](acquire.py)
+gives P = 1 and L = 4, for which the original rule predicts a
+group. All three answers occur.
+
+| Extra unit at | Credit 40 at 180 | Intervening issues | Credit 41 |
+|---|---|---:|---|
+| 7 | 141 | 0 | 227 |
+| 48 | 141 | 1 | 227 |
+| 81 | 227 | 1 | 141 |
+
+At 48 the rest of 104's journal differs. Compare 7 with 81.
+Even pooling the following five records gives identical inputs
+to any prediction rule in these two cases.
+
+* 104 through its 30th payment to 141
+* 79 through credit 113, the latest count reported to 104 there
+* 141 through its 23rd payment to 180
+* 227 through its eighth payment to 180
+* 180 up to but excluding credit 40
+
+The [reader](read.py) checks equality of the complete prefixes.
+This pooling is an information bound. It grants the reader all
+five inputs without requiring their delivery to one observer.
+It gives the same estimate for 141's arrival credit in both
+cases. The answers are 40 and 41. By the triangle inequality
+the largest absolute error is at least half a receipt, attained
+by the common estimate 40.5. An integer estimate must miss by
+at least one receipt. This bound uses 180's own count. It
+applies even to a nonlinear rule on these inputs. It leaves
+open what an additional report about the path could predict.
+
 ## Why a fixed clock transfer fails
 
-In the two representatives with the extra unit at 54 on its
-third visit and either zero or one extra unit at 52 on its
-first, the journals at 141 and 227 agree across copies through
+Return to the original two buyers. Give 54 one extra unit on
+its third visit and either zero or one extra unit to 52 on its
+first. The journals at 141 and 227 agree across copies through
 both launches. The journal at 180 agrees until credit 40.
 Suppose dates depend on each observer's journal so far, preserve
 receipt order and advance strictly between receipts separated

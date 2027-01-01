@@ -9,7 +9,7 @@ from runpy import run_path
 
 HERE = Path(__file__).resolve().parent
 B = run_path(str(HERE / "bounds.py"))
-DIGEST = "57f7fa46edb17a189e6323263a6a58b6e7095cafc08ebe75c4f2539b0841a84c"
+DIGEST = "69fb11692564027d8ca5db24b2583fa0e5239e9d2d0275a10343b85441f679a2"
 
 
 def dump(obj):
@@ -98,6 +98,21 @@ def affine_test(left, right):
     assert (observed(left), observed(right)) == (0, 1)
 
 
+def check_controls(books):
+    """An equal-budget pair defeats any rule on five specified prefixes."""
+    assert set(books) == {7, 48, 81}
+    assert all(forecast(b[104]) == (4, 1, 0) for b in books.values())
+    assert {u: observed(b) for u, b in books.items()} == {7: 0, 48: -1, 81: 1}
+    a, b = books[7], books[81]
+    assert a[104] != books[48][104]
+    for u in (104, 79, 141, 227):
+        assert a[u] == b[u]
+    assert a[79][-1]["clock"]["credit"] == 113
+    assert [t["latestForeignCredit"] for t in a[104] if t["kind"] == "credit"][-1] == 113
+    first = next(t["version"] for t in a[180] if t["clock"]["credit"] == 40)
+    assert a[180][:first] == b[180][:first]
+
+
 def verify(data):
     pool = data["objects"]
     assert all(sha256(dump(value)).hexdigest() == key for key, value in pool.items())
@@ -106,6 +121,8 @@ def verify(data):
     }
     for panel in data["panels"].values():
         prove(pool[panel["cut"]])
+        check_controls({int(k): {int(u): pool[j] for u, j in r["books"].items()}
+                        for k, r in panel["controls"].items()})
         counts, other, examples = Counter(), Counter(), {}
         grants = set()
         other_answers, ordinary, reports = (defaultdict(set) for _ in range(3))
