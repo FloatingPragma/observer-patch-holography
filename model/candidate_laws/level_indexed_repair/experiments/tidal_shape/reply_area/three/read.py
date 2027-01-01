@@ -21,7 +21,12 @@ SKIP, N = 512, 12110
 def contacts(row, inlet=7):
     ids = row["sites"]
     n = len(ids)
-    assert n == dict(work=12, short=15, long=16)[row["kind"]]
+    if "depth" in row:
+        assert (
+            row["kind"] == "long" and 1 <= row["depth"] <= 4 and n == 12 + row["depth"]
+        )
+    else:
+        assert n == dict(work=12, short=15, long=16)[row["kind"]]
     assert len(set(ids)) == n and row["sink"] not in ids
     parents = PARENTS[:11] + (inlet,) + PARENTS[12:]
     edges = {(i, u) for i, u in enumerate(parents[: n - 1], 1)}
@@ -38,7 +43,7 @@ def contacts(row, inlet=7):
     return doors, slots
 
 
-def settle(row, chart, stock, hands, lane, tapes, inlet=7):
+def settle(row, chart, stock, hands, lane, tapes, inlet=7, x_entries=None):
     """Compare every local word. Check for overlap before each entry."""
     ids = row["sites"]
     n = len(ids)
@@ -52,6 +57,8 @@ def settle(row, chart, stock, hands, lane, tapes, inlet=7):
     while stock[-1] < todo:
         paid = defaultdict(list)
         old = sum(stock[:12]) if n > 12 else 0
+        if x_entries is not None:
+            downstream = old - stock[1]
         for i in lanes[lane]:
             if not stock[i]:
                 continue
@@ -64,6 +71,8 @@ def settle(row, chart, stock, hands, lane, tapes, inlet=7):
                 stock[j] += 1
                 if j != n:
                     paid[j].append(slots[j][i])
+                if x_entries is not None and i == 1 and j == 0:
+                    x_entries.append(downstream)
                 if i == 12 and j == inlet:
                     arrivals += 1
                     if "phase" in row and arrivals > SKIP:

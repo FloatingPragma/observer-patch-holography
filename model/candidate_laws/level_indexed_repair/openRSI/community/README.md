@@ -6,6 +6,7 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [X forecasts the next payment and 216 pairs at Y](paired/README.md) | A binary payer word of length 156 is sufficient. With a previous neighbour histogram 123 suffice. | Two placements, continued separated admissions. The signed prediction transfers to 60 four-worker feeder records. |
 | [Which buyers suffice?](sphere/LOCAL.md) | Two for the collector bits at 32 and 33, four for all their doors. [Both 77,760-position runs](sphere/TWO.md) reproduce the predicted joint exit frequency. | One unit at a time. The local books still allow 2,688 or 151,200 grant orders on the two runs. |
 | [Ten buyers on a complete sphere](sphere/TEN.md) | A scheduled sequence of single grants visits every Level 0 pattern once. Up to 828 grants reach any chosen pattern directly. | The short route preserves last doors. Earlier payment histories can differ. Nine fixed sites preserve a parity. |
 | [Joint readings on the sphere](sphere/README.md) | On the cold panel nine of 15 signs disagree with the product prediction. [Two orders](sphere/ORDER.md) recover every hidden pair from exterior counts. | Complete Level 0, supplied grant boundaries. The exact two-order prediction needs no uniform sampling. |
@@ -56,6 +57,10 @@ python3 -IBS receipts.py
 python3 -IBS phase_cuts.py
 python3 -IBS forecast.py
 python3 -IBS buyer.py
+python3 -IBS paired/weights.py
+python3 -IBS paired/entry.py
+python3 -IBS paired/predict.py
+python3 -IB paired/acquire.py
 python3 -IBS sphere/buyers.py
 python3 -IBS sphere/sharp.py
 python3 -IBS sphere/two.py
