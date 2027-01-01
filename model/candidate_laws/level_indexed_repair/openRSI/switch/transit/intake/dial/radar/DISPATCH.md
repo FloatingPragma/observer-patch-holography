@@ -1,8 +1,8 @@
 # Can observers separate flight from waiting?
 
-**2a and 2b · level-indexed repair v0.1 · bounded Level 202 · q97 · seed 1477.** In 64 settings, payment 14 from 170 to 131 spends longer in flight than payment 12 under every calibration in the family below. Flight means the interval between the signed issue and its matching receipt. The sender may wait any amount compatible with the records. If the relative clock rates can change with the preparation, even the sign can reverse.
+**2a and 2b · level-indexed repair v0.1 · bounded Level 202 · q97 · seed 1477.** In 64 settings (48 distinct signed histories), payment 14 from 170 to 131 spends longer in flight than payment 12 under every calibration in the family below. Flight means the interval between the signed issue and its matching receipt. The sender may wait any amount compatible with the records. If the relative clock rates can change with the preparation, even the sign can reverse.
 
-**The list of readers matters.** The ratio band below assumes a common function of just 77, 106, 50 and 71. It leaves out 135 and 100. [Using only 135](../returns/peer/drift/pulses/PAYER.md) admits every positive ratio on these orders and gives a different interval prediction at 170.
+**The list of readers matters.** The ratio band below assumes a common function of just 77, 106, 50 and 71. It leaves out 135 and 100. [Including 135 reverses all 64 comparisons](BOUNDS.md) even with the same local rates. [Using only 135](../returns/peer/drift/pulses/PAYER.md) admits every positive ratio on these orders and gives a different interval prediction at 170.
 
 [A later test](WITHIN.md) removes the need for rates to transfer between trials on twelve fresh purchases. It uses payments 17 and 28.
 

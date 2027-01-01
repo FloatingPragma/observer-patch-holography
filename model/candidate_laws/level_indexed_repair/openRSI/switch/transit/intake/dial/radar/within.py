@@ -283,6 +283,7 @@ def check():
     assert (min(shifted), max(shifted)) == (114, 196)
     assert seen == PAIRS and tied == {False: 6, True: 12}
     print(len(seen), "new trials with all six endpoints and reciprocal marks", tied)
+    run_path(str(HERE / "balance.py"))["check"]()
 
 
 if __name__ == "__main__":
