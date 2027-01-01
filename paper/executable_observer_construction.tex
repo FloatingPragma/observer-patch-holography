@@ -865,10 +865,11 @@ reader counts, offers and acknowledgements
 In finite dimension every continuous one-parameter group of automorphisms of a matrix
 algebra is conjugation by the exponential of one self-adjoint generator, the converse
 of Stone's theorem \cite{Stone1932}, which Lean checks
-(\lean{finiteStoneConverse\_\allowbreak{}of\_\allowbreak{}continuous}). For the clock hand the
-generator is \(-\ln\sigma=(\ln3)\,\diag(0,1,2)\) up to a constant. \tagLean\ The
-reference weights, the probe and the increment are supplied, and no record of the
-rule selects them. \tagSupplied\ The credit count is the register's own clock, and
+(\lean{finiteStoneConverse\_\allowbreak{}of\_\allowbreak{}continuous}). \tagLean\ For the clock hand the
+unitary is \(e^{iu\ln\sigma}\), with \(\ln\sigma=(\ln3)\,\diag(0,1,2)-(\ln13)I\).
+Equivalently \(e^{-iuK}\) uses \(K=-\ln\sigma\). The
+rule supplies the reference weights, probe and increment. Given these, a register
+reads its parameter change as \(\Delta u\) times the number of incoming credits. \tagSupplied\ The credit count is the register's own clock, and
 neither it nor the version is an elapsed time, since the order of the entries admits
 every increasing assignment of durations (the consensus paper's proposition ``Any clock
 fits'' \cite{ophConsensus}). Two clocks are compared
@@ -1793,8 +1794,9 @@ units before service resumes. \rf{Read:} intake sizes at \(P\), receipts at
 The two branch phases advance by one and two eighths on an ordinary turn
 and by one eighth each on an extra set of three payments.
 \rf{Supplied:} the drive, grants, commands and matching of contacts.
-\rf{Records:} \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/README.md}{clock counts}
-and \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/FLOW.md}{phase comparisons}.\\
+\rf{Records:} \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/README.md}{clock counts},
+\lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/FLOW.md}{phase comparisons}
+and \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/modular/README.md}{full credit counts and joint frequencies}.\\
 \end{longtable}
 }
 
@@ -1898,7 +1900,32 @@ On two copies \(H\) counts 24 payments from \(P\) between two exchanges.
 The intake sizes at \(P\) agree for seven exchanges at each end.
 Yet \(P\) counts 23 payments from \(H\) on one copy and 24 on the other.
 One neighbour's record of whether its own partner paid it
-at a specified exchange distinguishes the copies. \tagPrepared[R71]
+at a specified exchange distinguishes the copies. So does \(H\)'s own clock.
+Counting \emph{all} its credits between the same two receipts gives 51 and 52
+respectively, a difference of one sector. \tagPrepared[R71]
+
+After \(P\)'s 48th receipt from \(H\), let \(P\) pay each neighbour up to
+nine extra times in one burst of complete turns. Between its 41st and 60th
+receipts from \(P\), \(H\) counts all its credits. That interval predicts
+how many payments \(P\) receives from \(H\) between the exchanges marked
+41 and 81. At both placements 30 credits predict 31 such payments. Allow
+a tenth extra turn and the same 30 credits also admit 30 payments.
+The sector at mark 61 relative to mark 41 distinguishes the two.
+\tagPrepared[R71]
+
+Can the records also pick out the reference in Proposition~\ref{prop:clock}?
+We apply Emad Mostaque's construction of modular phases from joint
+probabilities and their projections~\cite{MostaqueFlow}. On each placement
+take eight openings and eight stages of the experiment with extra payments.
+Did the intake size at \(P\) change four turns later? Did the fast neighbour
+pay \(P\) on the first turn? The counts in binary order are \(4,12,12,36\).
+Keeping either one of the two middle outcomes with the two extremes gives
+the proportions \(1:3:9\). \tagPrepared[R71] If the four outcomes label
+one-dimensional spectral projections, both restrictions give the same modular
+action on their common transitions. The records also admit ordinary counting
+with no observation of a transition between sectors. Establishing the probe
+and its rate from these readings remains open. \tagOpen
+
 On a bounded Level~202 preparation register~45 hears the reply after one credit. With a supplied label gate,
 its own book also holds register~66's \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/cut_variance/echo_clock_marks/README.md}{receipt and departure counts},
 giving a wait of zero, one or two credits on that clock. \tagPrepared\
@@ -3525,6 +3552,10 @@ S.~Norland, \emph{OPH investigations}, finite screen and receiver audit, 2026.
 Emad Mostaque, \emph{Intelligent Epistemology: MU and Epistemic Zero},
 Intelligent Internet, 2026.
 \href{https://github.com/emad-ii/tfp/blob/38712be438c93e6f91ec6fb443898ebe425bacd3/proof/Edition/RelationalMethod.lean}{Lean proofs of the relational method, Results 2 and 3}.
+
+\bibitem{MostaqueFlow}
+Emad Mostaque, \emph{The Law of Physics},
+\href{https://github.com/emad-ii/physics/blob/09ff338d7bfd2938abb1b9ae36c34fb6c6633587/Derivations/HorizonFlow.lean}{Lean proofs of the reconstruction of the flow from joint projections}.
 
 \end{thebibliography}
 }

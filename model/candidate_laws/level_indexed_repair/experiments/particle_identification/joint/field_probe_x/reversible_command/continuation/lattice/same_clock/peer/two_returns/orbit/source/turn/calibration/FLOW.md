@@ -10,6 +10,8 @@
 
 We use Mostaque's statements with their hypotheses. The following tests of proposed identifications with OPH are ours. They do not require or establish his physical model.
 
+A [further test on these books](modular/JOINT.md) uses the payer at P and the Y registration at H as well as intake totals. It gives the reference proportions of the installed hand on two restrictions and an incompatible pair with identical marginal odds.
+
 ## Separating two advances
 
 Use the original 16 active and 16 passive releases with both [door arrangements](../../../../PLAN.md). Each stable window supplies five P totals and one selected Y receipt bit from F. Infer the slow and fast positions independently at each start. No intervening count, opening choice or command list enters that inference.
