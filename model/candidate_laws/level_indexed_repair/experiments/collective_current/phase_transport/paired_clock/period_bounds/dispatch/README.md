@@ -90,3 +90,7 @@ report after a pair of receipts from the intermediate reading. A
 [Registering Y directly with Z](INTAKE.md) tests 32 later reports across
 every admissible setting of a proposed clock. Three payments at U and V
 rule out extending that clock to every reader.
+
+[Seven earlier codes](MEMORY.md) are necessary and sufficient for a
+positive clock of the stated kind on N’s driven intervals. Y and Z
+constrain its next reading when two receipts arrive consecutively.

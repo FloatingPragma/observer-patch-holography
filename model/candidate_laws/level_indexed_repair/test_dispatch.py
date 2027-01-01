@@ -90,3 +90,7 @@ def test_missed_turns():
 
 def test_projected_intake_clock():
     assert run_path(str(LEVEL202 / 'intake.py'))['check']() == [32, 32, 32, 0, 32]
+
+
+def test_memory_needed_on_driven_and_free_clocks():
+    assert run_path(str(LEVEL202 / 'memory.py'))['check']() == 8090
