@@ -180,3 +180,11 @@ def test_turn_cost_and_two_door_comparison():
     assert run_path(str(reader))["check"]() == ((2, 5152, 16), (3, 5152, 16))
     bounds = run_path(str(reader.with_name("intervals.py")))["check"]()
     assert bounds == (F(24, 5), F(36, 5))
+
+
+def test_seven_price_changes_identify_both_return_phases():
+    module = PEER / "two_returns" / "pause" / "work.py"
+    changes = run_path(str(module))["check"]()
+    assert len(changes) == 8
+    assert [changes[662994, k] for k in range(4)] == [2, 1, 1, 1]
+    assert [changes[1728332, k] for k in range(4)] == [1, 2, 1, 1]
