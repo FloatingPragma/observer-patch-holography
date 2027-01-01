@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**When do both witnesses have the first bit (OW-03)?** At [F’s 43rd receipt from P](../openRSI/measurement/clock/AGREEMENT.md), both have the answer and a delivered count confirming the other has enough evidence too. The second pulse comes after group 64.
+
 **Does a returning signal erase the record (OW-03)?** [W’s three adaptive comparisons](../openRSI/measurement/clock/CHOICE.md) recover both pulses and the opening on 64 releases. The raw advances distinguish two pulses from none at fixed opening.
 
 **What sets the boundary entropy response (OW-26)?** At [equal exposure on 1502](../openRSI/switch/GRANT.md), 21 and 36 independently read the depth-3 score from whether their own credit increased. Four larger cuts have zero first variation. The comparison predicts a sign and a held bending test under the stated area and geometry hypotheses. [Local angles and clock rates](../openRSI/switch/RING.md) give a separate test on each of the four bands.

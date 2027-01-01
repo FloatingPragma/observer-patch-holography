@@ -29,6 +29,7 @@ def run():
         "../openRSI/measurement/clock/robustness.py",
         "../openRSI/measurement/clock/five_visibility.py",
         "../openRSI/measurement/clock/parity.py",
+        "../openRSI/measurement/clock/agreement.py",
         "../openRSI/measurement/clock/choice.py",
         "../openRSI/switch/ring.py",
         "../openRSI/switch/grant.py",

@@ -47,6 +47,7 @@ def main():
     run("measurement/clock/robustness.py")
     run("measurement/clock/five_visibility.py")
     run("measurement/clock/parity.py")
+    run("measurement/clock/agreement.py")
     run("measurement/clock/choice.py")
     run("switch/ring.py")
     run("switch/grant.py")
