@@ -47,4 +47,6 @@ For the first three lines only the two sets of three equal delays are needed. Su
 
 On S75 the [ratio is still free](THIRD.md). **An independently calibrated ratio between credits 53, 58 and 79 at 96 would predict the ratio at 170** under those two repeated delays, even without comparing clock units. Under the full short-wait conditions the same ratio must also be recorded at 69. This test uses records after the pulses. Establishing the correspondence would require an independent timing comparison. Counting raw credits or signed entries at constant prices has already failed the test.
 
+[The first returns at 170](PAID.md) identify the 277 complete comparisons. [Withhold the three forward contacts](WITHHELD.md) to ask how much of the timing prediction survives on other payments. The [sharp interval and error bounds](LIMITS.md) use eleven books. A [quantum clock test](EIGEN.md) compares the shortest distinguishable changes of payee.
+
 Run `python3 -IBS bridge.py` here.

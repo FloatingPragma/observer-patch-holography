@@ -76,6 +76,25 @@ The other two observers should both find $(480+71C)/(320+49C)$ in both preparati
 
 These are predictions for independent readings on the three local clocks. The actual counts test proposed conversions. The fitted dates themselves cannot verify the duration predictions. The identity depends on a common linear price, an assumption that the causal order alone does not force.
 
+## Can 131 read the ratio from its own journal?
+
+**No, on the following choice of records and transferred clock rules.** Compare buyers 27 and 31 on the final menu. At 131 the initial local data, door list, first **195 signed entries** and all **98 delivered marks from 170** agree through $A_{28}$. The three reached lengths at $A_{10}, A_{17}, A_{28}$ are $(74,123,194)$ and $(74,123,196)$ respectively. These lengths use the disclosed records of other observers.
+
+Drop the linear price and the numerical rates. Allow arbitrary $P,Q>0$ and even a nonmonotone function $f$ of the reached length at 135. Use $O+(i-1)P+f(N)$ at $A_i$ and $jQ+f(N)$ at $B_j$, with the same rates, function and relative origin across the following comparisons. Assume strict order. Write $G=f(196)-f(194)$.
+
+| Preparation | Recorded order | Lengths at the two stops | Consequence |
+|---|---|---|---|
+| A/long6-71 or B/long6-71 | $A_{28}\prec B_{33}$ | 194, 196 | $G>O+27P-33Q$ |
+| B/further7-50 | $B_{17}\prec A_{13}$ | 98, 98 | $O>17Q-12P$ |
+| A/14 | $B_{36}\prec A_{30}$ | 214, 214 | $O>36Q-29P$ |
+| B/14 | $B_{37}\prec A_{31}$ | 220, 220 | $O>37Q-30P$ |
+
+The first three rows imply $G>15P-16Q$ and $G>3Q-2P$. Taking weighted averages with weights $(2,15)$ and $(3,16)$ respectively gives **$G>\max(13Q/17,13P/19)$**. Using opening B alone, the last row instead gives $G>4Q-3P$ and hence $G>\max(2Q/3,3P/5)$. If the relative origins vary by at most $h$ among the calibration trials, subtract $h$ from the bounds. Independent offsets without a bound are outside this argument. The test pair itself can use fresh origins since its readings are differences.
+
+The first gap at 131 is identical in both trials and strictly positive. The second must increase by $G$. No deterministic rule operating only on the identical histories above can give those different ratios. Changing units or zero separately on each trial leaves the contradiction intact. This conclusion concerns what information a clock needs. It supplies no independent evidence that the proposed dates measure elapsed time.
+
+**What separates the histories?** Registering 100 with 131 on matched copies first separates them at credit 107 (160 versus 161). Registering 174 instead first separates them at credit 121 (81 versus 84), exactly at the last stop. Either report distinguishes these two preparations. A single report need not price other preparations correctly. The replay uses the [original pulse comparisons](compared.json.gz), [reached lengths](../returns/peer/drift/pulses/payer.json.gz) and [new registrations](four_reports.json.gz).
+
 ## A delay that changes with recording priority
 
 On the first 18 trials the last three direct contacts between 131 and 170 run out, back and out from 131. Observer 131 issues after credit 132, receives at 133 and issues after 135. Observer 170 receives at 110, issues after 112 and receives at 113. Each named issue immediately follows a local receipt.

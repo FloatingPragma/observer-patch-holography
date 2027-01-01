@@ -50,6 +50,10 @@
 
 **Can 233 choose between its clocks with separate measurements?** [Seven two-level probes](switch/transit/intake/dial/seven/README.md) suffice for a uniform advantage if they share one winding. At 1/242 turn of uncertainty the phase sets meet. The probe and the calibration are supplied.
 
+**Can the same payment counts time every trial?** [An integer comparison](switch/transit/intake/dial/returns/peer/drift/pulses/GAINS.md) rules out one scale at 131 even using every available partner. Four reports suffice for all twelve ratios at the sharp boundary.
+
+**What can 131 know on arrival?** [Three registrations on matched copies](switch/transit/intake/dial/returns/peer/drift/pulses/ARRIVAL.md) recover the proposed dates on 3,275 settings. On two new purchases [one mark from 100](switch/transit/intake/dial/returns/peer/drift/pulses/SPLIT.md) predicts a difference in timing that is invisible in the mutual reports of 131 and 170.
+
 **Will those rates continue?** [Two signed comparisons](switch/transit/intake/dial/returns/peer/drift/pulses/FURTHER.md) at buyer 50 exclude every clock offset at price 26 after 79 grants. The [exact condition](switch/transit/intake/dial/returns/peer/drift/pulses/RATES.md) on changing buyers uses all local payments and no elapsed time per grant.
 
 **Which dates can 170 compute locally?** [All 444 arrivals](switch/transit/intake/dial/returns/peer/drift/pulses/DELIVERED.md) on twelve new purchases give the proposed date through one received mark and a count. The exceptional mark 120 instead of 119 changes the predicted ratio.
@@ -67,6 +71,8 @@
 **What would two regular clocks predict?** On [two five-buyer releases](switch/transit/intake/dial/returns/peer/drift/pulses/README.md) at least one of the signed changes in delivery time must exceed 8/15 of a period at 131 if the relative rate transfers. [Only 407 interval comparisons](switch/transit/intake/dial/returns/peer/drift/pulses/WEAK.md) give a different limit on six books.
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
+
+**Do the returns tell 170 what happened at 96?** [Three readings at 170](switch/transit/intake/dial/returns/peer/relay/contact/PAID.md) separate all 277 complete comparisons from 19 exceptions on two menus. [Withholding the forward contacts](switch/transit/intake/dial/returns/peer/relay/contact/WITHHELD.md) leaves a prediction for 96 and 69 on four purchases. [Sharp bounds](switch/transit/intake/dial/returns/peer/relay/contact/LIMITS.md) quantify the delay variation needed at ratio 4. [Five changes of payee](switch/transit/intake/dial/returns/peer/relay/contact/EIGEN.md) can fix the ratio if a clock’s response between samples is calibrated.
 
 **Can one other observer identify both gaps?** [Four reports from 139](switch/transit/intake/dial/returns/peer/relay/contact/REPORTS.md) and the signed prefix at 170 suffice on 296 matched trials. No other single peer works. A previous forecast failed on the second menu. [Three clocks](switch/transit/intake/dial/returns/peer/relay/contact/BRIDGE.md) bound the variation of delays on 277 trials. [A grant at 75](switch/transit/intake/dial/returns/peer/relay/contact/THIRD.md) leaves one weighted comparison open.
 
