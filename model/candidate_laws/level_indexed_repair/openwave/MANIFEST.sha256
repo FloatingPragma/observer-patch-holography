@@ -2017,9 +2017,11 @@ b75eed4cff9f69d22e432869d5c2b5127a3f4b218a6ee5ea19836a534c4245eb  ../openRSI/swi
 aa87281643e117350c36e818213864c4cf0e013f3488d67653a589aaf66aeed7  ../openRSI/switch/transit/intake/dial/radar/inquiry/RELAYS.md
 d75313466efc5a586e5dbe6bb43e5c534c7d30580757ce77f8539f104d843335  ../openRSI/switch/transit/intake/dial/radar/inquiry/acquire.py
 51082f4a4376966420faee09c52c22f41dbd6c65cc6a6d0443c20e2b42ff7289  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/CONTRAST.md
+04b251d6c2b263e5ede4eb0206a07b30d507a70c103e172e8b4b0050a2f810c6  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/EIGHTH.md
 45d97119947d83347e01291af90d52bcf62da7eeba125f414122048f7bb236eb  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/LEDGER.md
 bdd978501ee9a2d63df69048b6ac60c1e74f8afc2922c71498510326f6a9ef7f  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/ORDERS.md
 3a4c8b0e01e20ba69e1794f2b6fa46b6c0cd0037357e52511d1c63230cbdac19  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/OUTGOING.md
+bcdd59ab03c78a23dcbd2f2bb2ba9d465dd339098fef2d7966a0143a13d7d05e  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/PING.md
 6b9c764f38cc6cfef1f326c4e7ccf507b8c417e89047d6542574d5c66ee24a35  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/README.md
 82f60fc52cdd827d8ddbb3f8f561897818a400105d0fb80f56df1501336eddf2  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/RETURN.md
 52d06f7b502149e6f537bd032d5000f661b8d5867f965d6d42d327055f3772b6  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/SIDE.md
@@ -2031,6 +2033,9 @@ cc7a5129c57ffa50b80370089ea2c3d05cd6711e8e46532627018fcaca1229f3  ../openRSI/swi
 bbfb11637d1f436519f902d8c061a245ab7ad24528e60395a21f5348a3b13dde  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/bill.json.gz
 ff7255bd28d1227e641be8d920d368024019fb902649be64582aba50c814ab2c  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/bill_native.py
 0c1b813a6423b7f6906caa62b80f0ba7b7181673c5572348a1b89937e1f8c432  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/contrast.py
+584a8b8d10dce1331108cac287048f25680f7db65a807cda2f812d1090559b43  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/eighth.json.gz
+0aefd6cb27be57c83f661672f759bd1f4cb67b70cb2e8dcf8fba41bfae0a97ef  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/eighth.py
+f73c69e89952f39a1643c2800809a80857a301abda11bfb95c466a8ae4657f99  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/eighth_native.py
 9c7af718d91bcf26c9fe336c16cb3ce9a7bd3b07a84bfea694fedfa4dabb7194  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/flip.json.gz
 d2a9ae8c4727c8c806d9a6d0638522c0e6343aa626f580cb99796c9c73419f1f  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/flip.py
 297fdd9a312cb51774a42247a0b800203f245fc748f7dd7866576025c09bd758  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/further.json.gz
@@ -2038,6 +2043,7 @@ d2a9ae8c4727c8c806d9a6d0638522c0e6343aa626f580cb99796c9c73419f1f  ../openRSI/swi
 72a5137b488c8c28d0f430c1731650d740a1821666b1d40f8e092cafdde21006  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/gaps.py
 f14ad84c31b3ca8583163677f0d5d0272a5c8656055cb684ba5191f52c1eb96d  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/ledger.py
 e149f2f2085e40da2c4cb5e7c51a64be08a21d047bdcbcbbaf7fb21c5d0d2f57  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/meter.json.gz
+985d72b232e23812c5477b2cfe0145b8c38014b76bdde4dc96c572ce91808dac  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/ninth.json.gz
 e54e44f08e43ab75cc85a8404830121542c2fa6ac04bd32ed1c91573b9c6a332  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/order_native.py
 242d9bc828a51ed869e34b92a51466df936d512b889607aae6f8102b4bdeea0a  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/orders.json.gz
 c5fd7019f76484be1807bc7480f98e9d3356b79e05868612effd6ddf6c7f88e0  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/orders.py
@@ -2045,6 +2051,9 @@ c5fd7019f76484be1807bc7480f98e9d3356b79e05868612effd6ddf6c7f88e0  ../openRSI/swi
 800bd430660eaad7c87b6ba76767608a72b37ad74842ca73b46b3895662d5ffc  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/outgoing.py
 fcac89744e3c29b868c70c5a9a01069a5263bcc66716dd292064a8bf5150b533  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/outgoing_native.py
 df45e54fb5cd7ce9f8418ae257aea5a3f7a207f0fdd90ef1a6370e4f4c4c96e4  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/pairs.json.gz
+ebabe5631e3e9bc2c8a6b5fae10a2048f5d36bd85ff4bbabab07917448cf3a25  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/ping.json.gz
+eaf383c461a3d95baf553161ab6b16d83cbf669bc73381a97f24cee6d3429a37  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/ping.py
+db1adcf6a03519579f3ef87d188fa55f0ec2c56aa5f9599c4450fc3f5324d395  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/ping_native.py
 78ea80a9b031b9827cc1d800807460362879714a578a1758ae8c8a63e0976742  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/read.py
 8e6fa29b1d7d48b6757597ddd225b2f395f4f7f57f4bc3fa7909948eeac0cb81  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/return_path.py
 0533c13bd454274d3c5392fbd8830e8554c8e297abae8355f935ae0ed4326fb2  ../openRSI/switch/transit/intake/dial/radar/inquiry/arrival/side.json.gz

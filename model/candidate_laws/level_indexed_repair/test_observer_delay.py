@@ -33,3 +33,7 @@ def test_reply_direction_and_entropy_rate():
 
 def test_outgoing_clock_bounds_across_all_intake_orders():
     run_path(str(ARRIVAL / "outgoing.py"))["check"]()
+
+
+def test_paid_request_and_ninth_receipt_under_all_registrations():
+    run_path(str(ARRIVAL / "eighth.py"))["check"]()
