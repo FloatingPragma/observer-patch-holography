@@ -29,3 +29,7 @@ def test_reply_direction_and_entropy_rate():
         / "survey_geometry/modular_cost/reverse_clock.py"
     )
     run_path(str(path))["check"]()
+
+
+def test_outgoing_clock_bounds_across_all_intake_orders():
+    run_path(str(ARRIVAL / "outgoing.py"))["check"]()

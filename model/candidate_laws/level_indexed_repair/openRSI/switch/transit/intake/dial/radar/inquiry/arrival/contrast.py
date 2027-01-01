@@ -162,6 +162,10 @@ def check(A=None):
     assert [k[6][9][5] for k in known] == [9, 10]
     assert [k[5][8][4] for k in known] == [17, 18]
 
+    # Registering 3 with any of the four even workers reveals a
+    # different carried mark by entry 19. Unregistered marks are private.
+    for u in (8, 38, 10, 40):
+        assert limits(books, paid, known, (u, 3))[IDS.index(3)] < 19
     caps = []
     fits = set()
     for pair in PAIRS:

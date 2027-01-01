@@ -123,8 +123,10 @@ def panel():
     expected = set(product(permutations((10, 38, 40)), (0, 2, 17, 100), range(7)))
     stats = Counter()
     prices = Counter()
+    distinct = set()
     standard = D["P"]["slots"](True)[23]
     for plan, n, a, _, words in json.loads(raw):
+        distinct.add((tuple(plan), tuple(words)))
         expected.remove((tuple(plan), n, a))
         books = list(map(bytes.fromhex, words))
         # Recode the incoming slots at 23 by payer, preserving entry order.
@@ -156,6 +158,7 @@ def panel():
             full=True,
         )
         prices[str(price)] += 1
+    assert len(distinct) == 72 and set(Counter(p for p, _ in distinct).values()) == {12}
     assert not expected
     assert stats == {"91/60": 68, "5/2": 56, "2": 28, "77/51": 16}
     assert prices == {"3/2": 84, "26/21": 68, "11/9": 16}

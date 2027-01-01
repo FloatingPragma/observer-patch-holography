@@ -85,16 +85,26 @@ def gaps(books, paid, front):
 
 def check():
     seen = Counter()
+    half = Counter()
     assert R["ids"] == (19, 8, 21, 38, 23, 10, 3, 40)
     for pr, plan, _, raw, front, _ in E["load"]():
         books = tuple(map(bytes.fromhex, raw))
         paid = D["routes"](pr, books)
         seen[bounds(pr, plan, books, paid)] += 1
+        try:
+            witness(books, paid, 1, 1, lead=1500)
+        except AssertionError as exc:
+            # A propagated lower bound exceeds a fixed sponsor date.
+            assert isinstance(exc.args[0], tuple) and len(exc.args[0]) == 5
+            half[False] += 1
+        else:
+            half[True] += 1
         triangle(books, paid)
         if E["word"](books[0]) == "4222":
             gaps(books, paid, front)
             seen["two gaps"] += 1
     assert seen == {"lower": 1, "upper": 1, "other": 280, "two gaps": 40}
+    assert half == {True: 274, False: 8}
     print("Original triangle and interval controls", seen)
     arms = Path(E["__file__"]).resolve().parent
     fresh = Counter()

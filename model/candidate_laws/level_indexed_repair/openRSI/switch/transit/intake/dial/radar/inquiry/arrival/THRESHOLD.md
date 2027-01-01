@@ -28,7 +28,7 @@ $$
 
 A positive bill determines $T$. A zero bill gives $T\ge\ell-9$. The latter threshold suffices. In particular, for $T\ge5$, $\ell=17,18,19$ according as the first grant was zero, one or at least two. The complete decision for those totals is the table above for $\ell=19$ and **23 surrounds 40** for either shorter book. In the table the same prices apply for every $n$. Use the prior comparison and bound only for $n\ge2$.
 
-The cut can itself be recognized as belonging to this domain by $\ell-9-K\ge5$. The next receipt at 38 is then in the recorded past of both starts. In **378** distinct preparations there, 23 surrounds 40 in 188, 40 surrounds 23 in 118, and 40 starts and finishes first in 72. If the inferred total is below five, the timing of the cut no longer guarantees an advance test. The other 56 comparisons are retrospective. At totals 0 and 4, 23 surrounds 40. At 1, 40 surrounds 23. At 2, 40 starts and ends first. At 3, 23 starts and ends first.
+The cut can itself be recognized as belonging to this domain by $\ell-9-K\ge5$. The next receipt at 38 is then in the recorded past of both starts. In **378** distinct preparations there (216 different sets of eight signed books), 23 surrounds 40 in 188, 40 surrounds 23 in 118, and 40 starts and finishes first in 72. If the inferred total is below five, the timing of the cut no longer guarantees an advance test. The other 56 comparisons are retrospective. At totals 0 and 4, 23 surrounds 40. At 1, 40 surrounds 23. At 2, 40 starts and ends first. At 3, 23 starts and ends first.
 
 **Failed simpler prediction.** When $\ell=19$, inspect entry $23+6n$ at 38. For five units it is another receipt. For six and seven it is an issue on door 0. This correctly predicts the first boundary. From eight units on it remains an issue but the second boundary changes. The prefix alone misses that change. A local bill separates it. This does not prove the bill is the only possible detector.
 
@@ -44,7 +44,7 @@ One more receipt at 23 suffices. Both end events still lie ahead by recorded pat
 | 40 then 38 | 40 ends first |
 | 10 then 40, or 38 then 10 | 40 ends first |
 
-This second test uses a single original journal and no clock conversion. It is retrospective as a rule found in the books. It depends on the preparation. For zero early and three later, 10 then 40 instead precedes 23 ending first.
+This second test uses a single original journal and no clock conversion. It is retrospective as a rule found in the books. It depends on the preparation. For a total of three in any tested split, 10 then 40 instead precedes 23 ending first.
 
 ## Finite reduction
 
