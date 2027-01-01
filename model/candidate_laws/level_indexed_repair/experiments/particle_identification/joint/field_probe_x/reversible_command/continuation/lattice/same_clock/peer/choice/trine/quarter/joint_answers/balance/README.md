@@ -1,5 +1,7 @@
 # A phase measurement chosen by two first receipts
 
+[Six settings at the junction](ORIENTATIONS.md) test the orientation weights and determine every balanced reading from three-sign frequencies.
+
 **2a and 2b · A new question on one preparation.** On complete Level 4, observer 1028 reads three payments. On two bounded Level 202 patches, observer 32674306 does the same. An extra comparison inside the source gives these readers four measurement directions beyond the reach of any experiment on the [finished source](../LIMIT.md). The controller compares two private records after writing and before the final gate closes. No change to repair is required.
 
 [Prior predictions](PLAN.md) · [Native records](books.json.gz) · [Which quantum measurements follow](EFFECTS.md) · [Two tests of the source](splits/README.md) · [Can the clock resolve half a turn step?](CLOCK.md)
