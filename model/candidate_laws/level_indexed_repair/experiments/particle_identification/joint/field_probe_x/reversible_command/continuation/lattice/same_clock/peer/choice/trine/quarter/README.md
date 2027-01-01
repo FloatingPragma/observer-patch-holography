@@ -42,6 +42,10 @@ The [finite argument](PROOF.md) uses a further preparation to test whether two o
 
 The preparation weights, including those of the additional test, are supplied. Retaining only c = 0 when the first two splits differ preserves all four earlier readings on L, but the M reading on L changes from 5/8 to 1/2. Even on the same hardware the full set of possible source selections violates the proposed matrix description. Its validity concerns the specified preparations and their mixtures. [Clock comparison](CLOCK.md)
 
+## Can the switch be moved or priced?
+
+With a fixed detector and a [gate after settlement](completed/README.md), the best average accuracy on the five sharp questions is 33/40. The preparation switch reaches 40/40. At the [final outlet](work/README.md) opposite signs can fund identical paid jobs. The deposit price cannot measure a nonzero gap between the two poles.
+
 ## Replay
 
 Run `python3 -IBS check.py` here. The [checker](check.py) verifies [the complete local histories](books.json.gz) and the counts at all settings for every preparation. Run `python3 -IBS read.py` for the payment audit alone. With the reference dependencies run `python3 -IB acquire.py` for the [native acquisition](acquire.py). Two native runs agreed byte for byte after decompression.

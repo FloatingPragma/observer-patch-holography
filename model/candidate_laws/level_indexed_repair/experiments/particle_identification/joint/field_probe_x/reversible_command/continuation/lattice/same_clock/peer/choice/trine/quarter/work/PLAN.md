@@ -1,0 +1,7 @@
+# Which reading changes the bill?
+
+**2a and 2b · Before the follow-up census.** Reuse the [three-pair apparatus](../README.md) with ordinary free service after the third receipt. The second return path leaves a deposit at outlet 1024 on Level 4 and 32674308 on both Level 202 collars. Ask whether spending it can distinguish the two populations or the two gate orders. Price a payment through the first ready door at that outlet. Read which neighbour receives it and follow its entire continuation.
+
+I inspected all earlier detector books. I then tried a fresh grant after writer 10 with gate 0 on all eight settings at Level 4 and width 5, plus setting 0 at width 6. The proposed prediction is that every writer and both gate choices give exactly the same number of transfers and final payee for a fixed setting. For Level 4 expect 1 transfer to observer 1. For both 202 collars expect 28 transfers ending at 33360924 when the second pair is asked for its first member, 29 ending at 33363975 otherwise. The two orders should cost the same even when the phase detector distinguishes them.
+
+Run native trials on writer 10 and 14, both gates, all eight settings, on all three mounts. After the original settlement, compare a fresh grant with the same bid given after parking the deposit. Expect silence in the parked arm and an identical complete continuation when two fresh grants replace one. The original deposit came from the supplied measurement. This tests recoverable work after detection. No equality between the work standard and a Hamiltonian is assumed.
