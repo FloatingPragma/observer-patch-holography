@@ -106,9 +106,15 @@ at 52 on credit 66. With the launch and an outgoing payment to
 | Yes | No | Yes | 3 | 9 carrying 139 |
 | No | No | Either | 9 | 9 carrying 139 |
 
-This groups existing records, including the controls. In a blank
-trial the absence of a launch is checked after the exposure.
-The tables concern these preparations alone.
+**Drop even the launch information.** Read just the incoming and
+next outgoing gateways on 52's own credit 66. Gateway numbers here
+are local to 52. A pair (7, 7) predicts contact 7 carrying 141.
+The pair (7, 0) predicts contact 9 carrying 140. These six forecasts
+are possible before 18's receipt. In the twelve remaining cases
+(1, 7) and (1, 0) identify contact 9 carrying 139. But now the path
+is 20 → 9 → 18 → 35 → 52. This last identification reconstructs
+an earlier reading. The order check follows each dependency within
+a single release. These are retrospective groupings on this panel.
 
 The reader also reconstructs the reports independently. At the
 start of each continuation, bound every unknown report of a

@@ -53,6 +53,11 @@ def check():
     assert set(original) == {"3,3,0,0,0", "4,0,1,0,1"}
     left, right = original.values()
     assert left == right
+    counts = Counter()
+    for row in left["25/1"]["arms"].values():
+        seen = credits(row["journals"]["16"]["events"])
+        counts[seen[247]["latestForeignCredit"], seen[248]["gateway"]] += 1
+    assert counts == {(133, 7): 4, (133, 1): 8, (134, 7): 1, (134, 1): 5}
     for groups in original.values():
         for k, e in product((25, 26, 48), (0, 1)):
             panel = groups[f"{k}/{e}"]

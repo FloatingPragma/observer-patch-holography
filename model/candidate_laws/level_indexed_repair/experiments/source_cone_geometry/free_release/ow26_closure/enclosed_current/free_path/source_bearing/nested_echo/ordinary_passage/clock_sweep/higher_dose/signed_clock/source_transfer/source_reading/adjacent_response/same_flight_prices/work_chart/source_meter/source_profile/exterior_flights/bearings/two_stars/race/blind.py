@@ -43,9 +43,18 @@ def local(row):
     return pilot, arrived["peer"] == peer, sent["peer"] == peer
 
 
+def two_doors(events):
+    """Only 52's two gateway readings. Return (bearing, mark at 18, predictive)."""
+    i, = [i for i, e in enumerate(events) if e["kind"] == "credit" and tick(e) == 66]
+    a, b = events[i:i+2]
+    assert b["kind"] == "debit" and tick(b) == 66
+    return {(7, 7): (7, 141, True), (7, 0): (9, 140, True),
+            (1, 7): (9, 139, False), (1, 0): (9, 139, False)}[a["gateway"], b["gateway"]]
+
+
 def check(data, routes):
     full, coarse = defaultdict(list), defaultdict(set)
-    proved = 0
+    proved = early_count = 0
     for label, rows in data.items():
         for key, row in rows.items():
             if at_cut(row, 18) != 103:
@@ -58,6 +67,14 @@ def check(data, routes):
             full[pilot, inbound, outbound].append((door, report))
             coarse[pilot, outbound].add((door, report))
             paths = routes[label][key]
+            contact, stamp, early = two_doors(journal(row, 52))
+            assert (contact, stamp) == (door, report)
+            # Verify the direction of the dependency on ONE release. A start
+            # at 52 during preparation is an issue, not its first new credit.
+            u, v = (52, 18) if early else (18, 52)
+            path = next(path for path in paths if 52 in path[1:] or 18 in path[1:])
+            assert path.index(u, 1) < path.index(v, 1)
+            early_count += early
             for source in (7, 33):
                 result = check_marks(row, paths, source, 18)
                 if pilot and inbound:
@@ -65,13 +82,14 @@ def check(data, routes):
                     proved += 4
     assert sum(map(len, full.values())) == 18 and proved == 48
     assert coarse[True, True] == {(7, 141), (9, 139)}
-    assert len(full) == 5
+    assert len(full) == 5 and early_count == 6
     for (pilot, inbound, outbound), values in full.items():
         prediction = (9, 139)
         if pilot and inbound:
             prediction = (7, 141) if outbound else (9, 140)
         assert set(values) == {prediction}
         print((pilot, inbound, outbound), len(values), "cases give", prediction)
+    print("52 alone identifies all 18 answers, six before the reading and twelve after")
     print(proved, "reports fixed by common ordinary paths for every allowed initial maximum")
 
 

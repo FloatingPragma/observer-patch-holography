@@ -78,7 +78,11 @@ additional payments a fixed purchase causes at each end of six
 links. We compared the resulting lengths with three gaps between
 receipts and two round trips. **No fixed positive integer
 purchase** gives a common travel scale across both continuations
-with these gaps and stable additive delays at the endpoints.
+with stable additive delays at the endpoints and the proposed
+receipt prices. The nominal receipt gap is one twelfth of the
+group period. The two corrections give a signed sum of 1 − 1/1536
+in a period of 12. A different gap sum changes the necessary
+inequality.
 [The proof and sensitivity bounds](BOUND.md) allow the clock
 origins to differ. Four units alone survive the first inequality.
 Two checks exclude four.

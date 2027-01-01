@@ -6,7 +6,8 @@ unit supplied at 75, the report from 75 can be **133 or 134**.
 In the first case 16 next hears from 7. In the second case it
 next hears from 33. Both receipts are tick 248 on 16's clock.
 The prediction uses the Early preparation with 25 units at 33
-and no extra funding at 81.
+and no extra funding at 81. This setting was seen in a preliminary
+replay before the [plan](PLAN.md).
 
 The comparison pays for a specific response. It uses the two
 previous reports at 16 and known laboratory settings. It needs
@@ -60,8 +61,9 @@ agree across these choices at fixed preparation and funding.
 The [plan](PLAN.md) distinguishes the preliminary observations
 from the new tests. Both sources, three budgets at 33, Early and
 Late, and 18 choices of s, m, z give 216 settings. The two
-sources reproduce identical comparison records. These are
-deterministic checks with shared prefixes.
+sources reproduce identical comparison records, leaving 108
+distinct settings. These are deterministic checks with shared
+prefixes.
 
 | What 54 receives in addition to 33 | 16's next payer on Early at 25 | Count at 54 | Report at 7 on tick 262 | Settings over all budgets |
 |---|---|---:|---:|---:|
@@ -88,8 +90,12 @@ The price is for 75 to pay 54. The other route matters.
 Withhold z from 16 and keep m fixed. In ten matched pairs
 the entire record through the question at 16 agrees and
 the next payer differs. No prediction from that prefix can
-pick the right payer on both copies. Counting the identity
-of 81 as known is a real experimental assumption.
+pick the right payer on both copies. For one source, pooling all 18
+settings at 25 Early gives two possible histories through 247.
+After 133 the next payer is 7 in four settings and 33 in eight.
+After 134 the counts are one and five. Supply the funding choices
+to obtain the forecast above. These are counts of settings, with
+no probability distribution assumed.
 
 [The next report at 7](transfer/OTHER_PATH.md) separates the two
 single payers at tick 265 if the subsequent supply is controlled.
@@ -112,7 +118,8 @@ On Early it distinguishes whether 33 had paid before then.
 | 5 | 10 | 6 |
 | 6 | 72 | 56 |
 
-All 144 reserved pairs of arrival tick and report agree.
+All 144 reserved pairs of arrival tick and report agree. The two
+sources repeat the same 72 settings.
 If s = m = 0 there are four intervening receipts, otherwise
 five. The matching uses the directed issue and receipt
 ordinals. The count from 16 on the previous intake at 75
@@ -172,9 +179,10 @@ At the original 48-unit setting [both timing proposals](../../issue_pair/reverse
 pass the [full order test](times.py), including the variation
 of the two 16–7 arrivals by 1 − τ with τ = 1/1536. Each
 fits **1,386,072** matched deliveries over the 36 settings
-after counting duplicate sources once. The priced response
-actually reaches 7 in this comparison. It gives no new
-duration between that receipt and the next. This full order
+after counting duplicate sources once. At 262 the report reaching
+7 from 16 gives 54's latest delivered receipt count. This records
+the number of contributions in the tested settings. It gives no
+duration between 7's receipts 262 and 263. This full order
 test covers the 48-unit setting only.
 
 There is a general reason for a local ambiguity. On finitely

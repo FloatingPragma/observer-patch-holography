@@ -59,6 +59,18 @@ are integers. The [replay](later.py) counts legal single-unit
 continuations using the cleared hands and stocks. It does not
 simulate every split or read any elapsed time.
 
+## How much does a single later payment change?
+
+On the same cleared opening, compare no later grant with one unit
+at 7, 16, 33, 18, 35 or 52. The [integer replay](late_unit.py)
+can put that unit first by the same final-count argument. Its
+own issues cancel in the difference of the two purchases.
+Among 4,095 bids, 4,026 have different estimates in this set.
+The largest range of the seven numerators at any one bid is six.
+Thus the range of squared length is at most **2/n** on this menu.
+At 4,095 the numerator range is two. The exact disagreement can
+be small. The bound concerns just these seven continuations.
+
 ## Larger purchases under arbitrary finite funding
 
 There is an independent certificate up to **2,177,859,502**

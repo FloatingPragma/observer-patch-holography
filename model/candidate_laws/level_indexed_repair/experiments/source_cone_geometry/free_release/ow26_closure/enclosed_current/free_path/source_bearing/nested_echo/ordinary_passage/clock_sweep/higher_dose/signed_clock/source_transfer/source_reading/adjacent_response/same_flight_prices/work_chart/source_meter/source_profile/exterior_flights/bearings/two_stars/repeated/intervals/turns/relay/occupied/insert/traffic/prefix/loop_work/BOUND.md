@@ -38,7 +38,9 @@ only the arrival from 52 at 35 and 33. With τ = 1/1536,
     (a7, a35, a33) = (1, 1 + 140τ, 1 + 141τ)
     A = a7 + a35 − a33 = 1 − τ.
 
-A has this value on all 160 matches. No origin is needed.
+The proposed prices give this A on all 160 matches. The two
+source labels repeat the same 80 comparisons. The records fix
+the pattern of receipts. The value of A/P is supplied.
 
 ## One necessary inequality
 
