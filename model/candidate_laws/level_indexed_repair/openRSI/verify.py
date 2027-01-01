@@ -259,6 +259,7 @@ def main():
     run("community/forks/comparison/read.py")
     run("community/forks/comparison/clock.py")
     run("community/forks/comparison/masks.py")
+    run("community/forks/comparison/advance.py")
     run("community/forks/price.py")
     run("community/forks/source_price.py")
     run("community/forks/mixtures.py")

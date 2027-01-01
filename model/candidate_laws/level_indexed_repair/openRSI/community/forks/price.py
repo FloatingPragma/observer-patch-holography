@@ -325,21 +325,21 @@ def entropy(p):
 
 def area(q, v):
     # The integration rule in experiments/tidal_shape/reply_area/three/surface.py
-    # with positive-series tail taken at z=3/2 in place of 9/5.
+    # with an absolute majorant for the signed series in comparison/ADVANCE.
     s = q - v
     assert s > 0 and s * s >= 4 * v
     a, b, c = 1 - 3 * v, 2 - 3 * s, 1 - 3 * s + 9 * v
     r = (a + b, -a * b - c, a * c)
-    assert min(r) > 0 and 1 - sum(x * F(3, 2) ** j for j, x in enumerate(r, 1)) > F(
-        1, 8
-    )
+    signed = min(r) < 0
+    radius = F(4, 3) if signed else F(3, 2)
+    assert 1 - sum(abs(x) * radius**j for j, x in enumerate(r, 1)) > F(1, 8)
     coeff = [F(1)]
-    for n in range(1, 100):
+    for n in range(1, 160 if signed else 100):
         coeff.append(
             sum(x * (2 * n + j) * coeff[n - j] for j, x in enumerate(r, 1) if j <= n)
             / (2 * n)
         )
-    tail = 23 * F(2, 3) ** len(coeff)
+    tail = 23 / radius ** len(coeff)
     low = sum(6 * F(-1, 3) ** i / (2 * i + 1) for i in range(50))
     high = low + F(6, 101 * 3**50)
     A = D = F(0)
@@ -353,7 +353,13 @@ def area(q, v):
             a0, d0 = da, dd
         A += w * da
         D += w * dd
-    return (low * A, high * (A + tail * a0)), (low * D, high * (D + tail * d0))
+
+    def bounds(total, first):
+        lower = total - tail * first if signed else total
+        assert lower > 0
+        return low * lower, high * (total + tail * first)
+
+    return bounds(A, a0), bounds(D, d0)
 
 
 def gain(p, u, d, omega=F(0)):

@@ -239,6 +239,7 @@ def run():
         "../openRSI/community/forks/comparison/read.py",
         "../openRSI/community/forks/comparison/clock.py",
         "../openRSI/community/forks/comparison/masks.py",
+        "../openRSI/community/forks/comparison/advance.py",
         "../openRSI/community/forks/price.py",
         "../openRSI/community/forks/source_price.py",
         "../openRSI/community/forks/mixtures.py",

@@ -59,6 +59,10 @@ def test_work_from_clocks():
     run_path(str(FORKS / "comparison" / "clock.py"))["check"]()
 
 
+def test_funded_leaf_reports():
+    run_path(str(FORKS / "comparison" / "advance.py"))["check"]()
+
+
 def test_neighbour_reports(monkeypatch):
     path = FORKS / "comparison" / "masks.py"
     monkeypatch.setattr(sys, "argv", [str(path)])

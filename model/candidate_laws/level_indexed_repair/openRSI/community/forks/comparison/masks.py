@@ -46,7 +46,7 @@ def offers():
     yield (872, 225, 1300, 140, 175)
 
 
-def acquire():
+def acquire(buyers=BUYERS, menu=offers):
     import numpy as np
 
     A = run_path(str(FORK / "acquire.py"))
@@ -63,14 +63,15 @@ def acquire():
                 parent.words(i).tobytes() == books[i] for i in ids
             )
             result = []
-            for j, g in enumerate(offers()):
-                grants = dict(zip(BUYERS, g, strict=True))
+            orders = list(menu())
+            for j, g in enumerate(orders):
+                grants = {u: n for u, n in zip(buyers, g, strict=True) if n}
                 child = reserve(parent, grants)
                 advance_reserved(child, grants, reverse=traverse)
                 assert child.settled and not child.remaining
                 assert all(child.stock[u] == 1 for u in ids)
                 assert child.stock[setup.sink] == 14000000 + sum(g)
-                assert np.array_equal(parent.hand, child.hand) == (j < 5)
+                assert np.array_equal(parent.hand, child.hand) == (j + 1 < len(orders))
                 suffix = []
                 for i in ids:
                     data = child.words(i).tobytes()
@@ -93,15 +94,16 @@ def rates(cut):
     )
 
 
-def trials(books, peers, first, raw):
+def trials(books, peers, first, raw, buyers=BUYERS, menu=offers):
     hand = {
         u: (first[u] + sum(w.count(i) for i in range(3))) % 3 for u, w in books.items()
     }
     cases = []
-    for j, (vec, lines) in enumerate(zip(offers(), raw, strict=True)):
+    orders = list(menu())
+    for j, (vec, lines) in enumerate(zip(orders, raw, strict=True)):
         sent = Counter()
         got = Counter()
-        fund = dict(zip(BUYERS, vec, strict=True))
+        fund = dict(zip(buyers, vec, strict=True))
         turns = {}
         rem = []
         for u, line in zip(SITES, lines, strict=True):
@@ -125,9 +127,9 @@ def trials(books, peers, first, raw):
                 rem.append((u, m))
         assert sum(x for (_, v), x in sent.items() if v == SRC["X"]) == sum(vec)
         assert {(u, v): n for (u, v), n in sent.items() if v != SRC["X"]} == got
-        assert (not rem) == (j < 5)
+        assert (not rem) == (j + 1 < len(orders))
         if not rem:
-            cases.append((vec, got, [turns[u] for u in BUYERS]))
+            cases.append((vec, got, [turns[u] for u in buyers]))
         else:
             assert rem == [(33, 2), (0, 2)]
             print("One unit short", rem)
