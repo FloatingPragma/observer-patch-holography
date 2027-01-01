@@ -69,7 +69,7 @@ def runs(word):
     raise AssertionError("short window")
 
 
-def compare(row, roster, early, totals, *, solve=True):
+def compare(row, roster, early, totals, *, solve=True, shift7=None):
     words = row["words"]
     w = {u: bytes.fromhex(words[str(u)]) for u in (52, 79, 33, 35)}
     assert roster["52"][0] == [79, 35, 33]
@@ -115,10 +115,14 @@ def compare(row, roster, early, totals, *, solve=True):
             totals["shared"] += 1
         # Include the third payee and the issues past 35's original window.
         fixed[u, i] = arrival
+    if shift7 is not None:
+        pos, change = shift7
+        fixed[7, pos] += change
     if solve:
         net = C["graph"](row, roster, early, fixed=fixed, scale=768)
         assert C["solve"](net, 2688, 3456, True)
         totals["deliveries"] += len(net[0])-row["loss"]
+    return fixed
 
 
 def check():
