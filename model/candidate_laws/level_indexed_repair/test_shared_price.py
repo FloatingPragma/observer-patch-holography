@@ -245,3 +245,11 @@ def test_two_terminal_delay():
 def test_ring_prediction():
     path = HERE / "tidal_shape/reply_area/three/echo/ring/read.py"
     run_path(str(path))["check"]()
+
+
+def test_matched_terminal_counts():
+    run_path(str(HERE / "tidal_shape/reply_area/three/echo/ring/matched.py"))["check"]()
+
+
+def test_remote_fourth_receipt():
+    run_path(str(HERE.parent / "openRSI/switch/transit/intake/dial/stop.py"))["check"]()
