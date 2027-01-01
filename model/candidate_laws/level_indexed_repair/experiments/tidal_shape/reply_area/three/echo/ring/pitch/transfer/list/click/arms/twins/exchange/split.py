@@ -169,6 +169,10 @@ def read():
     for key in D["singles"]():
         branches = [[table[key, s, g] for g in SPLIT] for s in key[1]]
         start = branches[0][0][0][0][24:28].index(1)
+        # Second side alone identifies the split, even without knowing the single.
+        assert first_gap(
+            *[[branch[g][0][1] for branch in branches] for g in range(2)]
+        ) == (66 + start, True)
         for arm, group in enumerate(branches):
             for split, (xy, book, times) in enumerate(group):
                 slot = []

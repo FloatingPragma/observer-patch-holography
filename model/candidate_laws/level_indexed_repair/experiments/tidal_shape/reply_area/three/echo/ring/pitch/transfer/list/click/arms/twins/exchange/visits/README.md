@@ -2,7 +2,7 @@
 
 **2a and 2b · Bounded Level 202, seed 1486.** On each of twelve actual payments, relay 23 checks which neighbours just paid it. Each of two sides registers six times, before and after a single operation. The two sides start in step. After the operation they are always in step for one preparation and always out of step for the other. This predicts a later return period at 40. A separate purchase on a copy also predicts that period.
 
-[Native releases](books.json.gz) · [Purchases](sales.json.gz) · [Reader](check.py) · [Travel comparison](../INTERVENTION.md) · [A different detector](../NINE.md)
+[When the payment books agree](EARLIER.md) · [Native releases](books.json.gz) · [Purchases](sales.json.gz) · [Reader](check.py) · [Travel comparison](../INTERVENTION.md) · [A different detector](../NINE.md)
 
 [Replay the visits](https://ldc.floatingpragma.ai/?view=openwave&experiment=relay-visits) · [Replay the job test](https://ldc.floatingpragma.ai/?view=openwave&experiment=relay-purchases)
 

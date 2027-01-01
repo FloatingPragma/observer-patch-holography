@@ -11,7 +11,7 @@ Use relay 23 for sources 21 and 38. Its side payers, in order, are 38 and
 at the relay contains one payment from its sponsor. At each side payer,
 apply its grant after the group that first takes its own receipt count to
 48 or more. Compare the two ways of splitting three grants equally often
-for each single, keeping the split private from the relay. No common
+for each single. We never tell the relay the split. No common
 trigger time is needed.
 
 Let $p$ be the common slot of the two payments in relay intakes 25–28,
@@ -34,7 +34,8 @@ distributions hold for the entire timed words from intake 70 through
 160. Any unequal weighting of the two grant splits, common to both
 singles, breaks equality on the first side.
 
-**Earlier control.** Keeping records from the start, the first side's
+**Earlier control.** The second side reveals the split at intake $66+p$
+for either single. Keeping records from the start, the first side's
 distribution already differs at intake $67+p$ ($p=0,1,2$ on this menu).
 One intake later the full incoming records separate the two preparations
 without error. Including relay issues gives the same two thresholds.
