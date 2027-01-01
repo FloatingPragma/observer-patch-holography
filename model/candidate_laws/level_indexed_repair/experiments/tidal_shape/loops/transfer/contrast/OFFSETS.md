@@ -40,7 +40,7 @@ Use [directed prices with separate signed handling changes](HANDLING.md) within 
 | $[6,10]_{145}=9R$ | 110 | 58 |
 | $[21,24]_{108}=4R$ | 109 | 58 |
 
-Thus the reported advance of 54 and the earlier interval at 79 agree in these units throughout the test. The additional comparisons show the limit of transfer. The books do not establish that a physical clock assigns these prices, and a recording delay that depends on previous traffic need not cancel. No propagation speed, matter field or curvature is inferred.
+Thus the reported advance of 54 and the earlier interval at 79 agree in these units throughout the test. The additional comparisons show the limit of transfer. The books do not establish that a physical clock assigns these prices, and a recording delay that depends on previous traffic need not cancel. The [detour through 35](CLOCKS.md#how-a-detour-defeats-another-clock-proposal) breaks the relation to the mark with one more unit. No propagation speed, matter field or curvature is inferred.
 
 ## Reproduce
 
