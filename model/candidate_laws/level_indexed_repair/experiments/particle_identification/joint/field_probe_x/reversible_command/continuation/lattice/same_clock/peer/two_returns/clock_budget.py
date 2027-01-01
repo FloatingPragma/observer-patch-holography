@@ -86,6 +86,75 @@ def missing(book, size, phase, start):
     assert F(len(lags), 16) == {8: F(63, 16), 9: F(71, 16)}[size]
 
 
+def programs(lab):
+    """Minimum Hilbert space for a single predictor programmed only by its input."""
+    p = lab["sites"][0]
+    words = []
+    for count in range(1, 5):
+        raw = bytes.fromhex(lab["runs"][str(count)]["words"][str(p)])
+        groups = raw.split(bytes(range(3)))[33:97]
+        assert groups == groups[:8] * 8
+        words.append(groups)
+    totals = []
+    for grids in (GRIDS[:1], GRIDS[1:2], GRIDS[2:], GRIDS[1:]):
+        n = grids[0][0] // 2
+        width = 8 * n
+        queries = []
+        for period, phases, _ in grids:
+            assert period == 2 * n
+            for groups in words:
+                # Only readings inside three consecutive recorded turns.
+                answers = {
+                    b * n + q // 2: k if k < 3 or k in g else 6
+                    for b, g in enumerate(groups[:24])
+                    for k, q in enumerate(phases)
+                }
+                queries.append(answers)
+        # For any two starts, compare the earlier one at an offset that
+        # makes the earlier query occur at or after its starting position.
+        # Use three actual turns to cover starts and every possible lag.
+        for i, first in enumerate(queries):
+            for j, second in enumerate(queries):
+                for lag in range(int(i == j), width):
+                    assert any(
+                        t + lag in second and v != second[t + lag]
+                        for t, v in first.items()
+                        if width <= t < 2 * width
+                    )
+        totals.append(len(queries) * width)
+    return tuple(totals)
+
+
+def wait_bound(sites, books, sent, ticks):
+    """Crossed payments on the free release, all indices local and one-based."""
+    p, h, d, _, _, f, _ = sites
+    v, u = 662996, 663003
+    assert sent[h, 51] == (v, 32)
+    assert sent[u, 34] == (v, 33) and sent[u, 35] == (d, 50)
+    assert sent[f, 47] == (d, 51) and sent[f, 48] == (p, 56)
+    for station, first, codes in (
+        (v, 32, (3, 4)),
+        (u, 34, (0, 1)),
+        (d, 50, (4, 5)),
+        (f, 47, (1, 2)),
+    ):
+        assert books[station][first - 1 : first + 1] == bytes(codes)
+    assert (books[p][55], ticks[p, 56], books[h][50], ticks[h, 51]) == (5, 10, 1, 11)
+    # A necessary candidate under a stronger assumption of identical delays.
+    ten = [(T, ph, b) for T, ph, b in candidates(10) if ph[2] > 2 * ph[1]]
+    assert ten == [(20, (0, 2, 6, 10, 12, 16), 1)]
+    margins = []
+    for period, phase, flight in (*GRIDS, *ten):
+        _, r, s, _, a, b = phase
+        origin = r + flight - a
+        difference = (10 * period + b) - (11 * period + origin + r) - flight
+        assert difference == s - 2 * r
+        margins.append(F(difference, period))
+    assert margins == [0, 0, F(-1, 9), F(1, 10)]
+    assert -margins[2] / 2 == F(1, 18)
+    assert 1 / margins[3] == 10
+
+
 def audit(lab, chart, run, arm=None):
     p, h, _, _, x, _, y = lab["sites"]
     books = {int(u): bytes.fromhex(w) for u, w in run["words"].items()}
@@ -104,6 +173,8 @@ def audit(lab, chart, run, arm=None):
         s = lab["sites"][3]
         assert sent[p, 3] == (s, 1) and sent[s, 2] == (p, 4)
         assert books[p][2:4] == bytes([2, 3])
+        if arm == "free":
+            wait_bound(lab["sites"], books, sent, ticks)
     markers = {}
     if arm is not None:
         for tag, expected in (("X", 8), ("Y", 4)):
@@ -160,6 +231,7 @@ def check():
         ],
         strict=True,
     ):
+        assert programs(other) == (256, 288, 288, 576)
         chart = {int(k): v for k, v in lab["chart"].items()}
         for subset in (other, control):
             for key, entry in subset["chart"].items():
