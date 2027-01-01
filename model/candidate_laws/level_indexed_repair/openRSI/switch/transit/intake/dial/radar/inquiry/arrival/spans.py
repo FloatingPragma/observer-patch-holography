@@ -116,6 +116,7 @@ def check():
 
     prefixes = {}
     totals = Counter()
+    reversed_books = set()
     signs = 0
     plain40 = {}
     smaller = {}
@@ -180,6 +181,7 @@ def check():
         assert y[r - 1] >= start - 5 and x[start - 1] >= r - 2
         if n >= 2 and order == BACK:
             gaps["check"](books, p, n)
+            reversed_books.add(tuple(words))
             signs += 1
         for delay in (10, 400):
             dates = B["R"]["witness"](books, p, delay, 1, lead=2500)
@@ -195,7 +197,7 @@ def check():
                 else (8999, 6000)
             )
         assert local == bytes(map(int, "31203" if b >= 5 else "31201203"))
-    assert signs == 40
+    assert signs == 40 and len(reversed_books) == 8
     assert totals == {CROSS: 20, BACK: 50}
     return len(tests), totals[CROSS], totals[BACK]
 

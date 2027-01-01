@@ -23,7 +23,7 @@ Each observer's origin cancels. In a reconstruction preserving strict receipt or
 
 ## Which prefixes really match?
 
-Require equal elapsed intervals whenever the observer has identical local records through both ends of the interval. Register one even and one odd worker on each copy. The two receive the latest known credit of the other. For each fixed registration compare the entire expanded local prefixes, including grants, across the two trials.
+Require equal elapsed intervals whenever the observer has identical local records through both ends of the interval. Register one even and one odd worker on each copy. The two receive the latest known credit of the other. For each fixed registration compare signed entries, grants and the reports delivered to the registered pair across trials. A carried mark at an unregistered observer is excluded from that local reading. If 3 can read the even partner’s mark on every copy, it distinguishes the trials by entry 19 in every registration.
 
 * In **nine of sixteen registrations**, including the original 40 and 19, the prefixes through 8:32, 3:20 and 19:55 all match. Thus those clock conversions exclude a common $D$.
 * In **seven** an earlier mark distinguishes a prefix. Either register 3 with any even worker, or register 19 with 8, 10 or 38. For each of these settings the checker constructs dates for all eight books with equal dates through every still-matching prefix, strict local order and one constant delay for all payments.

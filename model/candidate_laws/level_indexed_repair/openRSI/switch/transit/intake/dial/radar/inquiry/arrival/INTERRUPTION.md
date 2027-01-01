@@ -58,7 +58,8 @@ For the second, the return issue at 23 precedes the incoming 3 by
 D + B − r + c, and must fit b + c strictly inside it. Consequently
 **B > b + c and D < B − c**.
 
-These two strict bounds are sharp for the whole 434-record panel.
+For any positive costs obeying both bounds a single choice of r
+and D works across the 434 preparations, with D fixed by those costs.
 Choose positive costs satisfying both, split D into any two positive
 directional delays, and take r between D + c and min(B, D + B − b).
 Date 40 by these costs. This fixes every 3 and 0 at 23 by matched
@@ -81,8 +82,9 @@ context with stationary link costs forces B > b.
 With four receipts of context a control keeps **B = b** throughout.
 Use a, b, c = 2, 8, 2 and both delays 2. At receipt i of 40, compare
 the signed position and carried credit of 23 with preceding receipts.
-Use r = 3 if the last credit jump is at least four. Use 7 for last
-changes (4,3) and changes over three gaps (12,7), (12,8) or (15,9).
+Use r = 3 if the last credit jump is at least four. Use 7 only when the last
+change is (4,3) **and** the change over three gaps is one of
+(12,7), (12,8) or (15,9).
 Otherwise use 5. The checker verifies the assignments on all 434
 histories. These are illustrative units. A longer local memory can
 explain the comparisons with stationary links. That leaves the physical

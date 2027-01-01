@@ -32,7 +32,7 @@ The [side experiment](SIDE.md) suggested the zero versus early-six comparison. T
 
 ## A sharp duration bound within one run
 
-Take $n\ge2$ with at least two of the six units early. Compare the same spans two positions earlier ($n-2$) and now ($n$). All 40 such histories reverse order. Let $A$ and $B$ be the early and late durations of the three ticks **at 23** in any description giving strictly increasing local dates and preserving the payment order. Compare durations in one common unit within this history. Origins are arbitrary. No flight or waiting time needs to be the same on two visits.
+Take $n\ge2$ with at least two of the six units early. Compare the same spans two positions earlier ($n-2$) and now ($n$). All 40 such preparations reverse order. They give eight different sets of signed books, one per position. Let $A$ and $B$ be the early and late durations of the three ticks **at 23** in any description giving strictly increasing local dates and preserving the payment order. Compare durations in one common unit within this history. Origins are arbitrary. No flight or waiting time needs to be the same on two visits.
 
 * Earlier, the span at 23 strictly contains 40's signed word **3120120312**. Digits 0–2 are issues and 3 is a receipt. There are eight issues, hence seven complete issue gaps.
 * Later, the span at 23 is strictly inside **201203** at 40. From the first issue through the next issue just after that word there are five issue gaps.

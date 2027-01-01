@@ -140,7 +140,7 @@ def score(row, stats, pasts):
         assert F["limit"](z, n, early, True, True) == 2.5
         F["periods"](z, books[7], n, early, True, True, full=False)
         stats[actual] += 1
-    elif a + b == 3 and a == 0:
+    elif a + b == 3:
         assert (
             tuple(B["ids"][v] for _, v, _ in p[4][s - 1 : s + 1]) == (10, 40)
             and actual == BOTH23
@@ -179,6 +179,7 @@ def check():
     for r, job in zip(panel, bills, strict=True):
         entry = [*r, job]
         assert trials.setdefault(tuple(r[:3]), entry) == entry
+    assert len({tuple(r[4]) for (_, a, b), r in trials.items() if a + b >= 5}) == 216
     print("Six orders", F["panel"]())
     pasts = {}
     outcomes = {}

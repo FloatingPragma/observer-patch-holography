@@ -15,7 +15,7 @@ $$
 
 Thus four receipt gaps contain three full departure periods. Another four fit inside two. The ratios of greatest to least gap among the indicated receipts and among the indicated departures must have product **above 3/2**. One may give successive issues within a cycle gaps of $\epsilon,\epsilon,3-2\epsilon$ in arbitrary units, making their ratio unbounded while keeping every period equal. The comparison still holds. It uses repeat departures to the same neighbour, which the two observers can identify.
 
-Using **all** issues at 40 gives a different bound. Receipts 10–14 surround issues 22–32. Two receipt gaps beginning at $i+2$ fit inside two issue gaps. Thus the longest receipt gap exceeds $10/4$ times the shortest issue gap, and the shortest receipt gap is below the longest issue gap. For the complete journals the product of the two spreads must exceed **5/2**. Both spreads cannot be below $\sqrt{5/2}$. This bound is sharp in all 378 cases.
+Using **all** issues at 40 gives a different bound. Receipts 10–14 surround issues 22–32. Two receipt gaps beginning at $i+2$ fit inside two issue gaps. Thus the longest receipt gap exceeds $10/4$ times the shortest issue gap, and the shortest receipt gap is below the longest issue gap. For the complete journals the product of the two spreads must exceed **5/2**. Both spreads cannot be below $\sqrt{5/2}$. For each of these 378 preparations no larger lower limit follows from its recorded order alone. See the [outgoing comparison](OUTGOING.md) for a test that is insensitive to intake priority on its panel.
 
 ## Change the order of entry at 23
 
@@ -28,6 +28,8 @@ Repeat on the separate [168 histories](../../../../../../../relay_work/spans.jso
 | After 38, before 10 | Any | 28 | 7/6 | 91/60 | 26/21 |
 | After both | At least two | 40 | 7/6 | 91/60 | 26/21 |
 | After both | Zero or one | 16 | 7/6 | 77/51 | 11/9 |
+
+The 168 preparations give 72 distinct sets of eight signed books, twelve for each order.
 
 ## Why the limits are sharp
 

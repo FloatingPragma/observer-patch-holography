@@ -99,13 +99,13 @@ Run `python3 -IBS relay.py` here. The comparison uses the eight signed journals,
 
 Can one clock comparison work unchanged across different purchases? In the first family only **working** issues were regular. Now give all three issues in each turn at 19 and 40 a spacing $T/3$. Keep a common issue-to-receipt delay $d$ on every matched payment. Let $p$ be the lead of 40's working issue over the same ordinal at 19, so $A_i=iT$ and $B_i=iT-p$ after choosing an origin. All remaining placements can vary by book. We ask for **one** pair $(p,d)$ that works on the whole menu.
 
-The exact answer on the 282 original settings is
+With equal thirds at both sponsors and a single delay on every link, the exact region common to the 282 original settings is
 
 $$
 d>0,\qquad 2T/3+d<p<T-d.
 $$
 
-In particular $d<T/6$. Reusing the earlier half-turn lead would wrongly reject this clock family. The two bounds use different preparations and do not constrain a fit allowed to reset the lead independently on each.
+In particular $d<T/6$. The half-turn lead fails as a common choice. At $T=3000$, $p=1500$ and $d=1$ the reader constructs strictly increasing dates with at least one unit of separation for 274 settings. The other eight fail that check. The two bounds use different preparations and do not constrain a fit allowed to reset the lead independently on each.
 
 ### How two sets of receipts give the bounds
 
