@@ -24,3 +24,28 @@ the return from 33 at Uⱼ₊₁. Clear without the later U86 purchase.
 
 Dating a past event using later information is a separate
 consensus reconstruction.
+
+## Hold out the middle comparison at V33
+
+After the preceding tests, reserve the middle of the
+[six-contact comparison](../FLIGHT.md). The unmodified books
+give 34 at 33 and the preparation through U33 is known.
+There 54 has two units with next door 2 after operation 131.
+It needs one more to pay door 0 into 33. Observer 52 can
+already pay all doors.
+
+Give 54 one unit immediately or delay the same unit until U34.
+Also try paying 52 one unit, delaying it the same way on controls.
+Predict on both short sources and both arms, before inspecting
+the new response, that 16 sees 33 advance from 134 to **137**
+with 54 paid now, **136** otherwise, unaffected by paying 52.
+Expect U34 at 188 Early or 187 Late. At 33 expect identical
+prefixes through the receipt at 136, then 54's receipt at 137
+only with immediate payment to 54, before the reply.
+
+Under either old date rule, transferable to the new preparation
+with a common origin and rate set before U33, the close on 34
+has the same date as the close on 345. A clock assigning a date
+as each receipt arrives predicts a strictly later close with the
+additional receipt. Compare these implications on the prefix
+at 33 and the timing of the returned mark in 16's own ticks.
