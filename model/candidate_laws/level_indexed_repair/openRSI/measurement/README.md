@@ -26,6 +26,10 @@ families use the smaller bound. For example forbidding $m$ disjoint pairs
 gives $2^m$ maximal faces but needs at most $2\lceil m/2\rceil+1$ outcomes
 by our construction. A calibration allowance for independent errors is below.
 
+## Which of these measurements can a buyer actually make?
+
+The [three-sign experiment](clock/README.md) gives a separate necessary and sufficient condition for implementing a whole list of affine responses on a repeatable source with the count of writes retained. It gives a sharp common contrast and a [seven-question comparison](clock/PUBLIC.md) for dependence between writes. [Withholding the count](clock/COUNT.md) permits a broader simulation. These are tests of the calibration premises of this construction.
+
 ## From the family to tests
 
 Write the passing condition as $s_j(S)=\sum_{i\in S}w_{ji}\le 1-\mu$
