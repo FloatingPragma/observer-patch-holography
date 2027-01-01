@@ -68,3 +68,31 @@ def test_prospective_source_clock():
 def test_same_counts_different_information():
     old, new = run_path(str(HERE / "dispatch.py"))["compare"]()
     assert old == (3, 2, 5, 4, 0) and new == (3, 2, 4, 5, 0)
+
+
+def test_pair_predictions_and_loss_at_the_third_payment():
+    for kind in ("new", "pair"):
+        for key, rows in READ["panel"](kind).items():
+            level = key[0]
+            if kind == "pair":
+                assert key == (5, 0, False)
+            scores = READ["pair_test"](level, rows)
+            assert scores == {
+                "both gaps": 288,
+                "pair": 160,
+                "triple": 112 if level == 5 else 160,
+                "split": 48 if level == 5 else 0,
+                "shifted pair": 80,
+            }
+            assert READ["cutoff"](rows) == {
+                "through credit 10": 144,
+                "three marks": 144,
+                "four marks": 160,
+            }
+            for q in rows:
+                if not q & 4:
+                    a, b = rows[q], rows[q + 4]
+                    assert a["u_at_b"][:10] == b["u_at_b"][:10]
+                    assert a["raw"][:19] == b["raw"][:19]
+                    assert a["marks"][:3] == b["marks"][:3]
+                    assert a["marks"][3] == b["marks"][3] + 1

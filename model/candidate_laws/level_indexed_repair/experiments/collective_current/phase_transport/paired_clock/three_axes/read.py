@@ -48,16 +48,21 @@ NEW = run_path(str(HERE / "acquire.py"))
 NEW_HASH = "b6e36bca9949001de0597e0cb4b4405b3957d56ab2255747be68c0ecff856e66"
 
 
+PAIR_HASH = "7b01e9432c5c93ee553987b61da14eef50d40954d05bc622a6cf56f21195691c"
+
+
 def archives(kind):
     return {
         "train": (LAB["TRAIN"], BASE["TRAIN"], LAB["trials"](True)),
         "held": (BASE["SETUP"]["PATH"], BASE["HELD"], BASE["SETUP"]["trials"]()),
+        "pair": (NEW["PAIR"], PAIR_HASH, NEW["trials"](True)),
         "new": (NEW["PATH"], NEW_HASH, NEW["trials"]()),
     }[kind]
 
 
 def panel(kind):
     """Group B's readings, U's dispatches and the two registration checks."""
+    register_u = kind in ("new", "pair")
     path, digest, designs = archives(kind)
     raw = gzip.decompress(path.read_bytes())
     assert sha256(raw).hexdigest() == digest
@@ -76,7 +81,7 @@ def panel(kind):
         for (fp, _), replay in zip(pairs, wide, strict=True):
             assert len(bytes.fromhex(fp)) == len(bytes.fromhex(replay)) == 32
             assert level != 5 or replay == fp
-        c_at_c, c_at_b = pairs[0 if kind == "new" else 1][1]
+        c_at_c, c_at_b = pairs[0 if register_u else 1][1]
         report_b = report(local[B], c_at_b)
         c = signs(local[C])
         for t, (_, _, z) in zip(DATES, report_b, strict=True):
@@ -90,7 +95,7 @@ def panel(kind):
         assert len(paid) == len(got) >= 9
         cut = [i + 1 for i, v in enumerate(b) if v >= 3][8]
         marks = None
-        if kind == "new":
+        if register_u:
             seq = pairs[1][1][1]
             assert len(seq) == len(c_at_b)
             marks = tuple(seq[i - 1] for i in got[:9])
@@ -107,12 +112,12 @@ def panel(kind):
             paid=paid[:9],
             got=got[:9],
             marks=marks,
-            u_at_b=seq if kind == "new" else None,
-            b_at_u=pairs[1][1][0] if kind == "new" else None,
+            u_at_b=seq if register_u else None,
+            b_at_u=pairs[1][1][0] if register_u else None,
             u_ops=u,
             dispatch=u[: paid[0][0]],
         )
-    assert len(runs) == (4 if kind == "held" else 2)
+    assert len(runs) == {"train": 2, "held": 4, "new": 2, "pair": 1}[kind]
     for rows in runs.values():
         assert len(rows) == (16 if kind == "held" else 32)
     return runs
@@ -237,9 +242,60 @@ def compare(rows):
     return score(labels), dict(stats)
 
 
+def pair_test(level, rows):
+    """Predict from the first four marks. Score two distinct readings at B."""
+    stats = Counter()
+    for data in rows.values():
+        forecast = source(data["marks"][:4])
+        receipts = [i for i, v in enumerate(data["raw"]) if v % 8 >= 3]
+        for k in range(9):
+            i, j, h = receipts[3 * k : 3 * k + 3]
+            predicted = forecast[k % 4] == 1
+            gaps = (j - i - 1, h - j - 1)
+            expected = (0, 2 * int(level == 5 and k >= 6)) if predicted else (1, 0)
+            stats["both gaps"] += gaps == expected
+            if k < 4:
+                continue
+            pair = j == i + 1
+            triple = data["signs"][k] == 1
+            stats["pair"] += pair == predicted
+            stats["triple"] += triple == predicted
+            stats["split"] += predicted and pair and not triple
+            stats["shifted pair"] += pair == (forecast[(k + 1) % 4] == 1)
+    return dict(stats)
+
+
+def cutoff(rows):
+    """Best exact success from either the whole local prefix or selected marks."""
+    keys = ("three marks", "through credit 10", "four marks")
+    groups = {k: {} for k in keys}
+    for data in rows.values():
+        receipts = [i for i, v in enumerate(data["raw"]) if v % 8 >= 3]
+        end = receipts[9] + 1
+        prefix = (data["raw"][:end], tuple(data["u_at_b"][:10]))
+        answers = tuple(receipts[3 * k + 1] - receipts[3 * k] == 1 for k in range(4, 9))
+        for k, record in zip(
+            keys, (data["marks"][:3], prefix, data["marks"][:4]), strict=True
+        ):
+            groups[k].setdefault(record, []).append(answers)
+    # Score one yes/no answer per question by majority in each indistinguishable group.
+    return {
+        k: sum(
+            max(Counter(column).values())
+            for trials in bank.values()
+            for column in zip(*trials, strict=True)
+        )
+        for k, bank in groups.items()
+    }
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     for kind in ("train", "held", "new"):
         for key, rows in panel(kind).items():
             print(kind, key, rows[0]["ids"], compare(rows))
+            if kind == "new":
+                print("Pair detector", pair_test(key[0], rows), cutoff(rows))
+    for key, rows in panel("pair").items():
+        print("pair", key, rows[0]["ids"], pair_test(key[0], rows), cutoff(rows))
