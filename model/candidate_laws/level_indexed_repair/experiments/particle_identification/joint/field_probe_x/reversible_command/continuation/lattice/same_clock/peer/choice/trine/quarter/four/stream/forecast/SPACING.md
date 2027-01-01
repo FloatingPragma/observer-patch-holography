@@ -40,6 +40,6 @@ For example, **supplying** an error probability of 1/8 on each reading gives a p
 
 ## Scope
 
-The one deposit at 7 drives the clock. The laboratory supplies the [word conversion](../detector.py), positive L preparation, separately measured detector responses and equal weighting of starts. The spacing theorem concerns this conversion over a full counter period. It applies to a finite book wherever all the required continuations exist. We replayed both schedules on all four books. The result excludes recovering fresh trials by fixed timing alone here. Other detectors, feedback or additional sources remain possible. A particle frequency and its energy are still open.
+The one deposit at 7 drives the clock. The laboratory supplies the [word conversion](../detector.py), positive L preparation, separately measured detector responses and equal weighting of starts. The spacing theorem concerns this conversion over a full counter period. It applies to a finite book wherever all the required continuations exist. We replayed both schedules on all four books. The result excludes recovering fresh trials by fixed timing alone here. The [feedback experiment](../../../../../../../../../../../../../../../openRSI/community/spacing/adaptive/README.md) lets earlier signs choose the next gap and achieves eight independent signs for this question. A particle frequency and its energy are still open.
 
 Run `python3 -IBS spacing.py` in this directory.
