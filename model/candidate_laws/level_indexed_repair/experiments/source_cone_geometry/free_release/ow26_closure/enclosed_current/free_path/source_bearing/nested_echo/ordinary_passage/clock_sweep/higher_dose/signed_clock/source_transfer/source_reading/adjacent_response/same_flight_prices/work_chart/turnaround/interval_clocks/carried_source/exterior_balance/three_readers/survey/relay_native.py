@@ -54,10 +54,11 @@ if __name__ == "__main__":
         ("relay", (7, 52), 25), ("relay_held", (18, 16, 33, 35, 79), 25),
         ("relay_new", (0, 3, 5, 25), 25),
         ("relay_five", (7, 52, 18, 16, 33, 35, 79, 0, 3, 5, 25), 5),
+        ("relay_payer", (1, 2, 6, 12, 29, 50, 27, 71), 5),
     ):
         path = HERE/(name+".json.gz")
         raw = collect(callers, reporter)
-        if sys.argv[1:] and name in ("relay_new", "relay_five"):
+        if sys.argv[1:] and name == "relay_payer":
             with path.open("xb") as out:
                 out.write(gzip.compress(raw, mtime=0))
         assert raw == gzip.decompress(path.read_bytes())
