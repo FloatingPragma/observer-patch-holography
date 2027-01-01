@@ -8,6 +8,7 @@
 | [The first pair and the buyer](SPLIT.md) | Giving the buyer's sign together with one private split requires exactly three quantum dimensions on four preparations. | Whether a physical operation preserves the public two-dimensional description on repeated use. |
 | [R's late page](RECEIVER.md) | The last report makes three quantum dimensions necessary and sufficient for R's single measurement on four preparations. | An independent justification for the probe and operation model. |
 | [Two source readings](ENTROPY.md) | V and R separately measure entropy slopes with opposite signs under a common change of preparation. | Which records describe a region of fixed physical volume and predict a measured area. |
+| [A private prediction from four exterior questions](EXTERIOR.md) | Maximum joint entropy misses the second V's agreement frequency by 1/13. | One extra exterior setting predicts the 40 agreements on matched copies. Selection of the apparatus is supplied. |
 | [One extra agreement](OPTIMUM.md) | A comparison of J and the second V selects the census on one entropy model. A second cover excludes all priors with uniform independent original signs and an independent third split under its stated constraints. | What selects the support, prior and constraints. |
 | [Two counts from the order](ORDER.md) | A long chain and a large set of unordered comparisons jointly disfavor independent uniform sampling on two families of static spacetimes. | A sampling law for actual observer histories, proper distances and a field prediction of gravity. |
 
@@ -28,6 +29,7 @@ Run from this folder with Python 3.11 or later and NumPy.
 python3 -IBS triples.py
 python3 -IBS split.py
 python3 -IBS receiver.py
+python3 -IBS exterior.py
 python3 -IBS planes.py
 python3 -IBS bilocal.py
 python3 -IB order.py

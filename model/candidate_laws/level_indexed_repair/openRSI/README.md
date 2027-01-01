@@ -14,7 +14,7 @@
 
 **When does one book suffice?** With [three paid reports](measurement/clock/PREFIX.md), J already has the six-cell result on its first new receipt. At 18 [three local purchases](switch/CENTRED.md) test a different reading of the work directions. They constrain the ratio of two incident energies if the same pair of products emerges in each collision.
 
-**Which records enter the entropy rule?** [One comparison at J](community/OPTIMUM.md) selects a 96-ticket census on a specified cover. [The third V and R](community/ENTROPY.md) can measure opposing entropy responses on the same experiment. [R's late page](community/RECEIVER.md) tests two nonorthogonal probes without pooling records.
+**Which records enter the entropy rule?** Given the complete exterior experiment, [the joint entropy optimum](community/EXTERIOR.md) misses V's measured agreement rate by 1/13. [One additional clock](community/EXTERIOR.md#one-extra-exterior-setting-predicts-the-private-count) predicts all 40 agreements in aggregate. [One comparison at J](community/OPTIMUM.md) selects a 96-ticket census on a specified cover. [The third V and R](community/ENTROPY.md) can measure opposing entropy responses on the same experiment. [R's late page](community/RECEIVER.md) tests two nonorthogonal probes without pooling records.
 
 **Which Bell data admit classical records?** [PC-91359](community/PLANES.md) has an explicit local construction near a principal axis for every fixed finite list on one side. For [PC-11629](community/BILOCAL.md) an exact test with a failure label gives a sharp relay threshold in a proposed experiment. The general conjecture and the laboratory test remain open.
 

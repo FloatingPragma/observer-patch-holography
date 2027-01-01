@@ -31,6 +31,7 @@ def main():
     run("rays/panel.py")
     run("community/split.py")
     run("community/receiver.py")
+    run("community/exterior.py")
     run("community/planes.py")
     run("community/bilocal.py")
     run("community/triples.py")
