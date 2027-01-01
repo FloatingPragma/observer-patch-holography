@@ -1,5 +1,7 @@
 # The same payment forecast predicts the two modular readings
 
+[Fixed-contact follow-up](fixed/README.md) includes a measured three-valued record. It reverses the answer on the enlarged set and restores the record when repeated.
+
 **2a and 2b · A control for the [shared transition test](../../calibration/modular/JOINT.md).** Use the same [continuation](README.md) that gives D's bill. Move the initial comparison back to P's 24th ordinary intake, before all 64 starts on each placement. Keep H's last Y report date and number and one bit from P. The remainder of the forecast uses only the prescribed extra payments and the known doors. The [check](flip.py) compares every prediction through ordinary count 128 with F deposits at D, F arrivals at P and report dates and ages at H on all 16 active releases.
 
 At each start P reads B, whether F paid it. H reads C, whether there was **no** new Y number on the matched receipt from P. Use P's ordinary intakes 25, 37, …, 109 in each of eight openings. At start j, beginning with zero, H counts j extra payments. Read each of the next three ordinary intakes too, before the next intervention. On all 128 starts the predicted four pairs match the registered answers. Counts are in order 00, 01, 10, 11.
