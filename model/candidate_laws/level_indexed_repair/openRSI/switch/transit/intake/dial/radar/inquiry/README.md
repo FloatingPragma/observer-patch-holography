@@ -2,7 +2,7 @@
 
 **2a and 2b · level-indexed repair v0.1 · bounded Level 202 · seed 1477 · q97.** Observer 131 can ask a question by paying one extra unit. Its own journal distinguishes two replies arriving together from a payment issued between them. Two otherwise successful assignments of dates give identical pulse histories where its dial shows different sectors. The missing information can sometimes reach 131 through a different observer.
 
-[Signed records](questions.json.gz) · [New early grants](warning.json.gz) · [Clock bounds](PRICE.md) · [Replay](check.py) · [Previous ambiguity](../BALANCE.md#can-131-read-the-ratio-from-its-own-journal)
+[Signed records](questions.json.gz) · [New early grants](warning.json.gz) · [Clock bounds](PRICE.md) · [Two trips and buyer 44](DISPATCHES.md) · [Replay](check.py) · [Previous ambiguity](../BALANCE.md#can-131-read-the-ratio-from-its-own-journal)
 
 ## A question and a reply
 

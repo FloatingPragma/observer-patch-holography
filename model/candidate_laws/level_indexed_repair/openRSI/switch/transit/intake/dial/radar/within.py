@@ -284,7 +284,8 @@ def check():
     assert seen == PAIRS and tied == {False: 6, True: 12}
     print(len(seen), "new trials with all six endpoints and reciprocal marks", tied)
     run_path(str(HERE / "balance.py"))["check"]()
-    run_path(str(HERE / "inquiry/check.py"))["check"]()
+    for script in ("check.py", "control.py", "phases.py"):
+        run_path(str(HERE / "inquiry" / script))["check"]()
 
 
 if __name__ == "__main__":

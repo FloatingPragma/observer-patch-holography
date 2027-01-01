@@ -14,12 +14,12 @@ BUYERS = SET["BUYERS"]
 OUT = HERE / "questions.json.gz"
 
 
-def apparatus(reverse, peer=170, flip=False):
+def apparatus(reverse, peer=170, flip=False, *, odd=131):
     from dataclasses import replace
     import numpy as np
 
     setup = SET
-    readers = (peer, 131)
+    readers = (peer, odd)
     lab = setup["LAB"]
     g = lab["prepare"](202, seed=1477)
     if flip:
