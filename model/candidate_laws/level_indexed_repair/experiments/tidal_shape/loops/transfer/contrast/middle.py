@@ -102,17 +102,27 @@ def check():
     for i, key in enumerate(("0-5-50", "29-46-50")):
         panel = LAB["LAB"]["panel"](source, cases[key], 0, tuple(map(int, key.split("-"))))
         w, _ = panel
-        words.append(w[233])
+        words.append(tuple(w[u] for u in (233, 186, 280, 284)))
         pred, succ, rc, edges, _ = EDGE["expanded"](panel)
         a, b, c = [rc[233, j] for j in (3, 4, 5)]
         assert all(HAND["width"](w, x) == 1 for x in (a, b, c))
 
+        detour = [(149, 18), (112, 36)] if not i else []
+        route = [b, rc[186, 11], *(rc[k] for k in detour), rc[149, 19], rc[186, 12], c]
+        assert all(pair in edges for pair in zip(route, route[1:]))
+        assert [x[0] for x in route if HAND["width"](w, x) == 2] == (
+            [149, 112] if not i else [149])
+        assert all(HAND["width"](w, x) <= 2 for x in route)
         for handling in (False, True):
             path, root, basis = HAND["forest"](w, edges, handling=handling)
             assert root[a] == root[b] == root[c]
             k = add(path[b], path[a], -1)
             g = add(path[c], path[a], -1)
+            link = {(149, 112): 1, (112, 149): 1}
+            assert bool(reduce(add(link, ROUND, -1), basis)) == (i == 0)
             if handling:
+                assert not reduce({(112, -2): 1}, basis)
+                assert bool(reduce(add(g, ROUND, -8), basis)) == (i == 1)
                 widths.append((k, g))
                 for f in basis.values():
                     reduce(f, pooled, True)
@@ -122,7 +132,7 @@ def check():
                 assert witness(pred, succ, rc, edges, path, root, 0) == (F(5+i, 8), 1)
                 witnesses.append(witness(pred, succ, rc, edges, path, root, 1800*(-1)**i))
 
-    assert words[0] == words[1] and len(words[0]) == 11
+    assert words[0] == words[1] and len(words[0][0]) == 11
     for _, g in widths:
         assert not reduce(add(g, ROUND, -8), pooled)
     assert not reduce(add(add(widths[1][0], widths[0][0], -1), ROUND, -1), pooled)

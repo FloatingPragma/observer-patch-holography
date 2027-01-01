@@ -26,6 +26,19 @@ This identity needs no sharing of delays between purchases. Sharing just $Q$ giv
 
 A separate calculation assumes [signed handling changes at both ends](HANDLING.md), with base prices and handling shared between the two purchases. The three closes at 233 are single receipts. Eliminate the combined loop equations. Both total gaps equal $8R$ and the two middle gaps differ by $R$, giving the same one-eighth separation. This stronger sharing assumption is needed for this calculation. No external shift depending on the last payer is added.
 
+## The return that takes an extra turn
+
+Even the signed books of all three neighbours of 233 agree between purchases. The routes farther out differ. From receipt 4 to receipt 5 at 233, match first-service arrows through the following closes.
+
+| Purchase | Return path |
+|---|---|
+| 0, 5, 50 | 233[4] → 186[11] → 149[18] → 112[36] → 149[19] → 186[12] → 233[5] |
+| 29, 46, 50 | 233[4] → 186[11] → 149[19] → 186[12] → 233[5] |
+
+For directed prices let $U=(r(233,186)+r(186,149))/R$ and $V=r(149,112)/R$. Summing the paths gives $8(1-f_1)=U_1+V_1$ and $8(1-f_2)=U_2$. The second book forces $V_2=1$. The first leaves $V_1$ free. Thus transferring just $U$ and $V$ suffices for the one-eighth difference. In fact the earlier identities give $Q_1=U_1+V_1-2$ and $Q_2=U_2-1$.
+
+With signed handling, each path also pays $h_{149}(2)$ once. Only the longer path visits a double close at 112, where the equations force $h_{112}(2)=0$. These claims follow by checking the two lists of arrows and eliminating the corresponding price equations. The second book alone then leaves $G/R$ free. The pooled result above accounts for that additional ambiguity.
+
 ## Can one more report distinguish the answers?
 
 The mark of 50 at 233's second receipt gives 101 on the first purchase and 96 on the second. The mark of 186 at the fourth gives 9 and 10 respectively. Thus one additional report distinguishes the two examples. A prescribed value of $Q$ would still be needed to read the absolute fractions from those equations alone.
