@@ -44,6 +44,8 @@ Mix each preparation equally with its opposite. The six resulting pools agree on
 
 The [proof](PROOF.md) explains why a model assigning identical classical probabilities over hidden alternatives to indistinguishable mixtures cannot fit these records. A classical apparatus retaining the actual private instructions fits them. The result gives a finite operational calibration on a specified set of experiments. Free phase evolution, its relation to an observer’s elapsed time and the source weights remain separate questions.
 
+**Repeated trials.** A [one-deposit source and laboratory reader](stream/README.md) match all single trials and adjacent pairs. Across two marks a single outlet distinguishes balanced Z from balanced L.
+
 ## Evidence
 
 [Native acquisition](acquire.py) runs 64 releases per placement with 44 preparation payments and 16 direct payments per release. The original [grants and retirements](../../device.py) apply in each group. The first 32 releases cover every local combination of the three orders, gate and first payer at each position. A further 32 test mixed settings and joint delivery. The [reader](read.py) independently reconstructs every payment and each additional clock report. Through the direct receipts no payment leaves its group. The native local answers therefore compose exactly for the other instructions. The larger counts above come from this finite product calculation, with no claim of thousands of independent runs.

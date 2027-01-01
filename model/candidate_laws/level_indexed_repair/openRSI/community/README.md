@@ -6,6 +6,10 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [Which inlets sample the whole survey?](paired/INLETS.md) | Five of twelve positions. Two new free releases recover all 2,448 or 16,398 joint cells under both priorities. | Physical selection of inlet and survey. |
+| [One feeder book and two reports](paired/REGISTRATION.md) | All twelve reports on 865 consecutive dates follow from two final doors and 285 reply bits. | Live delivery before settlement. |
+| [X tests the sampling rule](paired/LOCAL_RULE.md) | On one cycle the work calibration changes the frequency of two consecutive passive returns. | Selection of the sampled entrances. |
+| [Four exterior readers](paired/EXTERIOR.md) | Three triples recover both hidden surveys. Every exterior pair and fourteen contact counts together can miss an entropy reversal. | Sampling on a free release. |
 | [X forecasts the next payment and 216 pairs at Y](paired/README.md) | A binary payer word of length 156 is sufficient. With a previous neighbour histogram 123 suffice. | Two placements, continued separated admissions. The signed prediction transfers to 60 four-worker feeder records. |
 | [Which buyers suffice?](sphere/LOCAL.md) | Two for the collector bits at 32 and 33, four for all their doors. [Both 77,760-position runs](sphere/TWO.md) reproduce the predicted joint exit frequency. | One unit at a time. The local books still allow 2,688 or 151,200 grant orders on the two runs. |
 | [Ten buyers on a complete sphere](sphere/TEN.md) | A scheduled sequence of single grants visits every Level 0 pattern once. Up to 828 grants reach any chosen pattern directly. | The short route preserves last doors. Earlier payment histories can differ. Nine fixed sites preserve a parity. |
@@ -40,6 +44,7 @@ The preparations differ. Only the three single-release comparisons at R, V and J
 
 ## Which signs can observers predict?
 
+* [PC-4369](feedback/README.md) has a necessary size for a mutually influencing group in a Bell violation with compatible demands. The bound holds for arbitrarily many groups.
 * [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size. [Earlier feedback](equatorial/EDGE.md) wins in a band with a sharp low noise edge for Shen’s family.
 * For PC-91359 a [shared assignment inequality](COUPLING.md) shows why optimizing each pair separately can underestimate the required number of reversals. The [exact six-setting construction](SIX.md) attains the joint minimum on a continuous family with any additional Alice directions.
 * [PC-91359](PLANES.md) has a [construction across arbitrarily many scales](SCALES.md) on both lists provided each nonaxial direction clears a gap proportional to the weak coefficient. An [exact four-setting test](EXTENDED.md) shows why extending that construction to an interior angle requires new correlations. It also admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
@@ -58,6 +63,15 @@ python3 -IBS phase_cuts.py
 python3 -IBS forecast.py
 python3 -IBS buyer.py
 python3 -IBS paired/weights.py
+python3 -IBS paired/exterior.py
+python3 -IB paired/date_exterior.py
+python3 -IBS paired/feeder.py
+python3 -IBS paired/inlets.py
+python3 -IBS paired/free.py
+python3 -IBS paired/registration.py
+python3 -IB paired/inlet_books.py
+python3 -IB paired/native_cuts.py
+python3 -IBS paired/local_rule.py
 python3 -IBS paired/entry.py
 python3 -IBS paired/predict.py
 python3 -IB paired/acquire.py
@@ -103,6 +117,8 @@ python3 -IBS planes_sectors.py
 python3 -IBS planes_chords.py
 python3 -IBS planes_pair.py
 python3 -IBS planes.py
+python3 -IBS feedback/blocks.py
+python3 -IBS feedback/blocks_selection.py
 python3 -IBS bilocal.py
 python3 -IB order.py
 ```

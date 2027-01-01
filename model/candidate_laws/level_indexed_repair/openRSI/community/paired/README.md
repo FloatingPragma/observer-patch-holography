@@ -15,6 +15,12 @@ Each reader uses its own ordered entries. For verification, identify the shared 
 
 **Unknown initial doors.** For separated trips on X's side, [one earlier receipt](ENTRY.md) suffices. Use receipts 2 through 157 to make the first guaranteed signed forecast. The 156-receipt result without that earlier entry assumes a rooted start.
 
+**Can the exterior predict both surveys?** [Four exterior readers](EXTERIOR.md) recover both full tables from three comparisons on A’s entrance dates, even with unknown weights across cycles.
+
+**Does an ordinary cycle give the work comparison?** [Two consecutive receipts](LOCAL_RULE.md) diagnose the change in frequency needed at X. A supplied rule using 156 bits can reproduce the counts. On 18 cycles per placement any such rule must omit a neighbour triple.
+
+**Which inlet samples both tables without choosing weights?** [Five inlet positions](INLETS.md) give the whole joint distribution on eight observers in one circuit. At 7 a change at observer 0 is [predictable three entrances ahead](FREE.md). At 1 a [285-bit feeder word and two final reports](REGISTRATION.md) recover the last 865 dates.
+
 ## An executable example
 
 Take the first 156 receipts of the second cycle at X in Level 2 preparation $(0,0,0)$ below. The word predicts two intervening pairs at 38. After that, 38 pays 33. Observer 33 should hear from 38 and pay 96, hear from 96 and pay 38, then hear from 38 and pay 0.

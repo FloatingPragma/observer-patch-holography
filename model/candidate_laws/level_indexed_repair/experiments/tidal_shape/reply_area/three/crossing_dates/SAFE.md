@@ -28,7 +28,7 @@ Require at least one of the preceding two returns to arrive alone. The columns b
 | Extra at 7, two stations | 10,468 | 298 | 296 | 14 |
 | Extra at 12, two stations | 432 | 0 | 516 | 4,164 |
 
-On all 60 new releases admitting the [eleven-book replay](../future.py), even the 16 rejected predictions were correct. The failures on the four other releases and at position 7 rule out using these two earlier marks as a certificate. The extra grant at 7 is a source inside the eleven-worker region. Its tests probe a different preparation.
+On all 60 new releases admitting the [eleven-book replay](../future.py), even the 16 rejected predictions were correct. Such a replay can fit an actual overlap. The [extra two door readings](CLEARANCE.md) test clearance on a two-station feed and locate the forecast without X’s first door. The failures on the four other releases and at position 7 rule out using these two earlier marks as a certificate. The extra grant at 7 is a source inside the eleven-worker region. Its tests probe a different preparation.
 
 Run `python3 -IBS safe.py` for both enumerations and the archived releases. Run `python3 -IB safe.py --native` with NumPy and a C compiler to include the final three rows, checking both service traversals.
 
