@@ -215,6 +215,28 @@ def test_sender_intake_changes_the_advancing_clock_test():
     assert sum(counts[7] for counts in results.values()) == 62
 
 
+def test_w_reads_the_bill_across_cleared_batches():
+    import pytest
+
+    lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
+           / "source_normalization/clock_readout/intervals/batches")
+    audit = run_path(str(lab / "verify.py"))
+    assert audit["check"]() == (15 * 2**32, 6402)
+    book = audit["BOOK"]
+    panel = book["Panel"]()
+    # Masked, unmatched and unpaired words cannot enter the suffix proof.
+    for words in ([[panel.w, "08"]], [[panel.w, "00"]], [[panel.w, "03"]]):
+        with pytest.raises(AssertionError):
+            book["join"](words, panel.ports)
+    tape = panel.word("blank", 0, 33)
+    reports = panel.runs["blank"]["together"]["marks"][0]
+    assert audit["measure"](tape, [x+71 for x in reports]) == 6
+    with pytest.raises(ValueError):
+        audit["measure"](tape, reports[:-1])
+    with pytest.raises(ValueError):
+        audit["PRICE"]["read_bill"](31, 4, True)
+
+
 def test_w_source_contrast_and_clock_reports():
     lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
            / "source_normalization/clock_readout/intervals")

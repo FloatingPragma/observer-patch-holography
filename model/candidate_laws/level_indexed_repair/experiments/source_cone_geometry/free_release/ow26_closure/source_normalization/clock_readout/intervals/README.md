@@ -4,6 +4,8 @@
 
 [Plan and amendments](PLAN.md) · [Earlier W experiment](../README.md) · [Work measured by the buyers](../../README.md) · [First 17 probes](../../../../../../../openwave/ordinary/turns/README.md)
 
+[Change the funding](batches/README.md) and the three-report rule below can give the wrong price. With 33 units in arbitrary cleared batches, W can recover the bill from a different pair of reports, the final receipt count and one bit of issue history.
+
 ## The reading available at W
 
 Keep the supplied [three-site laboratory](../../../retained_source/shell_balance/README.md). A is 7, B is 25 and C ends in 788037. On each of the 15 preparations, apply the triple at 2 and let it clear. Then give W (…788144) one unit at a time, letting each grant clear before the next. W starts with zero receipts. The first grant stays there. Across 75 grants W makes 169 issues and records 95 receipts. Each issue followed immediately in W's book by a receipt defines one excursion, from that issue to that receipt. The wait before the issue is excluded.

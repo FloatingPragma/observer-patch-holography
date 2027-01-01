@@ -13,7 +13,7 @@ W, C = PEER["W"], PEER["ABC"][2]
 CLOSED = (13, 22, 33)
 
 
-def capture(width, reverse):
+def capture(width, reverse, plans=None):
     from continuation import reserve, advance_reserved
 
     data = PEER["extended"]()
@@ -31,12 +31,13 @@ def capture(width, reverse):
         return child
 
     def compact(before, after):
-        return sorted((names[u], word) for u, word in book(before, after).items())
+        return sorted([names[u], word] for u, word in book(before, after).items())
 
     def marks(bank):
         return [bank.front[j, :int(bank.credit[i])].tolist()
                 for j, i in enumerate((0, bank.a.bea))]
 
+    saved = PEER["load"](HERE / "books.json.gz") if plans else None
     result = {}
     for key, row in old["cases"].items():
         donors = len(bytes.fromhex(row["formation"].get("2", "")))
@@ -46,6 +47,23 @@ def capture(width, reverse):
         assert made == row["formation"]
         pulse = rig["fund"](start, [2] * 3)
         assert book(start, pulse) == row["pulse"] and pulse.credit[0] == 0
+
+        def run(stops):
+            bank = pulse
+            i = 0
+            closes = []
+            for j in stops:
+                nxt = push(bank, j-i)
+                assert compact(bank, nxt) == edges[i][j-i-1]
+                closes.append(seal(pulse, nxt, [W]))
+                i, bank = j, nxt
+            return dict(marks=marks(bank), closes=closes)
+
+        if plans:
+            edges = saved[key]["edges"]
+            result[key] = {name: run(stops) for name, stops in plans.items()}
+            continue
+
         singles = pulse
         edges = []
         for i in range(33):
@@ -59,17 +77,6 @@ def capture(width, reverse):
             edges.append(choices)
             singles = following
 
-        def run(stops):
-            bank = pulse
-            i = 0
-            closes = []
-            for j in stops:
-                nxt = push(bank, j-i)
-                assert compact(bank, nxt) == edges[i][j-i-1]
-                closes.append(seal(pulse, nxt, [W]))
-                i, bank = j, nxt
-            return dict(marks=marks(bank), closes=closes)
-
         result[key] = dict(edges=edges, single=marks(singles),
                            three=run(CLOSED), together=run((33,)))
     assert all(data["roster"][u] == dict(item, doors=list(item["doors"]))
@@ -78,12 +85,16 @@ def capture(width, reverse):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+    if not __debug__ or sys.argv[1:] not in (
+        [], ["--record"], ["--transfer"], ["--transfer", "--record"]
+    ):
         raise SystemExit("Enable assertions. Use --record once.")
-    raw = PEER["encode"](capture(10, False))
-    assert raw == PEER["encode"](capture(14, True))
-    out = HERE / "books.json.gz"
-    if sys.argv[1:] and not out.exists():
+    extra = "--transfer" in sys.argv
+    plans = run_path(str(HERE / "forecast.py"))["PLANS"] if extra else None
+    raw = PEER["encode"](capture(10, False, plans))
+    assert raw == PEER["encode"](capture(14, True, plans))
+    out = HERE / ("transfer.json.gz" if extra else "books.json.gz")
+    if "--record" in sys.argv and not out.exists():
         with out.open("xb") as file:
             file.write(compress(raw, mtime=0))
     assert decompress(out.read_bytes()) == raw
