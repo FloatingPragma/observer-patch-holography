@@ -63,6 +63,10 @@ Use fresh copies at the selected cuts. Hold the other stations and have P and D 
 
 The faster pattern delivers twice the work in the same interval. **Both deliver three grants per cycle.** This is a measurement of work flow with finite reserves. It does not measure a quantum of energy, establish a rest mass or derive a conversion to seconds. The boundary, saturated supply and preparation of the hands matter. Transfer to an interior source or a universal proper time remains open.
 
+## Does shifting one stream amount to waiting?
+
+An [eighth grant](pause/README.md) distinguishes a particular common delay from a relative change. The pair returns to its initial pattern in 72 of 72 comparisons at each placement. The delay predicts a shift and misses 63. A smaller delay with extra memory still fits. On the same opening [P's joint reading](reflection/README.md) fails the reflection inequality both on direct H contacts and on all local receipts. These are distinct calibration tests.
+
 ## Replay
 
 Run `python3 -IBS read.py` to check every original payment, all the leaf and reference marks, all bids and their signed payments, the independent phase predictions and the controls. With the reference dependencies run `python3 -IB acquire.py` to repeat [the native releases](acquire.py). The original acquisition recorded the two long-interval bills. The follow-up repeats those records exactly and separately checks the intermediate bids. Reversing independent work enumeration gives identical books. All runs finish at settlement on this finite preparation.

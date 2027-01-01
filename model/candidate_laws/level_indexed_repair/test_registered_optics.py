@@ -148,3 +148,18 @@ def test_two_returns_after_release():
         assert bills == ((56, 64, 80) if p == 662994 else (56, 63, 81))
         assert counts.index(24) == {"F": 0, "free": 1, "Y": 2}[arm]
         assert [n.total() for _, n in reports] == [8, 16]
+
+
+def test_relative_phase_and_two_clock_readings():
+    folder = PEER / "two_returns"
+    out, three, four, limits = run_path(str(folder / "pause" / "read.py"))["check"]()
+    assert out == {p: [16, 24, 16, 16] * 2 for p in (662994, 1728332)}
+    assert three == (F(259, 200), F(23, 16))
+    assert four == (F(89, 50), F(31, 16))
+    assert limits == (2, F(9, 4))
+    readings = run_path(str(folder / "reflection" / "read.py"))["check"]()
+    assert readings == {
+        (p, k): (F(-1, 64), F(late, 289))
+        for p in (662994, 1728332)
+        for k, late in (("free", -49), ("F", -15), ("Y", -36))
+    }
