@@ -45,12 +45,12 @@ def learn(d, slots):
     return predictions
 
 
-def separated(tapes, d, slots):
+def separated(tapes, d, slots, require_root=True):
     """Erase the feeder and position 1. Read only the eleven signed books."""
     side = [0, *range(2, 12)]
     choices = {i: next(v for v in tapes[i] if v < 3) for i in side}
     last = {i: d[i][(choices[i] - 1) % 3] for i in side}
-    if any(last.get(v) == i for i, v in last.items()):
+    if require_root and any(last.get(v) == i for i, v in last.items()):
         return False
     replay = {i: bytearray() for i in side}
     for _ in range(tapes[0].count(slots[0][1])):
@@ -61,6 +61,45 @@ def separated(tapes, d, slots):
             choices[i] = (k + 1) % 3
             parent, i = i, d[i][k]
     return all(replay[i] == tapes[i] for i in side)
+
+
+def windows(x, y, d, slots, lookup):
+    issues = [i for i, v in enumerate(x) if v < 3]
+    receipts = [i for i, v in enumerate(x) if v >= 3]
+    hints = bytes(x[i] == slots[0][1] for i in receipts)
+    sent = [i for i in issues if d[0][x[i]] == 3]
+    heard = [i for i, v in enumerate(y) if v == slots[3][0]]
+    assert len(sent) == len(heard)
+    for idx in range(155, 795):
+        end = issues[idx]
+        n = bisect_right(receipts, end)
+        assert n >= 156
+        bits = hints[n - 156 : n]
+        clean = all(
+            (v >= 3) == (i % 2 == 0) for i, v in enumerate(x[end - 311 : end + 1])
+        )
+        assert end >= 311
+        j = bisect_right(sent, end)
+        if j + 1 >= len(heard) or heard[j + 1] + 432 > len(y):
+            yield clean, "incomplete", None
+            continue
+        if bits not in lookup:
+            yield clean, "absent", None
+            continue
+        lag, word = lookup[bits]
+        time_ok = bisect_right(receipts, sent[j]) - n == lag
+        y_ok = y[heard[j] : heard[j] + 432] == word
+        shift_ok = y[heard[j + 1] : heard[j + 1] + 432] == word
+        detail = (
+            idx + 1,
+            n,
+            j + 1,
+            lag,
+            bisect_right(receipts, sent[j]) - n,
+            word[:2],
+            y[heard[j] : heard[j] + 2],
+        )
+        yield clean, (time_ok, y_ok, shift_ok), detail
 
 
 def score(row, lookup):
@@ -89,49 +128,20 @@ def score(row, lookup):
         len(crossed),
         sum(bool(v) for v in crossed),
     )
-    issues = [i for i, v in enumerate(x) if v < 3]
-    receipts = [i for i, v in enumerate(x) if v >= 3]
-    hints = bytes(x[i] == slots[0][1] for i in receipts)
-    sent = [i for i in issues if d[0][x[i]] == 3]
-    heard = [i for i, v in enumerate(y) if v == slots[3][0]]
-    assert len(sent) == len(heard)
     results = Counter()
     on_hand = Counter()
-    for idx in range(155, 795):
-        end = issues[idx]
-        n = bisect_right(receipts, end)
-        assert n >= 156
-        bits = hints[n - 156 : n]
-        clean = all(
-            (v >= 3) == (i % 2 == 0) for i, v in enumerate(x[end - 311 : end + 1])
-        )
-        assert end >= 311
-        j = bisect_right(sent, end)
-        if j + 1 >= len(heard) or heard[j + 1] + 432 > len(y):
-            results[clean, "incomplete"] += 1
+    for clean, outcome, detail in windows(x, y, d, slots, lookup):
+        if detail is None:
+            results[clean, outcome] += 1
             continue
-        if bits not in lookup:
-            results[clean, "absent"] += 1
-            continue
-        lag, word = lookup[bits]
-        on_hand[n - idx - 1] += 1
-        time_ok = bisect_right(receipts, sent[j]) - n == lag
-        y_ok = y[heard[j] : heard[j] + 432] == word
-        shift_ok = y[heard[j + 1] : heard[j + 1] + 432] == word
+        issue, n, j, lag, wait, pred, got = detail
+        on_hand[n - issue] += 1
+        time_ok, y_ok, shift_ok = outcome
         if not time_ok or not y_ok:
-            assert (idx + 1, n, j + 1) in [(353, 354, 118), (374, 375, 125)]
-            assert lag == 3 and n == idx + 2 and bisect_right(receipts, sent[j]) == n
-            assert word[1] != y[heard[j] + 1]
-            print(
-                "wrong",
-                idx + 1,
-                n,
-                j + 1,
-                lag,
-                bisect_right(receipts, sent[j]) - n,
-                word[:2],
-                y[heard[j] : heard[j] + 2],
-            )
+            assert (issue, n, j) in [(353, 354, 118), (374, 375, 125)]
+            assert lag == 3 and n == issue + 1 and wait == 0
+            assert pred[1] != got[1]
+            print("wrong", detail)
         results[clean, time_ok, y_ok, shift_ok] += 1
     if row["depth"] > 1:
         assert on_hand == {0: 640}

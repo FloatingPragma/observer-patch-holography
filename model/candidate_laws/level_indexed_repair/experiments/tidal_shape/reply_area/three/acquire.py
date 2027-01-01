@@ -20,8 +20,8 @@ SITES = {
 }
 
 
-def setup(level, priority, kind, extension=None):
-    p = prepare(level, seed=1477, reverse_priority=priority)
+def setup(level, priority, kind, extension=None, seed=1477):
+    p = prepare(level, seed=seed, reverse_priority=priority)
     ids = SITES[level][: dict(long=16, short=15, work=12)[kind]]
     if extension is not None:
         assert kind == "long" and 1 <= len(extension) <= 4
