@@ -98,6 +98,8 @@ On F48 and F73 even the **whole** signed book at 69 agrees, as do both complete 
 
 A different registration changes the answer. Reconstruction suggested checking 48 at 69's lifetime credit 54. [Native registration](early.json.gz) in both orders confirmed **71 on F73 and 70 on the other 125**. Use 1 for 71 and 0 for 70 in place of $E$ above. All three tests still work. They now use only records at 69 by its signed entry 64, before its last comparison credit 84. These tests classify the equations retrospectively on the eligible menu. They do not predict that an interval actually has the forced duration without the timing premise.
 
+[A test using every peer’s gains](INCREMENTS.md) gives a sharp 20% error at both 69 and 96 on F base, even with nonlinear prices that are nondecreasing in each gain.
+
 ## Can a repeated sequence of payments time these intervals?
 
 On F base take each observer's first interval in the comparison divided by four as its positive local unit. From the same retained equations one obtains the following readings. Start **after** the initial credit and include the final receipt. A minus sign denotes an issue. The last column before the durations gives the successive gains in the registered peer mark on the two receipts.
