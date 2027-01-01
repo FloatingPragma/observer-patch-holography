@@ -18,7 +18,8 @@ for equal gaps needs its restriction to the smallest predictor.
 These are separate conditional predictions for Level-Indexed
 Repair 0.1. The final law remains open. No energy or proper
 duration was measured. The table covers three choices of clock
-shape. It gives no universal threshold for unequal gaps.
+shape. For arbitrary unequal gaps the [general lower
+bound](UNRESTRICTED.md) is 6 in these units.
 
 ## 2a · What the reader distinguishes
 
@@ -42,6 +43,9 @@ delay among \(0,L,2L,3L\). These comparisons use actual records
 through credit 27. The [checker](energy_intervals.py) enumerates
 all pairs of starts in credits 1 through 18 less than T apart
 and checks those delays directly on each book.
+For example, at gaps 1, 4, 1 the first thirteen positions
+miss lag 20. Positions 3 and 14 occur at 5 and 25 in fine
+steps from the first and supply that comparison.
 
 Write \(X=(E-E_0)T/h\) for the dimensionless energy in the
 preparation's spectral distribution. For any lag \(k\delta\)

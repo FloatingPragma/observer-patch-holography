@@ -40,6 +40,14 @@ Consequently at least eight dimensions are needed. An eight-label memory realize
 
 **Clock consequence.** If σ itself is the modular reference on this algebra, conjugation by σ raised to any imaginary power fixes every ρᵢₐ and every compressed Eᵥ. No choice of rate or credit spacing changes that prediction. B gives X− at credit 15 on all four X+ openings per bounded panel. This rules out that reference as the sole driver with this fixed detector and no continuing inputs. The argument also works for a larger ambient space if the evolution preserves the support and restricts to this same modular action. A different reference, additional received information or a changing measurement needs a separate test.
 
+## Intervening credits
+
+[Scoring X between groups of three](BETWEEN.md) raises the
+minimum dimension of a closed predictor on all 32 openings.
+Two proposed clocks with equal minimum energy predict different
+answers halfway through a group. The records contain no such
+intermediate query.
+
 ## Restoring the other openings
 
 Replace mask q by q XOR 12. Across the eight alternatives the entire credit-9 joint table is unchanged, even conditional on the old three signs. Now X at 12 and 15 is (y,x) instead of (−y,−x). B’s earlier triple sign at credit 3 already distinguishes these matched alternatives. The [single-position intervention](README.md) is a stricter control.

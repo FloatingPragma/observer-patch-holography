@@ -34,43 +34,52 @@ def witnessed_lags():
     return books
 
 
-def coefficients():
-    """Hermite interpolation on the 24 nodes of one period."""
+def coefficients(copies, width):
+    """Interpolate values and slopes with every other block in contact."""
     from flint import acb, arb
 
-    omega = acb(0, arb.pi()/12)
-    roots = [(-omega*j).exp() for j in range(24)]
-    values = [j - (4 if j%8 >= 4 else 0) for j in range(24)]
-    slopes = [1 - {0: 12, 12: 4, 20: 8}.get(j, 0) for j in range(24)]
-    assert sum(slopes) == 0 and sum(values) == 228
+    step = 2*width
+    n = copies*step
+    omega = acb(0, arb.pi()*2/n)
+    roots = [(-omega*j).exp() for j in range(n)]
+    values = [j - (width if j%step >= width else 0) for j in range(n)]
+    if copies == 3 and width == 4:
+        jumps = {0: 12, 12: 4, 20: 8}
+    elif copies == 2 and width in (1, 2, 4):
+        jumps = {0: step, 3*width: step}
+    else:
+        raise ValueError("No interpolation data for this grid")
+    slopes = [1 - jumps.get(j, 0) for j in range(n)]
+    assert sum(slopes) == 0 and 2*sum(values) == n*(n-1-width)
     for sequence in (values, slopes):
-        folded = [sum(sequence[j::8]) for j in range(8)]
-        assert folded[:4] == folded[4:]
+        folded = [sum(sequence[j::step]) for j in range(step)]
+        assert folded[:width] == folded[width:]
 
     def transform(data, k):
-        return sum(v*roots[(j*k)%24] for j, v in enumerate(data))/24
+        return sum(v*roots[(j*k)%n] for j, v in enumerate(data))/n
 
-    for k in range(1, 24):
-        if k%6 != 3:
-            c = ((24-k)*transform(values, k) + transform(slopes, k)/omega)/24
+    for k in range(1, n):
+        if k%(2*copies) != copies:
+            c = ((n-k)*transform(values, k) + transform(slopes, k)/omega)/n
             yield omega*k, 2*c
 
 
-def certificate():
-    """Prove x-p(x) positive off the twelve exact contacts on [0,24]."""
+def certificate(copies=3, width=4):
+    """Prove x-p(x) positive off the exact contacts in one period."""
     from flint import arb
 
-    terms = tuple(coefficients())
+    n = copies*2*width
+    terms = tuple(coefficients(copies, width))
     assert sum(abs(c) for _, c in terms) < arb(221)/10
     third = sum(abs(w)**3*abs(c) for w, c in terms)
-    contacts = [j for j in range(1, 24) if j%8 < 4]
+    contacts = [j for j in range(1, n) if j%(2*width) < width]
 
     def cover(x, h, depth):
         # The endpoints are exact dyadics x and x+2h.
         if depth > 16:
             raise ArithmeticError("Unproved interval")
         t = x+h
-        gap, slope, second = t-arb(19)/2, arb(1), arb(0)
+        gap, slope, second = t-arb(n-1-width)/2, arb(1), arb(0)
         for w, c in terms:
             p = c*(w*t).exp()
             gap -= p.real
@@ -86,7 +95,7 @@ def certificate():
             return 1
         return cover(x, h/2, depth+1) + cover(t, h/2, depth+1)
 
-    return sum(cover(arb(j), arb(1)/2, 0) for j in range(24))
+    return sum(cover(arb(j), arb(1)/2, 0) for j in range(n))
 
 
 if __name__ == "__main__":
