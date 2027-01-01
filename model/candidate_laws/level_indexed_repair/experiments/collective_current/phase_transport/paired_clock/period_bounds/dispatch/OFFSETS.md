@@ -112,3 +112,28 @@ still needed to apply it. The claim concerns predictors of every specified
 operation, leaving receipt-only clocks and externally driven predictors open.
 
 Run `python -IBS offsets.py` and `python -IBS energy.py` here.
+
+## Change which receipt brings the news
+
+On the same bounded 202 mask 28, reverse the receiving priority. Keep
+rotation one. U’s operation 49 still pays B after U24 and B receives at
+26. In the original order B’s return after B27 reaches U25. Now the
+neighbouring payments into U arrive in the opposite order and B’s return
+reaches **U26**. The complete comparison now reads
+
+    A24 → Y24 → Z24 → B27 → U26 → V26 → A26.
+
+The interval enclosing B26 to B27 now extends from U24 to U26.
+Indeed with the changed priority **either gap at U can be longer**.
+Take uniform gaps of one at A, B and C, twelve repeating gaps of total
+duration twelve at each reader and unrestricted positive flights.
+Both (0.1, 1.5) and (1.5, 0.1) work for U’s two gaps. Here only the
+order and the uniform and repeating rates are retained. These witnesses
+use no prescribed pointer offsets or flight floor.
+
+Run `python -IB priority.py`. This [control](priority.py) follows the
+same signed payments on matched A–B and C–B registrations through both
+orders of independent service to settlement. The witnesses check all
+85 retained books and both sets of positive reports on the changed
+preparation. The original inequality follows the matched return.
+A credit number alone would attach it to the wrong event.

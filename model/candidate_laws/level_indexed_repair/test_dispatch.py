@@ -71,3 +71,7 @@ def test_flight_bounds():
 def test_clock_alternatives():
     run_path(str(LEVEL202 / 'offsets.py'))['check']()
     run_path(str(LEVEL202 / 'energy.py'))['check']()
+
+
+def test_reversed_return():
+    subprocess.run([sys.executable, '-IB', 'priority.py'], cwd=LEVEL202, check=True)
