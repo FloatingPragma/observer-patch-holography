@@ -4,6 +4,8 @@
 
 [Signed books and surveys](budgets.json.gz) · [Exact replay](mixture.py) · [Reference prices](README.md) · [Single budgets](BUDGETS.md#why-varying-the-budget-cannot-give-stationarity)
 
+[Naming the marking observer](TRIANGLE.md) lets a triangle survey recover the full pair’s price. [Keeping just internal contacts](INSIDE.md) instead gives a common conditional balance [on six clocks](THIRTY_EIGHT.md), with a [three-purchase counterexample](ROTATION.md) outside its domain.
+
 ## What the observers change
 
 Use the 648-grant balanced circuit and eight changes of funding order at Level 2, seed 2026 with reversed priority. At each terminal payment by 33 keep its outlet and the latest numbered payments in the four books. Each outlet marks 108 purchases. On these very same marks read two regions.
