@@ -4,6 +4,8 @@
 
 **Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
 
+**What can 110 predict one receipt ahead (OW-26 and OW-27)?** [Two current marks and one retained bit](../openRSI/switch/transit/intake/pulse/NEXT.md) recover the exact next mark on 1,485 new purchases. [Reconstruction by other observers](../openRSI/switch/transit/intake/pulse/README.md) tests which comparisons are shared. [Ratios from a single return](../openRSI/switch/transit/intake/pulse/RIGIDITY.md) require repeatable prices by intake type and equal totals on paths that rejoin. Neither physical duration nor the gravitational response follows from the count test alone. Grades unchanged.
+
 **Can 110 add up the delivered ticks (OW-26 and OW-27)?** [A twelve-reader comparison](../openRSI/switch/transit/intake/three/README.md) excludes any fixed nonnegative weighting if the directed delays vary by less than 1/88 of the reference return. With two more readers and exact repeatability the best fixed weights miss at least one of three gaps by one eleventh. The physical spread remains open.
 
 **Which comparison must 110 remember (OW-26 and OW-27)?** [Five purchases](../openRSI/switch/transit/intake/CLOCK.md) give identical signed books at 110 and its three neighbours. Two delivered marks from 75 identify the purchase before the long reply. By the reply every latest mark has become 93. The interval ratios separate under a repeatability assumption still to be tested physically.
@@ -21,6 +23,8 @@
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
 
 **Does one survey fix the other at equal conditional frequencies (OW-26)?** [Across 126 cycles](../openRSI/community/paired/WEIGHTS.md) the two measured pair sums obey an exact affine relation when both centres saturate the contact bound. Y has higher entropy throughout. The size of the difference can vary on bounded 202. The comparison uses a controlled mixture.
+
+**Can X start without a known opening (OW-27)?** Under separation on the eleven-worker side the [first guaranteed forecast](../openRSI/community/paired/ENTRY.md) is at X issue 157. Even the full signed prefix can fail at 156. All 38,340 subsequent checks on the eligible two-worker feeder records agree. The result concerns crossings and counts on local books.
 
 **Can X forecast what Y records at a shared payment (OW-26)?** [156 payer bits at X](../openRSI/community/paired/README.md) determine 216 signed pairs at Y on two placements. All 60 four-worker feeder comparisons pass. The next crossing fails on all 60. The prediction identifies a contact and an ordering on local books. The response of proper area to a weighed source remains open.
 

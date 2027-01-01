@@ -46,6 +46,10 @@
 
 **Could retaining part of D restore an entropy maximum?** [Two closer changes of shape](switch/control_path/partitions/README.md) finish a finite exclusion covering every deterministic register of the last four doors that preserves B given both neighbours. Applying it to gravity requires the proposed ruler and allowed variations.
 
+**What can 110 predict at its next receipt?** [One retained bit and two current reports](switch/transit/intake/pulse/NEXT.md) predict the mark of 75 on 1,485 new purchases. Any rule using just the two current reports misses at least 64. [Five hidden books](switch/transit/intake/pulse/README.md) are recoverable after disclosure on 132 purchases with known priorities. [Repeated prices by intake type](switch/transit/intake/pulse/RIGIDITY.md) impose a further clock constraint.
+
+**Which facts can two memories share ([PC-010417](https://openrsi.foundation/openrsi-physics/commons/p/PC-010417/))?** [Five paired readings](switch/transit/intake/parts/README.md) separate what the composite can retrieve from what each part can retrieve alone. A one-symbol reduction can preserve every pair yet leave a sharp worst-case error of 2/5 in predicting a supplied qubit from the separate reports. This addresses a finite case.
+
 **Could 110 use the incoming marks as a clock?** [Three returns through 79](switch/transit/intake/three/README.md) separate two proposals. If the directed intake delays repeat, a fixed nonnegative sum of delivered tick counts misses at least one interval by one eleventh or more. A factor of 6/5 in tick prices suffices for these three readings. The test does not fix the prices.
 
 **Which earlier comparison matters ([PC-010417](https://openrsi.foundation/openrsi-physics/commons/p/PC-010417/), PC-001069)?** [Two marks at 110](switch/transit/intake/CLOCK.md) identify five purchases before the next long reply. All four neighbouring signed books agree, and every latest mark after the reply is 93. The readings fix the cost of forgetting the earlier comparison. With repeatable directed delays inside each purchase the five interval predictions are disjoint. Incompatible measurements and the derivation of quantum probabilities remain open.
@@ -63,6 +67,8 @@
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
+
+**How early can X start with arbitrary first doors?** [At issue 157](community/paired/ENTRY.md) X can use its last 156 receipt bits. At issue 156 even two identical signed books can precede different first replies at Y. The sharp threshold requires separated trips on X's side.
 
 **Can X predict a future reading at Y?** On [two placements](community/paired/README.md) a 156-bit record of who paid X determines Y's next 216 receipt and issue pairs from the first subsequent X payment to Y. The [executable predictor](community/paired/forecast.py) also gives a conditional table. A shorter record leaves the first reply ambiguous.
 

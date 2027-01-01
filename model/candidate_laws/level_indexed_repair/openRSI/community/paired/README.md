@@ -13,6 +13,8 @@ Use the indicated placement, contacts and [three-door convention](../../../exper
 
 Each reader uses its own ordered entries. For verification, identify the shared payment by payer, recipient and ordinal on that directed link. No elapsed-time conversion is used. A forecast can be checked at a later exchange of books. It need not have reached Y before the event.
 
+**Unknown initial doors.** For separated trips on X's side, [one earlier receipt](ENTRY.md) suffices. Use receipts 2 through 157 to make the first guaranteed signed forecast. The 156-receipt result without that earlier entry assumes a rooted start.
+
 ## An executable example
 
 Take the first 156 receipts of the second cycle at X in Level 2 preparation $(0,0,0)$ below. The word predicts two intervening pairs at 38. After that, 38 pays 33. Observer 33 should hear from 38 and pay 96, hear from 96 and pay 38, then hear from 38 and pay 0.
