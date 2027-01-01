@@ -51,6 +51,12 @@ def observed():
             p, own = unpack(shot, roster)
             paths[key, i] = p
             marks = [j for j, u in enumerate(p) if u == W]
+            # The first grant stays at W. Each subsequent grant ends
+            # with one unmatched launch, after its complete excursions.
+            assert len(own) == 2*(len(marks)-1) + int(i > 1)
+            assert (p == (W,)) == (i == 1)
+            if i > 1:
+                assert own[-1] < 3 and p[-1] != W
             for m, (a, b) in enumerate(pairwise(marks), 1):
                 trips[key, i, m] = p[a:b+1]
                 issue, receipt = own[2*m-2:2*m]
@@ -101,10 +107,13 @@ def comparisons(trips):
 
 
 def matrix(routes, memory, depth):
-    ordered = sorted(routes, key=lambda p: (len(p), p))
+    if depth is None:
+        groups, ordered = zip(*routes, strict=True)
+    else:
+        ordered = sorted(routes, key=lambda p: (len(p), p))
+        groups = [(p[:depth+1], p[-depth-1:]) for p in ordered]
     rows = [steps(p, memory) for p in ordered]
     columns = sorted(set().union(*rows))
-    groups = [(p[:depth+1], p[-depth-1:]) for p in ordered]
     return rows, columns, groups
 
 

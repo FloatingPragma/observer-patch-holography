@@ -207,3 +207,36 @@ def test_funding_correction_keeps_the_omission():
     assert lab["repeat"](data, lab["DOSE"])
     assert lab["arrival"](data, row, case, 36, lab["elapsed"](data)) == (
         81, 63, (True, False), (True, True), False)
+
+
+def test_w_source_contrast_and_clock_reports():
+    lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
+           / "source_normalization/clock_readout/intervals")
+    proof = run_path(str(lab / "compare.py"))
+    proof["check"]()
+    trips = proof["observed"]()
+    assert run_path(str(lab / "source.py"))["check"](trips) == [0, 1, 3, 0]
+    run_path(str(lab / "readout.py"))["check"]()
+
+
+def test_w_rejects_bad_ticket_and_unbalanced_proof():
+    import pytest
+
+    lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
+           / "source_normalization/clock_readout/intervals")
+    proof = run_path(str(lab / "compare.py"))
+    data = proof["LAB"]["load"](lab.parent / "sealed.json.gz")
+    shot = data["cases"]["blank"]["shots"][8]
+    proof["unpack"](shot, data["roster"])
+    peer = next(k for k in shot["books"] if k != str(proof["W"]))
+    old = bytes.fromhex(shot["books"][peer])
+    shot["books"][peer] = (bytes([old[0] ^ 8]) + old[1:]).hex()
+    with pytest.raises(AssertionError):
+        proof["unpack"](shot, data["roster"])
+    paths = {(1, 2, 1), (1, 2, 3, 2, 1)}
+    problem = ("test", paths, 1, 0)
+    assert proof["certify"](problem, "test 1 | 0:-1 1:1") == 2
+    for invalid in ("test 1 | 1:1", "test 1 0:0 | 0:-1 1:1",
+                    "test 1 | 0:1 1:-1", "test 1 | 0:-1 1:1 1:1"):
+        with pytest.raises(AssertionError):
+            proof["certify"](problem, invalid)

@@ -40,8 +40,9 @@ def forecast():
 def acquire():
     collect = run_path(str(HERE.parent / "marks.py"))["collect"]
     data = extended()
-    records = {str(u): collect(14, u, data) for u in PEERS}
-    for u in PEERS:
+    # The native monitor requires opposite lanes. Keep 2 in the forecast.
+    records = {str(u): collect(14, u, data) for u in ABC}
+    for u in ABC:
         assert records[str(u)] == collect(16, u, data)
     return records
 
@@ -57,7 +58,9 @@ if __name__ == "__main__":
     print(len(predicted), sha256(predicted).hexdigest(), flush=True)
     if sys.argv[1:]:
         actual = encode(acquire())
-        assert actual == predicted
+        ordered = json.loads(predicted)
+        del ordered["2"]
+        assert actual == encode(ordered)
         path = HERE / "paired.json.gz"
         if sys.argv[1] == "--record" and not path.exists():
             with path.open("xb") as file:

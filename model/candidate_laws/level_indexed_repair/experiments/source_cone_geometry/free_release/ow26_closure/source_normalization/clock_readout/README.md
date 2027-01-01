@@ -4,6 +4,8 @@
 
 [Six-count reader](read.py) · [New probes](sealed.json.gz) · [Reported credits](reports.json.gz) · [Preparation and work meter](../README.md) · [Blank calibration](../../retained_source/shell_balance/forecast.json.gz)
 
+[A longer test](intervals/README.md) lets W recover the work bill with three reports from C and compares returns at fixed receipt numbers.
+
 ## Measuring from the rim
 
 Use the [three-site experiment](../../retained_source/shell_balance/README.md) with donor 2 and neighbours A, B and C (7, 25 and the address ending 788037). Direct grants can fill any subset. In the other preparations the donor pays B first, then A, then C, stopping after one, two or three payments. Direct grants can fill any remaining vacancies. The pulse under test is always three new grants together at 2. The [joint purchase](../books.json.gz) prices three exterior jobs on another copy after that pulse.
