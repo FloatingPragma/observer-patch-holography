@@ -57,8 +57,10 @@ def period(w):
     return 2 if w[:2] == w[2:] else 4
 
 
-def simulate(hand, pair, fill, mark, pr, turns=T["TURNS"]):
-    """From cleared opening to signed words. A probe uses 23’s local receipt count."""
+def simulate(
+    hand, pair, fill, mark, pr, turns=T["TURNS"], first=40, relay=23, payer=40, grant=1
+):
+    """From cleared opening to signed words. A probe uses its relay’s local receipt count."""
     doors = list(hand)
     units = [
         int(u not in pair or u in fill) + T["BUDGET"] * int(u in (19, 40)) for u in IDS
@@ -70,7 +72,7 @@ def simulate(hand, pair, fill, mark, pr, turns=T["TURNS"]):
     for half in range(2 * turns):
         pending = defaultdict(list)
         for i, u in enumerate(IDS):
-            if u % 2 != half % 2:
+            if u % 2 != (half + first) % 2:
                 continue
             for _ in range(min(3, units[i] - 1)):
                 d = doors[i]
@@ -84,10 +86,10 @@ def simulate(hand, pair, fill, mark, pr, turns=T["TURNS"]):
             i = IDS.index(v)
             words[i].extend(sorted(3 + slots[v].index(u) for u in who))
             units[i] += len(who)
-            if v == 23 and 40 in who:
+            if v == relay and payer in who:
                 count += 1
                 if count == mark:
-                    units[i] += 1
+                    units[i] += grant
                     probe = len(words[i])
     return tuple(map(bytes, words)), probe
 
@@ -299,10 +301,10 @@ def sales():
     return json.loads(raw)
 
 
-def quote(hand, fill, order, pr):
+def quote(hand, fill, order, pr, pair=PAIR):
     # Demand the next issue. Supply a single grant after each denial.
     stock = dict.fromkeys(IDS, 1)
-    for u in PAIR:
+    for u in pair:
         stock[u] = int(u in fill)
     index = dict(zip(IDS, hand, strict=True))
     logs = defaultdict(bytearray)
