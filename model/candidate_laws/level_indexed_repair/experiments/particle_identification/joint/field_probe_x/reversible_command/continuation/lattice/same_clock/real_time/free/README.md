@@ -1,6 +1,6 @@
 # From work purchases to the rhythm of a free loop
 
-**2a and 2b · Bounded Level 202, seed 1492.** Six observers compare which way they last paid around a ring. One set of work differences measured on separate copies predicts their whole sequence on two clocks. On the first clock the six strongest nonconstant spectral lines occur at the six neighbour differences in work. On the other clock one drops to sixteenth place. Both fail a test needed to read a decay as a positive Euclidean transfer.
+**2a and 2b · Bounded Level 202, seed 1492.** Six observers compare which way they last paid around a ring. The contact map, cyclic door orders and one report of fifteen last doors fix the sequence on both clocks. Work differences measured on separate copies give the turn counts implied by that same map. On the first clock the six strongest nonconstant spectral lines occur at the six neighbour differences in work. On the other clock one drops to sixteenth place. Both fail a test needed to read a decay as a positive Euclidean transfer.
 
 [Replay in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=work-ring) · OW-02 and OW-03
 
@@ -12,7 +12,7 @@ Keep one resident per station, with 76 million extra at observer 2, and let ordi
 
 Start just before 0’s 513th receipt from 7. Read at every receipt of 0, and separately only at receipts from 7. At each cut the six observers in the order **0, 3, 10, 25, 12, 5** score their last issue before that receipt. Give +1 for paying the next around the ring, −1 for the previous and zero for leaving the ring. Let $Q$ be the square of the sum. The observers pool their records afterward.
 
-Use the known contacts and cyclic door orders, one initial report of all fifteen last doors, and the work measurements below. Withhold all subsequent answers and which receipts came from 7. The prediction matches every mark, including the part beyond the first circuit.
+Use the known contacts and cyclic door orders, one initial report of all fifteen last doors, and the work measurements below. Withhold all subsequent answers and which receipts came from 7. The reconstruction matches every mark, including the part beyond the first circuit. The balance equations below also determine the turn counts directly from the map. The comparison tests the separated trips, contact list and cyclic service order. Only the ranking of the spectral peaks tests whether those six differences also dominate the squared score.
 
 | Clock of 0 | Shortest period of Q | Recorded marks including the initial one | $9\to4$ pairs per circuit | $4\to9$ |
 |---|---:|---:|---:|---:|
@@ -56,6 +56,8 @@ Use each starting position of a period equally. This makes the sampled statistic
 | From 7 | 0.237020 | 0.034521 | −0.043657 |
 | All receipts | 0.401503 | 0.194404 | 0.001229 |
 
-For a positive self-adjoint transfer with correlations $r_j=\langle v,T^j v\rangle$ and unit vector $v$, Cauchy–Schwarz gives $r_2\ge r_1^2$ and $r_1r_3\ge r_2^2$. The first inequality fails on the first clock. The other clock passes it but fails the second. Both miss the single oscillation prediction $r_2=2r_1^2-1$. The reader checks all signs with integers. A superposition of harmonics on a classical periodic signal remains possible. The work per door predicts the rhythm through the payment rule. An independently measured excitation energy and a physical duration remain open.
+For a positive self-adjoint transfer with correlations $r_j=\langle v,T^j v\rangle$ and unit vector $v$, Cauchy–Schwarz gives $r_2\ge r_1^2$ and $r_1r_3\ge r_2^2$. The first inequality fails on the first clock. The other clock passes it but fails the second. Both miss the single oscillation prediction $r_2=2r_1^2-1$. The reader checks all signs with integers. A superposition of harmonics on a classical periodic signal remains possible. The link between work and the rhythm follows from counting payments on this map. An independently measured excitation energy and a physical duration remain open.
+
+**Why some failure is inevitable for this particular test.** For an exact repetition with period $p$, the normalized correlations obey $r_p=r_{2p}=1$. A positive self-adjoint transfer would give $\lVert(T^p-I)v\rVert^2=r_{2p}-2r_p+1=0$. On its nonnegative spectrum only 1 has $p$th power 1. Thus $Tv=v$ and $r_1=1$, which a nonconstant periodic reading with equal weight at every start cannot satisfy. The short lags show how soon this particular comparison fails. The argument leaves other observables, other ensembles and real-time evolution open.
 
 Run `python3 -IB check.py` with NumPy.

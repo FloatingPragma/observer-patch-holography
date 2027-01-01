@@ -1,6 +1,6 @@
 # A forecast from H's earlier clock readings
 
-**2a and 2b · Same releases as the [phase experiment](README.md), default priorities.** By direct receipt 96, H can predict which subsequent payment from P will first show the operation, the next 64 dates from P under either choice and what P will save on a separate job. H needs neither the preparation label nor P’s individual branch counts.
+**2a and 2b · Same releases as the [phase experiment](README.md), default priorities.** By direct receipt 96, H can predict which subsequent payment from P will first show the operation, the next 64 dates from P under either choice and what P will save on a separate job. H is given the branch shape, both candidate reply words, B’s initial lead of two over A and both grant programs. With these inputs H can work without the preparation label or P’s individual branch counts.
 
 [Replay in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=phase-job) · OW-02 and OW-03
 
