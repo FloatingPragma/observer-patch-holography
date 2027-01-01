@@ -102,3 +102,8 @@ Run `python3 -IB check.py` here with NumPy and a C11 compiler. It settles
 the sphere, checks the original payment archive digest, reconstructs
 the passive counters from the ordered payments and traces the ten paths.
 The test was selected after inspecting these records.
+
+[Five enclosed echoes](relay/README.md) raise the early waiting bound
+to over twelve flights. [Two journeys in opposite orders](rounds/README.md)
+use intake closes to test a fresh opening under both priorities.
+At ordinary priority the delay changes even on identical paths.
