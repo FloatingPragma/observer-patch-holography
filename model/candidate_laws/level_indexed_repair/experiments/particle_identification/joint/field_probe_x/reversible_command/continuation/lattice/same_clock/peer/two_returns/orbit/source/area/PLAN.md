@@ -1,0 +1,8 @@
+# Can P tell which way a pair of returns runs?
+
+**2a · Test on existing books.** The periods, grant response and the worked example are known. This is a withheld-window replay on the [source records](../README.md), without a new acquisition. Freeze the following split before counting the transition tables.
+
+* Use all 256 original releases and all 32 slower-branch releases on both placements together. P counts complete groups between successive triples of its own issues. Use groups 13–20 only to calibrate the two strips. Let $S_j,F_j$ indicate payments to P from the two branch heads.
+* Find the lag b modulo four with three coincidences of $S_j$ and $F_{j+b}$ on the eight-position calibration cycle. Each other lag gives two. Use the registered grant after group 22 to advance S by $a=n_S+3n_X$ and F by $d=(n_F+3n_Y)/2$ positions. Predict the later best lag $b'=b+a-d$ modulo four.
+* Reserve 43–58, using 59 for the final successor. No replacement by a repeated endpoint. The first possible later intervention is after 64. Predict every adjacent pair of intake sizes in both eight-position blocks using only the shifted calibration strips. Predict one more 1→3 than 3→1 per block when $b'=1$, one fewer when $b'=3$, and equality otherwise. Test whether a held display keeps this direction for any positive spacings. This last display convention is a hypothesis.
+* Controls. Check reversal of each strip and reversal of the joint and anonymous records separately. Reverse the lag and use the unshifted strips as rivals. Test whether the first mismatch remains visible without knowing the payer labels. Count each release once. Distinguish the two blocks within one history from independent repetitions.

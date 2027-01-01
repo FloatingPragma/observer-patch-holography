@@ -1,0 +1,9 @@
+# What can 16 know at its next two issues?
+
+**2b · Prediction for the complete local prefixes.** On the [earlier forks](../README.md) hold fixed how many units reach 33 and change who pays. The reply at 16 can tell how many receipts 33 recorded. The proposed [clock correction](../PAYER.md) uses an additional count at 33, namely how many came from 52. Can a strict date assigned at each issue by 16 use that extra information?
+
+At U8, U14 and U60 use the short q97 openings, both Early and Late. Compare one immediate unit at 52 and none at 54 to none at 52 and the full immediate budget at 54 (one at 8 or 14, two at 60). Balance after the first reply as before. Each should add **two** at 33. At 16 register 33 as peer. Preserve the whole local journal through 16's next two consecutive issues after receiving this reply. They go to 33 and 7 respectively. Predict identical prefixes for the two allocations on both short sources and both work orders. Check the full released payments against the existing archive.
+
+Match these two issues to their receipts. In the four-reader convention with spacing one, 33 should now date the first one ε later on the 52 fork. At 7 the second should keep its date. The implied issue gap must shrink by ε for any pair of constant directed flights. This would exclude any one rule assigning that gap from 16's recorded prefix, even with arbitrary memory. An extra announcement of the intervention, knowledge from later receipts, a changed convention at 7 or 33, or variable flight times are outside the test.
+
+The prediction uses the published counts and the structure of the grants. The earlier experiment preserved a journal at 33. This is a new acquisition of the full prefix at 16. The test was chosen after seeing that adjacent dispatches at 16 would need a changing gap under these formulas.

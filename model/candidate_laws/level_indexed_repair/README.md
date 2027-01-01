@@ -6,6 +6,8 @@ The [executable-observer paper](../../../paper/executable_observer_construction.
 
 [How observers read time, distance, particles, entropy and gravity](OBSERVABLES.md) gives the common protocol and a worked Level 2 comparison.
 
+[OpenRSI results and replays](openRSI/README.md) cover seven-party entropy inequalities, hidden memory and observer clocks. [OpenWave measurements](openwave/README.md) track the physical comparisons on this law.
+
 ## Settle a screen
 
 From the RER repository root, with Python 3.10 or later, NumPy and a C11 compiler available as `cc`, run
