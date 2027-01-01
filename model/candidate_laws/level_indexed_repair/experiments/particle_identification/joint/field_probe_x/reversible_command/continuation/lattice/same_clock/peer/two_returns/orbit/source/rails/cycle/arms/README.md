@@ -14,7 +14,7 @@ The neighbours use these dates to rotate a pattern of four measured signs. Each 
 
 These are exact counts on the X+ preparation below. The local operation also moves each pattern individually on **1,024 of 1,024** comparisons across eight openings, four turns, eight starting contacts, two door orientations and two placements. The frequencies are periodic. Repeated contacts are dependent.
 
-[Why the frequencies occur and how one reader measures direction](COUNTS.md) · [Which quantum comparisons survive?](CALIBRATION.md) · [New records](local.json.gz)
+[Why the frequencies occur and how one reader measures direction](COUNTS.md) · [Which quantum comparisons survive?](CALIBRATION.md) · [Delivery from contact 85 through 108](DELIVERY.md) · [New records](local.json.gz)
 
 ## What P and H see
 
