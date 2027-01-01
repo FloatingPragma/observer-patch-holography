@@ -121,3 +121,8 @@ def test_modular_switch_on_two_populations():
 def test_correlated_donors_and_half_interval():
     rates = run_path(str(PEER.parent / "half_step" / "read.py"))["check"]()
     assert rates == (F(7, 16), F(1, 16), F(1, 4), F(1, 4))
+
+
+def test_three_receipt_quarter_turn():
+    quarter = PEER / "choice" / "trine" / "quarter"
+    assert run_path(str(quarter / "check.py"))["check"]() == (1, F(5, 8), 1)
