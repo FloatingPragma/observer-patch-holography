@@ -232,6 +232,14 @@ each. The ten at 7 skip two to 313 each. The replay matches
 the original fingerprints. Only the audit uses service
 indices. The observers infer the lower bound without them.
 
+## Can an independent dial supply the missing clock?
+
+[Four readers on a separate preparation](phase/README.md) show how
+correlations in the opening can imitate a phase change. The
+[test at thirds of a step](phase/THIRDS.md) gives a way to distinguish
+the proposed dial from that alternative, with explicit tolerances.
+Its timing would need independent calibration.
+
 ## Replay
 
 Use Python 3.11 or later with assertions enabled.

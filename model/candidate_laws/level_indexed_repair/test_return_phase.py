@@ -52,6 +52,12 @@ def test_parity_from_a_loop_and_a_stamp():
             assert all(p + q == 1 for p, q in zip(parity, parity[1:]))
 
 
+def test_energy_without_a_dimension_bound():
+    test = run_path(str(HERE / "return_phase/energy_intervals.py"))
+    assert test["witnessed_lags"]() == 24
+    assert test["certificate"]() >= 24
+
+
 def test_quantum_predictor():
     test = run_path(str(HERE / "return_phase/energy.py"))
     panels, witnesses = test["orbit"]()
