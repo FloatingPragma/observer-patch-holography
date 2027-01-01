@@ -23,10 +23,10 @@ SOURCE = r"""
 typedef int (*run_t)(Bank *, int, int, int, int, int64_t);
 int watch(run_t run, Bank *bank, int n, int bea, int width, int reverse,
           const int32_t *id, int j, int32_t *out, int cap) {
-    const int64_t *arrivals = &bank->sent[3*id[12] + j];
+    const int64_t *arrivals = &bank->sent[3*id[TEST_WORKERS] + j];
     while (bank->progress[1] < 2) {
         int old = 0;
-        for (int j = 0; j < 12; ++j) old += bank->stock[id[j]]-1;
+        for (int j = 0; j < TEST_WORKERS; ++j) old += bank->stock[id[j]]-1;
         int64_t before = *arrivals;
         int err = run(bank, n, bea, width, reverse, 1);
         if (err) return err;
@@ -40,7 +40,7 @@ int watch(run_t run, Bank *bank, int n, int bea, int width, int reverse,
 """
 
 
-def compile_watcher():
+def compile_watcher(workers=12):
     with TemporaryDirectory() as folder:
         path = Path(folder) / "watch.so"
         subprocess.run(
@@ -48,6 +48,7 @@ def compile_watcher():
                 "cc",
                 "-I",
                 THREE.parents[3],
+                f"-DTEST_WORKERS={workers}",
                 "-std=c11",
                 "-O2",
                 "-fPIC",
