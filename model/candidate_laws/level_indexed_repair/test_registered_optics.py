@@ -60,3 +60,12 @@ def test_first_credit_controls():
     table = detector["check"]()
     assert len(table) == 10
     assert table["NPNPP"] == {"00": 2, "01": 1, "10": 1, "11": 1}
+
+
+def test_six_job_bills():
+    readings = run_path(str(PEER / "bills" / "read.py"))["check"]()
+    assert len(readings) == 4
+    for (_, order), ((west, second), totals) in readings.items():
+        assert totals == (275203, 2306)
+        assert west[1][-1] == F(49, 256)
+        assert second[1][-1] == (F(1, 256) if order == "PNNWWPNNWP" else F(101, 1280))
