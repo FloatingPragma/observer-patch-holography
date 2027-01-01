@@ -6,6 +6,8 @@ Changing how often this happens leaves every numbered path frequency fixed, even
 
 [Replay and finite checks](rounds.py) · [54 continuous banks](rounds.json.gz) · [Earlier timing experiment](OPENNESS.md) · [Cost of further purchases](ORDERS.md)
 
+[A single deposit](ENTRIES.md) samples the four-home lists on an enlarged apparatus and shows which forecasts can differ even with equal list frequencies.
+
 ## Where a round ends
 
 Use the reversed [four homes](PULSE.md#what-33-will-hear) on Level 2, seed 2026. Use each of the 54 recurrent openings with one resident unit per home. Write $s$ for the four opening doors in order 0,7,33,65. They are also the first issue doors the four observers can compare. Initially only 33 carries a label.
