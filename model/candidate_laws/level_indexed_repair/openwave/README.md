@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can the same entropy gain work at two sections (OW-26)?** [If D reports first](../openRSI/community/CONDITIONAL.md), a common gain predicts how often D must pay W as the shape changes. The reference tour fixes neither that rate nor the entropy assigned to the section.
+
 **Can one branch be identified without a later grant (OW-03)?** [P's last comparison](../openRSI/community/path/turn/PASSIVE.md) distinguishes two openings with identical ordinary entries. It measures a branch choice in a finite release. A free frequency remains open.
 
 **Can the readers dispense with a common starting contact (OW-03)?** [D's one incoming payment](../openRSI/community/path/turn/READERS.md#one-earlier-event-at-d) identifies a position in a repeating word. H can find that position independently. The same readings can occur eight purchases apart.

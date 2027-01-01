@@ -38,6 +38,8 @@
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
+**Which entropy does W add after D shares a record?** [One derivative at D](community/CONDITIONAL.md) would permit a common gain on two work sections. No two finite Shannon reports with rational probabilities and rational rates can achieve that exact cancellation at the measured point.
+
 **Can a final purchase reveal the order without a new grant?** [P's 835th payment from H](community/path/turn/PASSIVE.md) carries 1479 or 1480 on otherwise identical ordinary books. Adding or removing one unit at H erases the distinction.
 
 **Does choosing the next question help?** [P needs five comparisons](community/path/turn/READERS.md) in place of six at matched starts, and seven either way with the displacement hidden. One earlier receipt lets D predict its next 32 answers without knowing H's start.

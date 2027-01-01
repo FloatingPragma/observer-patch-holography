@@ -4,6 +4,7 @@
 
 | Comparison | What follows | What remains open |
 |---|---|---|
+| [What does W add after D reports?](CONDITIONAL.md) | The same gain at two work sections requires a specific rate of change at D. Exact cancellation excludes all rational rates for finite reports at rational probabilities. | The reported tours fix frequencies. The rates are conditional. |
 | [How long does 12 wait?](flights/README.md) | A round trip shared across two releases transfers one wait contrast to six intervals. | Two complete timing assignments reverse an order when round trips can vary. |
 | [Which return belongs to which arm?](path/turn/README.md) | On eight preparations the first unit of a necessary correction can communicate the missing order. | A swapped pair breaks the enrollment rule. Both buyers can signal at a sharp worst cost of ten. |
 | [A single release on a path](path/README.md) | A predicts B and C's payments from seven reply bits. One tour visits all 21 admissible triples. | The path is prepared. Counting all receipts changes the weights. |
