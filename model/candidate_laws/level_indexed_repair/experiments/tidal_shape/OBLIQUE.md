@@ -52,6 +52,10 @@ frame or propagate a bound on this term. With an angular rate
 bound $s$ in radians per unit pilot phase, the possible absolute
 error in $Y$ is at most $2s^2$.
 
+The [two paths from 18](loops/README.md) test opposite senses
+on one receipt clock. The [six-observer comparison](loops/SOURCE.md)
+identifies which variation in relay timing can mask a circulation.
+
 ## Can 18 form the comparison?
 
 On the [two-reader survey](../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/sky/joint/README.md)
