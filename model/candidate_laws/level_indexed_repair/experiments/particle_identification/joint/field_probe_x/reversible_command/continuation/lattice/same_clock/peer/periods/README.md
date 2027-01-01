@@ -2,6 +2,8 @@
 
 **2a and 2b · Two bounded Level 202 preparations.** N hears P every third receipt and Z every ninth under one repeated order. Changing only the order preserves the bills and both mean rates. P’s regular spacing disappears. The bills alone cannot tell N whether it has a steady clock.
 
+The [sender’s own clock](CLOCK.md) puts a stricter condition on this calibration. The P signals can be made regular at N by retiming, but in WPW the P receipts must then be irregular.
+
 ## Observer records
 
 Use the [registered preparation](../README.md) with N (33358336), W (32670721), P (33363969) and Z (33358343). Commission with one W grant and retire its deposit. Start counting after N’s second lifetime credit. Give one fresh grant at a time to the indicated worker, clearing each to one of six buyers before the next. Repeat the same three letters 12 times in the short trial and 24 times in a fresh longer trial.

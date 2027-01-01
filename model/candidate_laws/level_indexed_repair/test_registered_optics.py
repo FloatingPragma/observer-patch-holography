@@ -100,7 +100,19 @@ def test_exterior_sign_switch():
     assert result == (15, 12, F(3, 4))
 
 
+def test_direct_clock_windows():
+    spans = run_path(str(PEER / "periods" / "windows.py"))["check"]()
+    assert spans["WWP"][2] == (1, 7, 4)
+    assert spans["WPW"][1] == (4, 1, 1)
+    assert spans["ZZP"][0] == (7, 4, 1)
+
+
 def test_sign_delivery_and_calibration():
     trine = PEER / "choice" / "trine"
     assert run_path(str(trine / "share" / "read.py"))["check"]() == 768
     assert run_path(str(trine / "calibrate.py"))["check"]() == (165, 3)
+
+
+def test_modular_switch_on_two_populations():
+    result = run_path(str(PEER / "choice" / "trine" / "share" / "rate.py"))["check"]()
+    assert result == {F(1, 4): (1, F(1, 4)), F(1, 10): (F(17, 20), F(11, 20))}
