@@ -51,7 +51,7 @@ For integer offsets and this fixed drift, **11 is the minimum** total number of 
 
 Every hit is exact and every miss is short by one close. An error of one close can spoil the test. On a sufficiently large regular chart, multiply the initial offsets by four. Use appointments 0,9,18,47 and 0,8,26,47. Then the forward legs have 2,2,1 closes to spare and the reverse legs lack 4,2,3. That is a prediction for a larger chart only.
 
-The [stationary follow-up](ERROR.md) uses other stations on the same releases to bound the error of any quadratic law of travel. It allows separate sending and intake costs at every station.
+The [stationary follow-up](ERROR.md) uses other stations on the same releases to bound the error of any quadratic law of travel. It allows separate sending and intake costs at every station. [Changing partners at the same events](MATCHINGS.md) raises the necessary relative error above 8% in squared flight time even with different handling costs at each event.
 
 ## Replay and custody
 

@@ -17,6 +17,10 @@ def test_stationary_arms_and_monitors():
     run_path(str(HERE / "plates.py"))["check"]()
 
 
+def test_same_event_matchings():
+    run_path(str(HERE / "matchings.py"))["check"]()
+
+
 def test_triangle_minima_and_margins():
     run_path(str(HERE / "bounds.py"))["check"]()
 
