@@ -77,7 +77,7 @@ def panel(level, rot, reverse):
     return width, sites, keep, dist, offset
 
 
-def capture(mirror, registration, design, reverse):
+def capture(mirror, registration, design, reverse, references=(A, C)):
     from engine import Settlement, VERSION
 
     assert VERSION == "level_indexed_repair/0.1"
@@ -116,7 +116,7 @@ def capture(mirror, registration, design, reverse):
     opening = replace(base, stock=stock, hand=hand, priority=priority)
     pairs = []
     words = None
-    for reference in (A, C):
+    for reference in references:
         a, remap = registration(opening, ids[reference], ids[B])
         bank = Settlement(a).advance(limit=STOP, reverse=reverse)
         assert not bank.settled

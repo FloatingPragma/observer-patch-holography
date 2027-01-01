@@ -1,0 +1,70 @@
+"""Finite certificates for B's joint readings and two observer registrations."""
+
+from pathlib import Path
+from runpy import run_path
+
+HERE = (
+    Path(__file__).resolve().parent
+    / "experiments/collective_current/phase_transport/paired_clock/three_axes"
+)
+CHECK = run_path(str(HERE / "certificate.py"))
+READ = CHECK["LAB"]
+
+
+def test_joint_reading_and_other_openings():
+    for kind in ("train", "held", "new"):
+        for key, rows in READ["panel"](kind).items():
+            counts, source = READ["compare"](rows)
+            size = len(rows)
+            assert (
+                source["source cycle"]
+                == source["ordinal"]
+                == source["five signs"]
+                == size
+            )
+            assert source["own first six"] == size * 6
+            assert counts["Z repeats"] == 8
+            if key[0] == 202:
+                CHECK["controls"](rows)
+                assert [
+                    counts[x]
+                    for x in ("from opening", 3, 6, 12, "joint poles", "separate signs")
+                ] == [56, 48, 40, 24, 42, 126]
+                assert source["own last three"] == size * 3
+                if kind == "train":
+                    assert CHECK["ties"](rows) == 24
+            else:
+                assert [
+                    counts[x]
+                    for x in ("from opening", 3, 6, 12, "joint poles", "separate signs")
+                ] == [40, 32, 22, 8, 25, 101]
+                assert source["own last three"] == size * 3 // 2
+            if size == 32:
+                assert (
+                    source["only X12"] == source["one issue"] == source["pairs"] == 16
+                )
+                assert source["same book"] == 8
+
+
+def test_prospective_source_clock():
+    trials = READ["panel"]("new")
+    assert set(trials) == {(5, 1, False), (202, 1, False)}
+    for (level, _, _), rows in trials.items():
+        _, stats = READ["compare"](rows)
+        assert stats["stamp"] == stats["mask"] == 288
+        assert stats["first six"] == 192
+        assert stats["later"] == (160 if level == 202 else 112)
+        if level == 202:
+            assert stats["lead"] == stats["leading hits"] == 288
+            for q, d in rows.items():
+                assert d["got"] == list(range(2, 27, 3))
+                if not q & 4:
+                    assert d["u_at_b"][10] == rows[q + 4]["u_at_b"][10] + 1
+        else:
+            assert stats["lead"] == 48 and stats["leading hits"] == 0
+            assert all(d["signs"][6:] == (-1, -1, -1) for d in rows.values())
+
+
+def test_same_counts_different_information():
+    old, new = run_path(str(HERE / "dispatch.py"))["compare"]()
+    assert old == (3, 2, 5, 4, 0) and new == (3, 2, 4, 5, 0)
