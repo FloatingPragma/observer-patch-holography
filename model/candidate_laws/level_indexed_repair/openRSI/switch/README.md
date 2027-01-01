@@ -6,6 +6,8 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [37 deliveries from 27 to 12](GAPS.md) | Two clock spreads have a sharp product threshold. Two purchases test the transfer of three reference dates at each observer. | No tick calibration follows from ordinal matching. |
+| [Two alternating sums](ALTERNATING.md) | The six-station test can tolerate independent changes of scale per preparation and separate station costs. | Door-specific delays can imitate the contrast. |
 | [Opposite light loops](LOOPS.md) | Three radial echoes and three opposite pairs remove spin from a tidal comparison on a single pilot. | Unknown asymmetric relay delays can mimic spin. |
 | [Centred directions](CENTRED.md) | Three local books at 18 bound a kinetic energy ratio if the species transfer. | The same positive incident energy cannot work for both arrivals under those assumptions. |
 | [P’s reply dates](BEATS.md) | A common period and known reply order predict 18 of 24 withheld dates. | Changing placement allows two uniform clocks on identical one-way reports. |
