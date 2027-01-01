@@ -48,6 +48,8 @@ A sends eight payments to B per tour. For each, write 1 if B replies before the 
 
 At an A payment to B there are eight possible preceding B,C pairs, excluding their mutual last payment. Follow each pair through the next B payment, advancing C only if visited. The resulting eight phases form a cycle. Its eight seven-bit histories are distinct. At six bits two phases still agree and forecast opposite replies. The [reader](check.py) constructs this table from door order alone for every orientation, checks the shorter ambiguity and predicts the full B and C trip from A's seven previous bits. It reads the other two books only for comparison. This bound refers to consecutive reply bits with unknown phase.
 
+One station farther out, [P uses just twenty reply bits](ARMS.md) to predict 808 entire triples and trips. The same calculation recovers the distribution of phases from the sum of several equal-length arms.
+
 ## Which clock selects the entropy balance?
 
 When A's last door points to B there are five compatible B,C readings. For each other door there are eight. A complete tour therefore gives A frequencies $(5,8,8)/21$. For interior A,B the three pairs with B pointing to C each admit two outside doors. The other five admissible pairs each admit three. Both comparisons use the same payments.

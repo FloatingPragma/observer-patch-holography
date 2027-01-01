@@ -34,6 +34,7 @@ def main():
     run("community/exterior.py")
     run("community/identify.py")
     run("../openwave/ordinary/two_echoes/check.py")
+    run("community/path/arms.py")
     run("community/path/memory.py")
     run("community/path/check.py")
     if not args.offline:
