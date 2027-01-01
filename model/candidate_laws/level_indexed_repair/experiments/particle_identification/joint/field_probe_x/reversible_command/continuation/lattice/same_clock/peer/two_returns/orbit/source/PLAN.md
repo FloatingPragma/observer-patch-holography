@@ -10,3 +10,7 @@ Keep both placements and all sixteen openings per placement. Register Y and H. U
 * From the early groups alone use one group of advance per two units at F and three per two at Y. Predict all four differences in D's price for 360 payments from group 44 through 48. Each step costs three minus the shifted F payment to D. Predict every newly learned Y mark in groups 41 through 56 on H's P counter, one group after the shifted F payment to all three neighbours. Expect three P contacts on H's return trip. Test the opposite shift on both two-unit placements.
 
 Count whole local payment groups. No conversion to seconds, independent energy scale, random enrollment or physical connection between the two apparatuses is assumed. The record translation is a supplied part of the experiment.
+
+## Correction by inspection before acquisition
+
+The early sign on samples seven and eight would use the low bits of 6 and 2, both zero. The stopped source should instead give 7 twice, with low bits one. Keep the proposed sign reader as a control. Expect it to give **1/2 positive Z and 3/4 positive L** on L+. For the main comparison use the low bits of the eight actual codes of the zero-turn L copy to set the signs once for all transverse settings including the free control. Expect **1/4 positive Z** even on the free control and **3/4 positive L** there. This uses a reference measurement. Do not update a sign from a turned copy. Also postpone the final balance to group **104**, since a final code at 101 can require group 103.
