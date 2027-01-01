@@ -4,6 +4,8 @@
 
 [Exact replay](phase.py) · [Continuous banks](rounds.json.gz) · [How the endpoints match tickets](REVERSE_CLOCK.md#which-intervals)
 
+[Recovering finite changes](INVERT.md) uses the same reports with sufficient positive frequencies. [Consecutive reports](RESOLVE.md) also identify unknown weights of the openings.
+
 ## A four-cell change
 
 Use the [same continuing rounds](ROUNDS.md#where-a-round-ends) with the 54 openings equally represented. At each opening draw the six programs independently over time, initially with equal probabilities. Add these amounts to the **joint** probabilities of opening and program, keeping $|v|<1/324$. Thus conditional changes are 54 times as large.
