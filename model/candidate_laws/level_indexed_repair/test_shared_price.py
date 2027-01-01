@@ -286,4 +286,4 @@ def test_later_dispatches():
 
 def test_flights_in_one_purchase():
     path = HERE.parent / "openRSI/switch/transit/intake/dial/radar/within.py"
-    run_path(str(path))["check"]()
+    run_path(str(path))["check_purchase"]()

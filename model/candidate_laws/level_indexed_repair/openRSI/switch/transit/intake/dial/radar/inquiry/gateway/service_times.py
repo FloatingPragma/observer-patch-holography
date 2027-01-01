@@ -1,7 +1,9 @@
 """Test one clock comparison for both sponsor/relay pairs, using only matched issues."""
 
 from collections import Counter
+from functools import lru_cache
 from itertools import accumulate
+from operator import lt
 from gzip import decompress
 from hashlib import sha256
 import json
@@ -39,6 +41,24 @@ def menu():
     yield from G["held"]()
 
 
+@lru_cache(maxsize=64)
+def _sponsor_times(book, origin):
+    # Many preparations share a sponsor's entire signed book and origin.
+    h = next(x for x in book if x < 3)
+    t = []
+    num = 0
+    for x in book:
+        if x < 3:
+            assert x == (num + h) % 3
+            val = origin + 6000 * (1 + num // 3) + (num % 3 - (2 - h)) * 250
+            num += 1
+        else:
+            assert num % 3 == 0
+            val = origin + 6000 * (num // 3) + 3000
+        t.append(val)
+    return tuple(t)
+
+
 def appointments(b, paid, pr, first):
     # Base dates at d=0. Only the working issue has a fixed place in a turn.
     fixed = {}
@@ -48,18 +68,7 @@ def appointments(b, paid, pr, first):
             if not u
             else 12000 - (3000 + 1000 * (2 * pr - 1)) + 6000 * (first == 19)
         )
-        h = next(x for x in b[u] if x < 3)
-        t = []
-        num = 0
-        for x in b[u]:
-            if x < 3:
-                assert x == (num + h) % 3
-                val = origin + 6000 * (1 + num // 3) + (num % 3 - (2 - h)) * 250
-                num += 1
-            else:
-                assert num % 3 == 0
-                val = origin + 6000 * (num // 3) + 3000
-            t.append(val)
+        t = list(_sponsor_times(bytes(b[u]), origin))
         fixed[u] = t
         dates = [None] * len(b[v])
         f = {r: i for r, w, i in paid[v] if w == u}
@@ -87,44 +96,58 @@ def extend(b, paid, fixed, limits=LIMITS):
     off = list(accumulate(map(len, b), initial=0))
     slope = [0] * off[-1]
     for u, items in enumerate(paid):
+        step = 0 if u in (1, 4) else -1
         for _, v, s in items:
-            slope[off[v] + s] = int(u in (1, 4)) - 1
+            slope[off[v] + s] = step
     value = [0] * off[-1]
-    pins = {}
+    pinned = [False] * len(value)
     lines = []
     for u, book in enumerate(b):
         line = []
+        relay = int(u in (1, 4))
+        timetable = fixed.get(u)
+        offset = off[u]
         delivered = iter(paid[u])
         for j, x in enumerate(book):
             if x < 3:
-                k = off[u] + j
+                k = offset + j
                 shift = slope[k]
             else:
                 r, v, i = next(delivered)
                 assert r == j
                 k = off[v] + i
                 shift = slope[k] + 1
-                assert shift == int(u in (1, 4))
+                assert shift == relay
             line.append((k, shift))
-            if u in fixed and fixed[u][j] is not None:
-                stamp = fixed[u][j]
-                assert shift == -int(u in (1, 4))
-                assert pins.setdefault(k, stamp) == stamp
+            if timetable is not None and timetable[j] is not None:
+                stamp = timetable[j]
+                assert shift == -relay
+                assert not pinned[k] or value[k] == stamp
+                pinned[k] = True
                 value[k] = stamp
         lines.append(line)
-    edges = [[] for _ in value]
+    # A fixed date is final. Apply its outgoing bounds immediately. Keep
+    # incoming bounds, so a predecessor can still contradict a fixed date.
+    edges = [()] * len(value)
     degree = [0] * len(value)
+    lo, hi = limits[0], limits[-1]
     for line in lines:
         for (i, a), (j, z) in zip(line, line[1:]):
-            weight = (a - z) * (limits[-1] if a >= z else limits[0]) + 1
-            degree[j] += 1
-            edges[i].append((j, weight))
-    order = [i for i, k in enumerate(degree) if not k and edges[i]]
+            weight = (a - z) * (hi if a >= z else lo) + 1
+            if pinned[i]:
+                lower = value[i] + weight
+                if lower > value[j]:
+                    assert not pinned[j], (i, j, lower, value[j])
+                    value[j] = lower
+            else:
+                degree[j] += 1
+                edges[i] += ((j, weight),)
+    order = [i for i, row in enumerate(edges) if row and not degree[i]]
     for i in order:
         for j, weight in edges[i]:
             lower = value[i] + weight
             if lower > value[j]:
-                assert j not in pins, (i, j, lower, value[j])
+                assert not pinned[j], (i, j, lower, value[j])
                 value[j] = lower
             degree[j] -= 1
             if not degree[j]:
@@ -133,14 +156,13 @@ def extend(b, paid, fixed, limits=LIMITS):
     for d in limits:
         dates = [[value[k] + a * d for k, a in line] for line in lines]
         for u, row in enumerate(dates):
-            assert all(x < y for x, y in zip(row, row[1:]))
-            assert all(row[r] - dates[v][s] == d for r, v, s in paid[u])
+            assert all(map(lt, row, row[1:]))
+            for r, v, s in paid[u]:
+                assert row[r] - dates[v][s] == d
             if u in fixed:
                 shift = d if u in (1, 4) else 0
-                assert all(
-                    x is None or x == y + shift
-                    for x, y in zip(fixed[u], row, strict=True)
-                )
+                for x, y in zip(fixed[u], row, strict=True):
+                    assert x is None or x == y + shift
     return lines, value
 
 
@@ -163,10 +185,16 @@ COUNTS = {
 def check():
     counts = Counter()
     seen = set()
+    checked = set()
     for label, pr, b, first in menu():
-        paid = D["routes"](pr, b)
-        fixed = appointments(b, paid, pr, first)
-        extend(b, paid, fixed)
+        # Some panels replay exactly the same comparison. Count each
+        # setting, and reuse a proof only with identical inputs.
+        key = (pr, b, first)
+        if key not in checked:
+            paid = D["routes"](pr, b)
+            fixed = appointments(b, paid, pr, first)
+            extend(b, paid, fixed)
+            checked.add(key)
         seen.add(b)
         counts[label] += 1
     assert counts == COUNTS and len(seen) == 5626

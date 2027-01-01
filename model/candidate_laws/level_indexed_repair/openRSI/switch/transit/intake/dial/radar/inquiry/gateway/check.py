@@ -4,6 +4,7 @@ from bisect import bisect_left
 from collections import Counter
 from gzip import decompress
 from hashlib import sha256
+from itertools import accumulate
 from pathlib import Path
 from runpy import run_path
 import json
@@ -123,15 +124,84 @@ def shift_receipts(dates, book, delta):
     return [t + (delta if op >= 3 else 0) for op, t in zip(book, dates, strict=True)]
 
 
+def phase_graph(books, paid, dated):
+    # The variable for a receipt is its payer's issue date. Its offset
+    # is exactly d for every comparison. Build these equalities once.
+    off = list(accumulate(map(len, books), initial=0))
+    base = [0] * off[-1]
+    pins = {0: [], 7: []}
+    edges = [[] for _ in base]
+    degree = [0] * len(base)
+    fixed = bytearray(len(base))
+    checks = []
+    for u in (0, 7, 1, 2, 3, 4, 5, 6):
+        sponsor = u in pins
+        if sponsor:
+            assert len(dated[u]) == len(books[u])
+        incoming = iter(paid[u])
+        prior, was = None, False
+        for i, op in enumerate(books[u]):
+            receipt = op >= 3
+            if receipt:
+                r, v, s = next(incoming)
+                assert r == i and books[v][s] < 3
+                k = off[v] + s
+            else:
+                k = off[u] + i
+            if sponsor:
+                assert not fixed[k]
+                fixed[k] = 1
+                base[k] = dated[u][i]
+                if receipt:
+                    pins[u].append(k)
+            if prior is not None:
+                # date[k] >= date[prior] + gap + (was - receipt) * d
+                weight = 1 + was - receipt
+                if fixed[k]:
+                    checks.append((prior, k, weight))
+                else:
+                    edges[prior].append((k, weight))
+                    degree[k] += 1
+            prior, was = k, receipt
+        assert next(incoming, None) is None
+    # With the two sponsor books pinned, all remaining dependencies
+    # in these records are acyclic. Check coverage on each record.
+    todo = [k for k, row in enumerate(edges) if row and not degree[k]]
+    order = []
+    for i in todo:
+        for k, weight in edges[i]:
+            order.append((i, k, weight))
+            degree[k] -= 1
+            if not degree[k] and edges[k]:
+                todo.append(k)
+    assert len(order) + len(checks) == len(base) - len(books)
+    return base, pins, order, checks
+
+
 def phase_region(books, paid, dated, hand):
-    # Keep the same issue dates. The only changes are the two receipt offsets.
-    for d in (0, 500):
-        for x in (500 + d, 1000 + d):
-            left = shift_receipts(dated[0], books[0], x - 1000)
-            for y in (2 * d if hand == 0 else 0, 2000):
-                right = shift_receipts(dated[7], books[7], y - 1000)
-                R["witness"](books, paid, d, 0, clocks={0: left, 7: right})
-    R["witness"](books, paid, 200, 1, clocks=dated)
+    base, pins, order, checks = phase_graph(books, paid, dated)
+    cases = [
+        (d, x, y, 0)
+        for d in (0, 500)
+        for x in (500 + d, 1000 + d)
+        for y in (2 * d if hand == 0 else 0, 2000)
+    ]
+    cases.append((200, 1000, 1000, 1))
+    for d, x, y, gap in cases:
+        times = base.copy()
+        for u, phase in ((0, x), (7, y)):
+            delta = phase - 1000 - d
+            for k in pins[u]:
+                times[k] += delta
+        weights = gap - d, gap, gap + d
+        # Each free issue takes its largest incoming bound. Its value is
+        # final before any outgoing bound is read. Only pins can conflict.
+        for i, k, w in order:
+            lower = times[i] + weights[w]
+            if lower > times[k]:
+                times[k] = lower
+        for i, k, w in checks:
+            assert times[i] + weights[w] <= times[k]
 
 
 def echo(dated, row, paid, books):
