@@ -41,3 +41,12 @@ def test_paid_request_and_ninth_receipt_under_all_registrations():
 
 def test_identical_sender_history_and_receiver_wait_bound():
     run_path(str(ARRIVAL / "fifth.py"))["check"]()
+
+
+def test_two_clocks_with_five_comparisons_and_two_followups():
+    run_path(str(RACE / "third.py"))["check"]()
+
+
+def test_repeatable_turns_and_variable_handling_on_one_train():
+    path = Path(__file__).parent / "openwave/ordinary/turns/thirty.py"
+    run_path(str(path))["check"]()
