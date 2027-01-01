@@ -1,0 +1,8 @@
+# Can the detector request follow the first two receipts?
+
+**2a and 2b · Before the remote choice trials.** Use the earlier three-pair apparatus on the width-five and width-six bounded Level 202 placements. Keep both gate programs and enrollments. Let the junction's first issue after its second receipt continue to a new decision station D at 32676947. Make the decision only on its first receipt. Check the physical causal chain by contacts. D has no private signs or preparation label. The payload will include the union of the first two masks. Cross both commands with every preparation.
+
+* D has a long route to Y and a shorter one to X. Emit the first issue for M or the first three for Z. X and Y respond to their own first incoming requests with fixed, locally funded bursts, before the next ordinary issue. No third pair member receives a grant. Let the long request finish even when the short one wins. Predict the sign at the junction's third receipt using the old late measurement, taking 15 and 23 as positive and 31 as negative. Check the entire subsequent history for additional preparation information.
+* Use the separate high bits at pair three so carrying the two earlier labels cannot spoil a prepared sign. Run the same requests without that protection. Predict failure on prefixes containing mask 7. Also disconnect the request path and let the apparatus finish. It should produce no third receipt.
+
+The instrument supplies the paths, stocks, local actions and choice. No elapsed time is assigned to service order. The test concerns the source of the detector instruction and the exposed signs. It makes no assumption that these commands arise spontaneously.
