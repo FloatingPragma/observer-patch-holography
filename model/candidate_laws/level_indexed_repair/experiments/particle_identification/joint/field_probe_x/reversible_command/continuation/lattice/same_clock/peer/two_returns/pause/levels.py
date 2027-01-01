@@ -75,6 +75,17 @@ def witnesses(words):
                 assert (left[j:j+8] != right[:8]) == bool(j % 8 or (k-r) % 4)
 
 
+def lag_price(m, limit):
+    """Minimum support for the witnessed zero overlaps alone. See LEVELS.md."""
+    assert m >= 4 and limit >= 7
+    size, contact, grant = min((8*m, m, 1), (4*(limit+1), 1, limit+1))
+    for j in range(limit+1):
+        for k in range(1-m, m):
+            if j % 8 or k % 4:
+                assert (j*contact+k*grant) % size
+    return size
+
+
 def dimension(words):
     m = len(words)
     n = (m+3)//4
@@ -87,6 +98,7 @@ def dimension(words):
         for j, value in enumerate(word):
             assert table.setdefault((j*m+k) % (8*m), value) == value
     assert len(table) == 8*m
+    assert len(table) == lag_price(m, len(words[0])-8)
     return len(table)
 
 

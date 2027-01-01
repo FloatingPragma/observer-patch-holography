@@ -152,7 +152,11 @@ def test_two_returns_after_release():
 
 def test_fixed_delay_on_seventeen_preparations():
     folder = PEER / "two_returns" / "pause"
-    missed = run_path(str(folder / "levels.py"))["check"]()
+    reader = run_path(str(folder / "levels.py"))
+    missed = reader["check"]()
+    price = reader["lag_price"]
+    assert price(5, 8) == 36
+    assert (price(17, 32), price(17, 33), price(21, 40)) == (132, 136, 164)
     assert missed == {662994: 36, 1728332: 36}
 
 
@@ -160,8 +164,8 @@ def test_one_flight_per_grant():
     folder = PEER / "two_returns" / "pause"
     counts = run_path(str(folder / "flight.py"))["check"]()
     assert counts == {
-        662994: ((944, 944), 341983),
-        1728332: ((944, 944), 322992),
+        662994: ((944, 944, 976), 341983),
+        1728332: ((944, 944, 976), 322992),
     }
 
 

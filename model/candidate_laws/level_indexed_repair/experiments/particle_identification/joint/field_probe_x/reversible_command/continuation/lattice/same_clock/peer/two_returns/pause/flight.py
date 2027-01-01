@@ -16,6 +16,9 @@ FINE = (
 )
 
 
+TRANSFER = (61, (0, 2, 15, 45, 46, 59), 29)
+
+
 def candidates(n):
     """Integer phase positions. Flight is measured in half positions."""
     for u in range(1, n):
@@ -58,7 +61,7 @@ def equal_dates(sites, chart, run):
         assert all(delta[a] == delta[b] for a, b in direct)
 
     limits = ((1, (0, 0, 0, 1, 1, 1), 0), (1, (0, 0, 0, 2, 2, 2), 1))
-    for n, positions, d in (*limits, TEN, *FINE):
+    for n, positions, d in (*limits, TEN, *FINE, TRANSFER):
         phases = positions if n == 1 else tuple(2*j for j in positions)
         origin = phases[chart[p][0].index(h)]+d-phases[4]
         dates = {(u, i): 2*n*b+phases[books[u][i-1]]+origin*(u == h)
@@ -96,6 +99,14 @@ def translated(records, p, grid):
 
 def check():
     assert tuple(g for n in range(54, 60) for g in candidates(n)) == FINE
+    # The source interval test needs r-v > v+(n-t).
+    surviving = []
+    for n in range(54, 62):
+        for grid in candidates(n):
+            _, _, v, r, _, t = grid[1]
+            if r-v > v+n-t:
+                surviving.append(grid)
+    assert surviving == [TRANSFER]
     result = {}
     for sites, chart, records in GRID["PAUSE"]["series"]():
         p = sites[0]
@@ -104,7 +115,7 @@ def check():
             sent, _ = LINKS["match"](chart, books)
             EQUAL["comparison"](sites, books, sent)
         translated(records, p, TEN)
-        dimensions = tuple(translated(records, p, g) for g in FINE)
+        dimensions = tuple(translated(records, p, g) for g in (*FINE, TRANSFER))
         result[p] = dimensions, sum(equal_dates(sites, chart, run) for run in records)
     return result
 

@@ -114,6 +114,45 @@ index j in trial k is \(jm+k\bmod 8m\). Giving each position its
 recorded pair is consistent throughout the window. The construction
 uses a supplied readout and a different delay for each table size.
 
+## How much of the lag test is needed?
+
+For this question alone keep **only** the zero overlaps witnessed
+at lags through L, with \(L\ge7\), \(m\ge4\) and unrestricted
+delay. The exact minimum number of occupied energies for those
+equations is
+
+\[
+ \min\{8m,\,4(L+1)\}.
+\]
+
+The upper example for the shorter test need not reproduce other
+readings outside its lag range. In particular this formula does
+not limit what can be learned by other tests on the same book.
+
+Use the proof above with \(0\le j\le L\). Its first case is
+unchanged. Otherwise isolate one value of \(w^4\) as before.
+Let \(b=\lfloor(L+1)/8\rfloor\). If at most b values of \(z^8\)
+occur on this part, the second filter needs degree at most \(b-1\).
+Even with all eight residual powers of z, the largest index needed
+is \(8b-1\le L\). The contradiction with 32 orthogonal functions
+still follows. So there are at least \(b+1\) values. Each residue
+class of j through L has at most \(b+1\) members. The polynomial
+argument now gives independence of all \(4(L+1)\) filtered
+functions for \(0\le k<4\).
+
+For attainment the original \(8m\) clock works. Alternatively use
+\(4(L+1)\) equally occupied Fourier levels, with one contact moving
+one position and each grant moving \(L+1\). If the grant difference
+is nonzero modulo four, cancelling that displacement needs at least
+\(L+1\) contacts. Otherwise every nonzero tested lag gives a nonzero
+displacement. In both cases each required overlap vanishes.
+
+Thus lags through 33 already force 136 levels for 17 preparations.
+At lag 32 only 132 are forced by these equations. The 48-contact
+window gives lags through 40 by eight consecutive comparisons,
+so this particular test alone can require at most 164 levels,
+however many grant counts are added.
+
 ## A longer check and a limit on the explanation
 
 After choosing the original window we also checked contacts 57

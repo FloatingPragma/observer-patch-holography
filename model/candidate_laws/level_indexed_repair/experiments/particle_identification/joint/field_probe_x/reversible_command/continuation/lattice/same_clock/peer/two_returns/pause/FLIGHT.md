@@ -193,4 +193,38 @@ The construction is finite and can be very expensive. It explains
 why the mere existence of a closed predictor cannot calibrate T.
 It makes no claim that the repair supplies such an apparatus.
 
+## Do these clocks transfer to the source measurement?
+
+Both minimal grids **fail** a further comparison. On paid copies
+of three source preparations, [observers 16 and 7](../../../../../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals/README.md)
+record two opposite enclosures. Give those observers the same
+phase proportions but allow different flight times. Their
+comparison requires \(r-v>v+(N-t)\). The left and right sides
+are 4 and 29 on the first 59-position grid and 12 and 28 on the
+second. This exclusion uses a separate apparatus.
+
+Impose that inequality on the enumeration. The first solution
+is unique at **61 positions**, with phases \(0,2,15,45,46,59\)
+and \(a=29\). The two sides are 30 and 17. On the 34 releases
+every delivery can last \(29T/122\). The lag calculation above
+now covers 1 through 975 in units of \(T/122\). Thus the sharp
+predictor requires 976 occupied energies and \(ET/h\ge975/16\),
+both attained by the same construction with 976 positions.
+
+On the [source records](../../../../../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals/read.py) use period 122, twice
+the listed phases and origins 0 at 16 and −49 at 7. Each of the
+three measured links takes **13** units. All other local steps
+and payments can take positive time. Only the shape transfers.
+Keeping 29 as a minimum delivery here would fail. These are
+comparisons after detection on funded copies. They do not measure
+the flight or the gravitational response of the free signal.
+
+The free-phase conclusion survives this extra test. Interpolate
+from the 61-position solution in place of the ten-position one.
+The source checker also verifies the same weak endpoint phases
+with origin −1/2 for 7 and deliveries zero and 1/2 respectively,
+in periods. Throughout the interior the inequalities on the
+source books are strict. Small changes of the pinned phases
+therefore remain possible there too.
+
 Run `python -IBS flight.py` in this directory.
