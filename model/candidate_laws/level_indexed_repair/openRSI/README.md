@@ -60,6 +60,10 @@
 
 **What must a receiver remember?** [V’s third receipt](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/README.md#a-third-receipt-that-separates-the-trials) carries 103 or 102 after identical local entries and earlier reports of 94 and 97. One earlier comparison at 8 predicts which. A shorter release gives 100 in both trials. The peer makes no new receipts.
 
+**Can uncertainty in the opening hide the change?** [Any two middle deletions on triples](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/VARIATION.md) can miss it. Three suffice for a sharp 1/17 lower bound on the largest total variation distance for turns with the outlet bit. Using all orders through four raises the guarantee to 139/583.
+
+**What does deleting a report test?** Applying the [PC-11460 comparison](https://openrsi.foundation/openrsi-physics/data/records/PC-011460.json) to [all 64 orders](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/OMISSION.md) separates work from signed turns. Adding one outlet bit to the turns rules out every common preparation mixture for bare grants. Changing the implementation restores the reported paths.
+
 **Can pair tables hide a measured entropy change?** [Three work and purchase tables](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/PATHS.md) leave three independent changes. The directed tickets of 0 and each leaf supply exactly the missing counts. There are controls where leaving any one home out loses the answer.
 
 **What survives when the survey is removed?** [All four books together](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/PASSIVE.md) recover each payment path. Moving one disjoint issue changes the registered entropy slope while preserving those books and the whole order they establish.
@@ -97,6 +101,8 @@
 **What would two regular clocks predict?** On [two five-buyer releases](switch/transit/intake/dial/returns/peer/drift/pulses/README.md) at least one of the signed changes in delivery time must exceed 8/15 of a period at 131 if the relative rate transfers. [Only 407 interval comparisons](switch/transit/intake/dial/returns/peer/drift/pulses/WEAK.md) give a different limit on six books.
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
+
+**Can observers agree throughout a passive drive and disagree about a new experiment?** [Four pairs of openings](relay_work/COMPARISON.md) give the same six signed histories and both sponsor reports, then different return counts after a grant. One bit from a second registration resolves all four. [Two purchases](relay_work/README.md) predict the later rhythm on ten selected openings.
 
 **Why does the paired test work?** [The ordinary records](switch/transit/intake/dial/returns/peer/relay/contact/reserve/VISITS.md) establish when adding two units exposes a second opportunity to pay. The predicted counts held on 1,646 further comparisons at 69 and 96, including all 58 with two visits and only one ordinary issue.
 
