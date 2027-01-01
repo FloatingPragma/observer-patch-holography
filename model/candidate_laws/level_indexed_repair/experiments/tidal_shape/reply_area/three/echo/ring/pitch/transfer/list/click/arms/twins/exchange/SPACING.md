@@ -42,3 +42,17 @@ For the split, the upper envelope of allowed leads has fallen from $5000-3d$ to 
 This time even the split records alone rule out a fixed $p$ for the two starts. The 40-first lead lies in $(d,T-d)$ and the 19-first lead in $(d-T,-d)$. **If both starts preserve the fractional phase, exactly one turn separates their leads.** This follows because the first interval has width below $T$ and the second is its translate by $-T$. No choice of phase inside the interval is selected. A shift of the same amount at both clocks does not change the lead. The change of lead accounts for which working issues correspond across two different preparations.
 
 For example, at $T=3000$ use $p=2500$ or $-500$ according to the start. Both $d=100$ and $d=200$ fit every run here and the earlier menu under its original alignment. These are different predictions for a measured payment delay. A clock conversion that makes them indistinguishable on the existing books still leaves a physical comparison open.
+
+## What 23 can tell about 40's working issue
+
+There is a local ambiguity even with both sponsors active. Keep the [original 21/38 preparations](../README.md) with both sponsors funded at release. Independently vary the starting doors at 19 and 40. Among their three issues per turn, one reaches the ring and two go to the collector. Can 23 tell whether 40's payment came first, second or third?
+
+**All nine choices agree on the six other workers' complete signed books and all receipt-count reports reconstructed from them and the sponsor books.** At the sponsors the receipt positions and reports also agree. Their own issue doors distinguish the choices. In particular, 40 can report which issue reached 23. It takes just the first triple. Thus equal records at 23 leave the sender's working position open.
+
+This follows through every complete triple in this apparatus. Fix the inputs to the start of service. Each sponsor can afford three issues. The working payment carries the same known receipt counts wherever it occurs within that triple, because no receipt intervenes. The remaining two payments go to the collector. Rotation therefore leaves the recipient, its incoming payment and its carried marks unchanged. With the same receipt priority the other workers see the same inputs and make the same responses. The additional grant at 23 is triggered by the same numbered receipt and the argument repeats. It relies on full triples and on triggers that cannot inspect a sponsor's issue position.
+
+The [control](door.py) checks all 40 groups of nine. Vary priority, leave the sources empty or fill either or both directly, and omit the pulse or pay 23 after payment 64, 65, 66 or 67 from 40. We [register 23 with 40](door.json.gz) in 360 fresh releases under both service traversals. Both report lists agree exactly with reconstruction, as do the earlier reports for 19 with 40. Use `python3 -IBS door.py` or add `--native` with `python3 -IB`.
+
+A deterministic interval ratio read solely from 23's tested book and marks must agree across these preparations. This establishes a premise for testing local clock proposals. A physical duration that uses a further comparison with 40's issue positions can still differ.
+
+[Replay the door comparison in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=issue-door)
