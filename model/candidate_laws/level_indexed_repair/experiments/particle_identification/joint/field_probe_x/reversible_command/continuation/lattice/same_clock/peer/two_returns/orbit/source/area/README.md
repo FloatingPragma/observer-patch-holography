@@ -1,5 +1,7 @@
 # An order visible in the combined receipts
 
+[Three successive intakes](intake/README.md) exclude a reflection-positive transfer for every nonconstant scalar of the current intake size under this sampling.
+
 **2a · P counts receipts, without naming the payers.** Each branch separately gives the same eight-position cycle when read backwards from a suitable origin. In **136 of 288 releases** P can tell the direction from the combined count. Even when the two directions balance exactly, the pooled records fail a necessary test for a reflection-positive Euclidean description. A classical driven payment cycle explains the observations.
 
 [Forecast and reserved groups](PLAN.md) · [Source preparation](../README.md) · [Independent payment replay](../verify.py)
