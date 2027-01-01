@@ -43,6 +43,8 @@ At each stop a further ordinary contact moves the sharp reading one place around
 * **Quantum state.** Pool the two signs equally. Every individual question gives a fair answer both with and without feedback. F can still ask whether L and R agree on the same page. They agree **4/16 with feedback and 8/16 without**. The [minimum discrepancy](PROOF.md#why-the-mixtures-must-differ) is already forced by joint access. Treating the two pools as one state loses a measured distinction.
 * **Clock.** Averaging over the four positions gives opposite Z biases on the two signs. Using each average as its own modular reference would turn them in opposite directions. Both actually advance in the same direction. The [squared disagreement](PROOF.md#testing-a-correlation-clock) also fails reflection positivity. Neither prescription yields a physical energy here.
 
+On [392 pairs of round trips](durations/README.md), both payees repeat their local words while F reverses reply order. These records bound how well all three clocks and both transit times can repeat.
+
 ## Replay
 
 Run `python3 -IBS read.py` here. The [reader](read.py) checks the [free and repeated turns](books.json.gz), [one-unit grants](odd.json.gz) and [feedback releases](feedback.json.gz), plus the earlier signed products and independent job bills. The [independent replay](verify.py) reconstructs every payment through settlement. The result is `((2, 5152, 16), (3, 5152, 16))` for early misses, later eight-answer checks on ordinary and prescribed releases, and rejections of the rival shift per placement. The feedback checks run separately in the same replay.
