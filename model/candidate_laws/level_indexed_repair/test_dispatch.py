@@ -75,3 +75,14 @@ def test_clock_alternatives():
 
 def test_reversed_return():
     subprocess.run([sys.executable, '-IB', 'priority.py'], cwd=LEVEL202, check=True)
+
+
+def test_registered_returns():
+    assert run_path(str(LEVEL202 / 'relay.py'))['check']() == [48, 24, 72]
+
+
+def test_missed_turns():
+    report = run_path(str(LEVEL202 / 'optical.py'))['check']()
+    assert (report['transfers'], report['issues']) == (8436, 116)
+    assert report['ceilings'] == {Fraction(3, 100): Fraction(23, 200),
+                                  Fraction(51, 100): Fraction(3, 200)}

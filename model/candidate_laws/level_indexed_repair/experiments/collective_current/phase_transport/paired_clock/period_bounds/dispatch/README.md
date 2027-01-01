@@ -81,3 +81,8 @@ reciprocal duration. [All 8,436 internal flights](ALL_CONTACTS.md)
 give sharp bounds for four proposed clock patterns. The [six-payment
 test](WAITING.md) predicts where B must place its ninth dispatch given
 a bound on the mean flight duration.
+
+[Two reserved returns and two local switches](RETURNS.md) distinguish the
+report after a pair of receipts from the intermediate reading. A
+[direct route](OPTICAL.md) bounds missed pointer turns. The
+[exterior check](EXTERIOR.md) restores paths through the other journals.
