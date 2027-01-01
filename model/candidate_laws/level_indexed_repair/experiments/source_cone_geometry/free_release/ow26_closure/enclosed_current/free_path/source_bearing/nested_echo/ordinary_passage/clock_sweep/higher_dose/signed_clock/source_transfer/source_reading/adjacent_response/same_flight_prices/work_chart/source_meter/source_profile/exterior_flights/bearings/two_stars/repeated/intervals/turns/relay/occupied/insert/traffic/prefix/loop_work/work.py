@@ -76,11 +76,16 @@ def lengths(lo, hi):
 def green(a):
     """Approximate dipole solutions. Only the integer residuals certify them."""
     import numpy as np
-    live = np.flatnonzero(a.active)
-    neighbors = a.near[live]
     rhs = np.zeros((a.sink+1, len(EDGES)))
     for i, (u, v) in enumerate(EDGES):
         rhs[u, i], rhs[v, i] = 1, -1
+    return solve(a, rhs)
+
+
+def solve(a, rhs):
+    import numpy as np
+    live = np.flatnonzero(a.active)
+    neighbors = a.near[live]
     h = np.zeros_like(rhs)
     r = rhs.copy()
     p = r.copy()
@@ -102,8 +107,7 @@ def green(a):
     return scale, [[int(round(x*scale)) for x in col] for col in h.T]
 
 
-def tail(a):
-    """Certify R to a thousandth and |W(n) - R| <= 46/n on this opening."""
+def grounded(a):
     near = a.near.tolist()
     active = {i for i, flag in enumerate(a.active) if flag}
     assert len(active) == 6426 and a.sink not in active
@@ -116,6 +120,12 @@ def tail(a):
     assert depth.keys() == active | {a.sink}
     for u in active:
         assert all(v == a.sink or (v in active and near[v].count(u) == 1) for v in near[u])
+    return near, active, max(depth.values())
+
+
+def tail(a):
+    """Certify R to a thousandth and |W(n) - R| <= 46/n on this opening."""
+    near, active, radius = grounded(a)
     scale, solutions = green(a)
     floors = []
     for (s, t), h in zip(EDGES, solutions, strict=True):
@@ -127,7 +137,7 @@ def tail(a):
             # Three times the stock term plus three times the worst
             # one- or two-door remainder at this sender.
             price += 3*abs(h[u])+max(abs(3*x-sum(adj)) for x in adj)
-        err = max(depth.values())*residual
+        err = radius*residual
         assert price+9*len(active)*err <= 3*scale*46
         span = h[s]-h[t]
         low = 1000*(span-2*err)//scale

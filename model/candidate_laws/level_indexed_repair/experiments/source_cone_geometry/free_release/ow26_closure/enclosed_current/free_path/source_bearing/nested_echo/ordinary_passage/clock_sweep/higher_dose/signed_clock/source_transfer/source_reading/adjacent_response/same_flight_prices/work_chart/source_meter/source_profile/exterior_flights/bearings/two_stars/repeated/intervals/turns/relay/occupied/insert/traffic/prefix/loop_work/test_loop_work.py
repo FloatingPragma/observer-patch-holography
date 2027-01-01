@@ -17,6 +17,11 @@ class LoopWork(unittest.TestCase):
     def test_work_bounds(self):
         self.assertEqual(W["check"](), ([9], [4], [4, 9], [666, 661, 689, 662, 666, 667, 665]))
 
+    def test_future_certificate(self):
+        future = run_path(str(Path(__file__).with_name("later.py")))
+        a = W["prepare"](202, seed=1477)
+        self.assertEqual(future["certificate"](a), 2177859503)
+
     def test_delayed_grant_changes_sign(self):
         for counts, sign in (((7, 6, 11, 9, 9, 7), 1), ((8, 8, 8, 8, 7, 8), -1)):
             _, _, lower, upper = W["lengths"](counts, counts)
