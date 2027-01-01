@@ -4,6 +4,10 @@
 
 **Which changes of drive are invisible at the endpoints?** [One bit from N](switch/PAIRING.md) with the leaf address detects both hidden changes. Through three receipts the complete local word and the address together recover the command. [PC-000416](response/README.md) gives a separate precision theorem for calibrated quantum detectors.
 
+**Does counting intakes change the spread?** [Merging consecutive receipts](switch/INTAKES.md) leaves the sharp three-clock bound unchanged. [Relative drift](switch/BANDS.md) reduces it only to 1 + 2√6/3. [Fixed two-way travel](switch/FIXED_LEGS.md) still permits two independent reversals of local wait comparisons.
+
+**Can separate measurements predict one joint record?** [P’s nine signs](switch/ROTATIONS.md) require opposite readings four grants apart in a minimal five-dimensional joint fit. Separate detectors of the same dimension allow a different answer. All 1,024 comparisons give opposite signs.
+
 **How evenly could the clocks run?** [Two chains of deliveries](switch/RATIOS.md) force a spread greater than 1 + √3 at one of 5, 44 and 46 in comparable units. The bound is sharp over eight releases. Nine other clocks can each bound a ratio at 27.
 
 **What can H tell without seeing P’s book?** [Three early reply pairs](switch/ARMS.md) identify the opening. One later sign distinguishes two feedback rules giving the same four-sign statistics.

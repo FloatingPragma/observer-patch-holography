@@ -12,6 +12,10 @@
 
 **Can a clock miss a change in the drive (OW-03)?** [N and the three leaves](../openRSI/switch/PAIRING.md) recover every command with three receipts, intervening issues and the next address. Each of the two reports separately misses two changes of pairing. The drive and commissioning are supplied.
 
+**Does each batch of arrivals count once (OW-27)?** [One date per intake](../openRSI/switch/INTAKES.md) gives the same sharp three-clock bound as individual receipts. [Changes of relative unit](../openRSI/switch/BANDS.md) have limited effect. [Even fixed reciprocal travel](../openRSI/switch/FIXED_LEGS.md) leaves two local comparisons undetermined.
+
+**What follows from successive readings at P (OW-03)?** [Four grants later](../openRSI/switch/ROTATIONS.md) the sign reverses in every one of 1,024 comparisons. A five-dimensional fit predicts this for a single joint record. A separate detector of the same size can erase that prediction. External grants still set the rhythm.
+
 **How much must the intervals vary (OW-27)?** [Observer 5 with 44 and 46](../openRSI/switch/RATIOS.md) forces a spread above 1 + √3 at one clock with constant conversions. Any greater bound works on the eight orders. A physical measurement must separate varying local periods from varying conversion factors.
 
 **Which turns can H distinguish (OW-03)?** [A second window six exchanges later](../openRSI/switch/ARMS.md) detects the difference between two controllers on X+ in H’s own book. The turn protocol is supplied. A frequency of free motion remains open.
