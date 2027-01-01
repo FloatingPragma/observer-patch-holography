@@ -12,6 +12,8 @@ This extends the observation period of the [calibration test](../PANELS.md). It 
 
 [Plan](PLAN.md) · [Source books](books.json.gz) · [Outlet books](outlet.json.gz) · [Reader](read.py)
 
+[A test with larger notebooks](forecast/README.md) uses a fixed signed preparation. Nine earlier public signs predict all twelve possible first readings. On positive L a repeated U product gives zero double positives two marks apart, against 32,768 if the balanced calibration transfers.
+
 ## What runs freely and what the laboratory does
 
 One deposit drives an induced tree on Level 2 and a second placement on bounded Level 202. Each worker has one resident. Observer 7 alone starts with 1,340,000 extra units. The remaining exits go to a collector. Use seed 1477, blank labels, both receiving priorities and both service traversals. Observer 0 counts **receipts from 7**. The readers pool signed records afterwards. No intervention or filtering selects the next payment.

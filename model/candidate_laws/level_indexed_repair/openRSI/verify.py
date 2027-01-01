@@ -87,6 +87,8 @@ def main():
     run("community/buyer.py")
     run("community/paired/weights.py")
     run("community/paired/exterior.py")
+    run("community/loop/read.py")
+    run("community/loop/sphere.py")
     run("community/paired/feeder.py")
     run("community/paired/free.py")
     run("community/paired/inlets.py")
@@ -118,6 +120,7 @@ def main():
     run("community/path/tally/check.py")
     if not args.offline:
         run("community/sphere/two_native.py")
+        run("community/loop/acquire.py")
         run("community/paired/inlet_books.py")
         run("community/paired/native_cuts.py")
         run("community/paired/date_exterior.py")

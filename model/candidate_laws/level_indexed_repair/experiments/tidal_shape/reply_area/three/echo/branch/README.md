@@ -2,6 +2,8 @@
 
 **2a and 2b · OPH-09 and OW-27.** Four observers have identical journals through clearance in two preparations. The work distances they measure afterwards have different ratios. A flight calibration based on those four earlier journals alone cannot use these distances at one speed per preparation.
 
+[A longer local comparison](response/README.md) lets observer 7 predict all 256 work counts on four layouts. Several layouts still agree after a four-unit grant. Separated payments reveal the difference.
+
 ## A comparison on observer 8’s book
 
 Keep the [bounded Level 202 echo tree](../README.md), seed 1477. Add just one working neighbour, 35, to 18 in place of one exit. Each keeps one resident. Only S, either 19 or 21, starts with extra units. Repeat with both intake priorities. The following comparison uses 300 extra units. We chose this smaller opening after exploring how far a payment could reach.
