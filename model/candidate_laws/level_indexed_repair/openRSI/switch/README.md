@@ -1,14 +1,19 @@
 # What stays the same when the observer changes clocks?
 
-**[PC-001069](https://openrsi.foundation/openrsi-physics/commons/p/PC-001069/) · 2a and 2b · 1 January 2027.** A clock change should preserve the probabilities for the same physical question. We can give the correspondence in two settings. Each has a specific failure if part of the reading is dropped.
+**[PC-001069](https://openrsi.foundation/openrsi-physics/commons/p/PC-001069/) · 2a and 2b · 1 January 2027.** A clock change should preserve the probabilities for the same physical question. The following comparisons use separate domains. A substitute clock may discard information required for a particular reading.
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [Common physical predictions](COMMON.md) | O and B predict a finite tidal comparison at C with no shared clock unit. | A rival curvature fits the first reading and fails the held test. This is a calculation on supplied geometries. |
+| [Unpaired registrations](SELECTION.md) | Two reports per copy suffice for an ensemble, with [sharp sensitivity to preparation differences](DRIFT.md). | A single report cannot determine the date distribution. |
+| [Relative motion at 7](RELATIVE.md) | A separation ratio tests two timings. [Four dates](FOUR.md) would recover the constant anisotropic tide from distances alone. | No such free separations have been measured on these histories. |
+| [Nonlinear polarized Gowdy geometry](GOWDY.md) | Two clocks turn at different events. Their difference fixes the area ratio. | Dropping orientation selects another prediction. The two Killing directions and reduced quantization limit the result. |
+| [Round-trip measurements](ECHO.md) | Five directions and two rounds recover both free radiative modes. | A resonant arm length can hide a wave entirely. A quantum comparison needs a coherent instrument. |
 | [Level 202, U57](CONTACT.md) | At observer 16 two later reports from 75 recover a missing count on 29’s clock. The distributions of two separate registrations determine all four probabilities of the pair of dates at 29. | Even the complete journal of 16 with 29 registered cannot distinguish the two single grants. No proper duration follows. |
 | [Linearized gravity, circle measurement](GRAPHS.md) | On a flat spatial torus a loop length and its rate give canonical data for an invariant polarization. Transporting the measurement across clock surfaces preserves its distribution. | A single fixed inertial frequency convention cannot implement the change by a unitary on that Fock space for a nonconstant tilt in this class. |
 | [Both radiative polarizations](TIDAL.md) | A nonlocal comparison of relative accelerations and their rates gives the overlap maps for all wavevectors, with a finite bound on mode mixing. | Directly projecting a Fourier coefficient after changing the clock surface can introduce a spurious second polarization. |
 
-[Chen’s accepted result](https://github.com/TianyuCodings/physics-commons-solutions/blob/6143590f3f7816efda165ad572c45d7f146867cf/PC-001069/submission/SOLUTION.md) identifies an obstacle to extending the known scalar result to gravitational waves. The two calculations above treat that obstacle for specified gauge-invariant readings and specified frequency conventions. Retaining the original recovered amplitudes instead gives identity transport.
+[Chen’s accepted result](https://github.com/TianyuCodings/physics-commons-solutions/blob/6143590f3f7816efda165ad572c45d7f146867cf/PC-001069/submission/SOLUTION.md) identifies an obstacle to extending the known scalar result to gravitational waves. The linearized calculations treat that obstacle for specified gauge-invariant readings and specified frequency conventions. Retaining the original recovered amplitudes instead gives identity transport.
 
 An [active control at 16](ACTIVE.md) raises the number of payments but leaves the two histories indistinguishable with 29 registered. All further nonnegative grants to 16 from the tested start share that limit.
 
