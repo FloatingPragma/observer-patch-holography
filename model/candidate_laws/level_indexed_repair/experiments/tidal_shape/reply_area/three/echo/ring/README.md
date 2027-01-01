@@ -4,6 +4,8 @@
 
 [Plan](PLAN.md) · [Signed books](books.json.gz) · [Acquisition](acquire.py) · [Replay](read.py) · [One route at a time](../ranges/README.md)
 
+[The rhythm test](pitch/README.md) predicts the strongest signed frequency after the change. Six of sixteen new predictions fail when 8 uses squared differences instead.
+
 ## What 8 sees
 
 Keep one resident per worker. P = 8 has a payer S and two arms leading to T. On one copy T pays collection through its spare door. On the other, an added worker there can pay T back. Shared workers keep the same initial doors. On fresh copies only S has extra units, 3,000. At each intake P counts its left and right receipts separately and one payment from S. The latter is guaranteed through the test. S can pay all three doors on each of its first 1,000 visits. Each neighbour can pay P at most once per visit, so P clears each intake at its next service.
