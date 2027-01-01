@@ -55,6 +55,13 @@ def main():
     if not args.offline:
         run("switch/transit/intake/three/acquire.py")
     run("switch/transit/intake/three/check.py")
+    run("switch/transit/intake/pulse/branches.py")
+    if not args.offline:
+        run("switch/transit/intake/pulse/acquire.py")
+    run("switch/transit/intake/pulse/forecast.py")
+    run("switch/transit/intake/pulse/next.py")
+    run("switch/transit/intake/pulse/rigidity.py")
+    run("switch/transit/intake/parts/check.py")
     run("switch/transit/read.py")
     run("switch/control_path/discrimination.py")
     run("switch/returns_clock/clock.py", *([] if args.offline else ["--native"]))
