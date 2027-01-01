@@ -2,6 +2,8 @@
 
 **2a and 2b · On Level 2 and bounded Level 202, two observers can do a second measurement while every reference sign stays fixed.** A paid operation changes a comparison from four agreements in eight to eight in eight. Reversing the operation restores the four periodic signals. A control pays the same amounts to the same stations in a different order and leaves the comparison at four.
 
+[Replay in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=phase-table) · OW-03
+
 The frequency table comes from successive returns on a single running apparatus for each preparation. This removes the need for the [separate source and per-trial writer instructions](../../../../../../../choice/trine/README.md) for this table. The experimenter still supplies the apparatus, opening funds, grant programs and which pairs of records to compare. The full books also contain a decisive test **against** the single-qubit interpretation.
 
 [Plan](PLAN.md) · [Paid programs](protocol.py) · [Native acquisition](acquire.py) · [Signed records](books.json.gz) · [Independent replay](read.py) · [Forecasting the cost and the arrival](BENCH.md)

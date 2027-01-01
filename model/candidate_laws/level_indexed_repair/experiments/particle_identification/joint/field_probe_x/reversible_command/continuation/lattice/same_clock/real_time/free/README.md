@@ -2,6 +2,8 @@
 
 **2a and 2b · Bounded Level 202, seed 1492.** Six observers compare which way they last paid around a ring. One set of work differences measured on separate copies predicts their whole sequence on two clocks. On the first clock the six strongest nonconstant spectral lines occur at the six neighbour differences in work. On the other clock one drops to sixteenth place. Both fail a test needed to read a decay as a positive Euclidean transfer.
 
+[Replay in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=work-ring) · OW-02 and OW-03
+
 [Free release](../../../../../../../../../../openRSI/community/loop/README.md) · [Chart and purchases](../../../../../../../../../../openRSI/community/loop/PATHS.md) · [Observer tapes](../../../../../../../../../../openRSI/community/loop/reports.gz) · [Reader](check.py)
 
 ## The measurement

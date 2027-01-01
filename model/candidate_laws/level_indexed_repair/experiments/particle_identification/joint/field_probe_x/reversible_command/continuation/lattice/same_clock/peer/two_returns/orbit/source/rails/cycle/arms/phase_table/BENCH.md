@@ -2,6 +2,8 @@
 
 **2a and 2b · Same releases as the [phase experiment](README.md), default priorities.** By direct receipt 96, H can predict which subsequent payment from P will first show the operation, the next 64 dates from P under either choice and what P will save on a separate job. H needs neither the preparation label nor P’s individual branch counts.
 
+[Replay in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=phase-job) · OW-02 and OW-03
+
 [Purchase plan](PRICE_PLAN.md) · [Native purchases](prices.py) · [Job books](prices.json.gz) · [Prediction and independent replay](bench.py)
 
 ## Where the signal first arrives
