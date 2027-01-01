@@ -9,6 +9,8 @@ Someone gives one unit to 8 or 10. **Observer 0’s record from opening is ident
 
 This closes a loophole in the [earlier test](../README.md). There, 0 could remember which preparation it had seen. Here the choice is made **after** the common history. The comparison is local to 0. The other stations need not be ignorant of the choice.
 
+Further tests show [how 0 gets both answers in one history](again/README.md), [why four preparations need four distinguishable labels](pair/README.md) and [which constant round trips fail](clock/README.md).
+
 ## What 0 sees
 
 Use the [held-out opening](../FORECAST.md#what-was-withheld), seed 1478. Start with B, then give 0 four units. After this clears, give one unit to either 8 or 10 and let it clear. The late payment reaches neither 0 nor 5. The laboratory supplies these preparation cuts, the sites and the funding. The observer receives no choice label.
