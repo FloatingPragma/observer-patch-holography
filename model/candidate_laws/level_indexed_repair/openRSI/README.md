@@ -34,6 +34,10 @@
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
+**How late can an informative payment arrive?** [One new gap at P](community/path/turn/GAP.md) identifies the minimum correction if the first payments arrive by contact 85. At 86 two preparations can give P identical records.
+
+**Can 12 use another trial to recover the missing wait?** [An echo at 27](community/flights/README.md) replaces the rare comparison if the round trip transfers. Two full assignments fit all 14,519 receipts and reverse the order of two waits at 12 when the travel assumption changes.
+
 **What is the price of identifying a return?** [An early payment or silence](community/path/turn/README.md) lets P and H turn all four signals for six or eight units. With both orders possible on Z− the sharp worst first cost is ten.
 
 **Can a single release supply the frequencies?** [A counts entrances from P](community/path/README.md) and sees all 21 door triples once per tour. Seven attempts, scored for a reply or its absence, let A predict C’s numbered door when reached. Every receipt taken together would give different weights.
