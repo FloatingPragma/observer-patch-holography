@@ -8,6 +8,10 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**Does the timing formula transfer (OW-26 and OW-27)?** [Twelve new purchases](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/DELIVERED.md) preserve the predicted order. The new dates can be computed locally at 170. Independent elapsed times remain open.
+
+**Can 170 distinguish two clocks (OW-26 and OW-27)?** On twelve trials a [timer at 170](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/PAYER.md) could distinguish interval ratios of 1.500 and 1.295. Both formulas fit the recorded orders. Their flight predictions differ.
+
 **Can the clock test tolerate error (OW-26 and OW-27)?** [Four pairs of readings](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/STOPS.md) rule out the mixed counters with errors below 1/96 of a local pulse unit on each date. A fifth pair tests pricing by partner.
 
 **Can 71 use only receipts (OW-26 and OW-27)?** That choice fits 18 trials. [A single earlier trial](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/ISSUE.md) excludes it in the shared timing formula. The contribution of an outgoing message has a lower bound and no upper bound from order.
@@ -19,6 +23,10 @@
 **Can two regular clocks keep the same delivery times (OW-26 and OW-27)?** [A sharp comparison at 131 and 170](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/README.md) forces a change exceeding 8/15 of a period at 131 across the tested menu if the rate ratio transfers. The clocks and the change in handling require independent checks.
 
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.
+
+**What do three local clocks tell us about delay (OW-26 and OW-27)?** On [277 purchases](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/BRIDGE.md) the middle receipt at 131 comes early as a fraction of the span on both comparisons for fixed prices per receipt and signed entry. [Four reports from 139](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/REPORTS.md) identify the proposed intervals at 170 on the tested menus. [The remaining delay comparison](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/THIRD.md) is unmeasured.
+
+**Which readings would separate the proposed clocks (OW-26 and OW-27)?** [The first sufficient receipts](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/WHEN.md) arrive after the pulse being tested. [Intermediate pulses at 170](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/NEIGHBOUR.md) exclude both calendars if a particular train at 215 is independently regular. [Clock memory](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/HAND.md) constrains a proposed autonomous readout. These are conditional tests. Regularity and autonomy remain open.
 
 **How do later receipts affect timing (OW-26 and OW-27)?** [Six checks](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/WAITING.md) allow separate delays for each issue position and list of later payers. For five trials the short waits suffice to force 13/2. For the sixth the remaining premise is one weighted comparison of two changes. The records alone leave the physical rates open.
 

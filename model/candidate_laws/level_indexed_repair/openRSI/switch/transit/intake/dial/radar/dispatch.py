@@ -29,13 +29,13 @@ READERS = (77, 106, 50, 71)
 BUYERS = N["BUYERS"]
 
 
-def trace(w, sink):
+def trace(w, sink, readers=READERS):
     """Transport post-cut signed prefix lengths by exact issue ordinal."""
     inbox = defaultdict(deque)
     ready = deque(w)
-    state = {u: [0, 0, 0, 0] for u in w}
+    state = {u: [0] * len(readers) for u in w}
     place = dict.fromkeys(w, 0)
-    pos = {u: i for i, u in enumerate(READERS)}
+    pos = {u: i for i, u in enumerate(readers)}
     a, b, sends = [], [], []
     while ready:
         u = ready.popleft()
