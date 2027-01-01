@@ -15,6 +15,8 @@ The [three-pair limit](../completed/README.md) was 33/40 on five equally weighte
 
 **Why composition matters.** If A and B were fixed opposite rotations on the measured state, AB would undo the first turn. It produces R instead. Even on the original eight questions, the L success fraction is 1/4 where reversal would give 1. Two A calls on fresh groups restore the L table. Alternating the groups does give the four-step sequence L, M, R, N, L. The control order and which groups remain available matter.
 
+The [conditional energy test](clock/README.md) gives two sharp lower bounds for a repeatable unitary. A [later experiment on one live pair](../../../../two_returns/orbit/README.md) obtains opposite paid turns that cancel and a direct measurement that distinguishes the balanced mixtures.
+
 ## An actual comparison
 
 On the width-five Level 202 patch take [chain 010123](books.json.gz), question M. The first three pairs and all auxiliary pairs have finished writing. The first call is optional. Consider just the fifth pair.

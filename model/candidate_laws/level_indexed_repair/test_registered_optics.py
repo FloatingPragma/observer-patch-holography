@@ -170,3 +170,11 @@ def test_four_turns_after_writing():
 def test_clock_prices_and_flight_ambiguity():
     check = run_path(str(PEER / "two_returns" / "clock_budget.py"))["check"]
     assert check() == ((1056, 144, 115971), (3328, 0, 311063), F(5, 2), F(8, 3))
+
+
+def test_turn_cost_and_two_door_comparison():
+    turn = PEER / "choice" / "trine" / "quarter" / "turns" / "clock" / "read.py"
+    assert run_path(str(turn))["check"]() == (F(1, 8), F(3, 8))
+    # Includes the separate job-bill and delayed-probe checks.
+    reader = PEER / "two_returns" / "orbit" / "read.py"
+    assert run_path(str(reader))["check"]() == ((2, 5152, 16), (3, 5152, 16))
