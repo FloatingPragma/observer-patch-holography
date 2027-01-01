@@ -37,3 +37,25 @@ def test_numpy_and_unittest_failures_are_recorded():
     with pytest.raises(AssertionError):
         unittest.TestCase().assertEqual([1, 2], [1, 3], "message")
     assert rules._last_comparison["reason"] is None
+
+
+def test_import_cost_of_nested_namespace_packages(tmp_path, monkeypatch):
+    """The root conftest.py keeps this polynomial in the depth. Without it the count doubles with every folder."""
+    import sys
+    from importlib import _bootstrap_external, import_module
+
+    depth = 14
+    names = [f"nested_{i}" for i in range(depth)]
+    folder = tmp_path.joinpath(*names)
+    folder.mkdir(parents=True)
+    (folder / "leaf.py").write_text("value = 7\n", encoding="utf-8")
+    cls = _bootstrap_external._NamespacePath
+    original, calls = cls._recalculate, []
+    monkeypatch.setattr(cls, "_recalculate", lambda self: calls.append(1) or original(self))
+    monkeypatch.setattr(sys, "path", [str(tmp_path), *sys.path])
+    try:
+        assert import_module(".".join([*names, "leaf"])).value == 7
+    finally:
+        for name in [n for n in sys.modules if n.split(".")[0] == names[0]]:
+            del sys.modules[name]
+    assert len(calls) <= 4 * depth**2
