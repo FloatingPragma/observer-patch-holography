@@ -176,3 +176,8 @@ def test_four_turns_after_writing():
     total, scores = run_path(str(path))["check"]()
     assert total == 2232
     assert scores == (F(5, 8), 1, F(1, 4), F(5, 8), F(5, 8))
+
+
+def test_clock_prices_and_flight_ambiguity():
+    check = run_path(str(PEER / "two_returns" / "clock_budget.py"))["check"]
+    assert check() == ((1056, 144, 115971), (3328, 0, 311063), F(5, 2), F(8, 3))

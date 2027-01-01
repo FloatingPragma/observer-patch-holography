@@ -99,3 +99,71 @@ registered mark against the paths. For fresh native settlements run
 uses separate registrations X with F and Y with S and repeats each
 with reverse sender enumeration. The payment lists must agree in
 all four copies. Service limits locate the checked P intakes only.
+
+## A third observer checks both rhythms
+
+H counts payments from P. Before registering H, we used the payment
+paths to predict when H would first hear about each new leaf receipt.
+We then reran the releases with X and H registered together and
+again with Y and H. The [new marks](home.json.gz) agree throughout
+each settlement. Through contact 104 there were **256 new reports**
+as predicted. These are new registrations on known payment histories.
+The funding schedules and contact patterns had already been read.
+
+Here the endpoints are leaf receipts that H hears about individually.
+We changed the Y endpoints from the first comparison for that reason.
+The numbers count H's direct contacts between the first reports of
+the two endpoints.
+
+| Reported interval | Split | Late | Early |
+|---|---:|---:|---:|
+| X11 to X35, both placements | 64 | 64 | 64 |
+| Y24 to Y81, P at 662994 | 74 | 58 | 64 |
+| Y25 to Y79, P at 1728332 | 70 | 55 | 60 |
+
+H can see the reversal on this comparison too. Identifying a
+difference in reporting dates with the duration at the leaf would
+require equal reporting delays.
+
+## Two clocks at the same energy
+
+We tested three clock proposals from the smaller releases on these
+six preparations. Use the [same phase convention](../TWO_RETURNS.md)
+on P and H through turn 104. Use slots of length T/N. The phase
+entries below are slot numbers. The first is assigned to issue 0.
+
+| Slots N | Phases | Direct flight d/T | Mean predictor energy in h/T |
+|---:|---|---:|---:|
+| 8 | 0, 1, 2, 4, 5, 6 | 1/16 | 7/2 |
+| 9 | 0, 1, 2, 5, 6, 7 | 1/9 | 4 |
+| 9 | 0, 2, 3, 5, 6, 7 | 1/18 | 4 |
+
+For each reported leaf receipt that H first learns about at
+contact k, try the date (k−3)T+s, where s is the time assigned
+to receipt code 4 within a period. This fixes the reporting delay
+within a placement. On each grid all **1,248 direct payments**
+take exactly d. Every other payment can take at least d with
+positive local gaps. The [check](home.py) constructs dates for
+all operations and verifies every matched transfer. The test
+constrains the recorded payment paths. It supplies the grant
+schedule separately and places no travel time on the interventions.
+
+The energy column belongs to a proposed closed predictor queried
+at the assigned dates. Prepare equal amplitudes on N energies
+j h/T for j from zero to N−1. After a nonzero whole number of slots
+short of N, the overlap with the starting state vanishes by the
+sum of the N roots of unity with that phase increment. Hence the
+N slot states are mutually orthogonal. Read them in that basis,
+labelling the six selected positions by their codes. The mean
+energy above ground is (N−1)h/(2T). This supplies a clock and
+queries it at actual operations. It neither schedules those queries
+nor measures a leaf's energy.
+
+The two nine-slot clocks have the **same Hamiltonian and mean
+energy** and predict different flights. At H compare the gap from
+issue 0 to 1 with that from 1 to 2. An independent timing reference
+would see a ratio of one on the first nine-slot clock and two on
+the second. The present marks do not choose between those values.
+
+Run `python3 -IBS home.py` for the reporting and grid checks.
+The native acquisition command above also replays both H registrations.
