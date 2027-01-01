@@ -69,6 +69,10 @@ For sufficiency run `python3 -IBS five.py` here. It checks every corner of the c
 
 Even if one supplies $g=h$, every $4<f<4+1/366$ remains possible. An independent gap reading at 33 would determine f in this family. The range is conditional on the chosen phases, travel on other links and the group window. The books have yet to supply those rates as proper time.
 
+At 16 the elapsed interval to the first reply is $10.5+2g$ Early or $10.5-g$ Late. At 33 the wait before replying is $2.5+g$ or $2.5-2g$ respectively. Subtracting gives the round trip $8+g$ on both. Reciprocity splits this in half. The origins and the group period come from the comparison. Each reader keeps counts from the cut and at 16 and 33 also remembers the second code. This gives no fixed bound on how far back a reading may depend on the journal.
+
+The [seven-reader comparison](SEVEN.md) changes the receipt phases and admits a common issue gap. It gives a test using only elapsed intervals.
+
 ## A separate test at 79
 
 We fixed the five formulas, windows and parameter checks on the 54 histories before applying them to the eight [U51 settings](THIRD.md). Their design and published answers were known. They pass unchanged across another 15,872 operations and 301,536 deliveries. Both short sources have the same records for this test.
