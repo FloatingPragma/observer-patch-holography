@@ -21,6 +21,11 @@ def grants(pair, rule, m, first_door):
     _, near, _, other, side, _ = D["outside"](pair)
     if rule == "A":
         return {near: (2 * m - 1 + int(first_door[near] == 2), 4), pair[1]: (m, 1)}
+    if rule == "D":
+        normal = grants(pair, "A", m, first_door)
+        t, amount = normal[near]
+        normal[near] = (t - 1 - int(first_door[near] == 1), amount)
+        return normal
     if rule == "B":
         return {pair[0]: (m, 4), other: (m - 2, 1)}
     assert rule == "C"
@@ -110,7 +115,7 @@ def run(A, a, idx, key, src, mask, q, rev):
     return [log, raw, reports, hashes]
 
 
-def acquire():
+def acquire(rules="ABC"):
     A = run_path(str(BASE / "acquire.py"))["A"]
     setups = {
         pr: A["R"]["SWAP"](A["R"]["A"]["apparatus"](pr), 40, 19) for pr in (False, True)
@@ -119,7 +124,7 @@ def acquire():
         a, idx = setups[key[0]]
         assert idx[40] == 0 and idx[19] == a.bea
         for src in key[1]:
-            for mask, q in ((a, t) for a in "ABC" for t in M):
+            for mask, q in ((a, t) for a in rules for t in M):
                 args = (A, a, idx, key, src, mask, q)
                 row = run(*args, False)
                 assert row == run(*args, True)
@@ -139,9 +144,9 @@ def native(record):
 SHA = "530344873aebe36ea1beada10bbd8f7b75b3197a9b3944517157cb404480ae7c"
 
 
-def collect():
-    data = decompress(OUT.read_bytes())
-    assert sha256(data).hexdigest() == SHA
+def collect(path=OUT, digest=SHA):
+    data = decompress(path.read_bytes())
+    assert sha256(data).hexdigest() == digest
     panels = {(key, m): {} for key in D["singles"]() for m in M}
     slots = {pr: D["P"]["slots"](pr) for pr in (False, True)}
     for pr, pair, h, first, src, rule, m, log, raw, front, hashes in json.loads(data):
