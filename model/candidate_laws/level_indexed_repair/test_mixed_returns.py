@@ -22,3 +22,7 @@ def test_independent_prices_and_returns():
         (122446, (44, 54, 82, 35)),
         (115845, (35, 35, 40, 50)),
     )
+
+
+def test_route_and_reversed_grant_order():
+    assert run_path(str(MIXER / "echo/read.py"))["check"]() == (179808, 64, 64)
