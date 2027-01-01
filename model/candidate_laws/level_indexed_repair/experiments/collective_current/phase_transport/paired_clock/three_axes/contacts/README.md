@@ -9,10 +9,13 @@ with unequal durations. [Comparing their actual clock marks](MARKS.md)
 also exposes where a successful count forecast breaks down.
 
 The [receipt intervals alone](RECEIPTS.md) give a separate
-test without a quantum predictor. If all three paths maximize
+test without a quantum predictor. At (1,3,4), if all three paths maximize
 proper time, at least one pair of consecutive receipt gaps
 differs by a factor above 2.6. For repeating gaps the sharp
-lower limit is \(1+\sqrt3\).
+lower limit is \(1+\sqrt3\). This is the original order on
+bounded Level 202. The original complete Level 5 order (2,4,6)
+allows equal gaps. [Changing the intake order](RECEIPTS.md#changing-only-the-intake-order)
+on the two panels reproduces both results.
 
 The orders below come from settled books. The interpretation
 as proper durations, the closed quantum predictor and its

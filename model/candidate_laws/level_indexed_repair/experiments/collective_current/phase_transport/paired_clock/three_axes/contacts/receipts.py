@@ -16,7 +16,7 @@ CROSS = run_path(str(HERE / "cross.py"))
 S, C, R, B = (LAB[k] for k in "SCRB")
 
 
-def sample():
+def cases(special_only=False):
     original = {
         level: books
         for (level, _, _, _, q), books, _ in LAB["TRAIN"]["records"](True)
@@ -28,16 +28,77 @@ def sample():
     assert sha256(other).hexdigest() == CROSS["DIGEST"]
     for first, second in zip(json.loads(raw), json.loads(other), strict=True):
         setting, _, cb, words = first
-        if setting[1:] != [1, 3, 4]:
+        if special_only and setting[1:] != [1, 3, 4]:
             continue
         level = setting[0]
         setup, _, (cs, rs), copy = second
         assert setup == setting and copy == words
         books = LAB["observed"](words, original[level], *setting)
-        LAB["compare"](books, 1, 3, 4)
+        LAB["compare"](books, *setting[1:])
         marks = [((a, None, x), (b, None, y))
                  for a, b, (x, y) in ((C, B, cb), (C, S, cs), (R, S, rs))]
-        yield level, books, TIMING["orders"](books, marks)
+        changed = {x for x in books if books[x] != original[level][x]}
+        yield setting, books, TIMING["orders"](books, marks), changed
+
+
+def sample():
+    for setting, books, edges, _ in cases(special_only=True):
+        yield setting[0], books, edges
+
+
+def check_order(books, edges, c, s, r):
+    """Compare affine dates as (constant, slope) for small positive epsilon."""
+    steady = 3-c < s-2 and r == 6
+    left = 2 if c == 1 and s == 3 else 1
+    right = 2 if r == 4 else 1
+    assert left+right <= 3
+    shift = 0 if steady else 2
+    period = (left+1+right, 2*shift)
+    start = {S: ((0, 0), (left, shift), (left+1, shift))}
+    t = start[S][s-2][0]
+    start[C] = tuple((t+j-3, shift-1) for j in (1, 2, 3))
+    start[R] = tuple((left+1+j-r, shift+1) for j in (4, 5, 6))
+
+    anchors = {}
+    for x, row in start.items():
+        positions = [i for i, op in enumerate(books[x][:48], 1) if op >= 3]
+        assert len(positions) == 24
+        for n, i in enumerate(positions):
+            k, j = divmod(n, 3)
+            a, b = row[j]
+            anchors[x, i] = a+k*period[0], b+k*period[1]
+
+    # Every pair of comparable anchors must be strictly ordered.
+    # An unmarked vertex carries the latest anchor in its past.
+    graph = {}
+    for x, i, y, j in edges:
+        graph.setdefault((y, j), []).append((x, i))
+    latest = {}
+    for node in TopologicalSorter(graph).static_order():
+        prior = max((latest[p] for p in graph.get(node, ()) if latest[p] is not None),
+                    default=None)
+        if node in anchors:
+            assert prior is None or anchors[node] > prior
+            latest[node] = anchors[node]
+        else:
+            latest[node] = prior
+    assert len(latest) == sum(map(len, books.values()))
+    return "steady" if steady else max(left, right)
+
+
+def orders():
+    """Native priorities, one special order and the other 17 on both panels."""
+    results = {}
+    for setting, books, edges, changed in cases():
+        level, c, s, r = setting
+        assert changed <= {C, S, R}
+        if (c, s, r) == (1, 3, 4):
+            assert changed == ({C, S, R} if level == 5 else set())
+            result = "special"
+        else:
+            result = check_order(books, edges, c, s, r)
+        results[level, c, s, r] = (result, not changed)
+    return results
 
 
 def bound():
@@ -111,6 +172,7 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions")
     weights = bound()
     print(weights)
+    print(orders())
     assert min(weights) > 0
     for level, books, edges in sample():
         print(level, fit(books, edges))
