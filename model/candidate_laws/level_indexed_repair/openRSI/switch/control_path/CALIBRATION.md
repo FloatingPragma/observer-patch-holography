@@ -56,6 +56,8 @@ Indeed the two differences of $(a,c)$ are linearly independent, so both affine c
 
 These alternatives agree on constancy. An absolute entropy measurement can also distinguish them. The pure example assumes orthogonality of E and a supplied quantum measurement. No claim of a native Born rule follows.
 
+[A sharp test with exit errors](DISCRIMINATION.md) gives absolute entropy bounds for the two families. A noisy classical detector can also match the pure memory's guessing score.
+
 ## If the detector output is read alone
 
 There is a rigidity result for equal entropy on an **open interval** of shapes. It also applies to a dense set there by continuity. This statement needs the larger domain, unlike the three-setting conditional result.

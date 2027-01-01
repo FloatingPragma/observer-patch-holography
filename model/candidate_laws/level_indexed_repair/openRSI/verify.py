@@ -37,6 +37,9 @@ def main():
     run("community/path/four.py", *([] if args.offline else ["--native"]))
     run("community/path/arms.py")
     run("community/path/memory.py")
+    run("switch/control_path/discrimination.py")
+    run("switch/returns_clock/clock.py", *([] if args.offline else ["--native"]))
+    run("switch/returns_clock/memory.py")
     run("switch/aperture/check.py")
     if not args.offline:
         run("switch/aperture/acquire.py")
