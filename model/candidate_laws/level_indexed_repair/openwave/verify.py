@@ -194,6 +194,7 @@ def run():
         "../openRSI/community/buyer.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/check.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/compare.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/menu.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/native.py",
         "../openRSI/community/paired/exposure.py",
         "../openRSI/community/paired/weights.py",

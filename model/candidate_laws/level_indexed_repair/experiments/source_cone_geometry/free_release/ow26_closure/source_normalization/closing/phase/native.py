@@ -50,7 +50,7 @@ def control(g2, roster):
     return cut[0], fresh
 
 
-def acquire():
+def acquire(viewer=V, visit=None):
     import numpy as np
 
     lab = run_path(str(C["HERE"].parent / "acquire.py"))["SHELL"]
@@ -65,12 +65,12 @@ def acquire():
     for width in (14, 18):
         rig = lab["prepare"](width)
         at = rig["loc"]
-        mesh, ix = swap(rig["mesh"], at(U), at(V))
+        mesh, ix = swap(rig["mesh"], at(U), at(viewer))
 
         def loc(u):
             return int(ix[at(u)])
 
-        assert loc(U) == 0 and loc(V) == mesh.bea
+        assert loc(U) == 0 and loc(viewer) == mesh.bea
 
         def trial(start, grants, reverse, expected):
             ids = [loc(u) for u in grants]
@@ -92,7 +92,7 @@ def acquire():
         def front(record):
             return [
                 record.front[i, : int(record.credit[loc(u)])].tolist()
-                for i, u in enumerate((U, V))
+                for i, u in enumerate((U, viewer))
             ]
 
         for reverse in (False, True):
@@ -105,6 +105,8 @@ def acquire():
                 start = trial(load, rig["infill"], reverse, {})
                 earlier, g2, g25 = copies[str(width)]["cases"][arm]
                 done = trial(start, sorted(order.elements()), reverse, earlier)
+                if visit is not None:
+                    visit(arm, done, mesh, loc, reverse)
                 base = front(done)
                 marks = [base]
                 for caller, expected in (

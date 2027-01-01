@@ -160,6 +160,7 @@ def main():
     run("community/buyer.py")
     run("../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/check.py")
     run("../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/compare.py")
+    run("../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/menu.py")
     run("../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/native.py")
     run("community/paired/exposure.py")
     run("../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/budgets.py")

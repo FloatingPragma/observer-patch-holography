@@ -49,6 +49,8 @@ A description keeping only the next jobs, the three-receipt phases, V's complete
 
 Run `python3 -IBS native.py` here for the independent reading. Use `python3 -IB native.py --acquire` for the two registrations of the source and blank on both collars in both orders.
 
+**Can one observer predict all the arrivals?** In the [453-caller test](MENU.md) V receives 92 reports. A single earlier comparison at 61 predicts which value it will get on the 39 paths through observer 8. None of the 92 visits 61.
+
 ## The integer comparison
 
 Count everything from the common primed preparation, **including** the donor's three issues. Let $c_v$ be the source minus blank issue difference at home $v$, divided by three. Matching the next payees requires integer $c_v$. Each neighbour receives exactly $c_v$ additional payments from $v$ by cyclic order. Let $g$ be the signed difference of the later exterior grants. Equal job prices require
