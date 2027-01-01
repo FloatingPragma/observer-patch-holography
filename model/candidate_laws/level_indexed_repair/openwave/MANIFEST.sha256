@@ -961,7 +961,7 @@ dc8828b1ad044d30e66b2cdd5391fa4b0f25a829c18eb12d579cd078e1c23a4a  ../openRSI/mea
 dcdf9ac1f2c260ea9311e69feacee25c0019164597b4b5aee309902dc26ccaf2  ../openRSI/switch/ACTIVE.md
 c3ed0e099d689bf622c0d9f95ff03ec27964622955dc870b66a56d25fd6116ac  ../openRSI/switch/CONTACT.md
 7d46eb3ec49eca3471a58f42d7a1c95a96e892cc26e800a94c47978f56bd6dd6  ../openRSI/switch/GRAPHS.md
-8087bec9db3cbe7292ae6db0307d2a6d2dadfcc71097348cdea3aa478ae822ae  ../openRSI/switch/README.md
+24bb27dcba0568d65fc0bc50cc1507751a15091bf134a4367e85cde651186e56  ../openRSI/switch/README.md
 5a465bb69ddbf98f2019dc6500c722e07cc24b38b7461758e41ea05eeffe4605  ../openRSI/switch/TIDAL.md
 2449449f5b3bdde7dcd444b0d75fe8c11e96c52432b7ca1b92f0b308443bd166  ../openRSI/switch/active.py
 58aa0e5b2f2d0f2880a004e091e476c2567b9291c052e2b7c4d0527a6cf7de8d  ../openRSI/switch/contact.py
@@ -1361,7 +1361,7 @@ b698a2b918db11279064385f91396b0ffdf89236e97d68be4f4b7e024b301b1a  ../openRSI/com
 8483b74abe65ded9d80bf218e7316b671ad9a2322e852f631409e15211637e0f  ../openRSI/community/buyer.py
 d890979e77b6bbcbff7101d3d3e83463a8d1b786140805942ec69d0e47421021  ../openRSI/community/FLOW.md
 c25823ab1fe7d68a8021a11523225e15e90767a30e4b97e8350a150a176fac28  ../openRSI/community/flow.py
-775ec03e3db8624370e527f88e65eb4c061852ea3478945f9011f0a1ed1dc711  ../openRSI/community/paired/README.md
+a7f78dfce1546c84d0d11a0c70cc43b3592fe0ca569ba4b9efee2b68b2d40d07  ../openRSI/community/paired/README.md
 80a70363f0aa2e4ae79dca0db17604dbe104f023f1356f1877175d892653d988  ../openRSI/community/paired/WEIGHTS.md
 ebc701f9fc31fb444b80f21c402baae98370b9b22beb3827803886f204c8d22a  ../openRSI/community/paired/weights.py
 df3ecc1c7e6c1aa89811adb5032174926797c20fe3a10487762baa96651624ea  ../openRSI/community/paired/EXTERIOR.md
@@ -1370,6 +1370,8 @@ af3a042dd17d4084fa0ec522195e1be5b8f09f15e96efa9b5dab15d7cace141d  ../openRSI/com
 51d676daedb97f39e5802954367cca8310842156dd8cf1f9f0bd56a09ad19a51  ../openRSI/community/paired/direct.py
 2e3ec7e4a05a9f003106c3035354303e066b5ed10521a67a60075e00c9b2b76c  ../openRSI/community/paired/exterior.gz
 362fafb972e8bac08c8f9ec15e8f1943c72ec624c05f53ac0dd9f91672114274  ../openRSI/community/paired/panels.json
+1b0b2571ee25caeb1761f3912fe18189212df382624a2947b6123fa689cd6dee  ../openRSI/community/paired/LOCAL_RULE.md
+2c45583e1990eafa51df5f1d98661264b99ddfc4a6c39f6e83dcecb4f2b57a26  ../openRSI/community/paired/local_rule.py
 54761b4a9156d673e68d6bdb1c6b699bdde2672438ffbddb7e7209f37d673d14  ../openRSI/community/paired/forecast.py
 495a20df30b88cf23a0b914eef9cb20db6ee9543c61e4d21f4aa8e12ba2b9c34  ../openRSI/community/paired/ENTRY.md
 ef700b4791ae9bb9dbeef3daf4cb83e1ebb724bf20af4e773e3db471c67a882f  ../openRSI/community/paired/entry.py
@@ -1715,3 +1717,12 @@ c8e6281860633cc36b2aed3641d92120e917fec1f0221a089b520e4bda2f9999  ../openRSI/swi
 0bbd1950aefcf26ec721ee84dcebcfd29fcc1f5f58d2346dbb558e88da8782d2  ../openRSI/switch/transit/intake/pulse/third.json.gz
 ec386e5cc67850802bced025151eb0c584975b20a7d6067ea8af6851f7447174  ../openRSI/switch/transit/intake/pulse/two.json.gz
 b55cd144b314d71a97e0b7c31041a60f466c4a3b85f28a6eb3c58b180d561e73  ../openRSI/switch/transit/intake/pulse/withheld.json.gz
+17d02a74e90b82e1b8412b4a5be0a1d758b168666ba4c6ff143a25dd8f262e10  ../openRSI/switch/transit/intake/dial/README.md
+5b2910c1691270ad34c04bb2c5113c9cc3130c3d1993ddc0183fe6506e8f80e5  ../openRSI/switch/transit/intake/dial/BAND.md
+40a5ea99bf03ce08514f533bbb1666e3050fcfaaf56a7641f184ee9d8a310dde  ../openRSI/switch/transit/intake/dial/EDGE.md
+95402d47efb93c9f30d122ef648e28d5b3d10e945ec700c6ee8df0e7d9cfa9f9  ../openRSI/switch/transit/intake/dial/HAND.md
+cfb0875c0803647a6df69b1e0dde87080b74a7f52c1d52b5d0f496f2e03f709d  ../openRSI/switch/transit/intake/dial/size.py
+d2f15e49b7eb13be0e834a7e100587a992e60d96b190fe92ada5f395b71c83c9  ../openRSI/switch/transit/intake/dial/edge.py
+367a7e08b81d53bd6e1876c9b851af4c35c1687cc992a188d5385e742ea6a942  ../openRSI/switch/transit/intake/dial/hand.py
+9a17a3da43a08d935ac765a07abf1f38e93204409af8e31c2b40a0747db0992b  ../openRSI/switch/trine/JOINT.md
+6d877cfeb40a053f761244e4b8d533f3de41fc00b2289969d3c8b059a0506b54  ../openRSI/switch/trine/joint.py

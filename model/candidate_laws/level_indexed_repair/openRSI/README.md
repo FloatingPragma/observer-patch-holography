@@ -46,6 +46,10 @@
 
 **Could retaining part of D restore an entropy maximum?** [Two closer changes of shape](switch/control_path/partitions/README.md) finish a finite exclusion covering every deterministic register of the last four doors that preserves B given both neighbours. Applying it to gravity requires the proposed ruler and allowed variations.
 
+**Could the receipt dial run freely?** [The uninterrupted clock test](switch/transit/intake/dial/README.md) gives sharp memory and frequency limits on one purchase. Under repeatable directed delays a [second return ratio](switch/transit/intake/dial/EDGE.md) at 186 checks the prediction at 110 in different local units. The [three-level hand](switch/transit/intake/dial/HAND.md) alone misses at least one of three short tests with probability at least 5/9 at a constant rate.
+
+**How many settings check the source of the spin readings?** With known ticket lists, [four settings per sharp pole and five on T](switch/trine/JOINT.md) recover all joint weights of the tickets and extra writer orders. A control outside the list passes the five questions. The [spin spread formula](switch/trine/JOINT.md#how-small-can-the-five-spreads-be) covers a family in [PC-015926, part (i)](https://openrsi.foundation/openrsi-physics/commons/p/PC-015926/).
+
 **What can 110 predict at its next receipt?** [One retained bit and two current reports](switch/transit/intake/pulse/NEXT.md) predict the mark of 75 on 1,485 new purchases. Any rule using just the two current reports misses at least 64. [Five hidden books](switch/transit/intake/pulse/README.md) are recoverable after disclosure on 132 purchases with known priorities. [Repeated prices by intake type](switch/transit/intake/pulse/RIGIDITY.md) impose a further clock constraint.
 
 **Which facts can two memories share ([PC-010417](https://openrsi.foundation/openrsi-physics/commons/p/PC-010417/))?** [Five paired readings](switch/transit/intake/parts/README.md) separate what the composite can retrieve from what each part can retrieve alone. A one-symbol reduction can preserve every pair yet leave a sharp worst-case error of 2/5 in predicting a supplied qubit from the separate reports. This addresses a finite case.
@@ -67,6 +71,8 @@
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
+
+**Can X reconstruct the work counts from one cycle?** A [rule on 156 bits](community/paired/LOCAL_RULE.md) can do so by changing the weights of the entrances. X can detect the required change using the frequency of two consecutive returns.
 
 **Can four exterior readers predict both surveys?** [Three simultaneous tables](community/paired/EXTERIOR.md) recover the hidden probabilities for every common mixture of complete cycles. With every pair alone the entropy ordering can reverse.
 

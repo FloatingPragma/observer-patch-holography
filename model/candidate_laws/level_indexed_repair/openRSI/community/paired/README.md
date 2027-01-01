@@ -17,6 +17,8 @@ Each reader uses its own ordered entries. For verification, identify the shared 
 
 **Can the exterior predict both surveys?** [Four exterior readers](EXTERIOR.md) recover both full tables from three comparisons on A’s entrance dates, even with unknown weights across cycles.
 
+**Does an ordinary cycle give the work comparison?** [Two consecutive receipts](LOCAL_RULE.md) diagnose the change in frequency needed at X. A supplied rule using 156 bits can reproduce the counts. On 18 cycles per placement any such rule must omit a neighbour triple.
+
 ## An executable example
 
 Take the first 156 receipts of the second cycle at X in Level 2 preparation $(0,0,0)$ below. The word predicts two intervening pairs at 38. After that, 38 pays 33. Observer 33 should hear from 38 and pay 96, hear from 96 and pay 38, then hear from 38 and pay 0.
