@@ -2,6 +2,8 @@
 
 **2a · Observer 8, bounded Level 202, seed 1486.** On the [same seven-worker releases](../README.md), 8 can read a second signal without touching the drive. Count a click when **3 paid 8 in this intake and 8’s first issue after the intake goes back to 3**. Each intake contains one payment from 19. No grant list, remote clock or opening door is needed to count.
 
+The [two-detector comparison](joint/README.md) tests joint reversal. A [purchase at 19](coincidence/README.md) reads two arrival times together. With a second sponsor, [four early periods](arms/README.md) predict later work, pulse timing and two round trips.
+
 The [three-observer comparison](passive/README.md) predicts two receipt intervals without a scan. [8 and 3](pair/README.md) show which past readings remain ambiguous.
 
 [Replay the withheld clicks](https://ldc.floatingpragma.ai/?view=openwave&experiment=return-click)

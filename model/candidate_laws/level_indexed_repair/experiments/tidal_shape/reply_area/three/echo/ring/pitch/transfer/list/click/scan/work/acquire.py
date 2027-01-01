@@ -26,14 +26,14 @@ M = run_path(
 )
 
 
-def price(bank, sites, jobs):
+def price(bank, sites, jobs, buyer=19):
     # A single denial stops the list before writing the denied issue.
     ids = {u: u for u in sites}
     b = M["clone"](bank, ids, space=jobs + 1, roster=ids)
     b.front = np.pad(b.front, ((0, 0), (0, jobs + 1)))
     lab = M["Lab"](b, ids)
     old = b.credit + b.debit
-    request = np.full(jobs, 19, dtype=np.int32)
+    request = np.full(jobs, buyer, dtype=np.int32)
     rc = lab.engine.mounted(
         ctypes.byref(lab.view),
         b.a.sink,
@@ -43,14 +43,14 @@ def price(bank, sites, jobs):
         jobs,
     )
     assert rc == 8
-    unpaid = jobs - int(b.debit[19] - bank.debit[19])
+    unpaid = jobs - int(b.debit[buyer] - bank.debit[buyer])
     assert 0 < unpaid < jobs
-    lab.funds(19, unpaid)
-    lab.command([19] * unpaid)
+    lab.funds(buyer, unpaid)
+    lab.command([buyer] * unpaid)
     assert (
-        b.debit[19] - bank.debit[19] == jobs
-        and b.hand[19] == bank.hand[19]
-        and b.stock[19] == 1
+        b.debit[buyer] - bank.debit[buyer] == jobs
+        and b.hand[buyer] == bank.hand[buyer]
+        and b.stock[buyer] == 1
     )
     return dict(price=unpaid, jobs=lab.pages(old))
 
