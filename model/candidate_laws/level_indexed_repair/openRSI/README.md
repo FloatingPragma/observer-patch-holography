@@ -58,6 +58,8 @@
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
 
+**How many observers can exhibit the four longest paths?** [Two sets of eleven](switch/transit/intake/dial/returns/peer/relay/contact/ELEVEN.md) work across 3,018 matched trials. Four purchases already rule out every smaller fixed set. The revised forecast identified the 57 matches in a new set of 120 and predicted all four counts in each. Those local records repeated under the new funding. The assumed conversion to elapsed time remains independently testable.
+
 **Can an observer predict a shared count before the final pulse?** [Four entries at 170](switch/transit/intake/dial/returns/peer/relay/contact/README.md) predict a longest chain of 24 or 26 payments. Both 170 and 131 verify it on 2,904 purchases and controls. The forecast passed all 96 trials on the new nine-buyer menu. A change of one grant separates the count from another proposed clock. The [memory comparison](switch/transit/intake/dial/returns/peer/relay/contact/SHARED.md) gives distinct bounds for a supplied bit and a supplied qubit.
 
 **Can both pulse clocks tick regularly if the link delay repeats?** [Three matched payments](switch/transit/intake/dial/returns/peer/relay/PULSES.md) require equal interval ratios at 131 and 170 under a repeatable delay. Regular pulses instead predict 4 and 5. The wider timing equations give a common ratio of 4 or 13/3 and passed 48 further purchases. Which intervals an independent clock measures remains open.

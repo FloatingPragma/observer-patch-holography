@@ -4,6 +4,8 @@
 
 [Two paths and three stops](paths.py) · [Clock made from contacts at 106](../pendulum/README.md) · [Controls](check.py) · [Four-entry minimum and memory test](MEMORY.md) · [Native acquisition](acquire.py)
 
+**How many books exhibit the paths?** [Eleven observers](ELEVEN.md) suffice across 3,018 matched purchases. New grants at 96 and 168 reveal a third ratio. A [positive local counter](WINDOW.md) and a [signed outside count](OUTSIDE.md) agree on the original 2,904 and fail together on 21 new matched trials.
+
 ## Which readings can they compare?
 
 Use the [purchase after 18’s receipt 57](../PULSES.md#three-payments-before-the-return) on openings A, B and C. At 170 count receipts from 135, called $B$. At 131 count receipts from 170, called $A$. Pair the three payments $B_2\to A_1$, $B_3\to A_2$, $B_8\to A_6$. On the 192 trials below each B pulse is the last receipt of its intake and the next signed entry at 170 pays 131. Each A pulse is its matched receipt and closes its intake. Adjacency fixes no handling time.
