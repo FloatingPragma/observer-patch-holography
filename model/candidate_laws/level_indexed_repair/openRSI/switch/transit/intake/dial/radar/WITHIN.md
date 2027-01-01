@@ -96,6 +96,14 @@ $$
 
 This sign conflict holds with free unit conversions. An independent clock reading could test both comparisons without reconstructing the common function. The exclusion concerns this family of elapsed times. It leaves the observed order, the native receipt clocks and the possibility of varying pulse increments intact.
 
+### Finding the stops without a shared starting mark
+
+On completed books 131 counts backwards from its last receipt from 170 by **15, 3, 1, 0** such receipts. Observer 170 counts backwards from its last receipt from 135 by **16, 3, 1, 0**. These are the same four pairs in all 18 trials. Move only the penultimate stop at 170 one pulse earlier and between 114 and 196 other books disagree on the reached prefix.
+
+The comparison survives prepending any earlier history that joins through the local book starts and preserves the payment matches. Every receipt in this segment has its issue in the segment. Both first stops already reach entries on both readers’ books, since $A_1\prec B_3\prec B_{21}\prec A_{17}$. At each pair, the other 317 reached prefixes agree. Thus both sides reach the same set of book starts and inherit exactly the same earlier ancestors. No path between two retained stops can go back through those starts. Reindexing pulses changes only their origins.
+
+This removes the need for either reader to recognize 18’s credit 57 when locating these stops. The preparation and the choice of payers remain supplied. This is a retrospective test on completed books. It gives no advance notice that a particular receipt will be the last.
+
 ## Does one more issue explain the conflict?
 
 Use [opening A with seven extra each and another unit at 44 and 71](paired.json.gz). At $A_{20},B_{24}$ the four lengths agree except for entry 269 at 71, an issue to 100 reached only at $B_{24}$. Let $C$ be the resulting increase in the common contribution. The two preceding pairs $(A_{14},B_{17})$ and $(A_{17},B_{21})$ match. For these three pairs, $\Delta_2-\Delta_1=Q-C$. Receipts advance by 11 then 11 at 131 and 10 then 10 at 170. Issues advance by 11 then 10 and 10 then 10. Paths advance by 18 then 16 and 18 then 18. A nonnegative mixture would therefore require $C\ge Q$.

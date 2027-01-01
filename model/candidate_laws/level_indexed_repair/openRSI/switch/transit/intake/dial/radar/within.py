@@ -160,9 +160,33 @@ def intervals(w, spans, home, payer, stops):
     return (*counts, (left[0], left[1], right[1]))
 
 
-def all_histories(w, spans):
+def from_last(w, sink, row):
+    """Select the four stops on completed books, without a shared starting mark."""
+
+    def back(home, payer, offsets):
+        total = w[home].count((1, payer))
+        return tuple(total - n for n in offsets)
+
+    a = back(131, 170, (15, 3, 1, 0))
+    b = back(170, 135, (16, 3, 1, 0))
+    assert a == (17, 29, 31, 32) and b == (21, 34, 36, 37)
+    # All payments between observers are matched internally. The two earliest
+    # stops each already reach a post-cut entry on both readers' books.
+    issues = Counter(
+        (u, v) for u, word in w.items() for inc, v in word if not inc and v != sink
+    )
+    receipts = Counter((v, u) for u, word in w.items() for inc, v in word if inc)
+    assert issues == receipts and len(w) == 319
+    low, high = row[2:]
+    assert low[a[0] - 1] == b[0] and high[0] == 3 < b[0]
+    # Negative control. Move only 170's penultimate stop one payment earlier.
+    changed = D["differences"](w, a[-2], b[-2] - 1)
+    assert 114 <= len(changed) <= 196
+    return a, b, len(changed)
+
+
+def all_histories(w, spans, a, b):
     """No fixed nonnegative clock weights at either home, even within one trial."""
-    a, b = (17, 29, 31, 32), (21, 34, 36, 37)
     for i, j in zip(a, b, strict=True):
         assert not D["differences"](w, i, j)
     ar, ai, ap = intervals(w, spans, 131, 170, a)
@@ -224,13 +248,16 @@ def check():
             assert all(a[i - 1] == b[j - 1] for i, j in PAIRED)
     seen = set()
     tied = Counter()
+    shifted = []
     for key, w, r, marks in D["panels"]("within"):
         pair = tuple(map(int, key.split("-")[1:]))
         seen.add(pair)
         row = D["projection"](w, r, marks)
         a, b, low, high = row
         limit(row)
-        all_histories(w, spans)
+        left, right, changed = from_last(w, r["sink"], row)
+        shifted.append(changed)
+        all_histories(w, spans, left, right)
         assert observe(w, marks) == EXPECTED
         assert (high[9], low[16], low[27]) == (13, 21, 32)
         assert a[9] == b[12] and a[16] == b[20]
@@ -253,6 +280,7 @@ def check():
                 for c in (21, 26, 30):
                     x, y = dates(row, c)
                     assert x[27] - y[32] == 27 - c and x[16] - y[20] == 1
+    assert (min(shifted), max(shifted)) == (114, 196)
     assert seen == PAIRS and tied == {False: 6, True: 12}
     print(len(seen), "new trials with all six endpoints and reciprocal marks", tied)
 
