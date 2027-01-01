@@ -73,6 +73,7 @@ def main():
     run("switch/transit/intake/dial/marks/check.py")
     run("switch/transit/intake/dial/relay/check.py")
     run("switch/transit/intake/dial/flight/check.py")
+    run("switch/transit/intake/dial/fork/check.py")
     run("switch/transit/intake/dial/phase/check.py")
     run("switch/transit/read.py")
     run("switch/control_path/discrimination.py")

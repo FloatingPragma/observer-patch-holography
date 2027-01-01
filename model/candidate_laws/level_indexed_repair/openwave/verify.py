@@ -122,6 +122,7 @@ def run():
         "../openRSI/switch/transit/intake/dial/seven/check.py",
         "../openRSI/switch/transit/intake/dial/launch.py",
         "../openRSI/switch/transit/intake/dial/stop.py",
+        "../openRSI/switch/transit/intake/dial/fork/check.py",
         "../openRSI/switch/transit/intake/dial/marks/check.py",
         "../openRSI/switch/transit/intake/dial/relay/check.py",
         "../openRSI/switch/transit/intake/dial/flight/check.py",
