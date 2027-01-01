@@ -46,6 +46,10 @@
 
 **Could retaining part of D restore an entropy maximum?** [Two closer changes of shape](switch/control_path/partitions/README.md) finish a finite exclusion covering every deterministic register of the last four doors that preserves B given both neighbours. Applying it to gravity requires the proposed ruler and allowed variations.
 
+**Which records have to survive?** [Earlier replies at P](switch/control_path/prior/README.md) identify B's door. B can reproduce the decision and [balance the entropy of its report](switch/control_path/tick/README.md) using its own receipt count. The clock grouping is supplied. One common B-only report cannot preserve the selected P words without at least one error in three at the specified neighbour comparison.
+
+**What do the payments time?** [Reordered replies](switch/transit/launch/README.md) test the spacing of W's issues. On the separate powered path [one comparison at 110](switch/transit/intake/README.md) would settle all the remaining B and W gaps in units of their joint round, assuming repeatable directed delays between intake closes.
+
 **How much must the tick durations vary?** [An exact test for any two clocks](switch/transit/TWO.md) gives the full range of admissible duration bands from matched order. On [48 trains](switch/transit/README.md) with both buyers tested, one of B or W must allow a longest gap over 23/8 times its shortest. A separate echo ambiguity survives even with receipt dates.
 
 **Which return did the clock select?** On 23,760 starts [P and Q](switch/returns_clock/MEMORY.md) agree on every triple frequency and select zero common second endpoints. The measured wait distinguishes them. [A separate detector test](switch/control_path/DISCRIMINATION.md) gives sharp entropy thresholds for remembering the exit and discriminating the arms at B.

@@ -40,6 +40,12 @@ def main():
     run("switch/control_path/partitions/check.py")
     run("switch/control_path/twice.py")
     run("switch/control_path/parity/check.py")
+    run("switch/control_path/prior/read.py")
+    if not args.offline:
+        run("switch/control_path/tick/acquire.py")
+    run("switch/control_path/tick/read.py")
+    run("switch/transit/launch/read.py")
+    run("switch/transit/intake/read.py")
     run("switch/transit/read.py")
     run("switch/control_path/discrimination.py")
     run("switch/returns_clock/clock.py", *([] if args.offline else ["--native"]))
