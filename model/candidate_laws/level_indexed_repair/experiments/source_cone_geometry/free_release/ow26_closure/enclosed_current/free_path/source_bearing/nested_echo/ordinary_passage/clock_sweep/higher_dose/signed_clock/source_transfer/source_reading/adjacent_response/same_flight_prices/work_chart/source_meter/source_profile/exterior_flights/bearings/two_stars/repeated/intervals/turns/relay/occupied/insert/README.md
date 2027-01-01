@@ -154,3 +154,6 @@ and `python3 -IB sweep.py` to rebuild the baseline and the reserved
 registration, including both sender orders. The latter archive keeps
 the complete direct replies, losses and digests of the payment books
 and marks at 7.
+
+[The inverse measurement](RATES.md) uses 7's replies to reconstruct
+33's receipt counts and bound the relative rate on those same records.

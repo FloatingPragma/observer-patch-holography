@@ -15,13 +15,13 @@ def fingerprint(words):
     return sha256(json.dumps(words, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
-def capture():
+def capture(budgets):
     panels = {False: {}, True: {}}
     for idx, reverse, name, src in A["peer_sources"]():
         if name == "4,1,1,0,0":
             continue
         data = {}
-        for k in BUDGETS:
+        for k in budgets:
             row = {}
             for arm in ("early", "late"):
                 b, _ = A["run"](src, idx, reverse, arm == "early", k)
@@ -43,11 +43,12 @@ def capture():
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. --record writes the archive once.")
-    raw = capture()
-    path = HERE / "sweep.json.gz"
-    if sys.argv[1:] and not path.exists():
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["--bids"], ["--bids", "--record"]):
+        raise SystemExit("Enable assertions. Select --bids for the second set, --record to save.")
+    bids = "--bids" in sys.argv
+    raw = capture(sorted(set(range(39))-set(BUDGETS)) if bids else BUDGETS)
+    path = HERE / ("bids.json.gz" if bids else "sweep.json.gz")
+    if "--record" in sys.argv and not path.exists():
         with path.open("xb") as out:
             out.write(compress(raw, mtime=0))
     assert decompress(path.read_bytes()) == raw

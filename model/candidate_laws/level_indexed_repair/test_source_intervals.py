@@ -79,3 +79,8 @@ def test_credit_lag_on_reserved_budgets():
 def test_equal_flight_with_the_receipt_moved():
     lab = run_path(str(HERE / "turns/relay/occupied/insert/timing.py"))
     assert lab["check"]() == (2, 37678)
+
+
+def test_clock_intervals_recovered_from_funding_at_33():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/bids.py"))
+    assert lab["check"]() == (58, 3938848, 11164, 219)

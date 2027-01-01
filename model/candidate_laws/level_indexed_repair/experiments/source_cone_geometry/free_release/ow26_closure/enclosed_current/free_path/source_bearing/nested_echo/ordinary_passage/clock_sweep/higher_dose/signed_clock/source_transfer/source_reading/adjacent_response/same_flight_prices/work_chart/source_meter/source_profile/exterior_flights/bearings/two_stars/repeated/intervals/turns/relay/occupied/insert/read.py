@@ -139,11 +139,11 @@ def direct_marks(arm):
     return [m for m, x in zip(arm["front"]["7"], receipts, strict=True) if x == 4]
 
 
-def compare(panel, sweep, k):
+def compare(panel, sweep, k, predicted=RESERVED):
     original = panel["arms"]
     if sweep:
         n = forecast(bytes.fromhex(original["early"]["words"]["33"]), k)
-        assert n == RESERVED[k]
+        assert n == predicted[k]
         expected = direct_marks(original["late"])[n]
     paid = 0
     traces = []
