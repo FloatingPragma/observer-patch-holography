@@ -27,9 +27,9 @@ def phases(words, early, uniform):
             i += 3
 
 
-def graph(row, roster, early, uniform=True):
+def graph(row, roster, early, uniform=True, *, fixed=None, scale=1):
     words = row["words"]
-    marks = dict(phases(words, early, uniform))
+    marks = dict(phases(words, early, uniform)) if fixed is None else fixed
     keys, targets, edges, special = {}, {}, [], []
     seen = []
     for s, word in words.items():
@@ -50,7 +50,7 @@ def graph(row, roster, early, uniform=True):
             seen[x] |= 1 << issue
             if prev is not None:
                 # Unknown = receipt date. To date a send subtract the flight.
-                edges[prev].append((x, 4*(issue-old), issue*special[x]-old*special[prev]))
+                edges[prev].append((x, 4*scale*(issue-old), issue*special[x]-old*special[prev]))
             prev, old = x, issue
             if (u, i) in marks:
                 assert not issue and x not in targets
@@ -74,7 +74,7 @@ def graph(row, roster, early, uniform=True):
 def solve(net, lo, hi, strict):
     edges, order, targets = net
     unit = len(edges)+1
-    dates = [-unit*unit*20]*len(edges)
+    dates = [-unit*unit*20000]*len(edges)
     for x in order:
         if x in targets:
             t = targets[x]*unit

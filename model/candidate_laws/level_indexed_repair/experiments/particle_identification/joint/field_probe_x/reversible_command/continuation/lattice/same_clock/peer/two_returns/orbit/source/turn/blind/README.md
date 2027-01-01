@@ -32,6 +32,12 @@ The replay checks the return to the ordinary cycle by intake 61, every earlier a
 
 The [first panel](books.json.gz) gives 40/40 dates with 25 issues. The [matched control](offset.json.gz) adds 60/60 dates in 30 new releases. With the four further 25-issue follow-ups this is **108/108 dates in 54 releases**. The measurement distinguishes a classical relative phase with supplied preparation, doors and control. It leaves proper duration, transmission delays, independent energy and quantum complementarity open.
 
+## Do the shifted dates identify the same replies?
+
+**Retrospective check.** For each of the 108 reports the [settlement replay](verify.py) follows the first arrival of that particular X receipt number at S, P and H. Each comes along X → S → P → H. The [reader](read.py) also checks every later S payment bit on intakes 62–80 against the cycle selected by the anonymous counts. These identities enter the audit only.
+
+For example, in U30 at P 662994, X receipts 29 and 32 arrive via S in P's intakes 69 and 77. The same two marks reach H at 78 and 86 or at 79 and 87. Across all 20 matched comparisons all 40 original marks keep their X number and P intake. **Two move from 88 to 89.** Following them one place past the original window is essential. A new mark at 73 in the shifted window cannot stand in for the one that left.
+
 ## Replay
 
 Run `python3 -IBS test_blind.py` here. The three archives contain 777,176, 154,968 and 577,164 delivered payments respectively, including the 24-issue controls. In the [native environment](../../../../README.md#replay) use `python3 -IBu acquire.py`, then repeat with `--edge` and `--offset`. Both frontier orders must give identical records. The decoder is tested before the withheld branch identities and H's later dates are compared.

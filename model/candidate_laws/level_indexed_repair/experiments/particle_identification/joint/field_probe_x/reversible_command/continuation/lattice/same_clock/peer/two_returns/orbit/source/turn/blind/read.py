@@ -60,7 +60,7 @@ def dates(q0, a, slow, reference):
     return tuple(q for q in range(73, 89) if (q + a + slow - reference - q0) % 8 == 0)
 
 
-def observe(lab, base, panel, stats):
+def observe(lab, base, panel, stats, traces):
     p, h, d, s, x, f, y = lab["sites"]
     chart = {int(k): v for k, v in lab["chart"].items()}
     assert lab["sites"] == base["sites"]
@@ -114,7 +114,22 @@ def observe(lab, base, panel, stats):
                 if ref == 9:
                     assert set(dates(q0, a, slow, 0)).isdisjoint(actual)
                     stats["missed if H omitted"] += 2
-            stats[panel] += V["replay"](lab, chart, key)
+            paid, route = V["replay"](lab, chart, key)
+            stats[panel] += paid
+            assert tuple(q for q in route if q <= 88) == actual
+            if size >= 25:
+                wheel = W["wheel"](chart, p, s, x, 1)
+                # Test every later indication and the particular ones carrying X.
+                for t in range(62, 81):
+                    paid_p, returned, _ = wheel[(t - 1 + a + slow) % 8]
+                    assert (3 + chart[p][1].index(s) in groups[t - 1]) == paid_p
+                    q = t + 1 + ref
+                    if 73 <= q <= 89:
+                        assert returned == (q in route)
+                        if returned:
+                            assert paid_p and route[q][0] == t
+                stats["traced"] += len(actual)
+                traces[p, name, size] = route
             result[p, name, size] = (measured, q0, actual)
     return result
 
@@ -123,17 +138,22 @@ def check():
     stats = Counter()
     base = SOURCE["archive"](REFERENCE["HERE"] / "single.json.gz", REFERENCE["DIGEST"])
     assert [lab["sites"][0] for lab in base] == [662994, 1728332]
-    results = {}
+    results, traces = {}, {}
     for panel, digest in DIGESTS.items():
         labs = SOURCE["archive"](HERE / f"{panel}.json.gz", digest)
         for lab, earlier in zip(labs, base, strict=True):
-            results.update(observe(lab, earlier, panel, stats))
+            results.update(observe(lab, earlier, panel, stats, traces))
     for p, first in ((662994, 25), (1728332, 26)):
         for name in NAMES:
             before, q0, r = results[p, name, first]
             after, early, t = results[p, name, first + 1]
             assert (before, q0) == (after, early)
             assert {(i + 1) % 8 for i in r} == {i % 8 for i in t}
+            # Follow the actual same X receipts even if one leaves the window.
+            for q in r:
+                assert traces[p, name, first][q] == traces[p, name, first + 1][q + 1]
+                stats["matched X"] += 1
+                stats["crossed"] += q == 88
             stats["matched P"] += 1
     for size in (24, 25):
         u, _, ru = results[662994, "B30", size]

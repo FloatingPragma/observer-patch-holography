@@ -128,6 +128,11 @@ def test_three_receipt_quarter_turn():
     assert run_path(str(quarter / "check.py"))["check"]() == (1, F(5, 8), 1)
 
 
+def test_public_record_on_balanced_preparations():
+    gate = PEER / "choice" / "trine" / "quarter" / "completed"
+    assert run_path(str(gate / "public_record.py"))["check"]() == (64, 56, 64, 56, 48) * 2
+
+
 def test_quiet_gate_and_outlet_jobs():
     quarter = PEER / "choice" / "trine" / "quarter"
     peak, rates = run_path(str(quarter / "completed" / "read.py"))["check"]()
@@ -143,6 +148,34 @@ def test_two_returns_after_release():
         assert bills == ((56, 64, 80) if p == 662994 else (56, 63, 81))
         assert counts.index(24) == {"F": 0, "free": 1, "Y": 2}[arm]
         assert [n.total() for _, n in reports] == [8, 16]
+
+
+def test_fixed_delay_on_seventeen_preparations():
+    folder = PEER / "two_returns" / "pause"
+    reader = run_path(str(folder / "levels.py"))
+    missed = reader["check"]()
+    price = reader["lag_price"]
+    assert price(5, 8) == 36
+    assert (price(17, 32), price(17, 33), price(21, 40)) == (132, 136, 164)
+    assert missed == {662994: 36, 1728332: 36}
+
+
+def test_one_flight_per_grant():
+    folder = PEER / "two_returns" / "pause"
+    counts = run_path(str(folder / "flight.py"))["check"]()
+    assert counts == {
+        662994: ((944, 944, 976, 816, 816, 816), 341983),
+        1728332: ((944, 944, 976, 816, 816, 816), 322992),
+    }
+
+
+def test_fixed_delay_on_operation_grids():
+    folder = PEER / "two_returns" / "pause"
+    counts = run_path(str(folder / "grid.py"))["check"]()
+    assert counts == {
+        662994: ((1088, 1224, 1224), 341983),
+        1728332: ((1088, 1224, 1224), 322992),
+    }
 
 
 def test_relative_phase_and_two_clock_readings():

@@ -48,6 +48,37 @@ def test_receipt_gap_bound_and_order_witness():
             for level, books, edges in reader["sample"]()] == [(5, 4724), (202, 4845)]
 
 
+def test_receipt_priorities():
+    reader = run_path(str(HERE / "receipts.py"))
+    orders = reader["orders"]()
+    for level in (5, 202):
+        panel = {(c, s, r): value for (h, c, s, r), value in orders.items() if h == level}
+        original = (2, 4, 6) if level == 5 else (1, 3, 4)
+        assert [setting for setting, (_, same) in panel.items() if same] == [original]
+        assert len(panel) == 18
+        for (c, s, r), (bound, _) in panel.items():
+            if (c, s, r) == (1, 3, 4):
+                assert bound == "special"
+            elif c+s < 5 or r == 4:
+                assert bound == 2
+            elif c+s > 5 and r == 6:
+                assert bound == "steady"
+            else:
+                assert bound == 1
+
+
+def test_free_drift_limits():
+    checked = run_path(str(HERE / "drift.py"))["check"]()
+    for level in (5, 202):
+        assert checked[level, 1, 3, 4] == "CR"
+        assert {k[1:] for k, v in checked.items() if k[0] == level and v == "C"} == {
+            (1, 3, 5), (1, 3, 6)
+        }
+        assert {k[1:] for k, v in checked.items() if k[0] == level and v == "R"} == {
+            (1, 4, 4), (2, 3, 4), (2, 4, 4), (3, 3, 4), (3, 4, 4)
+        }
+
+
 def test_three_reports_and_held_payers():
     reader = run_path(str(HERE / "cross.py"))
     marks = reader["compare"]()

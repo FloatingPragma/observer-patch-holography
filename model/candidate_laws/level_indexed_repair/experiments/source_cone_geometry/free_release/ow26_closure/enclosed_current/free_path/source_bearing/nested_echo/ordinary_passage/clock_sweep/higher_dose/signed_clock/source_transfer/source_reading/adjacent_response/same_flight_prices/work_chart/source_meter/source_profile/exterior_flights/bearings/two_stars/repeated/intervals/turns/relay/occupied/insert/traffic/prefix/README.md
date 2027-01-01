@@ -110,3 +110,7 @@ other observers may differ. Run `python3 -IB acquire.py` and
 [Date each arrival from the records so far](COMMON.md) at 7, 16
 and 33. [Add observer 35](FOURTH.md) and a pair of equal counts
 requires either unequal durations or a change in relative flight.
+
+[Freeze both records and predict the next reply](PAYER.md).
+The same test uses a separate count of arrivals from 52 to
+compare four observers.
