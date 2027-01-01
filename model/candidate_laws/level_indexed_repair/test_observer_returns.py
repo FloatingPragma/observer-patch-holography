@@ -237,6 +237,29 @@ def test_w_reads_the_bill_across_cleared_batches():
         audit["PRICE"]["read_bill"](31, 4, True)
 
 
+def test_w_three_clocks_and_simultaneous_grants():
+    import pytest
+
+    lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
+           / "source_normalization/clock_readout/intervals/batches/triangle")
+    verify = run_path(str(lab / "verify.py"))
+    assert verify["check"]() == (957, 9480)
+    clocks = run_path(str(lab / "clocks.py"))
+    assert clocks["check"]() == 8
+
+    # Dropping the disputed relay link must let all three clocks fit.
+    panel = clocks["LAB"]["Panel"]()
+    edges = clocks["orders"](panel, "0", clocks["TRIO"])
+    edges[2, 0].pop()
+    assert clocks["fit"](edges, clocks["dates"]((7, 4, 6)))
+
+    # A changed last report must fail even though all ordinary books survive.
+    case = clocks["LAB"]["load"](lab / "responses.json.gz")["cases"]["0"]
+    case["after"][0][-1] -= 1
+    with pytest.raises(AssertionError):
+        verify["check_registration"](panel, case, "0")
+
+
 def test_w_and_c_clock_comparison():
     from fractions import Fraction
 

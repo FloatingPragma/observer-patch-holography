@@ -25,11 +25,17 @@ def check_registration(panel, case, key):
                                for reader, peer in ((8, LAB["C"]), (LAB["C"], 8))]
     a, b = case["before"]
     x, y = case["after"]
-    assert (len(a), len(b), len(x), len(y)) == (1, 3, 16, 8)
+    assert (len(a), len(b), len(x), len(y)) == (1, 2 if key == "1" else 3, 16, 8)
+    change = x[-1]-x[-2]
+    assert x[-2:] == {"0": [4, 8], "1": [2, 5], "donor 1 plus ": [4, 5]}[key]
+    assert change == {"0": 4, "1": 3, "donor 1 plus ": 1}[key]
+    if key == "1":
+        return change
+    # Retain the original cut-based detector for the first two forecasts.
     return x[len(a)+14] - len(b)
 
 
-def read(data, panel):
+def reader(data, panel):
     sites, roster = data["sites"], data["roster"]
     assert sites == sorted(PRED["READ"]["calibration"]())
     index = {u: n for n, u in enumerate(sites)}
@@ -42,11 +48,17 @@ def read(data, panel):
         events = LAB["join"](words, ports)
         return [(sites[u], sites[v]) for u, v in events if u >= 0]
 
+    return issues
+
+
+def read(data, panel, labels):
+    sites = data["sites"]
+    issues = reader(data, panel)
     single, double = {}, {}
-    assert set(data["cases"]) == set(PRED["LABELS"].values())
+    assert set(data["cases"]) == set(labels.values())
     for key, case in data["cases"].items():
         r = check_registration(panel, case, key)
-        assert PRED["LABELS"][r] == key
+        assert labels[r] == key
         for u, words in zip(sites, case["singles"], strict=True):
             path = issues(words)
             at = u
@@ -61,11 +73,54 @@ def read(data, panel):
     return single, double
 
 
+def by_address(data, key):
+    return {data["sites"][h]: t for h, t in key}
+
+
+def turns(panel):
+    path = HERE / "turns.json.gz"
+    assert sha256(decompress(path.read_bytes())).hexdigest() == (
+        "99176f35dc2f039202cf30993608d18862f0cb4189969323f70bfc7587f0edb9")
+    data = LAB["load"](path)
+    issues = reader(data, panel)
+    previous = []
+    for r, key in PRED["LABELS"].items():
+        case = data["cases"][key]
+        first, more, all_at_once = [Counter(issues(case[tag])) for tag in ("three", "more", "four")]
+        assert first + more == all_at_once and first.total() == 42
+        assert all_at_once.total() == (60 if r == 5 else 56)
+        assert Counter({v: n for (u, v), n in first.items() if u == 2}) == {
+            7: 2, LAB["C"]: 2, 25: 2}
+        assert sum(n for (u, _), n in more.items() if u == 2) == (2 if r == 5 else 1)
+        previous.append((first, more, by_address(data, case["three"])))
+    (f, g, x), (p, q, y) = previous
+    assert f == p and g != q
+    assert {u for u in x.keys() | y.keys() if x.get(u) != y.get(u)} == {2, LAB["C"], 30}
+
+
+def verify_third(panel, single, double):
+    lab = run_path(str(HERE / "third.py"))
+    path = HERE / "third.json.gz"
+    assert sha256(decompress(path.read_bytes())).hexdigest() == (
+        "b7ba0f308a01a7fa6f49b112aef591ded8194791a25f8baf0605e42fa6b42dce")
+    result = read(LAB["load"](path), panel, {3: "1"})
+    assert result == lab["study"]()
+    assert lab["check"](*result) == (
+        "ca28a15dfea50361eddf0bc07a859bdd4f121de7044b88b79a55be8cbe27faa0")
+    assert [len((single | result[0])[r, 25]) for r in (5, 2, 3)] == [19, 17, 7]
+    assert {u for (_, u), flow in result[0].items() if single[2, u] != flow} == {
+        4, 12, 18, 25, 29, 30}
+    assert [sum(flow != double[r, u, v] for (_, u, v), flow in result[1].items())
+            for r in (5, 2)] == [701, 485]
+    return len(result[0]), len(result[1])
+
+
 def check():
     path = HERE / "responses.json.gz"
     assert sha256(decompress(path.read_bytes())).hexdigest() == (
         "b11b3a710a286de850c6e4f63a1eb821ab89401688f068aae9d57f132eb3e0bf")
-    recorded = read(LAB["load"](path), LAB["Panel"]())
+    panel = LAB["Panel"]()
+    recorded = read(LAB["load"](path), panel, PRED["LABELS"])
     assert recorded == PRED["study"]()
     assert PRED["check"](*recorded) == (
         "0c861d3c5396e78f040d570050bfd835f5632ab075a7bc7e296586395936e849")
@@ -74,8 +129,18 @@ def check():
     assert single[2, 7][:2] == [(7, 2), (2, LAB["C"])]
     # The two single paths agree between preparations. Their paired result differs.
     assert all(single[5, u] == single[2, u] for u in (8, 15))
-    assert double[5, 8, 15] != double[2, 8, 15]
-    return len(single), len(double)
+    assert [double[r, 8, 15].total() for r in (5, 2)] == [27, 25]
+    extra = double[2, 8, 15].copy()
+    extra.update(((2, 7), (7, 2)))
+    assert double[5, 8, 15] == extra
+    active = sorted(x for r, x in single if r == 5 and single[r, x])
+    for u, v in combinations_with_replacement(active, 2):
+        differs = double[2, u, v] != double[5, u, v]
+        for r in (2, 5):
+            assert differs == any(x == 2 for x, _ in double[r, u, v])
+    turns(panel)
+    extra_sites, extra_pairs = verify_third(panel, single, double)
+    return len(single)+extra_sites, len(double)+extra_pairs
 
 
 if __name__ == "__main__":

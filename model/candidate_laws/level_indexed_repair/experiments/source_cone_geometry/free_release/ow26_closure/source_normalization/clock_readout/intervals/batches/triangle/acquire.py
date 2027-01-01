@@ -14,7 +14,7 @@ PEER, W, C = LAB["PEER"], LAB["W"], LAB["C"]
 encode = PEER["encode"]
 
 
-def capture(width, reverse):
+def capture(width, reverse, mode):
     from continuation import reserve, advance_reserved
 
     marks = LAB["LAB"]
@@ -43,12 +43,20 @@ def capture(width, reverse):
                 for j, i in enumerate((0, bank.a.bea))]
 
     result = {}
-    for key, source in ((TEST["FIRST"], 7), (TEST["SECOND"], 2)):
+    menu = (("1", 25),) if mode == "third" else ((TEST["FIRST"], 7), (TEST["SECOND"], 2))
+    for key, source in menu:
         begin, formed = rig["source_bank"]([source])
         pulse = rig["fund"](begin, [2]*3)
         once = pay(pulse, W)
         start = pay(once, W)
         base = pay(start, *([W]*25))
+
+        if mode == "turns":
+            three = pay(base, 2, 2, 2)
+            result[key] = dict(three=compact(base, three),
+                               more=compact(three, pay(three, 2)),
+                               four=compact(base, pay(base, 2, 2, 2, 2)))
+            continue
 
         def probe(*sources):
             return compact(base, pay(base, *sources))
@@ -65,12 +73,15 @@ def capture(width, reverse):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+    modes = {(): "responses", ("--turns",): "turns", ("--third",): "third"}
+    flags = sys.argv[1:]
+    mode = modes.get(tuple(flags[:-1] if flags[-1:] == ["--record"] else flags))
+    if not __debug__ or not mode:
         raise SystemExit("Enable assertions. Use --record once.")
-    raw = encode(capture(14, False))
-    assert raw == encode(capture(16, True))
-    out = HERE / "responses.json.gz"
-    if sys.argv[1:] and not out.exists():
+    raw = encode(capture(14, False, mode))
+    assert raw == encode(capture(16, True, mode))
+    out = HERE / (mode + ".json.gz")
+    if "--record" in sys.argv and not out.exists():
         with out.open("xb") as file:
             file.write(compress(raw, mtime=0))
     assert decompress(out.read_bytes()) == raw

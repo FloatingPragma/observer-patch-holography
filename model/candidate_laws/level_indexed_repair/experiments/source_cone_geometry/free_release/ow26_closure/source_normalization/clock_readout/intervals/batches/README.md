@@ -6,6 +6,8 @@
 
 [A second observer tests the clocks](CLOCKS.md). Three preparations give W the same book and price. C can predict which of two later reports W will learn. A separate batch on blank forces a product of interval spreads greater than 14 even after removing every wait between grants.
 
+[Three clocks together](triangle/README.md) can exclude constant tick lengths even when every pair admits them. Two reports at 8 distinguish three matching preparations and predict 19, 17 or 7 payments after a new unit at 25.
+
 ## Two readings at W
 
 Keep the 15 preparations of A (7), B (25) and C (…788037). Clear a pulse of three units at 2. Grant 33 more units to W (…788144) in any positive batches, with ordinary settlement after each batch. W and C are the registered pair. Supply the start and end of the series. W excludes the closing marker. Keep the grant boundaries hidden.
