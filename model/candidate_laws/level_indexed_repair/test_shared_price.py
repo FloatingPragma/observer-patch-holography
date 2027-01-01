@@ -77,3 +77,19 @@ def test_local_phase_calibration_and_variable_wait():
 
 def test_two_way_clock_bounds_and_missing_return_counts():
     run_path(str(HERE/"tidal_shape/loops/exchange.py"))["check"]()
+
+
+def test_whole_receiver_and_returning_marks():
+    run_path(str(HERE/"tidal_shape/loops/listener.py"))["check"]()
+
+
+def test_optical_band_withheld_measurements():
+    run_path(str(HERE/"tidal_shape/band.py"))["check"]()
+
+
+def test_acknowledgement_entropy_slope():
+    stock = (HERE/"source_cone_geometry/free_release/ow26_closure/retained_source"
+             /"overlap/pages/mixtures/source/phase_channel/boundary_probe/six_histories"
+             /"work_survey/fixed_guide/volume_slice/joint_records/paid_marks/two_jobs"
+             /"intervals/held_reference/product/regional_cut/saturation")
+    run_path(str(stock/"read.py"))["check"]()
