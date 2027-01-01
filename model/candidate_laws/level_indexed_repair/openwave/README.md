@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can the readers dispense with a common starting contact (OW-03)?** [D's one incoming payment](../openRSI/community/path/turn/READERS.md#one-earlier-event-at-d) identifies a position in a repeating word. H can find that position independently. The same readings can occur eight purchases apart.
+
 **How late can H signal a turn (OW-03)?** [One delivered difference at P](../openRSI/community/path/turn/GAP.md) suffices for first payments received through contact 85. The controlled turn costs six or eight units. Its start and funding remain supplied.
 
 **Can two trials share a clock calibration (OW-27)?** [Seven returns at 27](../openRSI/community/flights/README.md) predict an ordering of waits at 12 if their durations tie and the round trip transfers. Allowing travel to change can reverse the prediction. The record alone leaves both choices open.
