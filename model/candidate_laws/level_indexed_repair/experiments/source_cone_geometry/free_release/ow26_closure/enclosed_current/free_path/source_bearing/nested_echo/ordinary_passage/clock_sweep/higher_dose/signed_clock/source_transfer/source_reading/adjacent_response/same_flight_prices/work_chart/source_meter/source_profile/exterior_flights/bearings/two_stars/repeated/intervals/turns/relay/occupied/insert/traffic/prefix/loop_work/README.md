@@ -89,7 +89,13 @@ Two checks exclude four.
   leaves the earlier six operation lists unchanged and reverses
   the sign of the work comparison.
 
-The incompatibility concerns the proposed gaps and the use of
+[A test without clock prices](LATER.md) checks just the return
+from 7. For each purchase of 1 to 4,095 units, some later grant
+of at most seven times that size changes the earlier work
+estimate. Taking the large-purchase limit removes the variation
+but also removes all dependence on the source funding.
+
+The six-link incompatibility concerns the proposed gaps and the use of
 **final** work as an earlier length. A different local duration
 or a work reading available before the grant remains possible.
 A useful next measurement would price 7's receipt-to-reply
