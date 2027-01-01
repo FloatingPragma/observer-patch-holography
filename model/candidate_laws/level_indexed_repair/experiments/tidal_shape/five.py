@@ -56,7 +56,7 @@ def measurements(points):
     return d
 
 
-def grams(d):
+def grams(d, order=2):
     def r(i, j, k):
         return d[min(i, j), max(i, j)][k] if i != j else 0
 
@@ -66,7 +66,7 @@ def grams(d):
             for i in (1, 2, 3)
         ]
 
-    return [(block(k, (1, 2, 3)), block(k, (4, 5))) for k in range(3)]
+    return [(block(k, (1, 2, 3)), block(k, (4, 5))) for k in range(order + 1)]
 
 
 def positive(g):
@@ -79,7 +79,7 @@ def positive(g):
         raise ValueError("No spatial basis")
 
 
-def recover(d):
+def fit(d):
     """Use 14 squared ranges through order two and forecast the fifteenth."""
     (g, h), (dg, dh), (ddg, ddh) = grams(d)
     positive(g)
@@ -111,7 +111,12 @@ def recover(d):
     skew = lin(*[(k[0], b) for k, b in zip(params[1:], basis[1:])])
     u = solve(g, lin((Q(1, 2), dg), (1, skew)))
     tide = solve(g, lin((Q(1, 2), ddg), (-1, mul(tr(u), mul(g, u))), (alpha, dg)))
-    return tf(tide), alpha, solve(g, skew), forecast
+    return tide, alpha, solve(g, skew), forecast
+
+
+def recover(d):
+    tide, alpha, spin, forecast = fit(d)
+    return tf(tide), alpha, spin, forecast
 
 
 def example(p, dp, k, omega, chirp, gain, drift, second):

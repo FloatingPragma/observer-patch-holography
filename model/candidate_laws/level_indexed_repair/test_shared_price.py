@@ -65,3 +65,11 @@ def test_five_free_probes_and_three_work_surveys():
 def test_reversed_returns_and_fixed_source_collar():
     for file in ("read.py","source.py"):
         run_path(str(HERE/"tidal_shape/loops"/file))["check"]()
+
+
+def test_three_observer_optics_and_five_frame_rank():
+    run_path(str(HERE/"tidal_shape/optics.py"))["check"]()
+
+
+def test_local_phase_calibration_and_variable_wait():
+    run_path(str(HERE/"tidal_shape/echo.py"))["check"]()

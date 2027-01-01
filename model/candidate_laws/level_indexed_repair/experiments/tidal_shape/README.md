@@ -13,6 +13,11 @@ The [six-range version](OBLIQUE.md) also allows oblique probes
 and unknown uniform expansion at release. It gives a rotation
 control and a worked example of the two work calibrations at 18.
 
+[Five free probes](FIVE.md) separate rotation and shear from
+a tide. [Three perspectives](OPTICS.md) predict local light
+focusing and distortion. With [one controlled echo](ECHO.md)
+a moving fourth tip calibrates duration ratios on O's clock.
+
 This is a proposed measurement in an effective Lorentzian account.
 The [four-clock experiment](../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/sky/joint/CLOCKS.md)
 establishes receipt offsets. It supplies neither the two null
