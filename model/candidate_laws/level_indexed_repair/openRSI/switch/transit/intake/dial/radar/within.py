@@ -293,6 +293,7 @@ def check():
     run_path(str(HERE / "inquiry/gateway/service_times.py"))["check"]()
     run_path(str(HERE / "inquiry/gateway/groups.py"))["check"]()
     run_path(str(HERE / "inquiry/gateway/four.py"))["check"]()
+    run_path(str(HERE / "inquiry/gateway/ring.py"))["check"]()
 
 
 if __name__ == "__main__":
