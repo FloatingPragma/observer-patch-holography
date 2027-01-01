@@ -34,7 +34,7 @@ def choices(keys):
     ]
 
 
-def prove():
+def prove(*, recovered=None):
     E["drift"]()
     for h, m in ((C["a"], 8), (C["h"], 10)):
         assert (h[1] + h[4]) % m == 0
@@ -70,6 +70,10 @@ def prove():
     while pending:
         s, rem = pending.pop()
         assert max(s[6:]) <= 4
+        if recovered is not None:
+            y = quiet(s, 7)
+            # A smaller remaining set means at least one worker actually received a grant.
+            recovered[y] = recovered.get(y, False) or rem != IDS
         if s not in checked:
             checked.add(s)
             y = quiet(s, 7)
