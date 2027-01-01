@@ -10,6 +10,10 @@
 
 On the four U57 grant choices, [a change of registered clock](switch/CONTACT.md) lets observer 16 recover the interval hidden in a reply from 29. In a separate experiment, [two fresh preparations](measurement/clock/README.md) extend the set of measurements the buyer can perform. The [pause experiment](../openwave/clock_response/pause/README.md) separately tests whether a phase advances without further supply. These are local results for review. No external submission or score is recorded here.
 
+## What can community proofs tell us about the law?
+
+[Three comparisons](community/README.md) use published arguments to test the observer records. One bit from P lets H predict three later answers on 144 releases. A private split at the junction lifts the required dimension from two to three for a specific joint record. On complete Levels 0 and 1, two properties of the shared order test the sampling assumption behind a proposed clock. Each result names its preparation and the part of the external argument it uses.
+
 ## Results by question
 
 | Public problem | What was established | Scope and outstanding check |
