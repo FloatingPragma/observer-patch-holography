@@ -41,6 +41,9 @@ def main():
     if not args.offline:
         run("community/path/acquire.py")
         run("../openwave/ordinary/two_echoes/acquire.py")
+    run("arrow/check.py")
+    run("arrow/fragment.py")
+    run("arrow/untimed.py")
     run("community/equatorial/geo.py")
     run("community/planes_chords.py")
     run("community/planes_pair.py")
