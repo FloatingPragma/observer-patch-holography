@@ -15,8 +15,10 @@ A, P, step = (BASE[k] for k in ("A", "P", "step"))
 SHORT = {"3,3,0,0,0", "4,0,1,0,1"}
 
 
-def prepare(src, idx, reverse, early, extra, j=86):
+def prepare(src, idx, reverse, early, extra, j=86, *, grant33=None):
     second = dict(P["LATE"])
+    if grant33 is not None:
+        second[33] = grant33
     second[33] += int(not early)
     grants = [P["PILOT"], {7: 2, 33: 1+early}, {} if early else {16: 1},
               second, {16: 1} if early else {}, extra]
