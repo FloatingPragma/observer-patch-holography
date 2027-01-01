@@ -35,6 +35,17 @@ On the two triples each peer's reported credit differs by exactly one at all 95 
 
 Count unequal positions after the best constant shift between two C sequences. For distinct bills the minimum over 95 reports is 34, and for distinct profiles it is 25. For the latter, even 12 substituted reports cannot make the observed sequence as close to a different profile as to the correct one. This follows by the triangle inequality. It assumes retained receipt positions. These are exact finite separations, with no error estimate for other openings.
 
+### Hide all grant boundaries
+
+Keep only issue versus receipt in W's ordinary book from the supplied start. This [blind comparison](readout.py) follows the question in [observer 0's survey](../../../enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/BLIND.md) on a different preparation. Within the W menu, entry 92 first suffices for work and entry 163 for the profile. The earlier numbers 49 and 57 count only incoming payments and use sender slots.
+
+Consider two ways of filling B alone. Both cost five exterior grants and give $(x,y)=(4,3)$. W's ordinary books agree byte for byte through entry 115. C's reports agree through receipt 31. At **entry 96**, W receives report 32. On direct B the report advances from 7 to 8. When the donor paid B it advances from 7 to 10.
+
+* After 8, entry 116 is a receipt from …788151. It is W's 39th.
+* After 10, entry 116 is an issue. Receipt 39 follows at 117 from …788105.
+
+This comparison was selected after inspection. It separates a change in formation from a change in work. It also shows how an additional clock can distinguish two otherwise identical local records before the next change of sender. On the two full triples even the complete ordinary books coincide and only the peer origin separates their reported credits.
+
 ## What was predicted and what was measured?
 
 * The six earlier exterior readings and the blank calibration [predicted](predict.py) the 1,125 paths before extension. The first 255 repeat the calibration checks. **All 870 additional paths matched**. The [reader](compare.py) follows each original issue to its reciprocal receipt without consulting the forecast. It checks W against an independent closing mark. In total there are 30,793 payments, 1,425 excursions and 128 distinct excursion paths.

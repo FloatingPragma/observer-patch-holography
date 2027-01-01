@@ -57,6 +57,32 @@ def decoder(series, target, indices, relative):
     return table
 
 
+def signed_control(cases, profiles, work, c, slots, roster):
+    """Hide all cuts between grants. Retain the supplied start of the series."""
+    books = {k: b"".join(bytes.fromhex(s["books"].get(str(W), ""))
+                         for s in case["shots"]) for k, case in cases.items()}
+    signs = {k: bytes(v >= 3 for v in book) for k, book in books.items()}
+    assert all(len(seq) == 264 and sum(seq) == 95 for seq in signs.values())
+    for target, n in ((work, 92), (profiles, 163)):
+        assert distance(signs, target, n-1, False) == 0
+        assert distance(signs, target, n, False) > 0
+    direct, donor = "1", "donor 1 plus "
+    assert profiles[direct][0] == profiles[donor][0] == {ABC[1]}
+    assert work[direct] == work[donor] == 5
+    assert books[direct][:115] == books[donor][:115]
+    assert c[direct][:31] == c[donor][:31]
+    for key, credit, entry, position, payer in (
+        (direct, 8, 5, 116, "788151"), (donor, 10, 2, 117, "788105")
+    ):
+        stops = [i for i, inc in enumerate(signs[key], 1) if inc]
+        assert stops[31] == 96 and stops[38] == position
+        assert c[key][30:32] == [7, credit]
+        assert books[key][115] == entry
+        sender = roster[str(W)]["incoming"][slots[key][38]-3]
+        assert str(sender).endswith(payer)
+    assert books["paid"] == books["012"]
+
+
 def check():
     data = LAB["extended"]()
     reports = archive()
@@ -114,6 +140,7 @@ def check():
         continuation = (slots[key][32:], [x-seq[31] for x in seq[32:]])
         assert future.setdefault(profile, continuation) == continuation
     assert len(future) == 14
+    signed_control(cases, profiles, work, c, slots, data["roster"])
     b = reports[str(ABC[1])]
     assert [b["0"][0][j-1] for j in (77, 78, 86, 87)] == [23, 23, 24, 26]
     assert [b["1"][0][j-1] for j in (77, 78, 86, 87)] == [22, 25, 26, 28]
