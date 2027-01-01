@@ -1,0 +1,7 @@
+# Withhold every dispatch in both copies
+
+**2a and 2b · Before reversing the reading order at 46.** On the 192 [additional preparations](WAIT_PLAN.md) the incoming payer order at 46 still allows uncertainty on 133 of 383 completed waits. Repeat all 192 with just the priority at 46 reversed. Both service traversals must agree separately for each priority.
+
+A receipt group at 46 contains at most one payment from each of 27, 31 and 71. The second reading reverses every group. At the first still undecoded position, equal symbols in the two incoming records force a singleton. Otherwise the symbols are the two extremes. If the second ordinary symbol is the second extreme, take a pair. Otherwise the middle symbol must be the third payer and the group has size three. Verify both orders, including every later position.
+
+Predict the 46 dispatch credit from the end of the group containing the funding receipt. Withhold every outgoing entry of 46 in both copies when decoding groups. Use the original eligibility mask for the wait comparisons. Test all 383 completed waits and 15 missing payments including the 133 residual cases. Require identical outgoing positions and destination sequences in both copies and unchanged signed records outside 46. Preserve any discrepancy. No second clock, service date or transit duration enters. A second priority is a controlled copy of the opening. It is additional evidence unavailable from the original incoming tape alone.
