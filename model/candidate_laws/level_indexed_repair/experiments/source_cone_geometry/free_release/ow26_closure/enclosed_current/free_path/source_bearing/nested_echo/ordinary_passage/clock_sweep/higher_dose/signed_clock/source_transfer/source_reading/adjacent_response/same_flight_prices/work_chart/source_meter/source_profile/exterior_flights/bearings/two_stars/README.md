@@ -14,3 +14,7 @@ Both work distributions have the same total and first moment along the three sou
 Run `python3 -IBS forecast.py` and `python3 -IBS read.py` for the replay. The native model environment repeats the complete acquisition with `python -IB acquire.py`.
 
 On [pair 21](race/README.md), observer 18 checks the order of the return directly and through 33. The two translations agree after matching the start of the signal on each clock.
+
+A [four-station survey](sky/README.md) at the actual receipt predicts
+the separation of these arrival directions in units of paid work.
+It also tests the ruler again at the later reference receipt.

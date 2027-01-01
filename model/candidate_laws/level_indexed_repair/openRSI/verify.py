@@ -58,6 +58,8 @@ def main():
     run("switch/beats.py")
     run("switch/recoil.py")
     run("switch/collision.py")
+    run("measurement/clock/prefix.py")
+    run("switch/centred.py")
     run("measurement/clock/agreement.py")
     run("measurement/clock/choice.py")
     run("switch/ring.py")

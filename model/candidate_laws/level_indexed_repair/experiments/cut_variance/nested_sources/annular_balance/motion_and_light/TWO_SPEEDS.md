@@ -156,3 +156,7 @@ Comparing with the straight chord tests the speed estimate. These are analytic c
 The paid records establish the shared distinctions. Identification
 of free probes, stable speeds, angles, clock units, stationary
 markers and the entropy-to-area link remains open.
+
+With two distinct source preparations and two repeatable settings
+at each station, [reciprocal launches](RECIPROCAL.md) can also
+recover the speeds from the endpoint bearings on this branch.
