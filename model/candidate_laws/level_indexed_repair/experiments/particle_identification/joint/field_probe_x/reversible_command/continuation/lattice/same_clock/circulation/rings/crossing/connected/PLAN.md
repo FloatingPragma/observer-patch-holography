@@ -1,0 +1,5 @@
+# Remove a shared trend before drawing a conclusion
+
+**2a and 2b.** The [four panels](../README.md) have already been inspected for the raw test. For each directed shared contact and each panel, align openings by R's receipt from the other endpoint. Truncate the series at the shortest opening on that directed contact. Use every nine-mark window through that common length. Also test only windows fully within the middle stretch, dropping the first and last floor(length/4) marks. No selection on Q.
+
+Use the fixed twice-fourth-minus-second reflected test on each side of the center. Take the sum with the reflection sign across all starts, openings and directed contacts for each direction separately. Remove the mean over openings at each directed contact and crossing count before differencing. Compare to the uncentered result on exactly those starts. Predict a negative centered sum in both directions per panel on the full common lengths. The middle is a separate control. No stationarity claim.
