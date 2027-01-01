@@ -33,7 +33,7 @@ def cases():
             yield seed, reverse, kind, feed + (CORE if kind == "bare" else REGION)
 
 
-def acquire():
+def acquire(preparations=None):
     import numpy as np
 
     folder = next(p for p in HERE.parents if (p / "service.c").exists())
@@ -42,7 +42,7 @@ def acquire():
     from engine import Settlement
 
     rows = []
-    for seed, reverse, kind, sites in cases():
+    for seed, reverse, kind, sites in cases() if preparations is None else preparations:
         a = prepare(2, seed=seed, reverse_priority=reverse)
         ids = list(sites)
         assert a.active[ids].all() and a.sink == 640
