@@ -9,6 +9,7 @@ from runpy import run_path
 
 HERE = Path(__file__).resolve().parent
 M = run_path(str(HERE / "design.py"))
+LIMITS = run_path(str(HERE / "limits.py"))
 T = run_path(str(HERE / "timing.py"))
 SHA = "8fd47338bcbc5292f71ad15d45a6e518e3e5598260fb6d283ef3f424c17c07e4"
 
@@ -172,6 +173,7 @@ def compare(item):
         totals["contrasts"] += 1
         totals["several"] += len(report[2]) > 1
     walks = cover(arrows, intake)
+    LIMITS["measure"](graph, intake, walks)
     print(level, rev, count, costs, cut, max(walks.values()), dict(totals))
     doors = {u: [layout[u][0][d] for d in block if d < 3] for u, block in blocks.items()}
     return prediction, graph, arrows, totals, intake, count, doors
@@ -181,6 +183,10 @@ def check():
     raw = decompress((HERE / "books.json.gz").read_bytes())
     assert sha256(raw).hexdigest() == SHA
     rows = json.loads(raw)
+    other_raw = decompress((HERE / "order.json.gz").read_bytes())
+    assert sha256(other_raw).hexdigest() == "ae1985c23f4eae1fbdd96ebf108557bdbaaf36ca91787187f325b5a7db46a4df"
+    controls = json.loads(other_raw)
+    assert len(controls) == 2
     assert [r[:2] for r in rows] == [[n, rev] for n in (0, 1) for rev in (False, True)]
     for i in (0, 2):
         a, graph, forward, counts, order, count, doors = compare(rows[i])
@@ -192,6 +198,7 @@ def check():
                                      doors, rev_doors, issue, receipt)
         print("sharp cycle", cycle)
         T["calendars"](graph, count)
+        LIMITS["read_control"](rows[i], controls[i//2], a, match)
         changed = 0
         for key, (k, credit, arms) in a.items():
             other, rank, contacts = b[key]

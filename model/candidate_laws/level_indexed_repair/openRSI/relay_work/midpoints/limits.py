@@ -71,3 +71,61 @@ def control(near, sink):
         ranks = [edges.index(tuple(sorted((u, v)))) for v in row]
         assert ranks == sorted(set(ranks))
     return result, edges
+
+
+def measure(graph, intake, walks):
+    """Check that the incidence paths improve or attain the directed walk bound."""
+    limits = sharp(intake)
+    assert limits.keys() == graph.keys()
+    assert all(0 < n <= walks[u] for u, n in limits.items())
+    print("worst spread", max(limits.values()), "at 0", limits[0])
+
+
+def read_control(item, control_row, forecast, match):
+    level, _, sink, writers, raw_layout, _ = item
+    level2, sources, drain, _, sites = control_row
+    assert (level, writers, sink) == (level2, sources, drain)
+    layout = {int(u): r[:2] for u, r in sites.items()}
+    books = {int(u): bytes.fromhex(r[2]) for u, r in sites.items()}
+    assert sites.keys() == raw_layout.keys()
+    assert all(sites[k][0] == raw_layout[k][0] for k in sites)
+    transfers = match(layout, books, sink)
+
+    near = {u: a[0] for u, a in layout.items()}
+    plan, edges = control(near, sink)
+    rank = {e: j for j, e in enumerate(edges)}
+    scale = 4*(1+len(edges))
+    count = 4 if not level else 7
+    intake = {}
+    for u, (door, row) in plan.items():
+        assert layout[u][1] == row + [-1]*(3-len(row))
+        intake[u] = row
+        send = [(door+j) % 3 for j in range(3)]
+        take = list(range(3, 3+len(row)))
+        block = bytes(take + send if u % 2 else send + take)
+        assert bytes(x % 8 for x in books[u][:len(block)*count]) == block*count
+
+        # Give each contact a distinct centre. Insert sink issues between
+        # consecutive ranks, or just beyond the corresponding extreme.
+        dates = []
+        for i, d in enumerate(send):
+            v = near[u][d]
+            if v == sink:
+                t = dates[-1] + 1 if i else -1
+            else:
+                t = 2*rank[tuple(sorted((u, v)))]
+            dates.append(t)
+        assert dates[0] < dates[1] < dates[2]
+        assert max(dates)-min(dates) < scale
+    changes = 0
+    for (u, j), (k, credit, arms) in forecast.items():
+        bit = 1 << j
+        row = intake[u]
+        received = [(row[x % 8 - 3], x >> 3) for x in books[u] if x % 8 >= 3]
+        first = next(i for i, (_, mask) in enumerate(received) if mask & bit)
+        assert 1 + first//len(row) == k
+        group = received[(k-1)*len(row):k*len(row)]
+        assert {v for v, mask in group if mask & bit} == set(arms)
+        changes += first+1 != credit
+    print("other order", transfers, "transfers,", changes, "new receipt ranks")
+    assert changes > 0

@@ -1,5 +1,21 @@
 # Can one clock predict the other stations' intervals?
 
+## How much can near reciprocity miss?
+
+On one mounting suppose instead that $|d_{uv}-d_{vu}|\le\eta$ on every selected contact. Measure the combined spread at a station by its last working issue less its first, plus its last receipt less its first. These are the exact largest spreads in units of $\eta$, maximizing **separately** for each station.
+
+| Level | Mounting | At station 0 | Worst over all stations |
+|---|---|---:|---:|
+| 0 | A | 24 | 28 |
+| 0 | B | 10 | 22 |
+| 1 | A | 14 | 84 |
+| 1 | B | 6 | 38 |
+
+The [calculation](limits.py) uses a vertex for each contact end with value $S+R$. Moving back one place on a local list can increase this value by at most zero. Crossing a contact can increase it by at most $\eta$ in either direction. Starting at the first contact of the chosen station, find the least number of crossings needed to reach its last, allowing any such backward moves. The path bounds the spread.
+
+For attainment set every vertex value to its minimum crossing count from that start times $\eta$. The checker verifies all local and cross-contact inequalities. Use half these values as centres in the date construction above, separating issue and intake windows by choosing $\epsilon$ larger than the entire range of the centres. All trips are positive and the differences obey the bound. Repeat with a sufficiently large shift between groups. This calibration permits ties at one station. It requires no fixed handling cost. The factors show why even a small error in reciprocity can matter.
+
+A [different door setting](ORDER.md) allows strict dates even at zero error.
 **2b · level-indexed repair v0.1 · complete Levels 0 and 1.** With reciprocal transfer times, one station's measured midpoint interval would predict the corresponding interval at every working station. The [books](README.md) identify the two ends of each comparison. The spacing between successive midpoints can still follow **any** strictly increasing sequence. The final law remains open.
 
 [Preparations and readings](README.md) · [Exact witnesses](timing.py) · [Earlier reversal test](../../../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/outside/arms/REVERSALS.md)
