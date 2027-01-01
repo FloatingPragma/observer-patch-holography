@@ -37,3 +37,7 @@ def test_outgoing_clock_bounds_across_all_intake_orders():
 
 def test_paid_request_and_ninth_receipt_under_all_registrations():
     run_path(str(ARRIVAL / "eighth.py"))["check"]()
+
+
+def test_identical_sender_history_and_receiver_wait_bound():
+    run_path(str(ARRIVAL / "fifth.py"))["check"]()
