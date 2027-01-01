@@ -115,3 +115,7 @@ be independent of the very issue count being tested. A finite
 resolution leaves sufficiently small shifts open. The present
 receipts supply no such additional phase. Neither account
 identifies a metric, an energy scale or a gravitational source.
+
+[Give one unit to 54 earlier or later](prefix/README.md).
+The two rules above fail a further requirement if 33 must
+fix each receipt's date when it arrives.

@@ -23,7 +23,7 @@ def fingerprint(value):
     return sha256(json.dumps(value, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
-def replay(panel, early, k, *, follow=None):
+def replay(panel, early, k, *, follow=None, peer=7, balance=None):
     # Propagate the two registrations separately over the same directed payments.
     opening = {int(u): v for u, v in panel["opening"].items()}
     roster = {int(u): v for u, v in panel["roster"].items()}
@@ -32,8 +32,8 @@ def replay(panel, early, k, *, follow=None):
     credit = {u: a[2] for u, a in opening.items()}
     debit = {u: a[3] for u, a in opening.items()}
     known = {u: a[4]+a[5] for u, a in opening.items()}
-    readers = {0: 0, 5: 1, 16: 2, 7: 3}
-    front = {"7": [], "16": []}
+    readers = {0: 0, 5: 1, 16: 2, peer: 3}
+    front = {str(peer): [], "16": []}
     words = {u: bytearray() for u in opening}
     marks7 = []
     direct = []
@@ -77,9 +77,9 @@ def replay(panel, early, k, *, follow=None):
                 known[v] = list(map(max, known[v], known[u]))
                 if v in readers:
                     known[v][readers[v]] = credit[v]
-                if v in (7, 16):
+                if v in (peer, 16):
                     front[str(v)].append(known[v][readers[v] ^ 1])
-                if v == 7:
+                if v == peer:
                     marks7.append((known[u][:2], known[v][:2]))
                     if u == 16:
                         assert known[v][2] == credit[16]
@@ -113,7 +113,14 @@ def replay(panel, early, k, *, follow=None):
             cuts = {str(u): len(words[u]) for u in (7, 16, 29, 33, 52, 54)}
             if callable(follow[1]):
                 return follow[1](stock, words, advance)
+            if balance is not None:
+                at_cut = {str(u): [stock[u], hand[u]] for u in balance}
             advance(follow[1])
+            if balance is not None:
+                advance()
+                assert words[16][-1] == 5 and len(words[16]) == follow[0]+6
+                after = {str(u): len(words[u]) for u in (16, 33, 52, 54)}
+                advance({u: n-follow[1].get(u, 0) for u, n in balance.items()})
         else:
             advance({16: 1} if not groups and early else {})
         if not groups:
@@ -125,7 +132,10 @@ def replay(panel, early, k, *, follow=None):
     if follow:
         assert cuts
         row = dict(words=text, front=front, loss=loss, cuts=cuts)
-    compact = dict(words=fingerprint(text), direct=direct, marks=fingerprint(front["7"]), loss=loss)
+        if balance is not None:
+            row["before"] = row.pop("cuts")
+            row.update(payment=at_cut, after=after)
+    compact = dict(words=fingerprint(text), direct=direct, marks=fingerprint(front[str(peer)]), loss=loss)
     return row, compact, groups, marks7
 
 

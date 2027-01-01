@@ -108,3 +108,8 @@ def test_interchanging_the_two_readers_shortages():
 def test_extra_travel_or_local_phase_on_the_same_work_records():
     lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/flight.py"))
     assert lab["check"]() == (2, 260165, 662)
+
+
+def test_dates_fixed_as_each_receipt_arrives_at_33():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/read.py"))
+    assert lab["check"]() == (72, 1358148)
