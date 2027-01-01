@@ -27,6 +27,8 @@ For PNNW, buyers 32670726 and 32676864 together save two grants except when A=1,
 
 **Work and energy.** These instruments measure where a job can be financed. The six buyers always save four grants together. Across the whole ten-grant inquiry each W or P buyer receives twice and each Z buyer once, for every initial answer. The changed ordering and the price of the inquiry therefore matter. Identifying a decay as an energy gap would require an independent energy comparison.
 
+**Can another observer tell where the work happened?** A [separate echo after purchase](return/README.md) distinguishes two allocations of four jobs. The launch date itself moves, and one later return changes which two receipts share an intake. The experiment uses a different purchase sequence.
+
 ## Replay
 
 Run `python3 -IBS read.py` here. The [reader](read.py) scores fresh-grant requests before checking the [finite predictions](modes.py), all local books and the [deposited records](jobs.json.gz). Each run checks 275,203 two-sided payments plus 2,306 restoration issues to the collector. With the reference dependencies, `python3 -IB acquire.py` repeats the [native acquisitions](acquire.py) and verifies the archive.
