@@ -21,6 +21,11 @@ On B they are 151, 153 and 104. On C they are 151, 152 and 103.
 These are different histories even where the new words agree.
 No elapsed-time convention can reverse the witnessed dependencies.
 
+A [two-way clock bound](EXCHANGE.md) also uses the replies.
+For the two-unit continuation at least one observer needs
+a receipt gap more than twice another on any strictly
+causal comparison schedule, even with variable transit times.
+
 ## Repeat with the same twelve payers
 
 The [earlier survey](../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals/turns/README.md)

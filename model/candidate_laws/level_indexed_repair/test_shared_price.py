@@ -73,3 +73,7 @@ def test_three_observer_optics_and_five_frame_rank():
 
 def test_local_phase_calibration_and_variable_wait():
     run_path(str(HERE/"tidal_shape/echo.py"))["check"]()
+
+
+def test_two_way_clock_bounds_and_missing_return_counts():
+    run_path(str(HERE/"tidal_shape/loops/exchange.py"))["check"]()
