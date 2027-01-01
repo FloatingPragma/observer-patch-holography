@@ -49,6 +49,8 @@ Reserve the seven strips after the second through eighth operations. Predict whe
 
 **Interpretation.** These are two compatible questions on a single history. The initial strip and one later answer identify all eight tested preparations without error on each placement. Any exact positive matrix model treating these preparations as input states and the combined protocol as one fixed measurement must give them mutually orthogonal supports. Each correct effect is identity on its own support and zero on the other seven. This requires at least eight dimensions. A classical label suffices. The experiment establishes an active phase measurement and a transferable work comparison. It does not establish complementary quantum measurements, proper time, a flight duration or the energy of an excitation.
 
+With continuing changes to the fast payments, a [longer intervention](blind/README.md) lets P recover the slow response from thirteen intake sizes. The 72-turn tie breaks on the last reading. Changing only H's share shifts H's dates while P's thirteen answers stay fixed.
+
 ## Replay
 
 Run `python3 -IBS read.py` and `python3 -IBS test_turn.py` here. Both archives cover 16 active and 16 passive histories each. The replay verifies 618,808 and 619,808 delivered payments respectively and 1,296 purchase checkpoints for both buyers on the first active histories. For native reproduction run `python3 -IBu acquire.py` and `python3 -IBu acquire.py --balance` in the [native environment](../../../README.md#replay). Both work orders and registrations must agree. The service limits only locate groups in the observers' books.

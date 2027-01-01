@@ -3,7 +3,7 @@
 from itertools import product
 
 
-def wheel(chart, p, m, b, n):
+def cycle(chart, p, m, b, n):
     """Reduce the two branch registers to their measured cycle. No date assigned."""
     a, c = chart[m][0], chart[b][0]
     assert p in a and b in a and sorted(c) == [-1, -1, m]
@@ -42,7 +42,12 @@ def wheel(chart, p, m, b, n):
             assert arm in states
             if (extra, leaf) == (1, 0):
                 assert j <= 4
-    return {weight(s): step(s)[1] for s in states}
+    return {weight(s): s for s in states}, step
+
+
+def wheel(chart, p, m, b, n):
+    states, step = cycle(chart, p, m, b, n)
+    return {a: step(z)[1] for a, z in states.items()}
 
 
 def window(wheels, phases, j):
