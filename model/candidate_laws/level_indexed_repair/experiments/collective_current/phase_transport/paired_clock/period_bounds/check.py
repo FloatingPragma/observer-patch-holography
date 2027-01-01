@@ -27,13 +27,17 @@ def comparisons(books, marks):
     return pairs
 
 
-def witness(edges, periods, strict, patterns=None):
+def witness(edges, periods, strict, patterns=None, extra=None):
     """For fixed integer periods, construct dates by raising lower bounds."""
     graph = defaultdict(dict)
+    extra = extra or {}
+    assert extra.keys() <= edges and all(m >= 0 for m in extra.values())
     for x, i, y, j in edges:
         k, r = divmod(i - 1, P)
         m, s = divmod(j - 1, P)
-        weight = k * periods[x] - m * periods[y] + int(strict)
+        weight = (
+            k * periods[x] - m * periods[y] + int(strict) + extra.get((x, i, y, j), 0)
+        )
         row = graph[x, r]
         key = (y, s)
         if key not in row or row[key] < weight:
@@ -67,7 +71,10 @@ def witness(edges, periods, strict, patterns=None):
         k, r = divmod(i - 1, P)
         return dates[x, r] + k * periods[x]
 
-    assert all(date(x, i) + int(strict) <= date(y, j) for x, i, y, j in edges)
+    assert all(
+        date(x, i) + int(strict) + extra.get((x, i, y, j), 0) <= date(y, j)
+        for x, i, y, j in edges
+    )
     for x, gaps in patterns.items():
         assert all(date(x, i + 1) - date(x, i) == gap for i, gap in enumerate(gaps, 1))
     return dates

@@ -72,3 +72,37 @@ def test_local_spacing():
     test = run_path(str(HERE / "return_phase/spacing.py"))
     assert test["local"]() == 24
     test["controls"]()
+
+
+def test_midpoint():
+    details = run_path(str(HERE / "midpoint/check.py"))["verify"]()
+    assert details["fractions"] == (Fraction(3, 100), Fraction(51, 100))
+    assert details["matched flight"] == Fraction(816, 10000)
+    for q in (19, 22, 25, 28):
+        assert details[q] == (4845, 2109)
+
+
+def test_clock_with_hidden_positions():
+    extra = run_path(str(HERE / "return_phase/extra_memory.py"))
+    assert extra["local"]() == 24
+    assert extra["shared"]() == 6
+
+
+def test_stationary_windows():
+    windows = run_path(str(HERE / "whole_windows/check.py"))
+    windows["controls"]()
+    hits = {5: 0, 202: 0}
+    seen = 0
+    for held in (True, False):
+        for (level, _, _), stats in windows["audit"](held).items():
+            hits[level] += stats["match"]
+            seen += stats["source readings"]
+    assert hits == {5: 80, 202: 640}
+    assert seen == 1152
+
+
+def test_four_operation_bound():
+    bound = run_path(str(HERE / "midpoint/energy/check.py"))
+    assert bound["evidence"]() == [5, 2, 0, 1, 5]
+    grid, error, _ = bound["certify"]()
+    assert grid - error > Fraction(1017, 1000)

@@ -4,6 +4,8 @@
 
 [Measured pair](README.md) · [Exact tests](spacing.py) · [Order constraints](../period_bounds/README.md) · [Uniform-step result without minimality](ENERGY.md)
 
+With [extra memory](BOUND.md) the unequal minimum drops to 7.5 at sixteen dimensions. An upper bound of 9.5 alone would therefore be insufficient without the dimension assumption.
+
 ## 2a · What A distinguishes
 
 Use the first 27 receipts of 65180 on the bounded 202 trains, masks 3, 6, 9 and 12, with and without the standing comparison. At each receipt record the payer slot and the number of consecutive receipts up to and including this one since the last issue. These are already in A's book. No future entry is needed. The word repeats after twelve credits in every retained window.
