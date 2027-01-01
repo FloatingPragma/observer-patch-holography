@@ -13,3 +13,7 @@ Repeat the three purchases on B and C without changing the grants, intervention 
 3. At 54, receipts 55, 63 and 79 are respectively the eighth, eleventh and seventeenth payments from 75 counting from the cut. Equal pulse spacing would therefore give three on every purchase. Count every receipt from 75, including those inside a larger intake.
 
 Retain failures of the payments, the comparisons and the timing assumptions separately. A difference of reports supplies a possible clock input. It does not establish a physical rate. The final law remains open.
+
+## Direct check of a later payment
+
+On A there is a second outcome. At 75[90], ask whether 112 has already recorded receipt 33. If it has, take the registered report of 75 at 112[33]. Predict **48 at 75[91]** if the report reaches 83 and **54** otherwise. Count a missing report as a miss. Test this on the same six B and C purchases. This prediction was written after the native replay was started and before reading the B and C registration results. The A readings suggested it. The detector at 75 would need the answer forwarded with the returned mark.
