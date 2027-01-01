@@ -40,15 +40,6 @@ def collect(callers):
             case = dict(past=past, probe=probe, trains=tests)
             assert data.setdefault(str(h), case) == case
             print("Earlier payer", h, "reverse", reverse, flush=True)
-            for caller in callers:
-                rows = {h: [] for h in (14, 31, 46)}
-                for item in [probe]+tests[str(caller)]:
-                    prev = item["purchase"][0]
-                    for dest, t, a, b in item["arrivals"]:
-                        if dest in rows:
-                            rows[dest].append((prev,t,a,b))
-                        prev = dest
-                print(caller, [(home,len(row),row[:5]) for home,row in rows.items()])
     assert N["collect"](reporter=25, follow=follow) == C["load"]("../books.json.gz")
     assert len(data) == 3
     return json.dumps(dict(trials=data, roster=roster), sort_keys=True, separators=(",", ":")).encode()
@@ -57,9 +48,10 @@ def collect(callers):
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. --record creates the archive once.")
-    path = HERE/"relay.json.gz"
-    raw = collect((7, 52))
-    if sys.argv[1:]:
-        with path.open("xb") as out:
-            out.write(gzip.compress(raw, mtime=0))
-    assert raw == gzip.decompress(path.read_bytes())
+    for name, callers in (("relay", (7, 52)), ("relay_held", (18, 16, 33, 35, 79))):
+        path = HERE/(name+".json.gz")
+        raw = collect(callers)
+        if sys.argv[1:] and name == "relay_held":
+            with path.open("xb") as out:
+                out.write(gzip.compress(raw, mtime=0))
+        assert raw == gzip.decompress(path.read_bytes())
