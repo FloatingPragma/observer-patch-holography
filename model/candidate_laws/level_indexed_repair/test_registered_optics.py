@@ -81,3 +81,15 @@ def test_job_location_and_echo():
         "paired": 416,
         "outside": 16,
     }
+
+
+def test_choice_before_first_payment():
+    readings = run_path(str(PEER / "choice" / "read.py"))["check"]()
+    assert readings == {mount: [2, 2, 1, 4] for mount in ("4/1", "5/1", "6/-1")}
+
+
+def test_repeated_drive():
+    readings = run_path(str(PEER / "periods" / "read.py"))["check"]()
+    assert readings["WWP"][1:] == ((20, 12, 4), (9, 3, 9))
+    assert readings["WPW"][1:] == ((20, 12, 4), (9, 9, 9))
+    assert readings["ZZP"][1:] == ((4, 12, 20), (9, 3, 9))
