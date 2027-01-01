@@ -108,3 +108,6 @@ with the reference native build and NumPy to reacquire both service
 orders. The original probe words match the census after stripping
 the earlier monitor labels. The unmarked follow-ups use the same
 repair. No scheduler duration is assigned to an observer.
+
+[Predicting the next contact](RELAY.md) tests later receipts on
+three earlier relay preparations with identical opening reports.

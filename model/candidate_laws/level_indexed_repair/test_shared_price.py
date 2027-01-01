@@ -35,3 +35,7 @@ def test_independent_speeds_and_clock_ratio():
 def test_first_report_geometry_and_delayed_replacement():
     run_path(str(READERS/"survey/ruler.py"))["check"]()
     run_path(str(READERS/"survey/volume.py"))["check"]()
+
+
+def test_relay_history_and_next_contact():
+    run_path(str(READERS/"survey/relay.py"))["check"]()
