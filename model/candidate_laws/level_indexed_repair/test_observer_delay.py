@@ -18,3 +18,14 @@ def test_delivery_totals_at_18():
 
 def test_waits_at_23():
     run_path(str(ARRIVAL / "waits.py"))["check"]()
+
+
+def test_reply_direction_and_entropy_rate():
+    path = (
+        Path(__file__).parent
+        / "experiments/source_cone_geometry/free_release/ow26_closure"
+        / "enclosed_current/free_path/source_cycle/order_entropy/region"
+        / "recurrent/clocked_sky/boundary_capacity/area_reading"
+        / "survey_geometry/modular_cost/reverse_clock.py"
+    )
+    run_path(str(path))["check"]()
