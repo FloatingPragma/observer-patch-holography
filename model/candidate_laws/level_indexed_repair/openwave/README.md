@@ -8,6 +8,8 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**Can handling alone explain the change in delay (OW-26 and OW-27)?** With regular pulses [one release](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/FLIGHT.md) forces a change in flight time exceeding 2/7 of a period at 170. The signed order alone leaves physical duration open.
+
 **Can two regular clocks keep the same delivery times (OW-26 and OW-27)?** [A sharp comparison at 131 and 170](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/README.md) forces a change exceeding 8/15 of a period at 131 across the tested menu if the rate ratio transfers. The clocks and the change in handling require independent checks.
 
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.

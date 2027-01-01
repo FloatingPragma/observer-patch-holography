@@ -9,6 +9,7 @@
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
 | [How much of D to remember](control_path/partitions/README.md) | On five changes of drive, every deterministic summary retaining B given its neighbours gains entropy somewhere. | The summary uses the four last doors. The fixed work section and the admissible variations need physical calibration. |
+| [Timing from issue to receipt](transit/intake/dial/returns/peer/drift/pulses/FLIGHT.md) | An extra buyer reverses which of two intervals at 170 contains the other. Two releases force the full set of clock and flight bounds. | Physical rate transfer is open. |
 | [Regular pulses and delivery](transit/intake/dial/returns/peer/drift/pulses/README.md) | With a common period ratio on 2,664 purchases the delay range plus twice the two maximum pulse errors must exceed 8/15 of a period at 131. | Delivery between intake closes includes handling. |
 | [A sharp error limit at 131](transit/intake/dial/returns/peer/drift/README.md) | With delay variation bounded by 2 percent of the first return, the second takes at least 5/2 or at most 159/70 first returns on the 31 pair. | The listed interval comparisons require independent rate calibration. |
 | [A clock test with three payments](transit/intake/dial/returns/peer/relay/PULSES.md) | With repeatable delay, at least one of 131 and 170 must see a change of at least one ninth in mean pulse spacing. On 48 new purchases the wider equations predict twelve short and thirty-six long intervals. |

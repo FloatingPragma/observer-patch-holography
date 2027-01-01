@@ -4,6 +4,8 @@
 
 [Two observers’ records](../../relay/README.md) · [Earlier three-payment comparison](../../relay/PULSES.md) · [Integer dates](dates.json.gz) · [Exact replay](check.py) · [A different result for the 407 comparisons](WEAK.md)
 
+For the time from actual issue to receipt, [two purchases fix a different sharp bound](FLIGHT.md).
+
 ## What the observers compare
 
 Use the moved A, B and C preparations after 18’s lifetime receipt 57. A purchase gives one unit to each of the indicated additional buyers. The letter before a slash names the preparation. The following pulse names refer to the same two readers on every preparation.
