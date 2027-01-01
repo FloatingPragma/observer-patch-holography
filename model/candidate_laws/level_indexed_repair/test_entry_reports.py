@@ -49,3 +49,7 @@ def test_contact_geometry_and_consecutive_forecasts(monkeypatch):
 
 def test_six_work_ranges_predict_two_independent_return_counts():
     run_path(str(ROOT / "mixed.py"))["check"]()
+
+
+def test_equal_volume_survey_bounds_pair_entropy():
+    run_path(str(ROOT / "equal_volume/gain.py"))["check"]()
