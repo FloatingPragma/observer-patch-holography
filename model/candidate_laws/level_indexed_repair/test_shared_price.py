@@ -173,3 +173,8 @@ def test_intake_clocks_and_the_unseen_receiver():
     path = HERE / "tidal_shape/loops/transfer/return/phase/funds/forecast"
     for name in ("ordering/read.py", "lag/read.py", "lag/chart.py", "lag/single.py"):
         run_path(str(path / name))["check"]()
+
+
+def test_counts_and_last_exits():
+    path = HERE / "tidal_shape/reply_area/four/turns/read.py"
+    run_path(str(path))["check"]()
