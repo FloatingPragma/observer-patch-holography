@@ -2,6 +2,8 @@
 
 **2a and 2b · Driven level-indexed repair v0.1 · Two bounded Level 202 collars.** Yes. Two programs give different answers to a paid question halfway through. Leave the question out and all ten signed books can be identical. Move just one grant and only Z can tell which path was taken. All three experiments give the same final answer at N.
 
+The [local trigger experiment](local/README.md) lets N, P and Z use their own receipts to decide when to ask.
+
 [Replay the path comparison](https://ldc.floatingpragma.ai/?view=openwave&experiment=middle-inquiry)
 
 [Native records](books.json.gz) · [Reader and ledger audit](read.py) · [Acquisition](acquire.py) · [Finite check](strict.py)
