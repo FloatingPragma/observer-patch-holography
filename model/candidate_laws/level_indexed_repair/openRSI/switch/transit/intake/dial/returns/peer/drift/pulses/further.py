@@ -1,5 +1,6 @@
 """Replay further grants, the transferred offset and two repeated buyer experiments."""
 
+from bisect import bisect_right
 from graphlib import TopologicalSorter
 from gzip import decompress
 from hashlib import sha256
@@ -125,6 +126,16 @@ def paired_predictions(cases, low, high):
     print("Matched 131 and 170 reports. First distinguishing 135 mark at 170[101].")
 
 
+def dispatch_only(row, prefix):
+    # Number of issues to 170 in the reached prefix at 135.
+    a, b = prefix
+    assert all(t < u for t, u in zip(b, b[1:]))
+    x = [129 + 46 * i + 72 * bisect_right(b, n) for i, n in enumerate(a)]
+    y = [112 * j for j in range(1, len(b) + 1)]
+    assert all(not j or y[j - 1] < x[i] for i, j in enumerate(row[2]))
+    assert all(not j or y[j - 1] > x[i] for i, j in enumerate(row[3]))
+
+
 def panels():
     raw = decompress((HERE / "payer.json.gz").read_bytes())
     assert sha256(raw).hexdigest() == P["DIGEST"]
@@ -143,6 +154,9 @@ def panels():
             high.update(hi)
             na, nb = prefixes[group][key]
             assert nb[0] == 4
+            dispatch_only(row, (na, nb))
+            if group == "0" and key == "C/10":
+                assert row[3][37] == 44 and bisect_right(nb, na[37]) == 43
             if group == "4" and key == "A/27-29-46-71":
                 assert (10, 14, 2) in hi
             if key == "A/long6-0":
@@ -151,6 +165,7 @@ def panels():
                 assert na[27] == 194 and nb[32] == 196
                 assert (27, 33, 2) in hi
 
+    assert "C/10" in prefixes["0"]
     tariff = []
     pairs = {}
     assert all(
@@ -176,6 +191,7 @@ def panels():
             low.update(lo)
             high.update(hi)
             # A common price rule on the signed prefix, with the same upper cap.
+            dispatch_only(row, (a, b))
             if group == "payer_marks":
                 assert b[0] == 4
             if group == "further":
@@ -187,6 +203,9 @@ def panels():
                 assert all(mapped[1][j] == 2 * (j + 1) for j in range(len(b)))
                 tariff.append(bounds(*P["constraints"](row, mapped), 26))
                 if u in (27, 31):
+                    assert b[31:34] == [188, 194, 200] and [
+                        bisect_right(b, n) for n in a[26:29]
+                    ] == [32, 33, 34]
                     assert [mapped[0][i] - mapped[0][i - 1] for i in (27, 28)] == [2, 2]
                 assert key == f"B/further7-{u}" and r["start"]["135"][0] == 21
                 marks_at_b(w, marks["135"]["170"], b)

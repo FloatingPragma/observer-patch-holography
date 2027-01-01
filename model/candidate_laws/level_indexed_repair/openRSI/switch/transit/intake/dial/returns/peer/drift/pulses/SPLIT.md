@@ -49,6 +49,12 @@ Charge 26 per entry. If entry two is the first dispatch to 170, thereafter charg
 
 On the 3,275 and twelve concentrated settings the first dispatch is fourth. All dates stay fixed. On the twelve further settings it is second, following an issue to 100. The exact common offset interval on these twelve becomes $(128,146)$. Every pulse order still holds. On both 27 and 31 there are two charged entries in each interval, predicting half on both. The extra entries 195 and 196 are a receipt from 170 and an issue to 174. Neither earns a charge. The switch was chosen after comparison. It is a rival on the two trains, with no claim about a third clock or the continuing unit grants.
 
+### A rival for every finite menu without a price cap
+
+Count only 135's issues to 170 in the reached prefix. On every $A_i\prec B_j$ this count grows by at least one by [direct delivery](FURTHER.md#why-a-mark-suffices-at-170). On every $B_j\prec A_i$ it cannot decrease. Hence for **any finite menu** with positive local rates one sufficiently large offset clears all lower limits and one sufficiently large price then clears every upper limit. No buyer or special entry number is needed. This argument only dates pulses.
+
+At $P=46,Q=40,a=129$ a price of 72 per such issue works on all 3,275 plus 24 purchases. At 71 it fails on C with ten extra each. There $A_{38}\prec B_{44}$, the count rises from 43 to 44 and the two dates would tie. Both 27 and 31 in our two-trial comparison have the relevant issues at 188, 194 and 200. Both middle prefixes include exactly 33 such issues, so the halves agree on both trials. Further finite pulse orders alone cannot exclude this family while allowing the price and offset to grow. A separately justified bound, an independent interval or the [requirement of one calibration over continuing histories](RATES.md) can change the conclusion.
+
 ## A control available on the mutual registration
 
 Move the single extra unit to 5 or 12. At $A_{29},A_{30},A_{31}$, credits 124, 127 and 129, all 211 signed entries through the third stop still agree. At credit 126 the mark from 170 splits for the first time, **104 on 5 and 103 on 12**. The two triples of lengths are $(200,212,218)$ and $(200,206,218)$. The first fraction is above half on 5 and below half on 12 at any positive linear prices, even chosen separately. With the common lower bound on $C/P$ their difference exceeds $24/91$. A mark from the same peer now suffices.
