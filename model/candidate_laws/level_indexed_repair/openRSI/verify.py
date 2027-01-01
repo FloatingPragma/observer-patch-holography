@@ -106,6 +106,7 @@ def main():
     run("switch/transit/intake/dial/returns/peer/relay/contact/outside.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/panel.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/challenge.py")
+    run("switch/transit/intake/dial/returns/peer/relay/contact/waiting.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/paths.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/check.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/memory.py")

@@ -18,6 +18,8 @@
 
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.
 
+**How do later receipts affect timing (OW-26 and OW-27)?** [Six checks](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/WAITING.md) allow separate delays for each issue position and list of later payers. For five trials the short waits suffice to force 13/2. For the sixth the remaining premise is one weighted comparison of two changes. The records alone leave the physical rates open.
+
 **Which timing conclusion needs more than the three payments (OW-26 and OW-27)?** [Eleven signed books](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/ELEVEN.md) give a conditional ratio of 13/2 when 96 gets an extra unit. Preserving causal order and just the three selected delays allows any common positive ratio. On six 168 loads two assignments respect the order and give 4268/808 versus 13/2 at 170. The phase comparison needs an independent rate standard.
 
 **Which clocks disagree when one grant changes (OW-26 and OW-27)?** [Four early entries](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/README.md) predict a shared count on 2,904 comparisons. With an extra unit at 77, repeatable delivery delays predict an interval ratio of 4 at 170. Regular pulses predict 5 and a constant duration per exchange of 77 with 106 predicts 6 or 13/2. An independent duration reading is still needed.
