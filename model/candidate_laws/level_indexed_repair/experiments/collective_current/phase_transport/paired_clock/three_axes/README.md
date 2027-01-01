@@ -2,6 +2,8 @@
 
 **Level-indexed repair v0.1 · 2a and 2b.** On a bounded Level 202 preparation, B used four credit marks from its neighbour U to predict **160 of 160** later detector answers. On the complete Level 5 comparison the same forecast got **112 of 160**. U’s rhythm survived there. B stopped seeing the predicted three-payer groups.
 
+A second [prospective check](#where-the-three-payer-reading-fails) on a fresh whole Level 5 panel predicted **160/160** later two-payer groupings with the same decoder and all **48** missed triples.
+
 This gives an operational calibration between two local counts. It also identifies an earlier record that explains a striking apparent phase reversal. The [joint measurement proof](JOINT.md) rules out one proposed quantum clock without assuming how much time a receipt takes.
 
 ## The prediction made before the new runs
@@ -32,6 +34,14 @@ For example, on opening 6 on the patch B sees **2, 5, 7, 10** at its own credits
 
 On the patch each U payment comes one credit before the sign. By then B’s other entries can already constrain that answer. On Level 5 only 48 payments arrive strictly before their sign, and all 48 precede missed positive signs. The later forecast from the first four marks avoids this timing ambiguity. B could also extrapolate its first four signs on the patch. Comparing the marks matters because on Level 5 it separates the repeatable source reading from the lost detector response. The data do not localize the cause of that loss.
 
+## Where the three-payer reading fails
+
+The first archive suggested a simpler question. For three successive receipts grouped by B’s own count, are the **first two** consecutive operations? B can tell by the second receipt. The [follow-up plan](PAIR_PLAN.md) fixed that question and the exact intervening issues before taking [32 more complete Level 5 openings](pair.json.gz). Use orientation 0, increasing priority, B=1937 and U=2032. C=1934 in the matched comparison. Keep the same decoder and the original triple criterion.
+
+With only the first four U marks, B correctly forecast **160/160** later pairs. The triple forecast remained **112/160**. On all 48 misses, B received the first two payments consecutively, issued two payments, then received the third. Across all nine groups per opening the predicted numbers of issues between the first and second, then second and third receipts matched **288/288**. No duration is assigned to those issues. Moving the predicted sequence forward one place gave 80/160 pairs in a retrospective control.
+
+**How much information is necessary?** On each of the three increasing-priority U–B panels the same 160 pair predictions hold. The first three U marks alone permit at most **144/160**. Even B’s complete retained local operations and marks through credit 10 give that same ceiling. Group the openings by the available book and choose the majority answer separately for each future question. For each q and q+4 with bit 4 initially absent, the books agree but the later pair at credits 22 and 23 changes. The 16 ties cost one error each. The fourth U mark differs by one in every pair and lets the fixed decoder attain 160/160. This gives an exact information threshold on the tested openings. U itself had the distinguishing information earlier.
+
 ## A second answer at fixed earlier readings
 
 For this comparison use C–B. On B’s own credit t read X from the triple ending there, Y from the triple three credits earlier and Z from the latest positive C mark. Z is positive for multiples of three, negative for remainder one. C’s own triple sign at its credit t agrees in all sampled cases. Equal indices label the comparison and impose no simultaneity.
@@ -53,8 +63,8 @@ For the new U–B registration all 16 pairs per level still have identical retai
 | Decreasing priority | 24 | 27 | 27 |
 | Increasing priority | 24 | 24 | 27 |
 
-The gains between operations 48 and 50 and between 50 and 52 are 3 then 0, or 0 then 3. The nine U→B dispatches retain the same local operation and credit counts. The gain dates a change in U’s information. Treating that gain as elapsed time would assign zero to a strictly ordered span. The interval ratio and the [midpoint](../midpoint/README.md) remain conditional.
+The gains between operations 48 and 50 and between 50 and 52 are 3 then 0, or 0 then 3. The nine U→B dispatches retain the same local operation and credit counts. The gain dates a change in U’s information. Treating that gain as elapsed time would assign zero to a strictly ordered span. The [independent timing check](../period_bounds/dispatch/OFFSETS.md#change-which-receipt-brings-the-news) permits either ordering of the two U gaps under increasing priority. The interval ratio and the [midpoint](../midpoint/README.md) remain conditional.
 
 ## Replay
 
-Run `python -IBS read.py` and `python -IBS certificate.py` here with Python 3.11 or later. They check the hashes of the [original](../circuit_train.json.gz), [additional orientations](../return_phase/held.json.gz) and [new archive](new.json.gz). With the law’s dependencies and a C compiler, `python -IB acquire.py` reproduces the new archive and `python -IB dispatch.py` verifies the extra registration and its recorded marks. Both traversals run to settlement and check the retained prefixes. The evidence concerns those prefixes on prepared trials. A patch is not the complete Level 202 sphere. The counts are exact comparisons with shared preparations, with no estimate of a population frequency or a physical second.
+Run `python -IBS read.py` and `python -IBS certificate.py` here with Python 3.11 or later. They check the hashes of the [original](../circuit_train.json.gz), [additional orientations](../return_phase/held.json.gz) [first prospective archive](new.json.gz) and [pair follow-up](pair.json.gz). With the law’s dependencies and a C compiler, run `python -IB acquire.py` to reproduce the first prospective archive. Add `--pair` for the fresh Level 5 set. Running `python -IB dispatch.py` verifies the extra registration and its recorded marks. Both traversals run to settlement and check the retained prefixes. The evidence concerns those prefixes on prepared trials. A patch is not the complete Level 202 sphere. The counts are exact comparisons with shared preparations, with no estimate of a population frequency or a physical second.
