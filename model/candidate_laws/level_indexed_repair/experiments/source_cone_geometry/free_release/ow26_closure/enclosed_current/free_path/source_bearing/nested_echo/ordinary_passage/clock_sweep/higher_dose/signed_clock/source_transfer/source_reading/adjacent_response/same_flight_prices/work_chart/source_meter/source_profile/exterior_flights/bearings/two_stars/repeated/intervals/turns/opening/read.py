@@ -59,7 +59,7 @@ def limits():
             BASE["extend"](todo, dates, sent, incoming, 0, False)
 
 
-def opening():
+def opening(grids=GRIDS):
     raw = decompress((HERE / "books.json.gz").read_bytes())
     assert sha256(raw).hexdigest() == DIGEST
     data = json.loads(raw)
@@ -84,7 +84,7 @@ def opening():
             (1, 1), (2, 4), (1, 7), (2, 10)]
         _, incoming, todo = BASE["project"](w, sent, (1, 2))
         for T, phase, strict in ([(6, p, False) for p, _, _ in LIMITS]
-                                 + [(t, p, True) for t, p, _, _ in GRIDS]):
+                                 + [(t, p, True) for t, p, _, _ in grids]):
             if strict and 2*(phase[3]-phase[2]) <= T:
                 continue
             times = {}

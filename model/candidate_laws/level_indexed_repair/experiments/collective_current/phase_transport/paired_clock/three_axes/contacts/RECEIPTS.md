@@ -2,7 +2,8 @@
 
 **2b · Level-indexed repair v0.1.** On the [four-payment loop](README.md)
 one of the three observers must assign consecutive receipt
-intervals differing by a factor greater than **2.6** if their
+intervals differing by a factor greater than **2.6** at
+setting (1,3,4) if their
 paths maximize proper time. Their rates may drift throughout
 the comparison. With repeating gaps the sharp lower limit is
 \(1+\sqrt3\), about 2.732. Both statements concern the
@@ -128,21 +129,90 @@ between the 72 assigned dates and extension at the ends.
 Taking differences on this line satisfies G = 1 because all
 the omitted path segments have nonnegative duration.
 
+## Changing only the intake order
+
+On complete Level 5 the original train has \((c,s,r)=(2,4,6)\).
+It allows exactly equal receipt intervals in a common unit.
+On bounded Level 202 the original train has \((1,3,4)\).
+The [other priority lists](PLAN.md) put the same payments in
+a different order within an intake. Both panels then give
+**the same answer at each fixed order**. The different original
+results cannot by themselves identify a dependence on scale.
+
+Suppose the triples repeat, G = 1 and handling takes positive
+time. The readers may have different periods. The sharp results
+for the first 48 operations per reader are
+
+| Order, taking the first applicable row | Number | Infimum of q | Attained |
+| --- | ---: | ---: | --- |
+| (1,3,4) | 1 | \(1+\sqrt3\) | No |
+| \(c+s<5\) or \(r=4\) | 7 | 2 | No |
+| \(c+s>5\) and \(r=6\) | 3 | 1 | Yes |
+| Remaining orders | 7 | 1 | No |
+
+**Why the lower limits change.** Use the [four matches](README.md)
+with the actual arrival positions. The first \(m=s-2\) gaps at S
+enclose the last \(a=3-c\) within-block gaps at C. From C3 to
+the next Cc the other \(3-a\) gaps at C enclose the remaining
+\(3-m\) gaps at S. For the R comparison use S4 to the next S1,
+so \(m=1\) and \(a=6-r\). From R6 to the next Rr the other
+R gaps enclose the first two gaps of the next S block.
+
+Write X, Y for the indicated S span and its complement and
+A, U for the other reader's inner span and its complement.
+For \(a>0\), \(X>A\) and \(U>Y\), hence \(X/Y>A/U\).
+Equal gaps would give the ratios \(m/(3-m)\) and \(a/(3-a)\).
+They work only if \(m>a\) in **both** comparisons.
+
+If \(m=1,a=2\), the three gaps at each reader differ pairwise
+by at most q because the triple repeats. Thus
+\(q/2\ge X/Y>A/U\ge 2/q\), forcing \(q>2\).
+When both comparisons have this form, the joint bound above
+applies. Its limiting equality would require \(Gx=A\), which
+the positive handling on the first path excludes.
+
+**How to approach the limits.** For the 17 orders other than
+(1,3,4), put L = 2 if \(c+s<5\) and 1 otherwise. Put H = 2
+if \(r=4\) and 1 otherwise. Choose a small positive e. Set
+\(d=0\) in the three attainable cases and \(d=2e\) elsewhere.
+Use period \(L+1+H+2d\) at all three readers.
+
+* Give S1, S3 and S4 the dates \(0,L+d,L+1+d\).
+* Put C3 at the date of Ss minus e. Space C1, C2 and C3 one unit apart.
+* Put Rr at the date of S4 plus e. Space R4, R5 and R6 one unit apart.
+
+The three S gaps are \(L+d,1,H+d\). C and R each have two
+unit gaps and a third equal to the period minus two. At most
+one of L and H is two. This yields exactly the limits in the
+table as e decreases to zero.
+
+For every order [the checker](receipts.py) compares the books
+with the original train and includes all recorded matches and
+positive reports. It compares dates by constant term first,
+then coefficient of e. There are finitely many comparisons,
+so the strict orders hold together for all sufficiently small
+positive e. Every dated receipt comes strictly after the latest
+dated receipt in its recorded past. The undated operations fit
+between the anchors in any compatible order. This proves
+feasibility for the order test, leaving instrument calibration open.
+
 ## A different choice of tick survives
 
 Mark only the first receipt in each uninterrupted run of
 receipts. Give the same nine positions, in the order above,
 dates 0, 1, 2, 3, 5, 6, 7, 8, 9 and repeat after ten.
-The same interpolation works. S marks 0 and 5, C marks 1
+At (1,3,4) the same interpolation works. S marks 0 and 5, C marks 1
 and R marks 7. Each reader now has exactly equal intervals
-between its marks. The individual receipts within each run
+between its marks, five units for S and ten for C and R.
+The individual receipts within each run
 still have different dates. The obstruction concerns a clock
 that assigns comparable intervals to **every** receipt.
 
 The line is an order witness. It supplies neither a measured
 global clock nor a reconstructed spacetime. The sharp limit
-uses repetition only over the selected 24 receipts. For
-varying gaps the 2.6 bound need not be sharp. The final law
-remains open.
+uses repetition only over the selected 24 receipts. The
+[calculation allowing drift](DRIFT.md) narrows the limit at
+(1,3,4) to between 2.7165368 and 2.7165369, and covers the
+other 17 orders. The final law remains open.
 
 Run `python -IBS receipts.py` in this directory.

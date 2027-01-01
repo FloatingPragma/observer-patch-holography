@@ -87,6 +87,12 @@ old direct flights would cost c+k−f. Thus **the old flight fraction
 cannot serve as a minimum here**. The
 comparison establishes no clock for an isolated free return.
 
+If one also asks P to [explain the grant by one flight](../../../../../../../../../../../../../../../../../../../../../../../particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/pause/FLIGHT.md#do-these-clocks-transfer-to-the-source-measurement),
+both 59-position solutions fail the interval test. A 61-position
+clock fits the 34 grant comparisons and these source books with
+different delivery times. The recorded proportions still leave
+every open subinterval of the old flight range possible.
+
 Run `python3 -IBS read.py` to check the [records](books.json.gz)
 and the original transfers. Run `python3 -IB acquire.py` with the
 reference simulator to rebuild the source, verify the original

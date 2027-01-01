@@ -39,6 +39,7 @@ def phases(row, sites):
             ports[u, v] = ((ROSTER[u][0].index(v)-hand) % 3, 3+ROSTER[u][1].index(v))
     assert all(ports[e] == (2, 4) for e in [(55, 74), (74, 55)])
     assert ports[7, 16] == (1, 4) and ports[16, 7] == (2, 3)
+    assert {ports[1, 2], ports[2, 1]} == {(0, 3), (2, 3)}
     return ports
 
 

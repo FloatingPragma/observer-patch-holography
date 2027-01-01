@@ -58,7 +58,7 @@ def settle(roster, sink, row, grants):
     return words
 
 
-def wider_clock(books, chart, period, phase, shift, flight):
+def wider_clock(books, chart, period, phase, shift, flight, strict=True):
     sent, _ = BASE["match"](chart, books)
     assert sent[16, 3] == (7, 2) and sent[7, 5] == (16, 4) and sent[16, 9] == (7, 8)
     _, incoming, todo = BASE["project"](books, sent, (16, 7))
@@ -69,7 +69,7 @@ def wider_clock(books, chart, period, phase, shift, flight):
             assert books[u][i] == c
             dates[u, i+1] = origin + turns*period + phase[c]
     assert all(dates[sent[k]]-dates[k] == flight for k in ((16, 3), (7, 5), (16, 9)))
-    BASE["extend"](todo, dates, sent, incoming, 0, True)
+    BASE["extend"](todo, dates, sent, incoming, 0, strict)
     return len(sent)
 
 
@@ -86,6 +86,13 @@ def check(period=28, phase=(0, 2, 6, 18, 20, 24), shift=-13, flight=1):
     for key, panel in data["panels"].items():
         books = replay(roster, data["sink"], panel["trial"], False)
         counts[key] = wider_clock(books, chart, period, phase, shift, flight)
+        # One flight per grant on P's books. Only the phase proportions transfer.
+        wider_clock(books, chart, 122, (0, 4, 30, 90, 92, 118), -49, 13)
+        wider_clock(books, chart, 102, (0, 2, 5, 57, 58, 61), -50, 3)
+        wider_clock(books, chart, 102, (0, 2, 5, 51, 64, 67), -56, 3)
+        wider_clock(books, chart, 102, (0, 2, 5, 57, 64, 67), -53, 6)
+        wider_clock(books, chart, 2, (0, 0, 0, 1, 1, 1), -1, 0, strict=False)
+        wider_clock(books, chart, 2, (0, 0, 0, 2, 2, 2), -1, 1, strict=False)
         blank = replay(roster, data["sink"], panel["control"], True)
         assert list(blank[16][:3]) == [0, 1, 3] and list(blank[7][:2]) == [3, 5]
     assert data["panels"]["3,3,0,0,0"] == data["panels"]["4,0,1,0,1"]

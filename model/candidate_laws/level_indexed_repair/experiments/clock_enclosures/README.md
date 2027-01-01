@@ -17,6 +17,10 @@ This is Level-Indexed Repair 0.1. The final law remains open.
 The measured enclosures leave the physical calibration of the
 reference and the motion of the readers open.
 
+[How much of a book does a clock need?](memory/README.md) tests
+whether a fixed local rule for receipt intervals survives new
+preparations on bounded Level 202.
+
 ## 2a · What the observers report
 
 A is register 0. B is a separate reader three or five working
