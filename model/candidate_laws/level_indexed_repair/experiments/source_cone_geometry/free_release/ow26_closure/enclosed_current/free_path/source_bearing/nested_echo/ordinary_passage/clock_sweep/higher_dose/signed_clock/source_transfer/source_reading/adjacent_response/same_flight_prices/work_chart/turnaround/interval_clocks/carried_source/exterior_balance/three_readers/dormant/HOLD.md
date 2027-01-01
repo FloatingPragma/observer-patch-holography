@@ -1,0 +1,5 @@
+# Transfer the forecast to the other relay
+
+**2a and 2b · Before paying 268.** On the same 72 calls use a fresh copy and direct the extra grant to 268 instead of 270. Pay 219 once and park there. The first issue at 268 during the probe should now go to the previously empty 323. If the old route never meets 268 the predicted route is unchanged. Otherwise keep just the old route to its first visit to 268 followed by 323. Compute every forecast from the earlier measured route. The controller still supplies the grant and withdrawal.
+
+On retained 7 expect 31 to keep its first report and neither of the targets to occur. On retained 52 expect the same first report and **14 alone**. Its fourth new receipt at position 94 precedes the visit to 268 at 132, ahead of 46’s third at 146. This would give all three outcomes for 52 with the same first report, even holding fixed the buyer and earlier source. The binary fact of an extra payment anywhere then cannot suffice. The matched control parks at 268 without paying 219.
