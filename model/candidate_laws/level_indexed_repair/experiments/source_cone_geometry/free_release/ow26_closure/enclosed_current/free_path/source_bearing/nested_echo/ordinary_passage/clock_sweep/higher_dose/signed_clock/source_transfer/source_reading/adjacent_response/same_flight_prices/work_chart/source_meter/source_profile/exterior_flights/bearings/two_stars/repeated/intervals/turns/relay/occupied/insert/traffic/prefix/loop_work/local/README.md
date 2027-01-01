@@ -91,6 +91,11 @@ the next payer differs. No prediction from that prefix can
 pick the right payer on both copies. Counting the identity
 of 81 as known is a real experimental assumption.
 
+[The next report at 7](transfer/OTHER_PATH.md) separates the two
+single payers at tick 265 if the subsequent supply is controlled.
+A further payment can hide the difference. Registering 176 on
+fresh copies distinguishes the two tested histories even then.
+
 ## When does 75 hear the answer?
 
 We [reserved a further return](RETURN.md) at 25 and 26 units.
