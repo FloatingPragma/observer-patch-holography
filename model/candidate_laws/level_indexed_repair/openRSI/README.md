@@ -114,6 +114,10 @@
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
 
+**When does a grant order become observable?** [Five preparations](shared_entropy/FIVE.md) suffice with all books, [nine](shared_entropy/HUB.md) with observer 0 alone. Both minima survive adaptive choices. [An earlier grant at 33](shared_entropy/ADVANCE.md) predicts the original exit count from two later totals at 7.
+
+**Can booking time be bounded locally?** The [serial device test](relay_work/SERIAL.md) gives the exact range of intake times at 38 compatible with a static line under two timing comparisons. A separate transmitter for collector payments changes the result.
+
 **Does it matter which histories we count?** [Four observers](shared_entropy/README.md) can hold all three work and purchase tables fixed and distinguish equal weights on histories from equal weights on grant orders. [One count at issue 109](shared_entropy/PROOF.md#a-short-reading-with-a-restricted-menu) tests the difference on four possible records. [Proof](shared_entropy/PROOF.md) · [Check](shared_entropy/count.py)
 
 **What does a timed reply measure?** [Two turnarounds](relay_work/REPLIES.md) resolve independent round trips through 23 given its local intervals and a receipt gap at 38. With receipt and issue origins separate, the [eight observers](relay_work/CYCLE.md) can still test a directional difference and one alternating sum. [Check](relay_work/replies.py)

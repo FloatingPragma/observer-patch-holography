@@ -11,6 +11,10 @@ These are conditional predictions per occurrence of the route. The second line c
 
 We ran [level-indexed repair v0.1](../../SPEC.md). The final law has not been found. The runs below establish what the observers can distinguish. The grant programs and the equal weights used in one control are supplied. Neither entropy rule has been derived as the physical sampling law.
 
+**Can the first history be assigned equal weight before and after a new comparison?** [Five repeated preparations](FIVE.md) let the readers recover every grant in order. Counting their joint books uniformly changes the original probabilities, with a ratio of 27/8 between histories that were equally likely under uniform first books. [Observer 0 alone](HUB.md) can recover the order in nine preparations. [One earlier payment](ADVANCE.md) per leaf already tests the balance of all 51 path frequencies through two count totals per changed start.
+
+**Can the books certify separate grants?** [Seven units admitted together at 0](ADMISSION.md) can reproduce the same four books as a cleared program. Eight cannot. The grant-order results above assume the stated source protocol.
+
 ## What the observers compare
 
 Use the [reversed Level 2 aperture](../../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/PATHS.md#which-readings-are-shared), seed 2026. Start with one resident at each working home. Clear one extra unit to 640 before granting another. Warm up at 7, 7, 33, 33, 65, 65. In the order 0, 7, 33, 65 the next doors are now 0000. At 0 the doors lead to 33, 7 and 65 in turn. At 33 and 7, doors 0 and 1 collect and door 2 pays 0. At 65 door 0 pays 0 and doors 1 and 2 collect.

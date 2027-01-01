@@ -72,6 +72,10 @@
 
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.
 
+**Can equal weights be used before and after a replay (OW-26 calibration)?** [Five starts](../openRSI/shared_entropy/FIVE.md) reveal the grant word. Uniform weight on these joint histories changes the first-run distribution. [One extra payment](../openRSI/shared_entropy/ADVANCE.md) tests the original frequencies. An independent source is still needed.
+
+**What would 38 have to record for a static line (OW-27 calibration)?** With the [serial intake model](../openRSI/relay_work/SERIAL.md), arrival for entry 10 must precede issue 9 by more than three fine units. Giving collector payments a separate transmitter defeats the bound.
+
 **Which entropy predicts the exit at 33 (OW-26 calibration)?** [Matching three tables](../openRSI/shared_entropy/README.md) fixes the work volume. Equal weights on distinct histories predict more exits through door 1 on a specified route than equal weights on grant orders. Observers 0 and 33 can test this together. The physical ensemble remains open.
 
 **Can the readers separate flight and handling (OW-27 calibration)?** [Two matched replies](../openRSI/relay_work/REPLIES.md) give sharp bounds on a four-receipt interval in units of a proposed uniform clock at 38. The [six-link comparison](../openRSI/relay_work/CYCLE.md) can test reciprocity without common clock origins. The durations and the propagation interpretation are conditional.
