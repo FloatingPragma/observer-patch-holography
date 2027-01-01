@@ -24,6 +24,8 @@
 
 **Which delay is fixed?** In [two registered returns](../openwave/ordinary/two_echoes/README.md) X has the same complete journal. A fixed delay from the last sending credit requires two different ratios of successive intervals. Fixed travel times from actual issues fit both records.
 
+**Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
+
 **Can a single release supply the frequencies?** [A counts entrances from P](community/path/README.md) and sees all 21 door triples once per tour. Seven attempts, scored for a reply or its absence, let A predict C’s numbered door when reached. Every receipt taken together would give different weights.
 
 **Can exterior observers recover the preparation without a prior?** On two L+ and one Z+ enrollment [two added settings](community/IDENTIFY.md) predict J's comparison at receipt six. Three determine all 64 frequencies. Both bounds are tight for fixed direct settings with one registered writer.
