@@ -96,10 +96,10 @@ def inspect(rows, writers, donors, vertex):
             # The word at each observer depends on at most one side.
             assert any(
                 all(
-                    rows[k][i].get(h) == rows[l][i].get(h)
+                    rows[k][i].get(h) == rows[other][i].get(h)
                     for k in ALL
-                    for l in ALL
-                    if k[j] == l[j]
+                    for other in ALL
+                    if k[j] == other[j]
                 )
                 for j in (0, 1)
             )

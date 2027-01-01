@@ -93,3 +93,8 @@ def test_acknowledgement_entropy_slope():
              /"work_survey/fixed_guide/volume_slice/joint_records/paid_marks/two_jobs"
              /"intervals/held_reference/product/regional_cut/saturation")
     run_path(str(stock/"read.py"))["check"]()
+
+
+def test_one_early_span_predicts_six_later_intervals():
+    for name in ("anchor.py", "bypass.py"):
+        run_path(str(HERE/"tidal_shape/loops"/name))["check"]()
