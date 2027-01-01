@@ -4,6 +4,7 @@ from collections import Counter
 from dataclasses import replace
 from pathlib import Path
 from runpy import run_path
+from itertools import groupby
 import json
 from hashlib import sha256
 from gzip import compress, decompress
@@ -123,9 +124,51 @@ def audit():
     )
 
 
+def read_order(book):
+    """Only incoming vs outgoing and equality to the first payer are visible."""
+    i = 0
+    known = book[0]
+    assert known >= 3
+    signs = []
+    for incoming, entries in groupby(book, lambda x: x >= 3):
+        group = tuple(entries)
+        if incoming:
+            i += 1
+            assert group.count(known) == 1
+            if len(group) > 1:
+                assert known in (group[0], group[-1])
+                return i, known == group[0], tuple(signs)
+        signs.append((incoming, len(group)))
+    raise AssertionError("No shared intake")
+
+
+def priorities():
+    # Confirm the expanded first receipt carries no separate priority label.
+    frame = {}
+    for pr, h, fill, t, *_ in json.loads(decompress(OUT.read_bytes())):
+        key = tuple(h), tuple(fill)
+        assert frame.setdefault(key, t) == t
+    assert len(frame) == 36
+    totals = Counter()
+    prefix = {}
+    panel = D["S"]["D"]
+    for pr, pair, h, k, _, _, tests in panel["records"]():
+        for j, (raw, _) in enumerate(tests):
+            b = bytes.fromhex(raw[4])
+            step, guess, start = read_order(b)
+            assert guess == pr and panel["P"]["slots"](pr)[23][b[0] - 3] == 40
+            key = tuple(pair), tuple(h), k, j
+            assert prefix.setdefault(key, (step, start)) == (step, start)
+            totals[step] += 1
+    assert len(prefix) == 1620
+    assert totals == dict(enumerate((526, 602, 602, 674, 520, 306, 10), 2))
+    print("First shared intake at 23", dict(sorted(totals.items())))
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     if "--native" in sys.argv:
         native()
     audit()
+    priorities()

@@ -287,6 +287,7 @@ def check():
     for script in ("check.py", "control.py", "phases.py", "relay.py", "spacing.py"):
         run_path(str(HERE / "inquiry" / script))["check"]()
     run_path(str(HERE / "inquiry/arrival/read.py"))["check"]()
+    run_path(str(HERE / "inquiry/gateway/check.py"))["check"]()
 
 
 if __name__ == "__main__":

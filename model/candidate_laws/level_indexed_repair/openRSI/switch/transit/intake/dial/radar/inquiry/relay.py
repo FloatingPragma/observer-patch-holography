@@ -64,7 +64,7 @@ def alternatives(dates, paid, reciprocal):
         assert delays[3, 8] == 400 + (change if reciprocal else 0)
 
 
-def witness(books, paid, delay, gap, anchor=None, *, lead=None):
+def witness(books, paid, delay, gap, anchor=None, *, lead=None, clocks=None):
     # Each issue has one variable. A linked receipt uses the same variable
     # plus delay. Relax the adjacent inequalities within each local book.
     # Optional stricter test in spacing.py. All sponsor issues get dates.
@@ -83,7 +83,7 @@ def witness(books, paid, delay, gap, anchor=None, *, lead=None):
         for i, x in enumerate(b):
             if x < 3:
                 p = offsets[u] + i
-                if u in (0, 7) and (x == 2 or lead is not None):
+                if clocks is None and u in (0, 7) and (x == 2 or lead is not None):
                     turn += 1
                     if lead is None:
                         value = turn * 1000 - (500 if u else 0)
@@ -96,6 +96,12 @@ def witness(books, paid, delay, gap, anchor=None, *, lead=None):
                 assert i == r
                 line.append((offsets[v] + s, delay))
         lines.append(line)
+    if clocks is not None:
+        assert lead is None and anchor is None
+        for u, labels in clocks.items():
+            for (k, d), value in zip(lines[u], labels, strict=True):
+                assert fixed.setdefault(k, value - d) == value - d
+                times[k] = value - d
     if anchor:
         c, bt, x, y = anchor
         for i, t in [(c - 1, bt + x), (c, bt + y)]:
@@ -124,6 +130,8 @@ def witness(books, paid, delay, gap, anchor=None, *, lead=None):
     assert all(times[k] == value for k, value in fixed.items())
     if anchor:
         assert dates[4][c + 1] == bt + period + delay
+    if clocks is not None:
+        assert all(dates[u] == t for u, t in clocks.items())
     return dates
 
 
