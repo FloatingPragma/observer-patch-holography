@@ -6,6 +6,8 @@ With a common positive weighted average of ordinary midpoint areas and one posit
 
 [Signed books and surveys](budgets.json.gz) · [Exact certificate](thirty_eight.py) · [Volume classes](MIXTURE.md#all-changes-preserving-mean-volumes)
 
+[The passive control](PASSIVE.md) preserves the signed records of all four homes and the volumes but changes the registered internal contact. The fit here uses the registration.
+
 ## Which area differences are required?
 
 On the 36 selected marks per outlet, 33 starts the purchase and all three leaves last paid collectors. Each of the twelve closing settings occurs three times. The internal reading on the pair $\{0,j\}$ is the bit $D_j$ that 0 last paid $j$. It is one on twelve marks and zero on 24. With $C=0$ held fixed, the derivative of $H(Y_j\mid C)$ at balance is therefore $\ln 2$ times the derivative of the mean of $D_j$ over the full 108 marks.
