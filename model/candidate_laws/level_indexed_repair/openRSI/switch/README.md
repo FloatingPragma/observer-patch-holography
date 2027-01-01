@@ -6,6 +6,7 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [One bit from N](PAIRING.md) | With the leaf address it keeps 13/27 of the information about hidden changes of donor pairing. Three receipts with issues and address recover everything. | The three-receipt word alone and the address alone each miss both changes. |
 | [Three receipt clocks](RATIOS.md) | One of 5, 44 and 46 must have spread above 1 + √3 under fixed conversions. | Any pair alone admits all caps above two. The order supplies no duration unit. |
 | [One later sign at H](ARMS.md) | After one turn H can tell two controllers apart. Three early pairs identify all eight openings. | The four signs at a single start lose the distinction. |
 | [The turn at 231](IMMEDIATE.md) | Two immediate waits fix six receipt spans. Four fix three issue gaps as well. | Exterior dates and 47 other waits can miss the critical comparison. |

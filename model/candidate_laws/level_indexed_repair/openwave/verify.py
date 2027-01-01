@@ -72,6 +72,7 @@ def run():
         "../openRSI/community/path/turn/passive.py",
         "../openRSI/community/path/turn/check.py",
         "../openRSI/community/path/turn/gap.py",
+        "../openRSI/switch/pairing.py",
         "../openRSI/switch/ratios.py",
         "../openRSI/switch/immediate.py",
         "../openRSI/switch/memory.py",

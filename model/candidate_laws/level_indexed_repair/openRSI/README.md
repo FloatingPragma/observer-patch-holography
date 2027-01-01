@@ -2,6 +2,8 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Which changes of drive are invisible at the endpoints?** [One bit from N](switch/PAIRING.md) with the leaf address detects both hidden changes. Through three receipts the complete local word and the address together recover the command. [PC-000416](response/README.md) gives a separate precision theorem for calibrated quantum detectors.
+
 **How evenly could the clocks run?** [Two chains of deliveries](switch/RATIOS.md) force a spread greater than 1 + √3 at one of 5, 44 and 46 in comparable units. The bound is sharp over eight releases. Nine other clocks can each bound a ratio at 27.
 
 **What can H tell without seeing P’s book?** [Three early reply pairs](switch/ARMS.md) identify the opening. One later sign distinguishes two feedback rules giving the same four-sign statistics.
@@ -96,6 +98,7 @@ On the four U57 grant choices, [a change of registered clock](switch/CONTACT.md)
 
 | Public problem | What was established | Scope and outstanding check |
 |---|---|---|
+| [PC-000416 · Response precision](https://openrsi.foundation/openrsi-physics/commons/p/PC-000416/) | [A detector variance calibration](response/README.md) gives a sharp bound between the signed and activity limits. Even an initially blank counter with adaptive signed gains approaches it. | Fixed input, paired jumps and passive monitoring. The extremal examples allow parallel channels and arbitrarily high rates. [The N experiment](switch/PAIRING.md) tests information loss on a supplied drive. Physical rates and entropy remain open. |
 | [PC-000313 · Decoherence and low entropy](https://openrsi.foundation/openrsi-physics/commons/p/PC-000313/) | [Three identically coupled pointers](arrow/README.md) in one typical draw separate dephasing, persistent records and coherent fringes. [Withholding time](arrow/UNTIMED.md) costs an extra logarithmic number of label cells. Reading an internal clock removes that growing cost. | A counterexample to sufficiency in a supplied spin family. The physical macrospace, probabilities and autonomous clock of the repair law remain to derive. |
 | [PC-091658 · Adaptive equatorial measurements](https://openrsi.foundation/openrsi-physics/commons/p/PC-091658/) | [At four qubits](community/equatorial/README.md) adaptive phases cannot improve the fixed X test at any coherence. Two policy classes extend to every even size. | Arbitrary earlier feedback at larger even sizes remains open in part of the coherence range. |
 | [PC-091359 · Planar Bell correlations](https://openrsi.foundation/openrsi-physics/commons/p/PC-091359/) | [One arbitrary direction](community/CHORDS.md) may be omitted in the polygon bound. [Two restored settings](community/PAIR.md) give an exact nine-setting example valid against every finite Bob list. | Sufficient conditions on the lists. The full disk conjecture remains open. |
