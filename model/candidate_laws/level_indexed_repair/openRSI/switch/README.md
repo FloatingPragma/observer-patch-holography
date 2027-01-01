@@ -6,6 +6,9 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [One deposit at T](aperture/README.md) | On two tours covering 612,390 entrances, A, B and C find equal work volume and equal section at B. Both B entropies rise. | A and C keep their immediate contacts. The exterior trees change. |
+| [Two switches](control_path/README.md) | At the same contacts, 148 sweeps raise B's conditional entropy by 0.00049147 nats at fixed work volume and B section. [A separate arm test](control_path/CALIBRATION.md) distinguishes two surviving detectors. | The drive is supplied. Neither detector follows from the law yet. |
+| [Seven sections](sections/README.md) | In the four-reader chart one area conversion fits all four single-reader changes. | AB and CD see the same area change and opposite changes of joint entropy. |
 | [Two paths to D and back](RECIPROCITY.md) | A, B, C and D find the same 1, 3, 8 counts on either exit per 55 entrances. [One chart](GROUND.md) fits all six distances among the readers. | Treating the auxiliary ground as a fifth point fails in three dimensions. Reciprocity through a change of shape is still a hypothesis. |
 | [One bit from N](PAIRING.md) | With the leaf address it keeps 13/27 of the information about hidden changes of donor pairing. Three receipts with issues and address recover everything. | The three-receipt word alone and the address alone each miss both changes. |
 | [One date per intake](INTAKES.md) | The bound survives grouping at 5, 44 and 46. [Changing relative floors](BANDS.md) has a sharp limit even on moved A alone. | Grouping drops 1,066 intervals. A change in a minimum can also come from the local process. |
