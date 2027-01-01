@@ -86,3 +86,7 @@ def test_recurrence_checks_order_as_well_as_counts():
 
 def test_equal_response_distinct_payers():
     run_path(str(ROOT / "order.py"))["check"]()
+
+
+def test_two_remaining_phases():
+    run_path(str(ROOT / "phase.py"))["check"]()

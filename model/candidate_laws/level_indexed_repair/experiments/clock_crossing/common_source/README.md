@@ -2,7 +2,7 @@
 
 **Level-indexed repair v0.1 · Complete Level 0 · 1, 2a and 2b.** The final law remains open. On two fresh openings observer 3 predicted how many units its neighbours would spend. Their own books confirmed the amounts in two successive windows. The previous and current receipt identify a full turn while at least one neighbour keeps paying on every visit. This guarantee fails when supply thins.
 
-The [local calculation](PROOF.md) uses three calibrations and no external dates. The [interval proof](INTERVALS.md) gives error bounds with separated grants. A [pair of distant sources](ORDER.md) tests what the order of receipts adds to the response.
+The [local calculation](PROOF.md) uses three calibrations and no external dates. The [interval proof](INTERVALS.md) gives error bounds with separated grants. The [clock calibration](PHASE.md) identifies every positive table of prices on two successive receipt slots that passes the turn comparison. A [pair of distant sources](ORDER.md) tests what the order of receipts adds to the response.
 
 ## 2a · What 3 can measure without a later grant
 
@@ -27,7 +27,7 @@ The first equalities of cumulative issue counts up to the predicted displacement
 
 ## 2b · Clock comparisons
 
-**Previous payer.** At each receiver a nonincrease in the priority slot marks a new group when at least one common payer is present in every group. The [two-slot rule](slots.py) reads only those slots. The test compares it with group boundaries read separately from issues and with each continuously supplied payer's marks. Across 45 directed comparisons, all 1,135,044 marks covered by the initial supply agreed. The comparisons can overlap. At 3, even the best fixed prices on the six contact operations miss the supplied turn count by at least 243/1033 in relative error on one of the seven sets. This comparison of price rules was made after collecting the books.
+**Previous payer.** At each receiver a nonincrease in the priority slot marks a new group when at least one common payer is present in every group. The [two-slot rule](slots.py) reads only those slots. The test compares it with group boundaries read separately from issues and with each continuously supplied payer's marks. Across 45 directed comparisons, all 1,135,044 marks covered by the initial supply agreed. The comparisons can overlap. At 3, even the best fixed prices on the six contact operations miss the supplied turn count by at least 23.5% in relative error on one of the seven sets. This comparison of price rules was made after collecting the books.
 
 Outside that guaranteed window all 45 comparisons eventually missed a group. At 9 on 63430, credit 105,817 belonged to group 58,617 by intervening issues. The slot rule read 58,616. On 40 comparisons the later marks of the initially supplied payer also departed from the prediction.
 
@@ -47,6 +47,7 @@ python3 -IBS period.py
 python3 -IBS local.py
 python3 -IBS slots.py
 python3 -IBS order.py
+python3 -IBS phase.py
 ```
 
-For native replay use the [law environment](../../../README.md) with its C compiler and Python dependencies. Run `python3 -IB acquire.py`, `python3 -IB opening.py` and `python3 -IB sequence.py` here. They settle in both work orders and compare canonical uncompressed JSON byte for byte. The archives retain the station addresses, rosters, opening parameters, fingerprints and all working payment bytes. The readers pin the SHA-256 digests of the canonical JSON in [audit.py](audit.py), [period.py](period.py) and [order.py](order.py). The [checks](../../../test_common_source.py) include a changed payload, a broken continuation and a direct check of the current bound.
+For native replay use the [law environment](../../../README.md) with its C compiler and Python dependencies. Run `python3 -IB acquire.py`, `python3 -IB opening.py` and `python3 -IB sequence.py` here. They settle in both work orders and compare canonical uncompressed JSON byte for byte. The archives retain the station addresses, rosters, opening parameters, fingerprints and all working payment bytes. The readers pin the SHA-256 digests of the canonical JSON in [audit.py](audit.py), [period.py](period.py), [order.py](order.py) and [phase.py](phase.py). The [checks](../../../test_common_source.py) include a changed payload, a broken continuation and a direct check of the current bound.

@@ -11,7 +11,7 @@ from runpy import run_path
 HERE = Path(__file__).resolve().parent
 LAB = run_path(str(HERE / "acquire.py"))
 PROGRAM = {63430: [6], 63431: [12], 63432: [6, 12], 63433: [0, 6], 63434: [0, 6, 12],
-           63435: [3], 63436: [0], 63437: [12], 63438: [0, 12], 63439: [6]}
+           63435: [3], 63436: [0], 63437: [12], 63438: [0, 12], 63439: [6], 63444: [12]}
 EXTRA = {63435: 81001, 63436: 70003, 63437: 79007, 63438: 87011, 63439: 83021}
 
 
@@ -38,8 +38,9 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="create missing books")
+    parser.add_argument("--seed", type=int, choices=PROGRAM)
     options = parser.parse_args()
-    for seed in PROGRAM:
+    for seed in PROGRAM if options.seed is None else [options.seed]:
         data = release(seed)
         raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
         target = HERE / f"{seed}.json.xz"
