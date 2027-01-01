@@ -91,3 +91,22 @@ def test_two_payments_calibrate_the_sum_only():
     key = "B/0/02/0-44-71"
     data = reader["panel"](rows, key, records[key])
     assert reader["score"](data) == ((3, 8), (3, None))
+
+
+def test_held_out_meeting_and_earlier_miss():
+    script = run_path(str(PRICE / "insert.py"))
+    lab, ans = script["LAB"], script["ANS"]
+    rows, *_ = ans["archive"]()
+    before, after = script["archive"]()["0-5"]
+    data = ans["panel"](rows, "A/0/00/0-5", before)
+    forecast = script["insert"](data)
+    assert forecast == script["control_proof"](data, rows["3,3,0,0,0"], before)
+    assert forecast == lab["outcome"](ans["panel"](rows, "A/0/02/0-5", after))
+    for tag, gap in (("0-5", 4), ("12-50", 2)):
+        base = ans["panel"](rows, "A/0/00/"+tag, script["archive"]()[tag][0])
+        early = ans["panel"](rows, "A/0/20/"+tag, script["early_records"]()[tag])
+        assert script["check_loss"](base, early, rows["3,3,0,0,0"]["sink"]) == gap
+    src, cases, _ = ans["LAB"]["archive"]()
+    earlier = lab["control"](src, cases, "31-44-50")
+    assert lab["forecast"](earlier)[0] is None
+    assert script["insert"](earlier) == (50, (112,))
