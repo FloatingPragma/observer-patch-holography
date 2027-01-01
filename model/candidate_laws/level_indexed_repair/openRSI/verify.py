@@ -86,6 +86,8 @@ def main():
     run("switch/volume.py")
     run("switch/loops.py")
     run("switch/gaps.py")
+    run("switch/arms.py")
+    run("switch/immediate.py")
     run("switch/memory.py")
     run("switch/trine.py")
     run("switch/issues.py")

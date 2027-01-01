@@ -2,6 +2,10 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**What can H tell without seeing P’s book?** [Three early reply pairs](switch/ARMS.md) identify the opening. One later sign distinguishes two feedback rules giving the same four-sign statistics.
+
+**Which wait matters at 12?** [The single turn from 25 to 5](switch/IMMEDIATE.md) links the incoming readings. All 240 exterior books and the other 47 waits can leave six receipt intervals undetermined.
+
 **Do nine addresses determine the next reading?** [N’s seventh receipt](switch/MEMORY.md) also predicts the payments still owed. [A 15-dimensional quantum fit](switch/TRINE.md) to a pooled report needs 18 dimensions if it must preserve two command choices.
 
 **Can 25 and 27 price the missing gap at 12?** [Two enclosures](switch/ISSUES.md) exclude fixed prices per issue and receipt under repeatable travel. A price specific to one payer admits a range of durations across all 74 sends.
