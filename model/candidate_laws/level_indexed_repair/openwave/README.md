@@ -196,6 +196,8 @@
 
 **A powered reader during a pause (OW-02, OW-03).** On [32 bounded Level 202 histories](clock_response/pause/README.md) the branch at its last identified reply has no work left for P's purchase. P distinguishes eight prepared responses with an independent probe. Their answers stay fixed over zero to eight receipts from H. This measures retained distinctions. The reading gives neither an undriven frequency nor rest energy.
 
+**Which settings survive hidden waits (OW-03 control)?** [One grant of three](../openRSI/community/late/README.md) separates the late sites at entry five on B and C. With two then one an earlier distinction can disappear even with the same recorded grant positions. The question is supplied and the replies are deterministic.
+
 **Which outlet sees the clock offset (OW-03 control)?** [C on straight V](../openRSI/community/spacing/twins/README.md) separates two matched starts within four marks while every U reading agrees. Equal three-unit grants in [two arrangements](../openRSI/community/spacing/twins/PULSES.md) give this offset. The observed period belongs to a counter with a supplied detector conversion.
 
 **Can the controller be confused with the clock (OW-03 control)?** [One question by C](../openRSI/community/spacing/adaptive/memory/README.md) separates two schedules that agree on all eight sets of four U answers. C predicts opposite seventh readings on 280 starts per book. The counting apparatus and a free material rhythm still need separate calibration.
