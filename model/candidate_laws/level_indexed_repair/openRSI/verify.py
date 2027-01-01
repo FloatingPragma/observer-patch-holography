@@ -140,6 +140,7 @@ def main():
     run("relay_work/calibrate.py")
     run("relay_work/three.py")
     run("relay_work/payment.py")
+    run("relay_work/span_check.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/paths.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/check.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/memory.py")

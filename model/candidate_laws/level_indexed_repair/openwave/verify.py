@@ -176,6 +176,7 @@ def run():
         "../openRSI/relay_work/calibrate.py",
         "../openRSI/relay_work/three.py",
         "../openRSI/relay_work/payment.py",
+        "../openRSI/relay_work/span_check.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/paths.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/check.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/memory.py",

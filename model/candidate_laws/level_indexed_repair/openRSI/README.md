@@ -108,6 +108,8 @@
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
 
+**Can two clocks keep a fixed relative period on one history?** [Three receipts at each reader](relay_work/SPANS.md) exclude that calibration on 168 histories. Two earlier payers and a local issue count predict the sharp product bound. [Records](relay_work/spans.json.gz) · [Check](relay_work/span_check.py)
+
 **Can different histories agree on every later payment?** [Two turn counts and four reports](relay_work/PAYMENT.md) distinguish 220 classes under specified interventions. Earlier receipts can still differ within a class. Sixteen early counts predict 1,944 purchases on continuing histories. [Records](relay_work/spend.json.gz) · [Separation test](relay_work/jobs.json.gz) · [Check](relay_work/payment.py)
 
 **Which early receipts predict the later pattern at a distant sponsor?** [Eight from three readers](relay_work/THREE.md) suffice without the start order. Every fixed seven among 100 candidate readings miss a distinction. The prediction held on 648 further releases with different priorities and a later intervention.
