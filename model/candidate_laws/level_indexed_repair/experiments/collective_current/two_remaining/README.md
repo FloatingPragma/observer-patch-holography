@@ -22,6 +22,10 @@ assumed to know the simultaneous contents of distant books.
   distinguishes where the right gap was filled.
   [Matching the original books](ALIGN.md) recovers the
   occasion of the reunion without laboratory timing marks.
+* [The entire local record](PREFIX.md) through credit 90 at
+  123592 leaves two replies possible. One bit from 123599
+  distinguishes them. [Transfer comparisons](DRIFT.md) bound
+  how well a clock can agree with the neighbours.
 * [The neighbours' return clock](REPLIES.md) recovers 204
   withheld intake histories on ordinary traffic. All 84
   predicted silences have a four-payment return.
