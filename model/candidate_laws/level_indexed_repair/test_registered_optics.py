@@ -100,7 +100,46 @@ def test_exterior_sign_switch():
     assert result == (15, 12, F(3, 4))
 
 
+def test_direct_clock_windows():
+    spans = run_path(str(PEER / "periods" / "windows.py"))["check"]()
+    assert spans["WWP"][2] == (1, 7, 4)
+    assert spans["WPW"][1] == (4, 1, 1)
+    assert spans["ZZP"][0] == (7, 4, 1)
+
+
 def test_sign_delivery_and_calibration():
     trine = PEER / "choice" / "trine"
     assert run_path(str(trine / "share" / "read.py"))["check"]() == 768
     assert run_path(str(trine / "calibrate.py"))["check"]() == (165, 3)
+
+
+def test_modular_switch_on_two_populations():
+    result = run_path(str(PEER / "choice" / "trine" / "share" / "rate.py"))["check"]()
+    assert result == {F(1, 4): (1, F(1, 4)), F(1, 10): (F(17, 20), F(11, 20))}
+
+
+def test_correlated_donors_and_half_interval():
+    rates = run_path(str(PEER.parent / "half_step" / "read.py"))["check"]()
+    assert rates == (F(7, 16), F(1, 16), F(1, 4), F(1, 4))
+
+
+def test_three_receipt_quarter_turn():
+    quarter = PEER / "choice" / "trine" / "quarter"
+    assert run_path(str(quarter / "check.py"))["check"]() == (1, F(5, 8), 1)
+
+
+def test_quiet_gate_and_outlet_jobs():
+    quarter = PEER / "choice" / "trine" / "quarter"
+    peak, rates = run_path(str(quarter / "completed" / "read.py"))["check"]()
+    assert peak == F(33, 40)
+    assert tuple(rates) == (1, F(3, 4), 1, F(5, 8), F(3, 4))
+    assert run_path(str(quarter / "work" / "read.py"))["check"]() == (3072, 96)
+
+
+def test_two_returns_after_release():
+    rows = run_path(str(PEER / "two_returns" / "read.py"))["check"]()
+    assert len(rows) == 6
+    for (p, arm), (bills, counts, reports, _) in rows.items():
+        assert bills == ((56, 64, 80) if p == 662994 else (56, 63, 81))
+        assert counts.index(24) == {"F": 0, "free": 1, "Y": 2}[arm]
+        assert [n.total() for _, n in reports] == [8, 16]

@@ -15,6 +15,8 @@ The test covers all **2,304** ordered pairs of commands and starting reports per
 
 With [N and W registered](same_clock/peer/README.md), W recovers both readings through a fixed inquiry and forecasts a later payment that Z checks on its own local book. The two correlations survive a change in the number of N receipts per command.
 
+In a [second experiment](same_clock/half_step/README.md) the correlations of A and B stay fixed while the correlation of their sum quadruples. That comparison tests whether N can interpret both decays using the same shorter interval.
+
 ## How N reads the two numbers
 
 Use the [four workers and six buyers](../README.md) after the seventh payment on the measured optical flight. N is 33358336. Its neighbours W, P and Z are 32670721, 33363969 and 33358343. Hold the six buyers passive. Supply one grant at a time. Only the one worker with a surplus pays, continuing until a buyer receives it. The buyer keeps that receipt. The reported counts begin at the commissioned cut on each mounting.

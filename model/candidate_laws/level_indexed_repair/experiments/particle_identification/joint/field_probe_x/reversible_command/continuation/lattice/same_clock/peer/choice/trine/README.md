@@ -13,6 +13,8 @@ These are separate choices on copies of the same preparation. The table uses the
 
 In a [second delivery experiment](share/README.md), one observer makes this comparison on two local receipts. [Changing just one gate](CALIBRATION.md) tests how much the readers can learn about order agreement and which clock assumptions enter the interpretation.
 
+The [three-pair experiment](quarter/README.md) distinguishes an intermediate phase from an equal mixture of these two endpoints on the observer’s third receipt.
+
 ## Why call this a sign?
 
 In a common positive matrix description that identifies indistinguishable mixtures, the [full table forces two noncommuting directions](PROOF.md). In the basis picked out by Z the two preparations have amplitudes

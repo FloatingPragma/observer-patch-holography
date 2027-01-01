@@ -31,3 +31,49 @@ winning duration convention follows from passing a bound.
 The registered acquisition uses both earlier widths and opposite
 sender enumeration. Report any effect of the outer boundary. Clock
 indices here count receipts, never the acquisition limit.
+
+## Additional test after the 96-credit comparison
+
+The 96-credit marks also fit equal steps for an error just above
+one half. Keep both choices of steps and their original limits.
+For the native priority on masks 19 and 25 extend X and Y through
+at least credit 150 if the paired bounded preparations permit.
+Compare the longest common prefix on each reader, restricting
+cross-book paths to matched operations. Stop treating the two
+widths as equivalent at the first disagreement. Score the earliest
+violation of each system of inequalities. Allow all offsets. A tied
+success or a joint failure leaves the choice unsettled.
+
+## When must a single arrival wait?
+
+**2a and 2b.** Search on the already extended native masks 19 and
+25 found that two opposite runs through X, H = (−5,−4), C = (−4,−4)
+and Q = (−3,−3) constrain a delay on C to Q. They also show an extra
+payment arriving after a reply on a different pair. Use the same
+two widths and reverse enumeration on 22 and 28 through 216 services.
+Check each existing short prefix. Earlier archives overlap the first
+comparison. Only results beyond those cuts are new readings.
+
+* Give each local operation and every matched delivery a lower
+  duration of one seventh of a common mean receipt step. Put every
+  date through credit 159 within five sevenths of its own straight
+  line. Origins are free. Predict that both new panels fit and that
+  reducing the tolerance excludes at least one. This is the point
+  where the two lower bounds from the original comparison coincide
+  when the two floors are equal. All three numbers are test settings.
+* In each panel predict that at least one C to Q delivery that arrives
+  alone costs at least three sevenths in every such dating. Test by
+  trying to lower the individual delays. These include any time
+  waiting before recording. They would force at least two sevenths
+  of waiting for a fixed flight of one seventh.
+* For the independent contact from (5,4) to (4,3), predict that the
+  issues at operations 275, 281 and 287 bring replies at operations
+  280, 286 and 292. All six arrivals should be singletons. Count
+  operations from the request receipt through the reply at (4,3).
+  Predict five, five and four. The payer at (3,3) should come before
+  the first two replies and after the last. A shifted operation or
+  a different payer order breaks the respective forecast.
+
+Keep every failure. The first test concerns feasible clocks, the
+second tests a necessary delay, and the last tests receipt positions.
+An inconsistent clock cannot imply a measured waiting interval.
