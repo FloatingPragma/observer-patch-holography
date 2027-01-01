@@ -97,8 +97,10 @@ def forest(edges, pivots):
     return path, root
 
 
-def fit(pred, succ, edges, path, root):
-    """Exhibit strict assignments at three common choices of the link prices."""
+def fit(pred, succ, edges, path, root, shift=None, signs=(-1, 0, 1)):
+    """Exhibit strict assignments at the specified perturbations of the link prices."""
+    if shift is None:
+        shift = {(83, 114): 1, (110, 83): -1}
     degree = {v: len(parents) for v, parents in pred.items()}
     order = [v for v, k in degree.items() if not k]
     for v in order:
@@ -107,10 +109,10 @@ def fit(pred, succ, edges, path, root):
             if not degree[u]:
                 order.append(u)
     assert len(order) == len(pred)
-    for sign in (-1, 0, 1):
+    for sign in signs:
 
         def price(d):
-            return 10000 + sign * ((d == (83, 114)) - (d == (110, 83)))
+            return 10000 + sign * shift.get(d, 0)
 
         offset = {
             v: sum(x * price(k) for k, x in row.items()) for v, row in path.items()

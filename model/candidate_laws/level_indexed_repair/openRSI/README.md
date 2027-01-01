@@ -46,6 +46,8 @@
 
 **Could retaining part of D restore an entropy maximum?** [Two closer changes of shape](switch/control_path/partitions/README.md) finish a finite exclusion covering every deterministic register of the last four doors that preserves B given both neighbours. Applying it to gravity requires the proposed ruler and allowed variations.
 
+**Which earlier comparison matters ([PC-010417](https://openrsi.foundation/openrsi-physics/commons/p/PC-010417/), PC-001069)?** [Two marks at 110](switch/transit/intake/CLOCK.md) identify five purchases before the next long reply. All four neighbouring signed books agree, and every latest mark after the reply is 93. The readings fix the cost of forgetting the earlier comparison. With repeatable directed delays inside each purchase the five interval predictions are disjoint. Incompatible measurements and the derivation of quantum probabilities remain open.
+
 **Which records have to survive?** [Earlier replies at P](switch/control_path/prior/README.md) identify B's door. B can reproduce the decision and [balance the entropy of its report](switch/control_path/tick/README.md) using its own receipt count. The clock grouping is supplied. One common B-only report cannot preserve the selected P words without at least one error in three at the specified neighbour comparison.
 
 **What do the payments time?** [Reordered replies](switch/transit/launch/README.md) test the spacing of W's issues. On the separate powered path [one comparison at 110](switch/transit/intake/README.md) would settle all the remaining B and W gaps in units of their joint round, assuming repeatable directed delays between intake closes.
@@ -59,6 +61,10 @@
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
+
+**How can the readers obtain uniform frequencies?** [Ten sites](community/sphere/TEN.md) suffice for a tour through every last-door pattern on complete Level 0. Nine cannot. The original five preserve a bit that 19 observers can compare.
+
+**Do the response predictions survive an ordinary opening?** [On a complete Level 0 sphere](community/sphere/README.md) nine of 15 pairs have positive covariance where the count prediction is negative. [Four neighbours](community/sphere/ORDER.md) can predict the original reports from two ordered purchases under arbitrary weights.
 
 **Which reports force the uniform table?** [Two covariance comparisons](community/mixtures/SELECTION.md) and a shift test on 41 report pairs suffice. A counterexample passes both comparisons and the shift test at 40. [W’s seventh entry after a reply](community/mixtures/SEVEN.md) identifies the opening after any cleared history on these paths.
 

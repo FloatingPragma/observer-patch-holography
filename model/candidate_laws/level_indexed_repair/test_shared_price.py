@@ -178,3 +178,9 @@ def test_intake_clocks_and_the_unseen_receiver():
 def test_counts_and_last_exits():
     path = HERE / "tidal_shape/reply_area/four/turns/read.py"
     run_path(str(path))["check"]()
+
+
+def test_entropy_at_matched_work_and_pair_counts():
+    path = HERE / "tidal_shape/reply_area/four/turns"
+    for name in ("entropy.py", "bias.py"):
+        run_path(str(path / name))["check"]()
