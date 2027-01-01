@@ -13,22 +13,21 @@ def constants():
     return (p, p + F(6, 101 * 3**50)), (log_low, log_low + F(2, 37 * 5**37) * F(25, 24))
 
 
-def bounds(q):
+def bounds(q, volume=V, radius=F(9, 5), terms=80):
     """Rational lower and upper bounds, using the positive series in SURFACE.md."""
-    s = q - V
-    assert s > 0 and s * s > 4 * V
-    a, b, c = 1 - 3 * V, 2 - 3 * s, 1 - 3 * s + 9 * V
+    assert volume > 0 and radius > 1 and terms >= 1
+    s = q - volume
+    assert s > 0 and s * s > 4 * volume
+    a, b, c = 1 - 3 * volume, 2 - 3 * s, 1 - 3 * s + 9 * volume
     r = (a + b, -a * b - c, a * c)
-    assert min(r) > 0 and 1 - sum(x * F(9, 5) ** i for i, x in enumerate(r, 1)) > F(
-        1, 7
-    )
+    assert min(r) >= 0 and 1 - sum(x * radius**i for i, x in enumerate(r, 1)) > F(1, 7)
     coeff = [F(1)]
-    for n in range(1, 80):
+    for n in range(1, terms):
         coeff.append(
             sum(x * (2 * n + j) * coeff[n - j] for j, x in enumerate(r, 1) if j <= n)
             / (2 * n)
         )
-    tail = 19 * F(5, 9) ** len(coeff)
+    tail = 19 / radius ** len(coeff)
     (low, high), _ = constants()
     area = slope = F(0)
     for n, w in enumerate(coeff):
@@ -36,8 +35,8 @@ def bounds(q):
         m2 = F(4, (2 * n + 5) * (2 * n + 7))
         m1 = m2 * F(4, 2 * n + 3)
         m0 = m1 * F(6, 2 * n + 1)
-        da = q * m0 + 6 * V * (1 + s) * m1 + 27 * V**2 * m2
-        ds = (m0 + 3 * V * m1) / 2
+        da = q * m0 + 6 * volume * (1 + s) * m1 + 27 * volume**2 * m2
+        ds = (m0 + 3 * volume * m1) / 2
         if n == 0:
             a0, s0 = da, ds
         area += w * da

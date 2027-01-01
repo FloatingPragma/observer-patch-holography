@@ -5,6 +5,7 @@
 * [Local clocks](CLOCK.md) predict the work response on five placements before any paid turns are read. The two distinct surveys have equal work volume and different area.
 * [A clock that keeps its predictions](REPORT.md) determines what happens if 134 reports a repeating reading. Through these five placements precisely the three-door phase survives as informative clock data under the stated transfer test. Its entropy change agrees with the change when 134 receives no prior information. Keeping its absolute count instead can reverse the sign.
 * [Three neighbour answers](MASKS.md) ask a different question. How much information must a message retain to give stationarity on an open family of work surveys? At 33 a controlled comparison rejects 876 of 877 deterministic groupings. An analytic argument treats fixed finite noisy messages. We supply the weights of the comparisons.
+* [Direct purchases at one volume](ADVANCE.md) replace the pooled work panels with actual grants at three leaves. A fourth equal-volume comparison at 33 excludes a counting bias that fits all three earlier pair and triple totals.
 
 [Law](../../../../SPEC.md) · [Original purchases](../PRICE.md) · [Signed books](../price.gz) · [Three new placements](acquire.py) · [Exact reader](read.py)
 

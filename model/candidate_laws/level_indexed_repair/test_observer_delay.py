@@ -44,7 +44,7 @@ def test_identical_sender_history_and_receiver_wait_bound():
 
 
 def test_gateway_clocks_on_the_same_paths():
-    for name in ("gateways.py", "tariffs.py", "transfer_clock.py", "full_clock.py"):
+    for name in ("gateways.py", "tariffs.py", "transfer_clock.py", "full_clock.py", "curvature.py", "single.py"):
         run_path(str(RACE / name), run_name="__main__")
 
 
@@ -59,3 +59,12 @@ def test_repeatable_turns_and_variable_handling_on_one_train():
 
 def test_direct_turnaround_and_two_complete_timing_controls():
     run_path(str(ARRIVAL / "turnaround.py"))["check"]()
+
+
+def test_direct_delivery_and_order_reversals_on_each_book():
+    run_path(str(ARRIVAL / "ratio.py"))["check"]()
+
+
+def test_transferable_clock_on_the_three_continuing_preparations():
+    run_path(str(RACE / "separate.py"))["main"]()
+    run_path(str(RACE / "transfer_order.py"))["check"]()

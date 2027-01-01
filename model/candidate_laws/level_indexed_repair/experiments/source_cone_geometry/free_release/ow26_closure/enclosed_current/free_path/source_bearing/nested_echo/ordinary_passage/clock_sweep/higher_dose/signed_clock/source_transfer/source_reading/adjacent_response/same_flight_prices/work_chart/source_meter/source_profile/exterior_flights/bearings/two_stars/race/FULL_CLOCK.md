@@ -60,6 +60,6 @@ The weighted sum is minus twice the price of a receipt through gateway 0 at 7. T
 
 ## What remains open
 
-The exclusions apply to constant prices with a common increasing conversion. They leave open separately varying nonlinear conversions and a price depending on earlier events. A comparison of signed order supplies no duration or acceleration. The new releases were predicted on the train-only domain. The full-prefix analysis is retrospective.
+The exclusions apply to constant prices with a common increasing conversion. [Four groups of comparisons](CURVATURE.md) extend the exclusion to independent quadratic rates. [A clock that remembers two payments](MEMORY.md) passes the order test through pair 302 after refitting. A comparison of signed order supplies no duration or acceleration. The new releases were predicted on the train-only domain. The full-prefix analysis is retrospective.
 
 Run `python3 -IBS full_clock.py`. Use `python3 -IB prefix_native.py` and `python3 -IB eighty_native.py` for the two native checks. All comparisons use the same prepared histories as the linked experiments.
