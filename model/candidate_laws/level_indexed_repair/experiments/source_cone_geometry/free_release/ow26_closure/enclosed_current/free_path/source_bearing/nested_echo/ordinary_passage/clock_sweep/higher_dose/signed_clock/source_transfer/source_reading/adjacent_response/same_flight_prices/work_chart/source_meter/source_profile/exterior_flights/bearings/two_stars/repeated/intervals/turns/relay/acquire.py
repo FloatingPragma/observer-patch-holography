@@ -25,10 +25,10 @@ def local(bank):
     }
 
 
-def measure(src, arm, reverse):
+def measure(src, arm, reverse, amount=1):
     free = arm == "free"
     first = {7: 1} if free else PILOT
-    extra = {7: 1} if arm == "pilot" else {}
+    extra = {7: amount} if arm == "pilot" else {}
     last = {} if free else LATE
     bank = A["reserve"](src, Counter(first)+Counter(extra)+Counter(last))
     cut = src.credit+src.debit

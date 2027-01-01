@@ -17,6 +17,8 @@ Between H contacts 25 and 88 inclusive, P keeps a pair of bits for each complete
 
 The same shifts hold on the other placement. The earlier single grants at F and Y after contact 16 give exactly the k=1 and k=3 pairs. Each sequence separately has the same distribution under a uniformly unknown starting position. The joint sequence identifies which of the four relative phases P received and the starting position within the eight-contact turn. Four grants restore the two sequences on this interval. This says nothing about restoration of all the other books.
 
+The [price of 360 issues](WORK.md) gives the two phases in seven groups. P only needs to know whether each bill increase is odd. Six complete pairs can agree and predict different costs for the next group.
+
 ## The eighth grant rules out one delay
 
 If each grant merely advanced a single clock by **one eighth of a contact**, a sufficiently detailed clock could fit all eight trials above. An eighth grant would then advance the entire pair by one contact. We [reserved a follow-up](PLAN.md#after-reading-the-first-seven-grants) with the eighth grant after H contact 23. At **both** placements, the [new records](eighth.json.gz) for contacts 33 through 104 agree with the free pair in **72 of 72** cases. The one-contact prediction from the free book at 34 through 105 fails in **63 of 72** cases per placement.
