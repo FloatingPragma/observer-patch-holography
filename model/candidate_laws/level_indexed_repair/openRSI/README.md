@@ -86,6 +86,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**What if the readers choose when to look?** With the earlier Z signs alone, [eight readings](community/spacing/adaptive/README.md) have every independent probability on four longer releases. A ninth has a sharp minimum error. The choice of waits belongs to the laboratory.
+
 **Can fixed gaps give the independent sign probabilities?** [Three reports can](community/spacing/README.md) on the continuing positive-L experiment. Four cannot for any fixed gaps. Requiring a fresh Z probability at every hidden phase costs four supplied bits per independent identically distributed increment.
 
 **Which information belongs to the entropy?** [One adaptive answer from observer 0](community/loop/README.md) reverses the predictive order at 25 and 8 on the same free circuit. Last-payment paths give the work minors. [The cold control](community/loop/SPHERE.md) excludes the joint identification even with directions erased.
