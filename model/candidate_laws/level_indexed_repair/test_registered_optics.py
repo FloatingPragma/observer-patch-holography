@@ -156,6 +156,15 @@ def test_fixed_delay_on_seventeen_preparations():
     assert missed == {662994: 36, 1728332: 36}
 
 
+def test_one_flight_per_grant():
+    folder = PEER / "two_returns" / "pause"
+    counts = run_path(str(folder / "flight.py"))["check"]()
+    assert counts == {
+        662994: ((944, 944), 341983),
+        1728332: ((944, 944), 322992),
+    }
+
+
 def test_fixed_delay_on_operation_grids():
     folder = PEER / "two_returns" / "pause"
     counts = run_path(str(folder / "grid.py"))["check"]()

@@ -1,0 +1,196 @@
+# Can a finer clock hide one flight per grant?
+
+**2a and 2b · Level-indexed repair v0.1.** Yes. On the [same
+34 releases](GRID.md) two clocks fit every payment at an identical
+duration within each account. Both let a grant advance P's answers
+by exactly one flight. Both have the smallest possible grid for
+these tests. One assigns **three times** the flight duration of
+the other in units of the contact period. Even the least energy
+of a sharp predictor agrees between them. With free phases, [every
+open interval of flights](#exactly-which-flights-survive-without-a-grid-restriction)
+inside the travel bounds remains possible. The final law remains open.
+
+## What changes in the comparison
+
+Use the [two placements](../CLOCK.md) and their free and repeated
+grant records. Keep the six query dates at P per contact, including
+the answer for an absent receipt. Require every matched delivery
+through settlement to take exactly d, including away from P and H.
+Impose strictly positive local steps. Fix the six phases at P and H
+through contact 192, with the same period T and phases across
+releases and placements. The origins differ as required by their
+direct payments. No other reader has to follow these phases.
+The grant schedule is supplied. No duration is imposed on the act
+of granting and no additional leaf dates are prescribed.
+
+On an N-position grid write the phases as \(0,u,v,r,s,t\) in
+units of \(T/N\). The [two direct trips](../CLOCK.md#what-the-books-require)
+and the [five-payment comparison](../../../../../../../../../../collective_current/phase_transport/paired_clock/period_bounds/dispatch/rate_error/EQUAL.md)
+give necessary conditions
+
+\[
+ a=2Nd/T=2s-u-N>0,\quad b=v-u=t-s>u,\quad r-v>a .
+\]
+
+Here \(b>u\) uses equal delivery on the five links. The last
+inequality uses the positive turnaround at S. They imply
+\(0<d<T/2\) since \(s<N\). The smallest grid for those travel
+conditions alone has ten positions. On all 34 releases the
+ten-position proposal fits, but its queries have the same lag
+test as the [three smaller grids](GRID.md). One flight per grant
+would be half a position and fails that test.
+
+Now require one response for P on each placement. For a query in
+contact j at position p after k grants, the proposed elapsed time
+relative to the common start of the test is
+
+\[
+ jT + pT/N + kd,\quad 0\le k\le16.
+\]
+
+Give no other information to the response. It must return the
+correct code or absence with certainty. We use contacts 57 to 192
+as in the [lag comparison](GRID.md). This is a question about
+predicting P. We do not require a grant to translate H or the
+entire set of payment histories.
+
+## Why the first possible grid has 59 positions
+
+All **102 residues** \(2p+ka\bmod 2N\) must be different.
+Suppose two coincide. The corresponding positions align after
+shifting by a whole number of contacts, at most eight in absolute
+value since \(16d<8T\). The measured window allows comparison of
+at least eight consecutive contacts at that shift.
+
+* Different positions have different codes whenever present.
+  Each occurs at least once in every eight contacts. Absence
+  also differs from a present code. Thus two different positions
+  cannot coincide.
+* At the same position, the offset between two distinct grant
+  counts would be a nonzero whole number of contacts smaller
+  than eight. It would align **all** six positions. The slow
+  branch has least period eight for every grant count and the
+  same phase across counts. This too gives incompatible answers.
+
+Conversely, distinct residues let a periodic reader give every
+requested answer. Each residue identifies one position and grant
+count. The quotient modulo eight contacts then fixes the answer.
+
+The nine even k alone require 54 distinct even residues. Hence
+\(N\ge54\). The [checker](flight.py) enumerates 54 through 59.
+Choose u, then s with \(2s>N+u\), then \(u<b<N-s\). Put
+\(v=u+b,\ t=s+b\) and try each \(v+a<r<s\).
+Reject a collision, including any return to the same position
+in one through sixteen grants. Exactly two settings survive.
+
+| N | Positions in one contact | a | Flight / T | Second issue interval / first |
+| ---: | --- | ---: | ---: | ---: |
+| 59 | 0, 2, 27, 31, 32, 57 | 3 | 3/118 | 25/2 |
+| 59 | 0, 6, 22, 34, 37, 53 | 9 | 9/118 | 8/3 |
+
+For each row the [equal delivery algorithm](../../../../../../../../../../collective_current/phase_transport/paired_clock/period_bounds/dispatch/rate_error/equal_flights.py) assigns
+the receipt date exactly d after the issue and verifies all
+664,975 internal payments, the fixed dates and every local
+inequality. This proves sufficiency on these records. The ratios
+in the last column suggest an independent comparison at H.
+The received order by itself does not give that interval ratio.
+
+## Same minimum energy
+
+Assume the [closed sharp predictor](LEVELS.md#an-exact-price-in-distinct-energies)
+with the shifted queries above. Use units of \(T/118\). Over
+eight contacts the 816 queried residues among 944 positions
+give consistent answers. The checker uses pairs within four
+recorded periods to find two different answers separated by
+each integer lag 1 through 943. No query at an unused position
+enters that check. Thus the relative overlaps at all those
+lags vanish. The first 944 powers of the one-step phase are
+orthogonal in the energy distribution. At least 944 distinct
+energies must be occupied, and the [uniform moment bound](../../../../../../../../../../collective_current/phase_transport/paired_clock/return_phase/ENERGY.md)
+gives \(ET/h\ge943/16\).
+
+For either clock take the equal coherent superposition of 944
+levels with spacing \(h/(8T)\) starting at the ground. Each
+\(T/118\) advances one orthogonal Fourier position. Use the
+observed code at each queried position and any answer at the
+rest. This gives equality in both bounds. The measurement may
+differ between the two proposals. E prices a predictor of the
+operations and omissions at P. It does not weigh a particle.
+
+These are finite fits. For instance, if P still issues all three
+codes in successive contacts after an eighteenth grant, both
+fits fail. At the first placement or the second, issue 0 after
+18 grants coincides with free issue 2 in the same contact on the
+first grid and in the next contact on the second. This follows
+from \(18\cdot3=54\) and \(18\cdot9=118+44\).
+No such extra trial enters the 34 records here.
+
+## Exactly which flights survive without a grid restriction?
+
+Allow real phases. For the stated records and timing requirements,
+**every ratio \(0<d/T<1/2\) works except the 39 fractions with
+reduced denominator at most 16**. This remains true if the response
+must come from a finite sharp quantum predictor with no prescribed
+energy bound. The predictor may be chosen separately for each
+proposed flight. Thus the records exclude particular values yet
+leave every open subinterval possible.
+
+**Necessity.** Normalize T to one and write \(D=d/T\).
+If \(D=a'/b'\) in lowest terms with \(b'\le16\), compare k = 0
+and \(k=b'\). The offset is a positive whole number of contacts
+less than eight. All six positions would coincide across that
+shift. This contradicts the slow branch as above. Counting the
+coprime numerators \(0<a'<b'/2\) for each denominator from 3 to
+16 gives 39.
+
+**Room to vary the phases.** The checker verifies two limiting
+assignments on every release. At D = 0 use phases
+\((0,0,0,1/2,1/2,1/2)\). At D = 1/2 use \((0,0,0,1,1,1)\).
+Local dates may tie at these endpoints. Interpolate the complete
+date lists between the ten-position solution and the limit on
+the desired side. All delivery equalities are affine. All local
+gaps and phase gaps are strictly positive in the interior since
+the ten-position solution contributes positive weight.
+
+Hold D fixed. The phases now have the form
+
+\[
+ 0,\ u,\ u+b,\ r,\ (1+u)/2+D,\ (1+u)/2+D+b .
+\]
+
+Small changes of \(u,b,r\) are feasible together. Indeed P keeps
+origin zero and H takes origin \(u+D-s\) or \(u+b+D-s\)
+as appropriate. For each of the 13,056 payments with **both**
+dates prescribed, the checker verifies that the issue and
+receipt change equally in each of the three variables. For a
+payment with only one prescribed date, translate its other end by
+the same amount. Each operation belongs to at most one payment.
+Leave other free dates fixed. The finitely many strict local
+inequalities therefore persist on a common open neighbourhood.
+
+**Choose dates with no conflicting questions.** The six phases
+have pairwise distinct gradients in \(u,b,r\). For two different
+phases, coincidence modulo one after the grant shifts therefore
+cuts out a plane for each possible integer difference. Only
+finitely many planes occur. They cannot cover the open neighbourhood.
+For the same phase, distinct grant counts cannot coincide modulo
+one by the denominator condition. Choose a point outside the planes.
+As with the 59-position examples, each queried time now specifies
+a consistent answer. For rational D one can choose rational phases,
+so some finite regular grid works as well.
+
+**A closed predictor even for irrational D.** Take the distinct
+positive time differences between actual queries requiring
+different answers on one placement. For each such difference
+\(\tau\) use a two-level system with gap \(h/(2\tau)\), initially
+in an equal coherent superposition. Use the tensor product of
+these states and the sum of their independent Hamiltonians.
+At difference \(\tau\) its corresponding factor has zero overlap,
+so the whole overlap vanishes. The spans for different answers
+are mutually orthogonal. One fixed measurement projects onto
+these spans, assigning the unused complement arbitrarily.
+The construction is finite and can be very expensive. It explains
+why the mere existence of a closed predictor cannot calibrate T.
+It makes no claim that the repair supplies such an apparatus.
+
+Run `python -IBS flight.py` in this directory.

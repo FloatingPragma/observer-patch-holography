@@ -6,7 +6,8 @@ the reader by one direct flight. The same holds for any whole number
 of those flights up to eight contacts, and for **any** mechanism
 giving one certain answer at each elapsed time. Finer offsets can
 fit. Even with this new comparison the two nine-position accounts
-still disagree by a factor of two about flight. The final law is open.
+still disagree by a factor of two about flight. A [finer grid](FLIGHT.md)
+lets a single flight explain the shift. The final law is open.
 
 ## What we compared
 

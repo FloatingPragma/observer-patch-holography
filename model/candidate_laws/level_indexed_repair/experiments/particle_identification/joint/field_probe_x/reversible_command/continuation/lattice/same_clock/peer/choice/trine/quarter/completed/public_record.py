@@ -72,6 +72,23 @@ def upper(rows, tilt):
     return max(scores.values())
 
 
+def product_only():
+    """A disclosed first sign survives comparison with just the product."""
+    for axis, q in product(POOLS, range(8)):
+        pairs = Counter((x & 1, (x ^ (q & v)).bit_count() % 2)
+                        for pole in (False, True) for v, x in QUERY["enroll"](axis, pole))
+        assert len(pairs) == 4 and len(set(pairs.values())) == 1
+    wins = []
+    for axis, setting in TURN.items():
+        answers = {}
+        q = 1 | (setting & 2)
+        for pole in (False, True):
+            for v, x in QUERY["enroll"](axis, pole):
+                answers.setdefault((x & 1, x ^ (q & v)), Counter())[pole] += 1
+        wins.append(sum(max(a.values()) for a in answers.values()))
+    return wins
+
+
 def separate_checks():
     """An artificial bit can pass two separate fairness checks and improve the score."""
     axis, ticket, results = Counter(), Counter(), {}
@@ -157,6 +174,7 @@ def score(lab, completed):
 
 def check():
     rows = weights()
+    assert product_only() == [64, 64, 64, 40, 48]
     assert separate_checks() == {0: 128, 1: 96, 2: 128, 4: 112, 7: 112}
     assert rank(rows[:5]) == 4 and rank(rows) == 5
     assert [sum(t*h for t, h in zip(row, H)) for row in rows] == [0]*5 + [-F(3, 8)]

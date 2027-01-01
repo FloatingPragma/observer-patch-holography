@@ -73,6 +73,16 @@ the buyer could combine x with y to learn the entire split, then
 answer every sharp question. The record by itself looks equally
 random in every pool.
 
+The order of the signs matters. Suppose only the product is
+compared with the extra record. Disclose the low bit of x. The bit
+and the straight product are independent and uniform at all eight
+settings in all six pools. Yet a gate committing pair zero to its
+second member and pair two to its first can use this bit. Let the
+remaining pair answer according to the requested detector. Given
+the ordered result and the extra bit the buyer chooses the more
+frequent pole. This scores 64, 64, 64, 40 and 48 out of 64, or
+**7/8**. The full comparison would detect the leak at setting zero.
+
 ## How much can the five sharp pools miss?
 
 Require joint agreement on the five sharp pools at settings

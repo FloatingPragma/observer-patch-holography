@@ -48,6 +48,12 @@ placements. A separate setting still allows a 32-position model.
 Asking for [all operations and omissions](GRID.md) excludes a
 delay of one direct flight on all three proposed grids. A finer
 delay still fits both nine-position accounts of the flight time.
+With [59 positions per contact](FLIGHT.md) one flight per grant
+works even if every delivery takes the same time. Two such
+clocks assign flights that differ by a factor of three.
+With free phases and no budget ceiling every fraction of a
+contact strictly between zero and one half remains possible
+apart from 39 exact ratios.
 
 ## Replay
 
