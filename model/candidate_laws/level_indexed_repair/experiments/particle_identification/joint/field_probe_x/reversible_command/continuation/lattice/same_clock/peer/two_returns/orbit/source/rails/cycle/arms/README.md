@@ -18,6 +18,8 @@ These are exact counts on the X+ preparation below. The local operation also mov
 
 [One-unit phase measurement](SINGLE.md) · [Why one qubit misses the intermediate readings](SIZE.md)
 
+[A continuing five-question experiment](phase_table/README.md) changes the second reading while leaving both reference signs fixed. [Two earlier strips at H](phase_table/BENCH.md) predict the changed arrival date and P’s work savings. In a [separate eight-station experiment](leaf_order/README.md) a different choice of first door reveals a swap that both reference books miss.
+
 ## What P and H see
 
 Use an induced tree of ten working registers on Level 2 and on the bounded Level 202 patch. Other doors pay a collector. Each line denotes a reciprocal contact. A branch includes its near station and one outer neighbour.

@@ -4,6 +4,8 @@
 
 [A test with two more observers](probe/README.md) allows random durations. One distribution fits three command weightings and predicts W’s and Z’s readings. The fourth falls below the sharp lower bound for every such fit.
 
+[An unforced ring](free/README.md) gives a separate test on two clocks of observer 0. Work measurements fix the circulation sequence. Both clocks fail a necessary inequality for a positive Euclidean transfer.
+
 ## One comparison
 
 Use [the independent commands](../../README.md) and [the signed books](../later.json.gz). N is 33358336. After commissioning, mark each 14th new receipt on N’s own clock. At each mark give the joint answer a score $f$.

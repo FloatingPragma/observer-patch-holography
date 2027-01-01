@@ -253,3 +253,7 @@ def test_matched_terminal_counts():
 
 def test_remote_fourth_receipt():
     run_path(str(HERE.parent / "openRSI/switch/transit/intake/dial/stop.py"))["check"]()
+
+
+def test_return_calibration_at_233():
+    run_path(str(HERE.parent / "openRSI/switch/transit/intake/dial/fork/check.py"))["check"]()

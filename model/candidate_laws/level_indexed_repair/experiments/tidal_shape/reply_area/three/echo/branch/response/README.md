@@ -2,6 +2,8 @@
 
 **2a and 2b · OPH-09 and OW-27.** Four different preparations give the same four free journals. After a series of single-unit grants, Y can predict how many turns all four observers will record in a later survey on fresh copies. Y needs only its own added entries, the fixed part of the instrument and an upper bound on the size of the variable branch. A single four-unit grant does not suffice.
 
+[A later signal from the payer](signal/README.md) distinguishes openings that give equal work. The order of 18’s probe replies predicts changes at mark 64 or 137 on 8’s clock.
+
 ## The observers and the control
 
 Start with the [matched 300-extra trial](../README.md) on the bounded Level 202 patch. P, A, X and Y are 8, 3, 0 and 7. Observer 18 has one door to Y, one to 9 and one towards the variable branch. That last door leads to the collector or to a chain of one, two or three workers, adding 35, then 56, then 83. Give each worker one resident. Only payer 19 or 21 starts with 300 extra units. Keep seed 1477 and both intake priorities. No grants until clearance.
