@@ -164,8 +164,8 @@ def test_one_flight_per_grant():
     folder = PEER / "two_returns" / "pause"
     counts = run_path(str(folder / "flight.py"))["check"]()
     assert counts == {
-        662994: ((944, 944, 976), 341983),
-        1728332: ((944, 944, 976), 322992),
+        662994: ((944, 944, 976, 816, 816), 341983),
+        1728332: ((944, 944, 976, 816, 816), 322992),
     }
 
 

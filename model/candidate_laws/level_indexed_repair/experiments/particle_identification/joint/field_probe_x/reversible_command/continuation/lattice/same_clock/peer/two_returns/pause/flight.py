@@ -17,6 +17,11 @@ FINE = (
 
 
 TRANSFER = (61, (0, 2, 15, 45, 46, 59), 29)
+# Here the flight advances a whole number of positions.
+LEAST_MEMORY = (
+    (102, (0, 2, 5, 57, 58, 61), 12),
+    (102, (0, 2, 5, 51, 64, 67), 24),
+)
 
 
 def candidates(n):
@@ -61,7 +66,7 @@ def equal_dates(sites, chart, run):
         assert all(delta[a] == delta[b] for a, b in direct)
 
     limits = ((1, (0, 0, 0, 1, 1, 1), 0), (1, (0, 0, 0, 2, 2, 2), 1))
-    for n, positions, d in (*limits, TEN, *FINE, TRANSFER):
+    for n, positions, d in (*limits, TEN, *FINE, TRANSFER, *LEAST_MEMORY):
         phases = positions if n == 1 else tuple(2*j for j in positions)
         origin = phases[chart[p][0].index(h)]+d-phases[4]
         dates = {(u, i): 2*n*b+phases[books[u][i-1]]+origin*(u == h)
@@ -83,14 +88,19 @@ def translated(records, p, grid):
     # Check every collision at the proposed times, then fold eight contacts.
     assert len({(i+k*d) % (2*n) for i in phases for k in range(17)}) == 102
     times, folded = {}, {}
-    period = 16*n
+    stride = 2 if d % 2 == 0 else 1
+    period = 16*n//stride
     for k, word in enumerate(words):
         for i, code in word.items():
-            first = 2*i+k*d
+            first = (2*i+k*d)//stride
             assert folded.setdefault(first % period, code) == code
             for j in range(4):  # four periods within the measured window
                 assert times.setdefault(first+j*period, code) == code
     assert len(folded) == 816
+    if n == 102:
+        assert len(folded) == period
+        assert all(any(value == code for value in word.values())
+                   for word in words for code in range(6))
     # Actual pairs inside the window, without assuming the hidden state returns.
     for lag in range(1, period):
         assert any(t+lag in times and times[t+lag] != code for t, code in times.items())
@@ -115,7 +125,8 @@ def check():
             sent, _ = LINKS["match"](chart, books)
             EQUAL["comparison"](sites, books, sent)
         translated(records, p, TEN)
-        dimensions = tuple(translated(records, p, g) for g in (*FINE, TRANSFER))
+        grids = (*FINE, TRANSFER, *LEAST_MEMORY)
+        dimensions = tuple(translated(records, p, g) for g in grids)
         result[p] = dimensions, sum(equal_dates(sites, chart, run) for run in records)
     return result
 

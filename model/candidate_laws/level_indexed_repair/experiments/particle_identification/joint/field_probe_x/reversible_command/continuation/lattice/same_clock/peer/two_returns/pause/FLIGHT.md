@@ -227,4 +227,56 @@ in periods. Throughout the interior the inequalities on the
 source books are strict. Small changes of the pinned phases
 therefore remain possible there too.
 
+## Does the smallest predictor select one flight?
+
+No. In fact **816 occupied energies are necessary and sufficient**
+on each placement for the sharp predictor, even if the six phases
+can take arbitrary real values. Two predictors attaining that minimum
+give different flight times. Both phase assignments pass the test at
+16 and 7 with the same delivery time on those three links.
+
+**Lower bound.** Take any phase p in contact units. In the
+[energy distribution proof](LEVELS.md#an-exact-price-in-distinct-energies)
+multiply the functions \(z^j w^k\) by \(\exp(2\pi i p X)\),
+for \(0\le j<40,\ 0\le k<17\), using \(X=(E-E_0)T/h\).
+Each phase gives a space of dimension at least 136. Indeed the
+six answers include the slow and fast bits. A different bit yields
+a different answer at its own phase. The common phase cancels in
+the relative translation, so the same zero overlap holds at **every**
+p. The rank proof for the two bits applies unchanged.
+
+For two different phases, advance both starts by the same number
+of whole contacts from zero to seven so the first code is present.
+Every code occurs within eight contacts on every trial. The other
+phase now gives a different code or an absence. Both queries are
+inside contacts 57 to 104. Thus all functions for one phase are
+orthogonal to all those for the other. The six spaces require at
+least \(6\cdot136=816\) distinct energies in total.
+
+**Attainment.** Measure phase positions in units of \(T/102\).
+
+| Positions | Flight / T | Source offset at 7 in source slots | Source delivery in source slots |
+| --- | ---: | ---: | ---: |
+| 0, 2, 5, 57, 58, 61 | 1/17 | −50 | 3 |
+| 0, 2, 5, 51, 64, 67 | 2/17 | −56 | 3 |
+
+In each row the six phases occupy all residues modulo six. Each
+grant advances six or twelve positions, so 17 grant counts fill
+the 102 positions exactly once. Eight contacts fill all 816.
+The same Fourier construction attains the bound. The checker
+verifies every lag from 1 to 815, so both clocks also attain
+the same **within-row** minimum \(ET/h=815/16\). We have no
+lower bound of that size on mean energy for arbitrary phases.
+
+[The payment check](flight.py) verifies both dates through
+settlement. On the [diagnostic copies](../../../../../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals/read.py) use 102
+slots per source period, origin zero at 16 and the offsets above
+at 7. The phases coincide through issue 2. At H, the interval
+from issue 2 to receipt 3 when present would be 52 slots on
+the first clock and 46 on the second. An independent measurement
+of that interval as a fraction of a contact would separate them.
+A further grant would also test the interpretation. At k = 17
+the proposed elapsed time advances by one or two whole contacts,
+contrary to an unchanged slow pattern if it persists.
+
 Run `python -IBS flight.py` in this directory.

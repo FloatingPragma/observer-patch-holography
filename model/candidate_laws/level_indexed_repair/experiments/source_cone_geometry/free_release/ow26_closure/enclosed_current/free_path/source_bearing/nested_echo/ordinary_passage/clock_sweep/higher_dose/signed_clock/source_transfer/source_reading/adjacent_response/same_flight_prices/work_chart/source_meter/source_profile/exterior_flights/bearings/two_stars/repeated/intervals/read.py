@@ -84,6 +84,8 @@ def check():
         counts[key] = wider_clock(books, chart, 28, (0, 2, 6, 18, 20, 24), -13, 1)
         # One flight per grant on P's books. Only the phase proportions transfer.
         wider_clock(books, chart, 122, (0, 4, 30, 90, 92, 118), -49, 13)
+        wider_clock(books, chart, 102, (0, 2, 5, 57, 58, 61), -50, 3)
+        wider_clock(books, chart, 102, (0, 2, 5, 51, 64, 67), -56, 3)
         wider_clock(books, chart, 2, (0, 0, 0, 1, 1, 1), -1, 0, strict=False)
         wider_clock(books, chart, 2, (0, 0, 0, 2, 2, 2), -1, 1, strict=False)
         blank = replay(roster, data["sink"], panel["control"], True)

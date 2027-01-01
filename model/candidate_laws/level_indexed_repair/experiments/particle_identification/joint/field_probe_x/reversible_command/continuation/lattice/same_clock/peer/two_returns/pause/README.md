@@ -53,7 +53,10 @@ works even if every delivery takes the same time. Two such
 clocks assign flights that differ by a factor of three.
 With free phases and no budget ceiling every fraction of a
 contact strictly between zero and one half remains possible
-apart from 39 exact ratios.
+apart from 39 exact ratios. Even the [least possible number
+of occupied energies](FLIGHT.md#does-the-smallest-predictor-select-one-flight)
+allows flight fractions of 1/17 and 2/17. Both clock shapes
+transfer to the measured source intervals at 16 and 7.
 
 ## Replay
 
