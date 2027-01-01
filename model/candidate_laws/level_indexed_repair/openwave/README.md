@@ -1,5 +1,9 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**A clock that recovers a missed receipt (OW-27).** Observer 16 gets the same journal when 29 counts zero or one extra receipt before replying. In the [registration with 75](../openRSI/switch/CONTACT.md), two later reports recover the missing count. Even [additional grants at 16](../openRSI/switch/ACTIVE.md) cannot recover it with 29 registered. The records allow equal delays in both cases. A separate [tidal calculation](../openRSI/switch/TIDAL.md) assumes a metric. The same-source proper delay and bearing remain open.
+
+**What repeating a phase measurement can buy (OW-03).** A [three-outcome measurement](../openRSI/measurement/clock/README.md) needs two private writes in the worst case. A [bound on repeated measurements](../openRSI/measurement/clock/RANGE.md) shows why independent copies alone cannot explain the observed quarter turn by two identical steps on the calibrated coordinates. It requires fixed Z and affine joint readings including the count. Neither free evolution nor a rest frequency is inferred.
+
 **Two readings of one prepared response (OW-02, OW-03).** P can [read and restore the response](clock_response/pause/repeat/README.md) with at most six grants to S or X. A fixed probe needs eight. The second reading changes in every seven-grant control. H funds the markers separately. This is a price of interrogation on the mounted apparatus.
 
 **A powered reader during a pause (OW-02, OW-03).** On [32 bounded Level 202 histories](clock_response/pause/README.md) the branch at its last identified reply has no work left for P's purchase. P distinguishes eight prepared responses with an independent probe. Their answers stay fixed over zero to eight receipts from H. This measures retained distinctions. The reading gives neither an undriven frequency nor rest energy.
