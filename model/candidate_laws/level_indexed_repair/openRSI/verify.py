@@ -27,6 +27,8 @@ def main():
         out = args.export or Path(tmp) / "examples"
         run("cuts/verify.py", *opts, "--export", out)
         run("cuts/audit.py", out)
+    run("sorkin/native.py")
+    run("sorkin/bounds.py")
     run("rays/check.py")
     run("rays/panel.py")
     run("community/split.py")

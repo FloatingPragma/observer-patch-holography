@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can a detector assign a later mark to an earlier receipt?** [Two early zeros at 9 and 12](sorkin/README.md) exclude both later inputs of a common positive three-receipt response. [PC-012616](sorkin/PULSES.md) distinguishes a change caused by Gaussian sampling from a negative probability caused by removing the sampling.
+
 **Which changes of drive are invisible at the endpoints?** [One bit from N](switch/PAIRING.md) with the leaf address detects both hidden changes. Through three receipts the complete local word and the address together recover the command. [PC-000416](response/README.md) gives a separate precision theorem for calibrated quantum detectors.
 
 **Does counting intakes change the spread?** [Merging consecutive receipts](switch/INTAKES.md) leaves the sharp three-clock bound unchanged. [Relative drift](switch/BANDS.md) reduces it only to 1 + 2√6/3. [Fixed two-way travel](switch/FIXED_LEGS.md) still permits two independent reversals of local wait comparisons.
@@ -260,6 +262,7 @@ On the four U57 grant choices, [a change of registered clock](switch/CONTACT.md)
 
 | Public problem | What was established | Scope and outstanding check |
 |---|---|---|
+| [PC-012616 · Three-region causality](https://openrsi.foundation/openrsi-physics/commons/p/PC-012616/) | [Two separated middle contacts](sorkin/README.md) test the receiver cutoff. An inclusive scalar calculation gives a strict contrast under Gaussian sampling even after conditioning on a click in two channels. | Partial. The sampling reaches causal arrivals. A compact control cancels the effect. General macroscopic QTP errors and the corresponding OPH detector remain open. |
 | [PC-000416 · Response precision](https://openrsi.foundation/openrsi-physics/commons/p/PC-000416/) | [A detector variance calibration](response/README.md) gives a sharp bound between the signed and activity limits. Even an initially blank counter with adaptive signed gains approaches it. | Fixed input, paired jumps and passive monitoring. The extremal examples allow parallel channels and arbitrarily high rates. [The N experiment](switch/PAIRING.md) tests information loss on a supplied drive. Physical rates and entropy remain open. |
 | [PC-000313 · Decoherence and low entropy](https://openrsi.foundation/openrsi-physics/commons/p/PC-000313/) | [Three identically coupled pointers](arrow/README.md) in one typical draw separate dephasing, persistent records and coherent fringes. [Withholding time](arrow/UNTIMED.md) costs an extra logarithmic number of label cells. Reading an internal clock removes that growing cost. | A counterexample to sufficiency in a supplied spin family. The physical macrospace, probabilities and autonomous clock of the repair law remain to derive. |
 | [PC-91725 · Guessing without replacement](https://github.com/OpenRSI-Foundation/physics-commons/issues/17990) | [Proposed proof for all parameters](community/injections/README.md). Even the best separable detector falls strictly below the joint success probability, with [explicit bounds](community/injections/GAP.md). | Covers limits of local protocols. Quantum preparations and measurements are given. Independent external review pending. |
