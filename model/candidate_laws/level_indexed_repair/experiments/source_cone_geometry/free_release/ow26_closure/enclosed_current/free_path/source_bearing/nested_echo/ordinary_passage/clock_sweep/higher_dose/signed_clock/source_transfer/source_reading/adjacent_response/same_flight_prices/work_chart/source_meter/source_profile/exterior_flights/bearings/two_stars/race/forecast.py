@@ -1,5 +1,4 @@
 """Forecast from the archived q97 openings and the first forty matched releases."""
-
 import json
 from pathlib import Path
 from runpy import run_path
