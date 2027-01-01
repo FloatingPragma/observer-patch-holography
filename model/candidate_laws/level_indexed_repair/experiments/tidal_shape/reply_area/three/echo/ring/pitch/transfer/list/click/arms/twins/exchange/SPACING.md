@@ -64,3 +64,11 @@ The [masked control](door.py) checks 40 groups of nine. Vary priority, leave the
 An interval estimate using only these masked records must agree across rotations. A clock using the actual direct frame can distinguish the rotations. This supplies an issue position. The duration between two issues remains open.
 
 [Replay the door comparison in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=issue-door)
+
+## When can 23 tell the receipt priority?
+
+The direct frame reveals the **starting door**. It does not reveal **receipt priority**. The first expanded journal entry at 23 in the direct experiment is identical in each of the 36 pairs differing only in priority. Reading a raw priority index as an extra visible label would give 23 information missing from that entry.
+
+A local comparison recovers the setting on all 3,240 [main releases](books.json.gz). Use the ordered contacts at 23. Remember the first payer. At the first intake with more than one payer, ask whether the remembered payer arrived first or last. First means reversed, last means ordinary. No numerical slot labels or starting clock alignment enter this decision.
+
+The sponsor 40 supplies the first payment and appears once per intake. At 23 it is last in the ordinary priority order (10, 38, 40) and first in the reverse. The first shared intake is therefore sufficient. The [reader](frame.py) checks that the preceding signs and group sizes agree across each priority pair. It finds the first shared intake at 2, 3, 4, 5, 6, 7 or 8 in respectively 526, 602, 602, 674, 520, 306 or 10 releases. These are observer intake counts. A proposed clock conversion using the priority can be applied retrospectively at that point. This comparison does not establish a midpoint rule for receipts or measure physical delay.
