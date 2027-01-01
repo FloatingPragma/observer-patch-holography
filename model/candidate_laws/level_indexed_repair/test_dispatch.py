@@ -128,3 +128,7 @@ def test_native_peer_acknowledgements():
 
 def test_two_replies_before_next_issue():
     assert run_path(str(LEVEL202 / 'paired_tours/double.py'))['check']() == 64
+
+
+def test_ordinary_intake_rank():
+    assert run_path(str(LEVEL202 / 'paired_tours/rank.py'))['check']() == 64

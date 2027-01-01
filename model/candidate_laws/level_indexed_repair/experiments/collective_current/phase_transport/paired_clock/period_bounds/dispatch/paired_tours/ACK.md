@@ -116,3 +116,43 @@ With assertions enabled, run `python3 -IBS peers.py` for the
 [overlapping](double.json.gz) archives store differences of successive
 readings. With the native dependencies, run `python3 -IB peer_acquire.py`
 and `python3 -IB double_acquire.py` to regenerate and compare their bytes.
+
+## Which reading does ordinary service predict?
+
+In [one ordinary intake](INTAKE_PLAN.md) N processes the two offers
+in the order of their registered incoming slots. Let b count the
+offers ahead of X. In the 64 selected pairs, N's marker before the
+intake is m. Its predicted receipt for X is **m+1+b**. The physical
+payers, a common intake and N's priority are premises of this prediction.
+The two marks on X's book alone do not certify those premises.
+
+We armed each pair on a separate copy of the driven preparation. An
+initial empty half before the drive aligned the eligible lane without
+writing a record. At the selected offers the [native replay](ordinary.py)
+checked that only X and D could pay on that lane and let ordinary
+service process the whole intake. It resumed the mounted drive to read
+X’s next confirmation. Each mounting and traversal order gave the same
+[64 results](ordinary.json). With W, Z, P priority, P is second against
+W and Z first against P. Thus P's reply at 8,300 reaches N at **9,545**.
+
+As a follow-up we reversed only N’s priority at launch, to P, Z, W.
+[All 64 rankings reversed](flipped.json). P now reaches N at **9,544**.
+Both directions of sender traversal still agreed. The two endpoints
+seen by X and the confirmation were unchanged. The [rank check](rank.py)
+matches physical payers across slot renumbering and independently locates
+each X stamp in N's two incoming records.
+
+Subtracting b gives the first credit of the intake in both trials.
+N made two issues since m, the latter to X. Under the proposed price
+rule of [one unit per issue](../MEMORY.md), an ordinary receipt interval p
+and consecutive price t, the elapsed charge to the reply is p−2+b·t.
+Thus reversing priority shifts the charge by exactly t even with the
+same incoming pair. Comparing the first credit removes this specific
+effect. It leaves any relay wait and propagation inside the interval
+unresolved. The experiment uses ordinary service for the measured
+intake only.
+
+Run `python3 -IBS rank.py` for the archive check and
+`python3 -IB ordinary.py` for the acquisitions. Each row gives X, r,
+D, m, N’s two receipt codes, the two X marks N knew on receipt,
+X’s next N mark and its returned acknowledgement.
