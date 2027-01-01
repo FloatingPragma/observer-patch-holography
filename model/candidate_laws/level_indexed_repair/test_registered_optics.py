@@ -150,6 +150,12 @@ def test_two_returns_after_release():
         assert [n.total() for _, n in reports] == [8, 16]
 
 
+def test_fixed_delay_on_seventeen_preparations():
+    folder = PEER / "two_returns" / "pause"
+    missed = run_path(str(folder / "levels.py"))["check"]()
+    assert missed == {662994: 36, 1728332: 36}
+
+
 def test_relative_phase_and_two_clock_readings():
     folder = PEER / "two_returns"
     out, three, four, limits = run_path(str(folder / "pause" / "read.py"))["check"]()

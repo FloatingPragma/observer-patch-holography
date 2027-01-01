@@ -37,6 +37,13 @@ The last two examples cover the repeated F grants. The [proof](PROOF.md) gives t
 
 **No energy was inferred from the cost of the grants.** These are restrictions on competing explanations of P's records. An independent upper bound on the energy of the same closed predictor, together with a duration for δ, could separate them. The actual apparatus receives payments. Its records establish neither a closed quantum source nor proper time, and the joint phase alone has a classical explanation.
 
+## How much clock memory is necessary?
+
+[Eight more grant counts](LEVELS.md) raise the exact minimum from 72
+to 136 distinct occupied energies for a sharp predictor using one
+fixed delay. The new records test contacts 57 through 104 on both
+placements. A separate setting still allows a 32-position model.
+
 ## Replay
 
 Run `python3 -IBS read.py` for a standard-library replay of the original histories, [fourteen new payment histories](pulses.json.gz), the [two further tests](eighth.json.gz), the distinguishability checks and the numerical constants in the proof. With the reference dependencies, `python3 -IB acquire.py` repeats the new native releases and checks the archives, including reversed enumeration of independent work. [Native acquisition](acquire.py) · [Independent reader](read.py)
