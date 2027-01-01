@@ -1,0 +1,7 @@
+# A test at P's work bench
+
+**2a and 2b · After the four-arm replay and before measuring prices.** Repeat the first round of both orders through the probe or matched hold on each of the ten preparations, two placements and both orientations. Use default priorities for these new purchases. Compare at the end of P's 112th to 119th direct exchanges with H, dated by H's completed payment triple. Require every ordinary word to be a prefix of the [original](books.json.gz).
+
+Apply [the older job at H](../../purchase/README.md) with roles exchanged. At P compare the replenishment needed for 1,026 issues, with refunds held, after first clearing A and B and after adding four to each outside or each near station and clearing. Measure every purchase separately. Predict the difference between the blank and outside prices from the earlier A,B responses, the phase pulse and the price rule. Predict from that price what date difference H will see over four P payments, starting one contact later on orientation one or four later on orientation two. The near job should cost two less with the same final arm doors.
+
+With T and L the turns make A and B always agree or always oppose. Thus T should alternate between a saving of zero or two in equal proportions. L should save one on every cut. R should give agreement six times in eight. The mixture matching the three earlier comparisons should give a single saving half the time. A paid job is an external measurement on copies. It is open whether its cost defines excitation energy.
