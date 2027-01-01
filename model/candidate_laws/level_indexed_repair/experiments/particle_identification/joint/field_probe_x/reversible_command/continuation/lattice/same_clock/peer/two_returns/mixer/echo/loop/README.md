@@ -13,6 +13,8 @@ Try one unit per dispatch interval at U and a straight line of arbitrary slope a
 
 The bounds apply separately with either sender. The witnesses even work with both steady together. These are tests of proposed clock readings. No shared origin, global clock or fixed propagation speed is inferred.
 
+[If neither sender nor receiver is steady](SPREAD.md), their respective longest-to-shortest interval ratios must have product above 99/91 on first early and 481/435 on first late. The bounds are sharp.
+
 ## Three paths force the result
 
 Every copy gives **Y22 < U30, U68 < Y52, Y64 < U82**. Each comparison uses two payments via F and at least one positive local gap. For example at the first placement, counting local operations, the outside paths are
