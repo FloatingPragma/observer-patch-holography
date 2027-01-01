@@ -1,0 +1,8 @@
+# Can the same shape predict paid work and the last exits?
+
+**2a and 2b · OPH-09, OW-26 · Before the comparison.** On the [twelve four-reader openings](../README.md) take the [five drives and reference](../../../../../openRSI/switch/control_path/partitions/README.md). Use A’s receipts from P after the first 81 and each reader’s numbered issues. Check the earlier schedules in full and the two closer settings by finite composition. Count whole turns of the three doors per reader. Total the actual issues, including all those during a repeat. Ignore no entrances in the last-door frequencies.
+
+* For A at U predict the ratio of the U minus B turns to the B minus W turns is 13/5 for every setting. For A at W predict W minus B over B minus U is 5/2. A common conversion of the work unit and a common additive number of turns cancel. Check whether the column of the terminal path matrix at A gives this same ratio. I expect agreement only at the reference. Check whether the distinction persists arbitrarily close to the reference for the factored drives. Change one door count to test sensitivity.
+* Check both volumes from these same readings. I expect the auxiliary O,U,B,W volume and B section to stay constant on the weighted path ruler, while the U,B,W,D volume changes. Calculate the effect on the two closest settings. Report separately what follows if the same paid response defines the ruler.
+
+Last-door frequencies on these settings have already been reported. This is a further comparison of two readings, without a new sample. A choice of proper volume, physical entropy and admissible changes of source remains to be justified.
