@@ -4,6 +4,8 @@
 
 **Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
 
+**Can 110 add up the delivered ticks (OW-26 and OW-27)?** [A twelve-reader comparison](../openRSI/switch/transit/intake/three/README.md) excludes any fixed nonnegative weighting if the directed delays vary by less than 1/88 of the reference return. With two more readers and exact repeatability the best fixed weights miss at least one of three gaps by one eleventh. The physical spread remains open.
+
 **Which comparison must 110 remember (OW-26 and OW-27)?** [Five purchases](../openRSI/switch/transit/intake/CLOCK.md) give identical signed books at 110 and its three neighbours. Two delivered marks from 75 identify the purchase before the long reply. By the reply every latest mark has become 93. The interval ratios separate under a repeatability assumption still to be tested physically.
 
 **Can B render P's decision at constant entropy (OW-26)?** [Yes for a chosen clock report](../openRSI/switch/control_path/tick/README.md) counting every entrance. [P's specific records](../openRSI/switch/control_path/prior/README.md) still matter in later comparisons. The weighting [disagrees with the paid response](../experiments/tidal_shape/reply_area/four/turns/README.md), so the balance cannot establish stationarity at fixed physical volume.
