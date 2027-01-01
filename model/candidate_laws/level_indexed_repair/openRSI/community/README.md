@@ -58,6 +58,7 @@ python3 -IBS phase_cuts.py
 python3 -IBS forecast.py
 python3 -IBS buyer.py
 python3 -IBS paired/weights.py
+python3 -IBS paired/entry.py
 python3 -IBS paired/predict.py
 python3 -IB paired/acquire.py
 python3 -IBS sphere/buyers.py

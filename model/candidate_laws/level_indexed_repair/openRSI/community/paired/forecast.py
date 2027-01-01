@@ -1,4 +1,4 @@
-"""Read 156 bits from X. Return Y's next signed cycle and conditional frequencies."""
+"""Read 156 bits on a rooted cycle or 157 from arbitrary separated starts."""
 
 import argparse
 from gzip import decompress
@@ -12,9 +12,9 @@ P = run_path(str(Path(__file__).with_name("predict.py")))
 def forecast(level, bits):
     if not __debug__:
         raise SystemExit("Enable assertions")
-    if len(bits) != 156 or set(bits) - {"0", "1"}:
-        raise ValueError("Supply a 156-character word of zeros and ones.")
-    key = bytes(map(int, bits))
+    if len(bits) not in (156, 157) or set(bits) - {"0", "1"}:
+        raise ValueError("Supply 156 or 157 binary digits.")
+    key = bytes(map(int, bits[-156:]))
     charts = json.loads(decompress((P["THREE"] / "books.json.gz").read_bytes()))
     row = next(
         r
@@ -34,7 +34,7 @@ def forecast(level, bits):
     assert len(answers) == 1
     cond, (wait, line) = answers.pop()
     ids = row["sites"]
-    return dict(
+    result = dict(
         level=level,
         X=ids[0],
         Y=ids[3],
@@ -44,11 +44,13 @@ def forecast(level, bits):
             [row["incoming"][3][v - 3], row["doors"][3][u]]
             for v, u in zip(line[::2], line[1::2], strict=True)
         ],
-        orderedNeighboursOfY=[ids[j] for j in (6, 8, 0)],
-        conditionalFrequencies=[
-            [triple, ids[payee], str(prob)] for (triple, payee), prob in cond
-        ],
     )
+    if len(bits) == 156:
+        result["orderedNeighboursOfY"] = [ids[j] for j in (6, 8, 0)]
+        result["conditionalFrequencies"] = [
+            [triple, ids[payee], str(prob)] for (triple, payee), prob in cond
+        ]
+    return result
 
 
 if __name__ == "__main__":
