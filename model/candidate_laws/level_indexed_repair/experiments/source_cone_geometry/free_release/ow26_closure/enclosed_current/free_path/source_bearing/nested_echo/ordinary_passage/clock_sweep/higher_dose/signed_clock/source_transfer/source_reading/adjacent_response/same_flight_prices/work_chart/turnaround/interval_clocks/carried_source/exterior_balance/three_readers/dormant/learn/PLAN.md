@@ -1,0 +1,7 @@
+# When can 31 learn what happened?
+
+**2a and 2b · Before the new closing trains.** On the [retained 52 experiment](../../survey/RELAY_PLAN.md), 31 receives at positions 15,17,31. The last of the following issues is at 32. The first visit to either endpoint of an earlier extra payment occurs at 39. Nothing in the contact past of 31 through credit 107 can distinguish those earlier events on the same probe. A later closing purchase cannot change those entries. The comparison at credit 108 is therefore earliest if it works.
+
+Take every other retained initial buyer from the [earlier census](../README.md) with both targets reached in the same order as on 52 and the same three outcomes under the two interventions. These are 16,29,33,35,48,54,75. All have three receipts and issues at 31 before reaching either pair of endpoints. Remove the detector tags. After each probe clears, run up to twelve successive purchases at 7 or at 52 on separate copies, stopping when all three target readings are recorded. Keep the closing grants and earlier relay choices out of the reader.
+
+Apply the original rule to each local reading. At 31 on 108, 14 on 162 and 46 on 93 predict (159,118) in control, (159,116) with 268 paid, and (greater than 159,118) with 270 paid. Require exact agreement of the two columns at 31 and 46. Report any missed dates or mismatches separately. Regardless of absolute calibration check whether all three preparations can still be distinguished at 31 at this earliest possible date. Test both traversal orders.

@@ -1,0 +1,5 @@
+# Can a purchase outside the observed path change the forecast?
+
+**2a and 2b · Before the new releases.** Keep the bounded Level 202 q97 opening and the [at25 experiment](../TRANSFER.md). On the retained 7 and 52 probes the first issue at 270 goes to 221 after 31 has made its call and before either target. The second goes to 327, which stops the probe. Try one grant at 270 before the buyer acts. In one copy park it there. In another, let 270 pay 221 once and park the unit at 221. Equalize all working balances. Leave all door settings to the payments.
+
+Predict the first report and five bits at 31 stay fixed in each comparison. On retained 7 and 52 expect the probe instead to end at 327 on 270’s first probe issue, before either target. On the other eligible purchases check each of the 72 earlier calls across retention, replacement and withdrawal. Report every changed call and both lost and preserved later outcomes. Use both service orders. The grant and parking are laboratory interventions. The earlier payment is observable at 270 and 221.
