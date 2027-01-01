@@ -86,6 +86,7 @@ def check(period=28, phase=(0, 2, 6, 18, 20, 24), shift=-13, flight=1):
         wider_clock(books, chart, 122, (0, 4, 30, 90, 92, 118), -49, 13)
         wider_clock(books, chart, 102, (0, 2, 5, 57, 58, 61), -50, 3)
         wider_clock(books, chart, 102, (0, 2, 5, 51, 64, 67), -56, 3)
+        wider_clock(books, chart, 102, (0, 2, 5, 57, 64, 67), -53, 6)
         wider_clock(books, chart, 2, (0, 0, 0, 1, 1, 1), -1, 0, strict=False)
         wider_clock(books, chart, 2, (0, 0, 0, 2, 2, 2), -1, 1, strict=False)
         blank = replay(roster, data["sink"], panel["control"], True)

@@ -42,7 +42,7 @@ def phases(row, sites):
     return ports
 
 
-def fit(sites, ports, edges, phase, period):
+def fit(sites, ports, edges, phase, period, pair_delay=None):
     """Adjust each reader's origin so every measured delivery is strictly positive."""
     # Work in fine integer units. A returned assignment is checked edge by edge.
     scale = 2*len(sites)
@@ -52,8 +52,12 @@ def fit(sites, ports, edges, phase, period):
         issue, receipt = ports[u, v][0], ports[v, u][1]
         costs[u, v] = scale*(phase[issue]-phase[receipt]+period//2)+1
     if period == T:
-        # Keep both 7/16 delays at the same two units as on the smaller copy.
-        costs[16, 7], costs[7, 16] = scale, -scale
+        pair_delay = 2
+    if pair_delay is not None:
+        # Fix both 7/16 deliveries to their common value on the smaller copy.
+        for u, v in ((16, 7), (7, 16)):
+            costs[u, v] += scale*pair_delay-1
+        assert costs[16, 7]+costs[7, 16] == 0
     for _ in range(len(sites)):
         changed = False
         for (u, v), cost in costs.items():
@@ -64,6 +68,26 @@ def fit(sites, ports, edges, phase, period):
             break
     assert all(zero[v] >= zero[u]+c for (u, v), c in costs.items())
     return scale, {u: z-(0 if u % 2 else period//2*scale) for u, z in zero.items()}
+
+
+def grant_clocks(sites, ports):
+    """Test the additional phase assignments from the grant experiment at P."""
+    # The 51-slot fourth phase fails on the 1/2 link alone.
+    assert {ports[1, 2], ports[2, 1]} == {(0, 3), (2, 3)}
+    assert 2*51-5-102 < 0
+    for period, phase, delay in (
+        (122, (0, 4, 30, 90, 92, 118), 13),
+        (204, (0, 4, 10, 114, 116, 122), 6),
+        (204, (0, 4, 10, 114, 128, 134), 12),
+    ):
+        scale, origin = fit(sites, ports, ports, phase, period, delay)
+        for u, v in ports:
+            start = phase[ports[u, v][0]] + period*(u % 2 == 0)
+            end = phase[ports[v, u][1]]
+            elapsed = origin[v]-origin[u]+scale*(end-start)
+            assert elapsed > 0
+            if {u, v} == {7, 16}:
+                assert elapsed == scale*delay
 
 
 def paid_delays(sites, ports):
@@ -136,6 +160,7 @@ def panel(key, row):
     old = (0, 2, 6, 18, 20, 24)
     fit(sites, ports, selected, old, 28)
     assert 2*(old[4]-old[2]) == 28
+    grant_clocks(sites, ports)
     clock = paid_delays(sites, ports)
     assert Counter(w[0] for *_, w in routes) == {7: 38, 16: 19}
     answers = []

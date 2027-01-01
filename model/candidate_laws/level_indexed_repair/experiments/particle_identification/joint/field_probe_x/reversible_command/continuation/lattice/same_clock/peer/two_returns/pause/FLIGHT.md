@@ -279,4 +279,29 @@ A further grant would also test the interpretation. At k = 17
 the proposed elapsed time advances by one or two whole contacts,
 contrary to an unchanged slow pattern if it persists.
 
-Run `python -IBS flight.py` in this directory.
+## What does the larger paid network add?
+
+On the [larger copies](../../../../../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals/turns/README.md), contact 1 to 2
+and back separates the last two clocks. One end issues at code 0,
+the other at code 2 and both record at code 3. Thus the sum of
+the two delivery times on the second clock, in slots, would be
+\(2\cdot51-5-102=-5\). Positive travel excludes it.
+
+Keep its flight at 2/17 on P's apparatus and change only phase 3
+from 51 to 57. All 816 positions are still filled since this adds
+six slots. The [checks on P](flight.py) still pass with the same
+minimum cost. At 7 use offset −53 and at 16 zero. Both deliveries
+now take six source slots. The [network check](../../../../../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals/turns/read.py)
+fits every measured directed contact with positive recurring delays
+on all three larger copies, preserving those two deliveries. The
+first clock in the table and the 61-position clock also pass.
+
+Thus even this additional comparison allows two flights at the
+least predictor size. At H compare the interval between receipt
+codes 3 and 4 when both are present. The two surviving 102-position
+clocks assign one and seven slots respectively. This test needs a
+calibrated interval reading on the same book. The continuous range
+argument above concerns the smaller copies only.
+
+Run `python -IBS flight.py` in this directory and the two linked
+source readers for the transfer checks.

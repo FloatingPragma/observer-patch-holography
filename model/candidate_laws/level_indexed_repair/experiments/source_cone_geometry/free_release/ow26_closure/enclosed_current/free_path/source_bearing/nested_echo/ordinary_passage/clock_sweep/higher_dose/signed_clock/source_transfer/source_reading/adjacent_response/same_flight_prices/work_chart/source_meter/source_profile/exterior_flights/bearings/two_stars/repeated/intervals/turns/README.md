@@ -91,6 +91,11 @@ different positive delays. The reader solves for the origins and
 checks both observations of every internal contact in the table.
 This is a minimum for this family of integer phase gaps.
 
+The [one-flight grant comparison](../../../../../../../../../../../../../../../../../../../../../../../../particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/pause/FLIGHT.md#what-does-the-larger-paid-network-add)
+uses this same network. Contact 1 to 2 excludes one clock shape
+that fitted the smaller copy. Two other assignments still fit
+every measured contact and disagree about flight time at P.
+
 ## When the return count would measure time
 
 Write I(u,v) for the phase when u sends to v and R(u,v) for the
