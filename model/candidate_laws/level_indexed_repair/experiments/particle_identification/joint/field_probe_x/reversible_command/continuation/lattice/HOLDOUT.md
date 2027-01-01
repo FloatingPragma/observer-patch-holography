@@ -1,0 +1,7 @@
+# What will N read 28 credits later?
+
+**2a and 2b.** On the nine recurring settings with leaf sum H=1, use the same ordered choices d,e with e repeated. After each three-block command use seven additional grants to restore H=1, preserving both ternary readings. The commanded options are seven N, four N then three W, or one N then six W. One interval should cost exactly 14 local receipts and 28 buyer receipts. This uses information from the single-step work.
+
+Reserve every pair of successive commands on every one of the nine starts. Use a continuous tour of the 2,304 two-step cases, adding the first command again to complete the last comparison. Read the ternary answers on N’s own receipt windows without telling the reader the two choices or any job boundaries. Compare the conditional terminal distribution with the square of the one-step transfer, including all cross-readings. For a centred, variance-normalized indicator of the first residue modulo three the predicted lag-two product is 49/256 and for the second it is 1/256. A single undamped sinusoid matched at lag one predicts 2 times the squared lag-one coefficient minus 1 instead. This tests a prediction of the measured, externally driven transfer. It does not assume real-time dynamics can be inferred from that transfer.
+
+Use both optical mounts. Keep the earlier uncontrolled receipt counts for comparison. Include every intermediate issue and receipt in the replay check. Treat equally weighting the two choices as a supplied experimental design.
