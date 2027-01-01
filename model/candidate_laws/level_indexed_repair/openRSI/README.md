@@ -126,6 +126,8 @@
 
 **Can booking time be bounded locally?** The [serial device test](relay_work/SERIAL.md) gives the exact range of intake times at 38 compatible with a static line under two timing comparisons. A separate transmitter for collector payments changes the result.
 
+**Can local replies certify an entire distribution?** [A test at every fork](community/forks/THEOREM.md) decides this on any single cycle of separated trips on a tree. [One extra observer](community/forks/README.md) gives every one of 108,990 twelve-home readings on a selection by 64. [25 recovers all 360 readings](community/forks/UPSTREAM.md) of two nested forks with 51 parity bits. [Two entrance routes on a loop](shared_entropy/FORK.md) sample both branches and all 54 earlier reports equally. [Four or five issues at 25](shared_entropy/OUTER.md) distinguish returns with identical entries at 2.
+
 **Does it matter which histories we count?** [Four observers](shared_entropy/README.md) can hold all three work and purchase tables fixed and distinguish equal weights on histories from equal weights on grant orders. [One count at issue 109](shared_entropy/PROOF.md#a-short-reading-with-a-restricted-menu) tests the difference on four possible records. [Proof](shared_entropy/PROOF.md) · [Check](shared_entropy/count.py)
 
 **What does a timed reply measure?** [Two turnarounds](relay_work/REPLIES.md) resolve independent round trips through 23 given its local intervals and a receipt gap at 38. With receipt and issue origins separate, the [eight observers](relay_work/CYCLE.md) can still test a directional difference and one alternating sum. [Check](relay_work/replies.py)

@@ -84,6 +84,8 @@
 
 **What would 38 have to record for a static line (OW-27 calibration)?** With the [serial intake model](../openRSI/relay_work/SERIAL.md), arrival for entry 10 must precede issue 9 by more than three fine units. Giving collector payments a separate transmitter defeats the bound.
 
+**Which records give the same volume comparison (OW-26 and OW-27 calibration)?** [64's last two receipts](../openRSI/community/forks/README.md) select the twelve-reader contact frequencies. On the same release the unselected triple counts at 38 and 33 differ by 72. [The entropy deficit](../openRSI/community/forks/THEOREM.md) is a sum of local mutual informations. [Two incoming clocks at 25](../openRSI/shared_entropy/OUTER.md) constrain stationary delivery. Proper area, durations and gravity remain open.
+
 **Which entropy predicts the exit at 33 (OW-26 calibration)?** [Matching three tables](../openRSI/shared_entropy/README.md) fixes the work volume. Equal weights on distinct histories predict more exits through door 1 on a specified route than equal weights on grant orders. Observers 0 and 33 can test this together. The physical ensemble remains open.
 
 **Can the readers separate flight and handling (OW-27 calibration)?** [Two matched replies](../openRSI/relay_work/REPLIES.md) give sharp bounds on a four-receipt interval in units of a proposed uniform clock at 38. The [six-link comparison](../openRSI/relay_work/CYCLE.md) can test reciprocity without common clock origins. The durations and the propagation interpretation are conditional.
