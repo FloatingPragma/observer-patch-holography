@@ -4,6 +4,8 @@
 
 **Seven suffice, even with separate preparation and readout.** Six fail even with an arbitrary joint measurement. This holds if the calibration error is strictly less than $1/242$ of a turn. At or above that error no number of identical probes suffices. A success advantage can be very small. The test does not promise a certain answer.
 
+**What if the fraction is 3/5?** [A third prediction](THREE.md) can be tested against the other two with five separate readings. Certainty for all three needs 291 coherent uses. Even a small uncertainty in that fraction requires a further winding bound.
+
 ## What is supplied
 
 On moved A and B after 18's credit 57, at both priorities of 27, take the [registered books](../../CLOCK.md) and the two minimum-span clock hypotheses with their respective constraints. Call them I and II, distinct from the purchase names A and B. Keep the equal normalized intervals on the two identical signed books at 233. At that observer divide the duration from receipt close 3 to 4 by the duration from close 3 to 5. The two predictions are
