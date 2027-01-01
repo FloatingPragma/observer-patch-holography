@@ -42,11 +42,19 @@
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
+**How much must the tick durations vary?** [An exact test for any two clocks](switch/transit/TWO.md) gives the full range of admissible duration bands from matched order. On [48 trains](switch/transit/README.md) with both buyers tested, one of B or W must allow a longest gap over 23/8 times its shortest. A separate echo ambiguity survives even with receipt dates.
+
+**Which return did the clock select?** On 23,760 starts [P and Q](switch/returns_clock/MEMORY.md) agree on every triple frequency and select zero common second endpoints. The measured wait distinguishes them. [A separate detector test](switch/control_path/DISCRIMINATION.md) gives sharp entropy thresholds for remembering the exit and discriminating the arms at B.
+
 **Can an area term offset B's entropy increase?** [Two one-deposit releases](switch/aperture/README.md) and [four laboratory drives](switch/control_path/README.md) each change the shape at fixed work volume and fixed section at B. Neither the last-door entropy nor the entropy given the neighbouring doors can be balanced by any common area coefficient. [Two detectors](switch/control_path/CALIBRATION.md) pass a stronger equality test and predict different success rates on a fair arm choice. The detector and physical ruler remain open.
 
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
+
+**Can one conversion fit a mixture?** [A joint purchase at U and D](community/mixtures/README.md) leaves B at 18 receipts and separates W's counts, 27 and 30. The conversion that fits the two sources separately misses the combined ratio by 1/7 when the readers keep the source counts fixed.
+
+**What can two observers read on one payment?** [P's and A's receipt dates](community/FLOW.md) identify the distant attachment from P count 59, even with an unknown upstream balance. With a [controlled drive](community/SWITCH_MARKS.md) the last return at D can require one bit from B.
 
 **How far back does C need to look?** [Thirty-one local pairs](community/RECEIPTS.md) and the receipt count agree at C before entrance 10,845. The preceding receipt identifies the opening. [The complete tree count](community/TREES.md) lets each central reader predict the other two readers' tables.
 

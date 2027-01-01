@@ -6,6 +6,9 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [Two clock bands](transit/TWO.md) | [B and W](transit/README.md) force a sharp spread above 23/8 on at least one clock across the two buyers. | Even all receipt dates can leave the [flight time](transit/ECHO.md) free. The handling time is undated. |
+| [Q's two digits](returns_clock/README.md) | At fixed exterior the first two answers at B have exactly the independent frequencies. [A first wait](returns_clock/MEMORY.md) identifies a change of rule even without B. | Third returns range from 108 to 1,980. Selecting the clocks is part of the experiment. |
+| [Exit and arm](control_path/DISCRIMINATION.md) | A sharp exit and equal conditional entropy across three drives give different minimum entropies for a classical register and a pure memory. | A noisy classical exit can reproduce the pure memory's guessing score. Calibration of absolute entropy is open. |
 | [One deposit at T](aperture/README.md) | On two tours covering 612,390 entrances, A, B and C find equal work volume and equal section at B. Both B entropies rise. | A and C keep their immediate contacts. The exterior trees change. |
 | [Two switches](control_path/README.md) | At the same contacts, 148 sweeps raise B's conditional entropy by 0.00049147 nats at fixed work volume and B section. [A separate arm test](control_path/CALIBRATION.md) distinguishes two surviving detectors. | The drive is supplied. Neither detector follows from the law yet. |
 | [Seven sections](sections/README.md) | In the four-reader chart one area conversion fits all four single-reader changes. | AB and CD see the same area change and opposite changes of joint entropy. |

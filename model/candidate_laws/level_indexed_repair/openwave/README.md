@@ -1,8 +1,16 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can B and W use fixed tick durations (OW-26 and OW-27)?** [Two nested intervals](../openRSI/switch/transit/README.md) exclude every constant conversion even on one train. Across both buyers a factor greater than 23/8 is necessary on one clock. [Comparing the replies](../openRSI/switch/transit/ECHO.md) still leaves a range of propagation times. A physical clock and a separate handling measurement remain open.
+
+**How could B choose an entropy (OW-26)?** [Three absolute readings and an exit check](../openRSI/switch/control_path/DISCRIMINATION.md) distinguish a candidate pure quantum memory from finite classical registers under the stated calibrations. The detector readings are open. The [choice of comparison](../openRSI/switch/returns_clock/MEMORY.md) matters even on identical records. A counts different waits under schedules giving B identical two-step frequencies.
+
 **What if B's area stays fixed too (OW-26)?** B records strictly more last-door entropy, even given both neighbours, on [a changed exterior](../openRSI/switch/aperture/README.md) and separately on [a controlled drive](../openRSI/switch/control_path/CALIBRATION.md). No common area correction can restore saturation at the lower setting if the change is allowed. In the four-reader chart [opposite sides](../openRSI/switch/sections/README.md) also disagree on the sign of the entropy change. These are finite tests of candidate premises. The detector, proper volume and physical variation still need calibration.
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
+
+**What do B and W predict together (OW-26)?** With independently counted grants, [the smallest mixed purchase returning every hand on both charts](../openRSI/community/mixtures/README.md) defeats a relative receipt calibration that fits either source alone. B records 18 in each opening. W records 27 or 30. Turning these counts into elapsed time and a gravitational prediction remains open.
+
+**What if the laboratory pays D directly (OW-26)?** [One bit from B](../openRSI/community/SWITCH_MARKS.md) fixes a return that A and P together cannot identify. This verifies the return frequency on the switch drive. Its slope of 5 in the chosen normalization disagrees with the required 1.00787.
 
 **Which exterior can the endpoint identify (OW-26)?** [Eleven branch answers](../openRSI/community/RECEIPTS.md) distinguish the two openings at A and C. A [tree count](../openRSI/community/TREES.md) explains why even after the branch reports, conditional entropy grows with work area at fixed work volume on those tours.
 

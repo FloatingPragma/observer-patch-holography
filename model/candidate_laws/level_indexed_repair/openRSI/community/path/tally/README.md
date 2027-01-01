@@ -59,9 +59,26 @@ In particular, a repeat on the third step occurs exactly when there was a repeat
 | 21 | 756 | 36 | 324 | 432 | 336 | 0 |
 | 55, either attachment | 1,980 | 108 | 864 | 1,116 | 876 | 0 |
 
+The [independent comparison with Q](../../../switch/returns_clock/MEMORY.md) uses the very same longer books. It gives 108, 864 or 1,980 third returns per 1,980 starts under three schedules that agree through the earlier triple counts.
+
 A different check asks whether the third answer equals the **starting** one. Under these schedules the total displacement is $2(1+l)+(1+h)$ modulo $d$. For each low digit the high digit makes it uniform. The counts are again 324 and 864 respectively. A rule that returned to the starting answer with certainty after three waits could agree on every earlier comparison and would differ here.
 
 These schedules transfer conditional frequencies to particular comparisons on the law. Neither gives a memoryless transition for B. Each starting entrance defines its own series of waits. No elapsed time, autonomous clock choice, excitation energy or unique transition is inferred.
+
+## The second return can take 36 or 72 tours
+
+Under the restarting rule the original tally residue is restored after the second comparison. If B now gives its starting answer, the whole list has returned. Let $m$ be the number of tours since the start, $g$ the change in $q$ per tour. Then $mg=0$ modulo 36. Thus $m$ is a positive multiple of 36. Two waits cost at most $2(6+35)$ tours, so the only possibilities are 36 and 72. On the 55-cycle even a single first wait of exactly one tour is impossible. It would require $g=5(l-h)$ modulo 36, which has no solution for $g=7,13$ in the allowed digit range.
+
+One short tour of exterior reports and P's tally through the closing send predicts the split without reading B. A second return requires $d$ to divide $2+l+h$. The first $1+l$ matches determine the tally at the ordinary first comparison by periodic extension, adding $g$ for each whole tour. The unique extra delay $z$ from 0 to 35 brings that tally to the exchanged residue. The second match before its own extra delay then costs a cumulative $z+(2+l+h)/d$ tours. Round this up to the next multiple of 36, keeping an exact multiple. This is the first allowed end.
+
+| D touches | C site | Returns after 36 tours | Returns after 72 tours |
+|---|---|---:|---:|
+| A | 33 or 138 | 670 | 194 |
+| A | 5 | 668 | 196 |
+| C | 33 or 138 | 708 | 156 |
+| C | 5 | 684 | 180 |
+
+The [replay](check.py) checks the return and the exact wait from that short input at every start on both periods. Thus a rule with the same first two answer distributions and at most $2d^2$ tours for two waits is distinguishable on a second return, even before reading the third answer. This compares P launches between matched A entrances. It assigns no physical duration.
 
 ## Releases and checks
 

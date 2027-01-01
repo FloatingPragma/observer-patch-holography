@@ -37,6 +37,10 @@ def main():
     run("community/path/four.py", *([] if args.offline else ["--native"]))
     run("community/path/arms.py")
     run("community/path/memory.py")
+    run("switch/transit/read.py")
+    run("switch/control_path/discrimination.py")
+    run("switch/returns_clock/clock.py", *([] if args.offline else ["--native"]))
+    run("switch/returns_clock/memory.py")
     run("switch/aperture/check.py")
     if not args.offline:
         run("switch/aperture/acquire.py")
@@ -50,6 +54,9 @@ def main():
     run("community/phase_cuts.py")
     run("community/forecast.py")
     run("community/buyer.py")
+    run("community/mixtures/check.py")
+    run("community/flow.py")
+    run("community/switch_marks.py")
     run("community/flights/check.py")
     run("community/path/turn/gap.py", *([] if args.offline else ["--native"]))
     run("community/path/turn/adaptive.py")
@@ -59,6 +66,7 @@ def main():
     run("community/path/check.py")
     run("community/path/tally/check.py")
     if not args.offline:
+        run("community/mixtures/acquire.py")
         run("community/path/turn/collect.py")
         run("community/path/turn/collect.py", "--enrolled")
         run("community/path/acquire.py")

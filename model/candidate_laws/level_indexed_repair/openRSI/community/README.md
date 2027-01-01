@@ -6,6 +6,9 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [Two grants together](mixtures/README.md) | At 18 receipts for B, W gets 27 or 30. The relative rate conversion fitted on each source separately fails on every positive mixture with restored hands. | Grant counts must agree independently. Rescaling one source can hide the difference in the ratio. |
+| [One payment, two receipt counts](FLOW.md) | From P's count 59 any matched pair of dates identifies the attachment. All 6,880 comparisons fit the bounds. | A unique asymptotic rate requires all independently funded sources to have the same ratio. |
+| [W on the controlled drive](SWITCH_MARKS.md) | C can recover D's last door locally. A may need one bit from B. | Direct grants to D break the ordinary two-receipt test. |
 | [Which doors can W and P predict?](MARKS.md) | Two of W's receipts give the return bit. With the chart P's preceding 22 or 54 repayments or misses predict all four last doors. | Without the chart the cyclic reply history leaves 15 or 9 rotations ambiguous. |
 | [Can consecutive sends carry the change?](BUYER.md) | At P, histories of length 2, 6 or 7 exclude stationarity of the reweighted records. | A physical change could alter the history paired with each exterior pattern. |
 | [What if both ends report receipt counts?](PHASES.md) | Counts modulo nine rule out a common entropy gain on two placements with U at A. | The choice of report and its relation to a physical section. |
@@ -46,6 +49,10 @@ python3 -IBS receipts.py
 python3 -IBS phase_cuts.py
 python3 -IBS forecast.py
 python3 -IBS buyer.py
+python3 -IBS mixtures/check.py
+python3 -IB mixtures/acquire.py
+python3 -IBS flow.py
+python3 -IBS switch_marks.py
 python3 -IBS triples.py
 python3 -IBS split.py
 python3 -IBS receiver.py
