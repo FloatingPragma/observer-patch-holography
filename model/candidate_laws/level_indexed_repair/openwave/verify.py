@@ -62,6 +62,7 @@ def run():
         "../openRSI/switch/grant.py",
         "../openRSI/measurement/clock/exposure.py",
         "../openRSI/measurement/clock/diagonal.py",
+        "ordinary/check.py",
         "clock_response/paired/counter.py",
         "clock_response/paired/dimension.py",
         "../openRSI/measurement/clock/joint.py",
