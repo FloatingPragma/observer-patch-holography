@@ -38,6 +38,12 @@ def panels():
     for plan, _, _, _, words in orders:
         yield plan, words, False
 
+    for plan, row in T["read"](
+        "outgoing.json.gz",
+        "9c43272abd9b0d8d0a6e14a3c5295a8f9842eba52c5fa3e29729aebffe77509b",
+    ):
+        yield plan, row[4], False
+
 
 def dates40(book, delta, flank=20):
     h = -1
@@ -91,7 +97,14 @@ def verify(dates, paid, outbound=None):
 
 def check():
     counts = Counter()
+    distinct = set()
+    prefixes = set()
     for plan, words, example in panels():
+        if counts["histories"] == 634:
+            assert counts == dict(histories=634, examples=1, P=108808, Q=55244)
+            assert len(distinct) == 359
+        distinct.add(tuple(words))
+        prefixes.add((words[4][:16], words[7][:22]))
         books = list(map(bytes.fromhex, words))
         local = books[4]
         # Match by sender with the standard reader. Keep the original slot
@@ -164,7 +177,8 @@ def check():
                 x = b[8] - b[5]
                 assert x == 91 > y == 90 and w2 - w1 == -1
                 assert 39 - 8 == x - y + 20 + w3 - (w2 - w1) > x - y
-    assert counts == dict(histories=634, examples=1, P=108808, Q=55244)
+    assert counts == dict(histories=778, examples=1, P=131848, Q=66908)
+    assert len(distinct) == 503 and len(prefixes) == 6
     return counts
 
 

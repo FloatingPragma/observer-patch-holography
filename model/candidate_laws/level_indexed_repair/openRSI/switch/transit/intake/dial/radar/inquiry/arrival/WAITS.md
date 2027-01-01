@@ -6,7 +6,7 @@
 
 ## One shared return
 
-Count signed entries from one. Follow each issue from 40 to 23 through **the next issue back to 40**. This convention can give two sends the same return. Let $W_j$ be the interval at 23 from receiving send $j$ to issuing that return. All 634 histories have the following matches.
+Count signed entries from one. Follow each issue from 40 to 23 through **the next issue back to 40**. This convention can give two sends the same return. Let $W_j$ be the interval at 23 from receiving send $j$ to issuing that return. The original 634 preparations give 359 distinct sets of eight signed books. The [additional panel](OUTGOING.md) brings the totals to 778 preparations and 503 distinct sets. There are six different pairs of opening words through entries 8 at 23 and 11 at 40, one per intake order. All give the following matches.
 
 | Send | Issue at 40 | Receipt at 23 | Return issue at 23 | Receipt at 40 |
 |---|---:|---:|---:|---:|
@@ -26,7 +26,7 @@ $$
 
 Thus **$X\ge Y$ forces $W_2>W_1$**. No reverse delay has to repeat. Equal spacing of 40's issues would suffice because $X$ spans three issue gaps and $Y$ fits inside two. In fact $X$ contains no receipt tick at 40. The comparison requires a calibration of intervals between signed entries. Counting receipts cannot supply it.
 
-**A test for changing transfer time.** Allow sends 2 and 3 different outbound delays $d_2,d_3$. Then $W_2-W_3=X+d_3-d_2$. If 40 finds $X\ge Y$ and 23 finds $W_2\le W_1$, together they prove $d_2-d_3>X-Y\ge0$. The sign test uses only two within-observer comparisons. A common unit is needed to quote the size of the change. An observed change could include intake waiting.
+**A test for changing transfer time.** Allow sends 2 and 3 different outbound delays $d_2,d_3$. Then $W_2-W_3=X+d_3-d_2$. If 40 finds $X\ge Y$ and 23 finds $W_2\le W_1$, together they prove $d_2-d_3>X-Y\ge0$. The sign test uses two within-observer comparisons. Each clock must keep the same gain over its own two intervals. Both duration measurements remain open. A common unit is needed to quote the size of the change. An observed change could include intake waiting.
 
 The bound is sharp with unknown fixed positive directional delays on this direct link and only order on the other links. Fix any $X,Y>0$. Choose the sum $0<D<Y$, split it into two positive delays and set $W_1=Y-D$. Place send 2 after the first return, then send 3 after $X$. Give the third arrival any positive wait to the shared return. Hence $D+W_3$ can be any positive value. For $X<Y$ all three signs fit. To extend the construction, read only the direct contacts on both books. The two sequences coincide, begin with a send and never contain consecutive returns. Place each later send after the preceding contact has finished, giving any ensuing return a positive wait. Insert intervening entries in order. All paths to the other six workers from 40 pass through 23, so any detour between fixed entries adds only order already respected at 23.
 
@@ -45,4 +45,4 @@ The [relay checker](../relay.py) finds dates for the other six books separately 
 
 On the [six-unit example](spans.json.gz) with $(n,a,b)=(0,2,4)$ the later sends 13 and 14 give $[37,39]_{23}=10+\delta$ and $[41,44]_{23}=10-\delta$ in the uniform version. Sends 15 and 16 instead share the return 23:51 to 40:57. Their wait difference is $[45,49]_{23}$, equal to $[52,55]_{40}$ whenever these two outbound delays agree.
 
-Run `python3 -IBS waits.py` here. The replay combines 466 distinct grant settings from the work and span archives, including all 378 higher doses, with the separate 168 intake-order trials. It checks 108,808 sends and 55,244 returns. The controls constrain what can be inferred from these records. Physical travel times and the conversion of signed intervals to elapsed time remain open.
+Run `python3 -IBS waits.py` here. The replay combines 466 distinct grant settings from the work and span archives, including all 378 higher doses, with the separate 168 intake-order trials. These give 108,808 sends and 55,244 returns. Including the 144 additional trials gives 131,848 sends and 66,908 returns. The controls constrain what can be inferred from these records. Physical travel times and the conversion of signed intervals to elapsed time remain open.
