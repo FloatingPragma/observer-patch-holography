@@ -39,6 +39,8 @@ def main():
     run("community/path/memory.py")
     run("community/flights/check.py")
     run("community/path/turn/gap.py", *([] if args.offline else ["--native"]))
+    run("community/path/turn/adaptive.py")
+    run("community/path/turn/marker.py")
     run("community/path/turn/check.py")
     run("community/path/check.py")
     if not args.offline:
