@@ -52,6 +52,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**Can one conversion fit a mixture?** [A joint purchase at U and D](community/mixtures/README.md) leaves B at 18 receipts and separates W's counts, 27 and 30. The conversion that fits the two sources separately misses the combined ratio by 1/7 when the readers keep the source counts fixed.
+
 **What can two observers read on one payment?** [P's and A's receipt dates](community/FLOW.md) identify the distant attachment from P count 59, even with an unknown upstream balance. With a [controlled drive](community/SWITCH_MARKS.md) the last return at D can require one bit from B.
 
 **How far back does C need to look?** [Thirty-one local pairs](community/RECEIPTS.md) and the receipt count agree at C before entrance 10,845. The preceding receipt identifies the opening. [The complete tree count](community/TREES.md) lets each central reader predict the other two readers' tables.
