@@ -125,3 +125,16 @@ def test_local_memory_and_the_range_of_a_receipt_ratio():
 
 def test_delivered_bit_and_comparison_on_one_release():
     run_path(str(HERE/"tidal_shape/loops/advance.py"))["check"]()
+
+
+def test_receipt_transfer_and_enclosed_marks():
+    for name in ("read.py", "marks.py"):
+        run_path(str(HERE / "tidal_shape/loops/transfer" / name))["check"]()
+
+
+def test_meeting_angles_and_pulse_predictions():
+    run_path(str(HERE / "tidal_shape/sky_transport/sky.py"))["check"]()
+
+
+def test_fixed_work_volume_and_two_entropy_readings():
+    run_path(str(HERE / "tidal_shape/reply_area/endpoints/read.py"))["check"]()

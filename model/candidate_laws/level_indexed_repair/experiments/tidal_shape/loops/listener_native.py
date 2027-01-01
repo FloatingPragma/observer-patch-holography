@@ -18,16 +18,17 @@ swap = run_path(str(HERE.parents[1] / "collective_current/two_remaining/nearby.p
 SOURCE = json.loads(gzip.decompress((HERE / "source.json.gz").read_bytes()))
 
 
-def record(reverse, priority):
+def record(reverse, priority, readers=(12, 27), shifts=(0, 1)):
+    assert readers[0] % 2 == 0 and readers[1] % 2 == 1
     physical = LAB["prepare"](202, seed=1477)
     stock = np.zeros_like(physical.stock)
     stock[list(LAB["layers"](physical))] = 1
     if priority:
         physical.priority[27] = physical.priority[27, ::-1].copy()
     mesh, ix = swap(
-        replace(physical, stock=stock, mask=np.zeros_like(physical.mask)), 12, 27
+        replace(physical, stock=stock, mask=np.zeros_like(physical.mask)), *readers
     )
-    assert (ix[12], ix[27], mesh.bea) == (0, 27, 27)
+    assert ix[readers[0]] == 0 and ix[readers[1]] == mesh.bea
     assert all(mesh.address(ix[i]) == physical.address(i) for i in range(mesh.sink))
 
     def keyed(funds):
@@ -42,10 +43,10 @@ def record(reverse, priority):
 
     bank = LAB["Settlement"](mesh).advance()
     bank = clear(bank, {5: 97})
-    stop = bank.credit[18]
+    stop = bank.credit[ix[18]]
     bank = LAB["reserve"](bank, keyed({9: 1, 18: 1}))
     LAB["advance_reserved"](bank, keyed({9: 1}), limit=0)
-    while bank.credit[18] == stop:
+    while bank.credit[ix[18]] == stop:
         assert not bank.settled
         bank.advance(limit=1, reverse=reverse)
     LAB["advance_reserved"](bank, keyed({18: 1}), reverse=reverse)
@@ -66,11 +67,11 @@ def record(reverse, priority):
             assert [cut.credit[h], cut.debit[h], cut.stock[h], cut.hand[h]] == entry
         start = cut.credit + cut.debit
         records[label] = {}
-        for which in ("collar", "moved"):
+        for shift in shifts:
+            which = ("collar", "moved", "twice")[shift]
             funds = {int(h): q for h, q in row["collar"]["grants"].items()}
-            if which == "moved":
-                funds[46] -= 1
-                funds[14] += 1
+            funds[46] -= shift
+            funds[14] += shift
             result = clear(cut, funds)
             rows = {
                 str(ix[h]): result.words(h)[start[h] :].tobytes().hex()
@@ -94,7 +95,7 @@ def record(reverse, priority):
                 str(u): result.front[
                     i, cut.credit[ix[u]] : result.credit[ix[u]]
                 ].tolist()
-                for i, u in enumerate((12, 27))
+                for i, u in enumerate(readers)
             }
             records[label][which] = dict(
                 extra=extra,
