@@ -103,6 +103,10 @@ interval on the same records independently of the door schedule.
 Neither a physical propagation speed nor a gravitational delay
 has been established.
 
+[A measurement before clearance](local/README.md) now predicts
+the next payer at 16 and a return at 75. An extra payment
+at 104 lets 75 read two independent choices from that answer.
+
 ## Reproduce the comparisons
 
 In the reference law's Python environment, with NumPy and
