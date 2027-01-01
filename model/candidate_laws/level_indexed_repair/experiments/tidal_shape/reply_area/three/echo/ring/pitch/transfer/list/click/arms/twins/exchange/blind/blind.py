@@ -209,6 +209,12 @@ def inspect(panel, m):
         assert sum(x for x, y, e in pair) == sum(y for x, y, e in pair) == 1
         sizes = tuple(len(e) for x, y, e in pair)
         assert sizes == ((2, 2), (1, 3), (2, 2), (3, 1), (2, 2), (2, 2))[i]
+        # The two-point alternating component changes sign with a common change of origin.
+        dx, dy = (pair[0][d] - pair[1][d] for d in (0, 1))
+        assert dx * dx == dy * dy == 1
+        assert sizes[0] - sizes[1] == dx + dy
+        assert (sizes[0] - sizes[1]) ** 2 == 2 + 2 * dx * dy
+        assert (dx * dy == 1) == (i in (1, 3))
     # Five intakes starting with the first difference, including the control.
     windows = [
         ("".join(map(str, a[n - 1 : n + 4])), "".join(map(str, b[n - 1 : n + 4])))
