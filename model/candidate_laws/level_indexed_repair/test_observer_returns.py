@@ -76,3 +76,18 @@ def test_receipt_groups_and_broken_paths():
 
 def test_identical_book_and_two_compatible_dates():
     run_path(str(PRICE / "middle.py"))["check"]()
+
+
+def test_two_payments_calibrate_the_sum_only():
+    reader = run_path(str(PRICE / "answer.py"))
+    rows, records, *_ = reader["archive"]()
+    for key, expected in (("B/0/01/", None), ("B/0/02/0-0", (5, 9))):
+        data = reader["panel"](rows, key, records[key])
+        assert reader["split"](data, expected is not None, (233, 6)) == expected
+        if expected:
+            assert reader["score"](data) == ((4, 9), (4, 9))
+            assert reader["split"](data, False, (233, 5)) is None
+            reader["possible"](data, 4500)
+    key = "B/0/02/0-44-71"
+    data = reader["panel"](rows, key, records[key])
+    assert reader["score"](data) == ((3, 8), (3, None))
