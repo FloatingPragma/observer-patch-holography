@@ -39,3 +39,14 @@ def test_first_report_geometry_and_delayed_replacement():
 
 def test_relay_history_and_next_contact():
     run_path(str(READERS/"survey/relay.py"))["check"]()
+
+
+def test_local_work_sky_and_reference_transfer():
+    sky = (READERS.parents[4]/"source_meter/source_profile/exterior_flights/bearings/two_stars/sky")
+    for reader in ("read.py", "radial.py", "transfer.py"):
+        run_path(str(sky/reader))["check"]()
+
+
+def test_reciprocal_launch_calibration():
+    source = HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/reciprocal.py"
+    run_path(str(source))["check"]()
