@@ -4,6 +4,8 @@
 
 On level-indexed repair v0.1 the final law has not been found. We test the prediction on the [thirteen-worker release](source/README.md) with the feeder included in the work region, then on two new releases at observer 129 with the feeder outside the survey. The two new measurements agree exactly in volume and differ in area and entropy. The gain in the area test depends on which entropy is measured. This comparison concerns recorded frequencies. A deterministic continued cycle has zero entropy rate.
 
+[Five placements with clock predictions](comparison/README.md) · [The information available at 134](comparison/REPORT.md) · [Which neighbour reports are necessary at 33?](comparison/MASKS.md)
+
 ## From closed purchases to the reading
 
 Take a tree with three cyclic doors per worker and the [uniform census of legal last-door lists](THEOREM.md) and [contact identity](../loop/PATHS.md#path-counts-including-mixed-minors). An exact projection of that census suffices. Retain every numbered door, even when two lead to the same collector. Take a centre $c$ with three working neighbours $i$. At closure each new full turn uses each door once. Hence the vector of additional turns from purchases $b$ is $Jb$ with $J=(3I-\mathrm{Adj})^{-1}$, by the signed receipt balances. In a cut survey include all measured payments entering across the cut in $b$.

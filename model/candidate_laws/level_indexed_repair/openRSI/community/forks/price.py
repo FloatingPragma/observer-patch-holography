@@ -43,7 +43,7 @@ OFFERS = {
 DIGEST = "07dd6908abfa40ea636e23e8931748e8e9cf93168d58efe8f21cc8184174b7f1"
 
 
-def acquire():
+def acquire(cases=CASES, offers=OFFERS):
     import numpy as np
 
     sys.path.insert(0, str(LAW))
@@ -52,7 +52,7 @@ def acquire():
 
     base = prepare(2, seed=1492, reverse_priority=True)
     data = []
-    for core, feed, n, amount in CASES:
+    for core, feed, n, amount in cases:
 
         def layout(ids):
             assert base.active[ids].all()
@@ -89,8 +89,8 @@ def acquire():
 
         buyers = list(dict.fromkeys(PANEL + [core[0]]))
         survey = []
-        control = (OFFERS[n][0][0] - 1,) + OFFERS[n][0][1:]
-        for vector in OFFERS[n] + [control]:
+        control = (offers[n][0][0] - 1,) + offers[n][0][1:]
+        for vector in offers[n] + [control]:
             order = dict(zip(buyers, vector, strict=True))
             b = reserve(bank, order)
             advance_reserved(b, order)
@@ -159,7 +159,7 @@ def solve(array, n):
     return [r[n:] for r in rows]
 
 
-def bought(row, g, inlet, n):
+def bought(row, g, inlet, n, offers=OFFERS):
     # Count incoming payments at the inlet as additional measured funding.
     core, feed = row["core"], row["feed"]
     ids = core + feed
@@ -169,8 +169,8 @@ def bought(row, g, inlet, n):
         u: (row["first"][i] + len(bytes.fromhex(row["books"][i])) // 2) % 3
         for i, u in enumerate(core)
     }
-    control = (OFFERS[n][0][0] - 1,) + OFFERS[n][0][1:]
-    for vector, logs in zip(OFFERS[n] + [control], row["work"], strict=True):
+    control = (offers[n][0][0] - 1,) + offers[n][0][1:]
+    for vector, logs in zip(offers[n] + [control], row["work"], strict=True):
         budget = dict(zip(buyers, vector, strict=True))
         tape = {u: bytes.fromhex(w) for u, w in zip(ids, logs, strict=True)}
         sends = {}
