@@ -40,7 +40,7 @@ def capture():
     assert early["visitor"] == full["visitor"]
     assert full["cases"].keys() == early["cases"].keys()
     for u, chart in early["roster"].items():
-        assert full["roster"].pop(u) == chart
+        assert full["roster"].pop(u) == dict(chart, doors=tuple(chart["doors"]))
     extra = {}
     for key, case in full["cases"].items():
         old = early["cases"][key]

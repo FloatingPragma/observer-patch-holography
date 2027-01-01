@@ -18,8 +18,8 @@ DATA = read["load"](HERE / "sealed.json.gz")
 OUT = HERE / "reports.json.gz"
 
 
-def collect(width, peer):
-    W = DATA["visitor"]
+def collect(width, peer, data=DATA):
+    W = data["visitor"]
     base = LAB["RIG"]["opening"]
 
     def instrument(*args):
@@ -67,7 +67,7 @@ def collect(width, peer):
         assert tickets(start, bank) == row["pulse"]
         assert bank.credit[0] == 0
         frozen = []
-        for shot in DATA["cases"][key]["shots"]:
+        for shot in data["cases"][key]["shots"]:
             nxt = reserve(bank, [0])
             advance_reserved(nxt, [0], limit=0)
             while not nxt.settled:
