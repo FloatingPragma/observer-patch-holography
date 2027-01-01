@@ -2,6 +2,8 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**When does one book suffice?** With [three paid reports](measurement/clock/PREFIX.md), J already has the six-cell result on its first new receipt. At 18 [three local purchases](switch/CENTRED.md) test a different reading of the work directions. They constrain the ratio of two incident energies if the same pair of products emerges in each collision.
+
 **Which observers can tell the preparations apart?** [Two private comparisons](measurement/clock/SEPARATE.md) separate the balanced Z and M pools. Across six preparations [a five-dimensional fit](measurement/clock/SIX.md) reproduces all the census weights but would allow a detector to beat even the full instructions. Keeping the three guessing limits forces a classical description of this menu.
 
 **Which clocks and bearings survive a comparison?** [P’s receipt dates](switch/BEATS.md) rule out uniform clocks for both observers on one placement and admit them on another. [Observer 18’s work ruler](switch/RECOIL.md) fails the momentum test for a collision that could [calibrate the remote clock](switch/COLLISION.md).
