@@ -164,10 +164,17 @@ def test_at_one_reader():
 
 
 def test_adjacent_extremes():
+    counts = [(1, 1), (0, 0), (19, 8), (12, 23), (10, 10), (18, 11)]
     expected = [(2, 2), (F(17, 12), 1), (2, 2), (F(5, 2), F(11, 4)), (2, 2), (2, 2)]
     for (key, _, pair), ratios in zip(read.records("plain"), expected, strict=True):
         x, y = (read.ticks(book, m) for _, book, m in pair)
         left, right = read.compare(x, y)
+        for out, back, expected_count in ((left, right, counts[key[0]][0]),
+                                         (right, left, counts[key[0]][1])):
+            # The last two inner ticks must themselves fit.
+            starts = [v for v, stop in enumerate(out[1:]) if stop >= 2 and back[stop-2] >= v]
+            assert starts == list(read.doubles(out, back))
+            assert len(starts) == expected_count
         a, b, (u, i, v, j), (p, q, r, s) = read.bounds(left, right)
         assert (a, b) == ratios
         assert right[u] >= v and left[j] >= i and a == F(i-u, j-v)

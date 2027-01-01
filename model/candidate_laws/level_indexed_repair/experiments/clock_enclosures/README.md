@@ -190,16 +190,47 @@ B₁₂₀₆ to B₁₂₀₈. The maxima are both two. With positive
 handling the product of the span bound G and the within-reader
 period variation H must exceed two.
 
-The [motion bounds](DURATION.md#what-motion-would-steady-periods-require)
-translate this into a test of a proposed flat description.
-With steady periods, in every inertial frame at least one
-reader must exceed √3/2 of light speed during those spans.
-At least one must accumulate more than twice the inverse
-hyperbolic cosine of two in rapidity changes on its span.
+Count single ticks enclosing at least two ticks of the other
+reader. At Level 4 both readers have ten. The [motion bounds](DURATION.md#repeated-enclosures)
+give a test of a proposed Minkowski description. With steady
+periods, the reader with the shorter period must exceed √3/2
+of light speed in each of its ten enclosing ticks, in every
+inertial frame. Its accumulated rapidity change must exceed
+\(20\operatorname{arcosh}2\). Equal periods require this of
+both readers. [Curvature](DURATION.md#how-curvature-can-change-the-conclusion)
+can change the conclusion.
 This is a cost of that interpretation. The records alone
 give neither speed nor a preference for flat geometry.
 Even [straight motion within each tick](DURATION.md#why-a-single-tick-does-not-suffice)
 can hide arbitrary period ratios in the early separated marks.
+
+| Complete level | B ticks enclosing at least two A ticks | A ticks enclosing at least two B ticks |
+| --- | --- | --- |
+| 0 | 1 | 1 |
+| 1 | 0 | 0 |
+| 2 | 19 | 8 |
+| 3 | 12 | 23 |
+| 4 | 10 | 10 |
+| 5 | 18 | 11 |
+
+There is a direct explanation for the irregular spacing in
+the service rule. Going from a marked issue to one at the
+other reader needs at least one change of lane. The two
+enclosed ticks take at least four more changes and the return
+takes at least one. Thus the enclosing reader has at least
+three chances to receive a group after its start. At stock
+four each nonempty group is followed by an issue, since a
+station keeps its last unit. At least two of these intakes
+must be empty. This follows from the reported comparisons
+and service rule. It gives no duration for an empty visit.
+
+As a substrate check, [step through the original openings](acquire.py)
+one half-service at a time after selecting those ticks from
+the books. All 113 enclosing ticks have at least two empty
+intakes. On Level 4 the ten at 0 skip two to three intakes
+each. The ten at 7 skip two to 313 each. The replay matches
+the original fingerprints. Only the audit uses service
+indices. The observers infer the lower bound without them.
 
 ## Replay
 

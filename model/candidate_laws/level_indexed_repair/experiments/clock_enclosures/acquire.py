@@ -96,9 +96,40 @@ def replay(name, rows):
     print(name, sha256(data).hexdigest())
 
 
+def audit_visits():
+    """Check a consequence for the service rule after reading the two books."""
+    sys.path.insert(0, str(HERE))
+    import read
+
+    for key, digest, pair in read.records("plain"):
+        x, y = (read.ticks(book, m) for _, book, m in pair)
+        left, right = read.compare(x, y)
+        starts = list(read.doubles(right, left)), list(read.doubles(left, right))
+        bank = Settlement(prepare(key[0]))
+        readers = (0, bank.a.bea)
+        arrivals = ([], [])
+        step = 0
+        while not bank.settled:
+            lane = 1 - step % 2
+            u = readers[lane]
+            before = int(bank.credit[u])
+            bank.advance(limit=1)
+            if bank.credit[u] > before:
+                arrivals[lane].append(step)
+            step += 1
+        assert bank.fingerprint() == digest
+        for u, times, ticks, marks in zip(readers, arrivals, (x, y), starts, strict=True):
+            assert len(times) == len(ticks)
+            skipped = [(times[v+1] - times[v])//2 - 1 for v in marks]
+            if skipped:
+                assert min(skipped) >= 2
+                print("Empty intakes", key[0], u, len(skipped), min(skipped), max(skipped))
+
+
 if __name__ == "__main__":
     if not __debug__ or VERSION != "level_indexed_repair/0.1":
         raise SystemExit("Use Level-Indexed Repair 0.1 with assertions enabled")
     replay("plain", map(adjacent, range(6)))
     panel = product((2, 3, 4, 5, 202), (3, 5), (4, 3))
     replay("separated", (separated(*key) for key in panel))
+    audit_visits()

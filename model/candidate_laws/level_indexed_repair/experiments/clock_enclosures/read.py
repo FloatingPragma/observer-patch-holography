@@ -1,6 +1,6 @@
 """What can two marked chains tell us about their relative proper durations?"""
 
-from bisect import bisect_right
+from bisect import bisect_left, bisect_right
 from fractions import Fraction
 import gzip
 from hashlib import sha256
@@ -170,11 +170,20 @@ def forecast(left, right, d, length=513):
     return first, scored, errors
 
 
+def doubles(left, right):
+    """Starts of single B ticks enclosing at least two A ticks."""
+    for v, stop in enumerate(left[1:]):
+        start = bisect_left(right, v)
+        if stop - start >= 2:
+            yield v
+
+
 def adjacent():
     for key, digest, pair in records("plain"):
         left, right = compare(*(ticks(book, m) for address, book, m in pair))
         a, b, x, y = bounds(left, right)
-        print("Adjacent", key[0], a, b, x, y)
+        counts = len(list(doubles(left, right))), len(list(doubles(right, left)))
+        print("Adjacent", key[0], a, b, x, y, counts)
 
 
 def separated():

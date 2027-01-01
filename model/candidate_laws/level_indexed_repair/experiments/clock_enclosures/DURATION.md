@@ -166,7 +166,7 @@ R and the dates are choices in the example.
 
 ## What motion would steady periods require?
 
-In flat space take a frame in which both readers have speeds
+In Minkowski space take a frame in which both readers have speeds
 at most v < 1 over the measured spans. For each reader the
 coordinate duration is the integral of the Lorentz factor
 against proper time, and D cannot exceed this duration. Thus
@@ -207,6 +207,60 @@ gives
 
 If αβ ≥ 1, at least one of these two spans has
 \(K > 2\,\operatorname{arcosh}(\sqrt{\alpha\beta})\).
-This lower bound uses flat spacetime. The general enclosure
+This lower bound uses Minkowski spacetime. The general enclosure
 test still applies without it, but a long geodesic in curved
 spacetime can fail to maximize elapsed time.
+
+## Repeated enclosures
+
+When αβ ≥ 1 the same reader has to exceed the speed threshold
+in every inertial frame, though the records may leave its
+identity open. One fixed enclosing span has D/T greater than
+√(αβ), independently of the frame.
+
+Take adjacent readers, still with steady periods. Count every
+single B tick enclosing at least two A ticks and likewise in
+reverse. If A's period is at least B's, every such B tick has
+D/T > 2. Otherwise every such A tick does. Each selected tick
+of the shorter clock needs more than \(2\operatorname{arcosh}2\)
+of rapidity change within that tick in Minkowski spacetime.
+The interiors are disjoint, so these lower bounds add. Jumps
+at shared endpoints are unnecessary in the count.
+
+## How curvature can change the conclusion
+
+The speed and turn bounds above use global Minkowski space.
+Here is a counterexample for the two enclosing spans in a
+static metric. It is an alternative description of an example
+order, with no assertion about the repair law's geometry.
+
+Use \(ds^2=-N(x)^2dt^2+dx^2\) and a positive smooth N with
+a minimum of ½ at x = 0 and a maximum of 1 at x = 1/10.
+For instance \(N(x)=(3-\cos(10\pi x))/4\). Both stationary
+paths are geodesics since N has zero derivative there. A
+signal can cross in coordinate time at most 1/5 along a null
+path, so allow ½ for each communication and positive handling.
+
+B at the minimum counts two unit ticks from date 0 to 4.
+A at the maximum counts three from ½ to 3½. Exchange places
+after date 4 and repeat with roles reversed. To align the
+marks exactly, take the two trips along the same track in
+opposite directions, each of proper length 3/2. Such a trip
+exists by traversing the segment uniformly in a coordinate
+duration L. For L = 1 it is timelike and shorter than one
+proper unit. Its proper duration is continuous and grows
+without bound as L increases. At the maximum, A waits ½
+before departure and B waits ½ after arrival. Thus A's first
+outer mark at date 4+L is two proper units after its last
+inner mark. B's first inner mark at 4+L+½ is two proper units
+after its last outer mark. Intervening unit marks fit both
+trips. Turns can occur outside the enclosing interiors.
+
+The two enclosures give a product of at least 9/4, yet
+the readers can rest with zero acceleration inside both
+outer spans. The product bound on D/T still holds. Even
+flatness alone needs care for the turn estimate. On a
+spatial circle a constant velocity traveller can return to
+the same position with less proper time than a stationary
+one and no acceleration. The global rest frame argument
+for bounding D by the traveller's duration then fails.
