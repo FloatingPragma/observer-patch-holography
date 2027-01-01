@@ -1,10 +1,20 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can the same entropy gain work at two sections (OW-26)?** [If D reports first](../openRSI/community/CONDITIONAL.md), a common gain predicts how often D must pay W as the shape changes. The reference tour fixes neither that rate nor the entropy assigned to the section.
+
+**Can one branch be identified without a later grant (OW-03)?** [P's last comparison](../openRSI/community/path/turn/PASSIVE.md) distinguishes two openings with identical ordinary entries. It measures a branch choice in a finite release. A free frequency remains open.
+
 **Can the readers dispense with a common starting contact (OW-03)?** [D's one incoming payment](../openRSI/community/path/turn/READERS.md#one-earlier-event-at-d) identifies a position in a repeating word. H can find that position independently. The same readings can occur eight purchases apart.
 
 **How late can H signal a turn (OW-03)?** [One delivered difference at P](../openRSI/community/path/turn/GAP.md) suffices for first payments received through contact 85. The controlled turn costs six or eight units. Its start and funding remain supplied.
 
 **Can two trials share a clock calibration (OW-27)?** [Seven returns at 27](../openRSI/community/flights/README.md) predict an ordering of waits at 12 if their durations tie and the round trip transfers. Allowing travel to change can reverse the prediction. The record alone leaves both choices open.
+
+**Can a clock miss a change in the drive (OW-03)?** [N and the three leaves](../openRSI/switch/PAIRING.md) recover every command with three receipts, intervening issues and the next address. Each of the two reports separately misses two changes of pairing. The drive and commissioning are supplied.
+
+**Does each batch of arrivals count once (OW-27)?** [One date per intake](../openRSI/switch/INTAKES.md) gives the same sharp three-clock bound as individual receipts. [Changes of relative unit](../openRSI/switch/BANDS.md) have limited effect. [Even fixed reciprocal travel](../openRSI/switch/FIXED_LEGS.md) leaves two local comparisons undetermined.
+
+**What follows from successive readings at P (OW-03)?** [Four grants later](../openRSI/switch/ROTATIONS.md) the sign reverses in every one of 1,024 comparisons. A five-dimensional fit predicts this for a single joint record. A separate detector of the same size can erase that prediction. External grants still set the rhythm.
 
 **How much must the intervals vary (OW-27)?** [Observer 5 with 44 and 46](../openRSI/switch/RATIOS.md) forces a spread above 1 + √3 at one clock with constant conversions. Any greater bound works on the eight orders. A physical measurement must separate varying local periods from varying conversion factors.
 

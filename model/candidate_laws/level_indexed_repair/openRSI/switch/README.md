@@ -6,6 +6,10 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [One bit from N](PAIRING.md) | With the leaf address it keeps 13/27 of the information about hidden changes of donor pairing. Three receipts with issues and address recover everything. | The three-receipt word alone and the address alone each miss both changes. |
+| [One date per intake](INTAKES.md) | The bound survives grouping at 5, 44 and 46. [Changing relative floors](BANDS.md) has a sharp limit even on moved A alone. | Grouping drops 1,066 intervals. A change in a minimum can also come from the local process. |
+| [Fixed reciprocal travel](FIXED_LEGS.md) | Reversed priority forces a strict inequality between six flights. | Both specified ratios at 5 and 46 can vary independently with every flight fixed. |
+| [Two successive signs](ROTATIONS.md) | A common report in five dimensions forces opposite signs four grants apart. P records all 1,024 oppositions. | Separate pair detectors can preserve all adjacent frequencies and lose the prediction. |
 | [Three receipt clocks](RATIOS.md) | One of 5, 44 and 46 must have spread above 1 + √3 under fixed conversions. | Any pair alone admits all caps above two. The order supplies no duration unit. |
 | [One later sign at H](ARMS.md) | After one turn H can tell two controllers apart. Three early pairs identify all eight openings. | The four signs at a single start lose the distinction. |
 | [The turn at 231](IMMEDIATE.md) | Two immediate waits fix six receipt spans. Four fix three issue gaps as well. | Exterior dates and 47 other waits can miss the critical comparison. |
