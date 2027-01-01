@@ -160,3 +160,9 @@ def test_reply_wait():
 
 def test_conserved_price():
     assert run_path(str(LEVEL202 / 'outlet_value/check.py'))['check']() == 9224
+
+
+def test_paid_jobs_predict_free_returns():
+    path = LEVEL202 / 'work_return'
+    assert run_path(str(path / 'waits.py'))['check']() == ((1296, 348, 92, 24), 360986)
+    assert run_path(str(path / 'prices.py'))['check']() == (1876, 77, [0, 0, 1, 0]*2)
