@@ -90,6 +90,8 @@ def run():
         "../openRSI/switch/control_path/tick/read.py",
         "../openRSI/switch/transit/launch/read.py",
         "../openRSI/switch/transit/intake/read.py",
+        "../openRSI/switch/transit/intake/compare.py",
+        "../openRSI/switch/transit/intake/readings.py",
         "../openRSI/switch/transit/read.py",
         "../openRSI/switch/control_path/discrimination.py",
         "../openRSI/switch/returns_clock/clock.py",

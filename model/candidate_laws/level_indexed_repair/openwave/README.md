@@ -2,6 +2,8 @@
 
 **Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
 
+**Which comparison must 110 remember (OW-26 and OW-27)?** [Five purchases](../openRSI/switch/transit/intake/CLOCK.md) give identical signed books at 110 and its three neighbours. Two delivered marks from 75 identify the purchase before the long reply. By the reply every latest mark has become 93. The interval ratios separate under a repeatability assumption still to be tested physically.
+
 **Can B render P's decision at constant entropy (OW-26)?** [Yes for a chosen clock report](../openRSI/switch/control_path/tick/README.md) counting every entrance. [P's specific records](../openRSI/switch/control_path/prior/README.md) still matter in later comparisons. The weighting [disagrees with the paid response](../experiments/tidal_shape/reply_area/four/turns/README.md), so the balance cannot establish stationarity at fixed physical volume.
 
 **Can observers agree on an interval (OW-26 and OW-27)?** [Swapping replies](../openRSI/switch/transit/launch/README.md) limits which prices transfer. In the [separate powered trials](../openRSI/switch/transit/intake/README.md) repeatable directed intake delays fix 818 of 826 B and W intervals in rounds. A comparison at 110 would decide the rest. This treats handling and flight together.
