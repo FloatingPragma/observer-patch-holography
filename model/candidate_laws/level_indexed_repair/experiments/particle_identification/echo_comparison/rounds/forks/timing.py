@@ -36,10 +36,10 @@ def reduce_row(row, basis):
     return row
 
 
-def span(pairs):
+def span(pairs, equation=difference):
     basis = {}
     for a, b in sorted(pairs, key=lambda pair: (len(pair[0]), pair)):
-        row = reduce_row(difference(a, b), basis)
+        row = reduce_row(equation(a, b), basis)
         if row:
             if row[min(row)] < 0:
                 row = {k: -n for k, n in row.items()}
@@ -66,3 +66,23 @@ def potential(basis, contacts, unit):
         row = combine((6, {t: 1}), (-1, unit), (1, tree[b]), (-1, tree[c]))
         assert not reduce_row(row, basis), t
     return tree
+
+
+def compass(basis, unit):
+    """The first free coefficient of the reference is the sign convention."""
+    pivot = reduce_row(unit, basis)
+    assert pivot
+    key = min(pivot)
+    direction = 1 if pivot[key] > 0 else -1
+    extended = dict(basis)
+    extended[key] = {t: direction*n for t, n in pivot.items()}
+
+    def sign(row):
+        rest = reduce_row(row, basis)
+        if not rest:
+            return 0
+        if min(rest) != key or reduce_row(rest, extended):
+            return None
+        return direction if rest[key] > 0 else -direction
+
+    return sign

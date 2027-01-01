@@ -1,10 +1,24 @@
-"""Check both complete-sphere comparisons without running the native service."""
+"""Check the complete and bounded comparisons without running the native service."""
 from gzip import decompress
 import json
 from pathlib import Path
 from runpy import run_path
 
 HERE = Path(__file__).resolve().parent
+
+
+def test_fork_clock():
+    run_path(str(HERE / "forks" / "read.py"))["main"]()
+
+
+def test_joint_intake_requires_two_issues():
+    """An empty reader can record two receipts in a row from different intakes."""
+    meetings = run_path(str(HERE / "forks" / "records.py"))["meetings"]
+    roster = {"0": [[1, 2], []], "1": [[3], [0]], "2": [[3], [0]], "3": [[1, 2], [1, 2]]}
+    books = {"0": "0001", "1": "0300", "2": "0300", "3": "030400"}
+    assert not list(meetings(roster, books))
+    books["3"] += "01"
+    assert list(meetings(roster, books)) == [((0, 1, 3), (0, 2, 3))]
 
 
 def test_echo_orders():

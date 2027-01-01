@@ -31,13 +31,21 @@ def series(opening, home, count, reverse):
         yield [ticket, N["words"](bank, start)]
 
 
-def collect(buyers, count, arm, select=None):
+def collect(buyers, count, arm, select=None, prime=False):
     saved = {}
 
     def follow(bank, label, setting, reverse):
         if label != "at25" or setting != arm:
             return
         assert bank.settled
+        preparation = None
+        if prime:
+            bank = N["reserve"](bank, {178: 1})
+            start = bank.credit + bank.debit
+            ticket = N["admit"](bank, 178, 1)
+            bank.advance(reverse=reverse)
+            assert bank.settled
+            preparation = [ticket, N["words"](bank, start)]
         roster, series_by_buyer = {}, {}
         for u in buyers:
             runs = list(series(bank, u, count, reverse))
@@ -47,7 +55,7 @@ def collect(buyers, count, arm, select=None):
                     if key not in roster:
                         h = int(key)
                         roster[key] = [bank.near[h].tolist(), bank.priority[h].tolist()]
-        saved[reverse] = dict(arm=arm, roster=roster, runs=series_by_buyer)
+        saved[reverse] = dict(arm=arm, roster=roster, runs=series_by_buyer, preparation=preparation)
         print(arm, reverse, count*len(buyers), "purchases", flush=True)
 
     prior = N["collect"](reporter=25, follow=follow)
@@ -77,7 +85,7 @@ def compact(panel):
 
 
 def compare(path, raw, record):
-    if record:
+    if record and not path.exists():
         with path.open("xb") as out:
             out.write(compress(raw, mtime=0))
     assert decompress(path.read_bytes()) == raw
@@ -88,3 +96,7 @@ if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Require assertions. Use --record only for a new file.")
     compare(HERE / "calibration.json.gz", collect(BUYERS, 240, "original", compact), bool(sys.argv[1:]))
+    select = run_path(str(HERE / "blind.py"))["select"]
+    for arm in ("original", "parked"):
+        raw = collect(BUYERS, 64, arm, select, prime=True)
+        compare(HERE / f"{arm}.json.gz", raw, bool(sys.argv[1:]))

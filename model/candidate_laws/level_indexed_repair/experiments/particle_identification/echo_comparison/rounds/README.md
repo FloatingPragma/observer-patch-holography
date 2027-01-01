@@ -14,6 +14,10 @@ book. Only the candidate account has to add the translated intervals.
 No agreement on an origin, on a rate per receipt or on simultaneity
 enters the test.
 
+On a separate bounded Level 202 preparation, [observer 215](forks/README.md)
+can compare predictions from two proposed clocks using the same two
+receiving doors. The test still needs an independent duration reading.
+
 ## Which reading did we reserve?
 
 [Before opening seed 20270131](PLAN.md) we fixed how to pick seven
