@@ -54,23 +54,22 @@ def replay(roster, sink, row, control):
     return words
 
 
-def wider_clock(books, chart):
+def wider_clock(books, chart, period, phase, shift, flight):
     sent, _ = BASE["match"](chart, books)
     assert sent[16, 3] == (7, 2) and sent[7, 5] == (16, 4) and sent[16, 9] == (7, 8)
     _, incoming, todo = BASE["project"](books, sent, (16, 7))
-    phase = (0, 2, 6, 18, 20, 24)
     dates = {}
-    for u, origin, start in ((16, 0, 0), (7, -13, 3)):
+    for u, origin, start in ((16, 0, 0), (7, shift, 3)):
         for i in range(9):
             turns, c = divmod(i+start, 6)
             assert books[u][i] == c
-            dates[u, i+1] = origin + turns*28 + phase[c]
-    assert all(dates[sent[k]]-dates[k] == 1 for k in ((16, 3), (7, 5), (16, 9)))
+            dates[u, i+1] = origin + turns*period + phase[c]
+    assert all(dates[sent[k]]-dates[k] == flight for k in ((16, 3), (7, 5), (16, 9)))
     BASE["extend"](todo, dates, sent, incoming, 0, True)
     return len(sent)
 
 
-def check():
+def check(period=28, phase=(0, 2, 6, 18, 20, 24), shift=-13, flight=1):
     raw = decompress((HERE / "books.json.gz").read_bytes())
     assert sha256(raw).hexdigest() == DIGEST
     data = json.loads(raw)
@@ -82,7 +81,7 @@ def check():
     counts = {}
     for key, panel in data["panels"].items():
         books = replay(roster, data["sink"], panel["trial"], False)
-        counts[key] = wider_clock(books, chart)
+        counts[key] = wider_clock(books, chart, period, phase, shift, flight)
         blank = replay(roster, data["sink"], panel["control"], True)
         assert list(blank[16][:3]) == [0, 1, 3] and list(blank[7][:2]) == [3, 5]
     assert data["panels"]["3,3,0,0,0"] == data["panels"]["4,0,1,0,1"]
@@ -92,7 +91,7 @@ def check():
     return counts
 
 
-def original():
+def original(period=28, phase=(0, 2, 6, 18, 20, 24), flight=5):
     """The same fractions also have a witness on the original two-frequency records."""
     src = decompress((BASE["LAB"] / "books.json.gz").read_bytes())
     assert sha256(src).hexdigest() == BASE["SOURCE"]["DIGEST"]
@@ -100,7 +99,7 @@ def original():
     for lab in json.loads(src):
         for tag in ("free", "F", "Y"):
             assign, _, sent, _, _, marks = MODEL["trial"](lab, tag)
-            assert len(marks) == 24 and assign(28, (0, 2, 6, 18, 20, 24), 5)
+            assert len(marks) == 24 and assign(period, phase, flight)
             n += len(sent)
     return n
 

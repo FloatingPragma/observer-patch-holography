@@ -94,3 +94,8 @@ signals and settle the diagnostic copies under both sender orders.
 
 [clocks]: ../../../../../../../../../../../../../../../../../../../../../../../collective_current/phase_transport/paired_clock/period_bounds/dispatch/rate_error/TWO_RETURNS.md
 [equal]: ../../../../../../../../../../../../../../../../../../../../../../../collective_current/phase_transport/paired_clock/period_bounds/dispatch/rate_error/EQUAL.md
+
+The [larger paid network](turns/README.md) adds a contact at 55 and
+74 that excludes fourteen positions. Fifteen fit the combined test.
+The single-grant exposures also give a conditional duration comparison
+on 7's returns.

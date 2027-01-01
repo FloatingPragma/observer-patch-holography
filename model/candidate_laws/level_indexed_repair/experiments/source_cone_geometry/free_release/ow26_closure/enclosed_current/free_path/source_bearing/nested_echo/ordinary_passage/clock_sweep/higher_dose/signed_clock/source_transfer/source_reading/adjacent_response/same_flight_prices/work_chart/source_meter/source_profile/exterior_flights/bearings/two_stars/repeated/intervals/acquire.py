@@ -14,22 +14,18 @@ LAB = run_path(str(HERE.parents[1] / "acquire.py"))
 A, E, F, P = (LAB[k] for k in "AEFP")
 
 
-def capture():
+def openings():
     archived = P["load"](HERE.parents[1] / "books.json.gz")
     panel = F["calibration"]()[0]["panels"]["97"]
     mesh = A["prepare"](202, seed=1477)
     residents = np.zeros_like(mesh.stock)
     residents[list(A["layers"](mesh))] = 1
     quiet = A["Settlement"](replace(mesh, stock=residents, mask=np.zeros_like(mesh.mask))).advance()
-    payers = {int(u) for i in (7, 29, 33) for u in mesh.priority[i]}
-    assert {0, 16, 18} <= payers and all(u >= 0 and u % 2 == 0 for u in payers)
     for reverse in (False, True):
         start, word = E["shot"](quiet, 5, 97, reverse=reverse)
         assert word == panel["source"]
         grown = E["weak"](start, panel["trials"][F["WEAK"]], reverse)
         opened, _ = E["shot"](grown, 0, 1, reverse=reverse)
-        roster = {}
-        results = {}
         for case in P["DESIGN"]["CASES"]:
             label = P["DESIGN"]["FLIGHTS"]["label"](case)
             funds = {u: n for u, n in zip((5, 12, 25, 35, 27), case, strict=True) if n}
@@ -41,30 +37,37 @@ def capture():
             A["advance_reserved"](base, {7: 1}, reverse=reverse)
             assert base.settled and P["suffix"](base, cut) == pair["shots"][0]["books"]
             assert base.credit[18] == pair["shots"][0]["credit18"]
-            cut = base.credit+base.debit
-            results[label] = {}
-            for control in (False, True):
-                grants = {u: 5 if u in (0, 18) else 3 for u in payers}
-                if control:
-                    grants[16] -= 1
-                    grants[0] += 1
-                b = A["reserve"](base, grants)
-                A["advance_reserved"](b, grants, reverse=reverse)
-                assert b.settled and not b.remaining
-                words = P["suffix"](b, cut)
-                for k in words:
-                    u = int(k)
-                    assert b.stock[u] == 1 and base.stock[u] in (0, 1)
-                    roster[k] = [mesh.near[u].tolist(), mesh.priority[u].tolist()]
-                results[label]["control" if control else "trial"] = dict(
-                    grants={str(u): v for u, v in grants.items()},
-                    opening={k: [int(base.stock[int(k)]), int(base.hand[int(k)])] for k in words},
-                    words=words, loss=int(b.stock[mesh.sink]-base.stock[mesh.sink]))
-        data = {"panels": results, "roster": roster, "sink": int(mesh.sink)}
-        if not reverse:
-            saved = data
-        else:
-            assert saved == data
+            yield mesh, reverse, label, base
+
+
+def capture():
+    pairs = {v: {"panels": {}, "roster": {}} for v in (False, True)}
+    for mesh, reverse, label, base in openings():
+        pairs[reverse]["sink"] = int(mesh.sink)
+        results, roster = pairs[reverse]["panels"], pairs[reverse]["roster"]
+        payers = {int(u) for i in (7, 29, 33) for u in mesh.priority[i]}
+        assert {0, 16, 18} <= payers and all(u >= 0 and u % 2 == 0 for u in payers)
+        cut = base.credit+base.debit
+        results[label] = {}
+        for control in (False, True):
+            grants = {u: 5 if u in (0, 18) else 3 for u in payers}
+            if control:
+                grants[16] -= 1
+                grants[0] += 1
+            b = A["reserve"](base, grants)
+            A["advance_reserved"](b, grants, reverse=reverse)
+            assert b.settled and not b.remaining
+            words = P["suffix"](b, cut)
+            for k in words:
+                u = int(k)
+                assert b.stock[u] == 1 and base.stock[u] in (0, 1)
+                roster[k] = [mesh.near[u].tolist(), mesh.priority[u].tolist()]
+            results[label]["control" if control else "trial"] = dict(
+                grants={str(u): v for u, v in grants.items()},
+                opening={k: [int(base.stock[int(k)]), int(base.hand[int(k)])] for k in words},
+                words=words, loss=int(b.stock[mesh.sink]-base.stock[mesh.sink]))
+    assert pairs[False] == pairs[True]
+    data = pairs[False]
     return json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
 
 
