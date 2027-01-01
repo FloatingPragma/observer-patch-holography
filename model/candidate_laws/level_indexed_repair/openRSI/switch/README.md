@@ -6,6 +6,7 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [Signal-dependent waiting](TICKS.md) | On the paired tour three marks at 14 and 28 receipts exclude a stationary reversible kernel per receipt. | The programmed stages need not be stationary in receipt time. |
 | [37 deliveries from 27 to 12](GAPS.md) | Two clock spreads have a sharp product threshold. Two purchases test the transfer of three reference dates at each observer. | No tick calibration follows from ordinal matching. |
 | [Two alternating sums](ALTERNATING.md) | The six-station test can tolerate independent changes of scale per preparation and separate station costs. | Door-specific delays can imitate the contrast. |
 | [Opposite light loops](LOOPS.md) | Three radial echoes and three opposite pairs remove spin from a tidal comparison on a single pilot. | Unknown asymmetric relay delays can mimic spin. |
