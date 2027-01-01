@@ -20,9 +20,14 @@ The direct payments match by door and ordinal. In each pair the opening and loca
 
 Let A be the interval at launch and B the second flight minus the first. The arrival interval is $A+B$ in common units. A deterministic reading of 16's prefix gives the same A on the two copies. The table therefore requires a difference of $\varepsilon$ in B. Even unknown constant flight times chosen separately per copy would not suffice. The earlier order test let the dispatch dates move. It remains valid with that freedom. One could also give 16 another record or change the arrival rule.
 
+The [separate registrations](THIRD.md#what-if-7-reads-the-report-instead)
+explain why changing 7's second arrival date can preserve the gap between
+16's two issues but still leave its first issue unresolved. We instead
+keep 7's arrival from 16 fixed and restrict the correction at 33.
+
 ## A clock at the payer
 
-Use the [same local grouping](PAYER.md) at 33 and 35. Number groups j, separated by a block of issues. The base period is 12. Assign the second receipt in a group from 52 the usual phase 6.5 plus a correction. Choose a positive gap h per issue inside an uninterrupted burst at 52.
+Use the [same local grouping](PAYER.md) at 33 and 35. Number groups j, separated by a block of issues. The base period is 12. When the second receipt is from 52, assign it the usual phase 6.5 plus a correction. Use the [third payee's timing rule](THIRD.md#which-prices-can-coexist) with a positive gap h per issue inside an uninterrupted burst at 52.
 
 The outgoing doors at 52 repeat in the order 35, 33, 79. If N is the number of earlier payments from 52 at the receiving door, the outgoing indices starting at zero are $3N,3N+1,3N+2$. Subtract one and multiply by h. Thus the correction at 35 is $(3N-1)h$ and at 33 it is $3Nh$. The difference of one h across 35 then 33 and two h across 33 then 79 then 35 gives the reversal in [the three comparisons](FOURTH.md). This is a choice of uniform issue gap and equal travel from 52. It replaces the previous half-step by one third of $\varepsilon=3h$.
 
@@ -63,3 +68,9 @@ $$
 For sufficiency run `python3 -IBS five.py` here. It checks every corner of the closed rectangle allowing ties, and $g=1/6,\ h=1/4392$ with strict order. The [order calculation](common.py) matches the two ends of each payment. It adds the flight to an assigned issue to obtain the receipt date and requires agreement wherever both ends are assigned. It then propagates the remaining order constraints through settlement. This covers 107,126 specified operations and 2,482,662 deliveries on the [same 54 histories](PAYER.md#what-passed). Every interior point is an average of the four corners and the strict point with positive weight on the latter. The same average of all dates preserves every equality and makes every gap positive.
 
 Even if one supplies $g=h$, every $4<f<4+1/366$ remains possible. An independent gap reading at 33 would determine f in this family. The range is conditional on the chosen phases, travel on other links and the group window. The books have yet to supply those rates as proper time.
+
+## A separate test at 79
+
+We fixed the five formulas, windows and parameter checks on the 54 histories before applying them to the eight [U51 settings](THIRD.md). Their design and published answers were known. They pass unchanged across another 15,872 operations and 301,536 deliveries. Both short sources have the same records for this test.
+
+At 79 start the group count at −1 on the first direct payment from 52 after the cut. For each further payment add the rise in the reported count divided by three, rounded up. This uses the [two or three receipts per intake](THIRD.md#a-rule-using-just-the-received-reports) on the same preparations. With N earlier payments from 52, use phase $6.5+(3N+1)h$. All 488 direct readings for groups 0 through 69 agree with 52's issue date plus two. We compare both the constant and the coefficient of h. The earlier receipts are needed for calibration. The tick at 79 alone misses the distinction between one group and two at tick 111. This checks which group the two observers agree on, leaving the price of a group open.

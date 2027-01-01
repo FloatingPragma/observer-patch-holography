@@ -40,6 +40,19 @@ def test_both_rotations_and_strict_bounds():
             assert dates[8] < dates[9]
 
 
+def test_direct_clock_at_79_needs_the_foreign_count():
+    third = run_path(str(HERE / "third.py"))
+    rows = next(iter(third["purchases"]().values()))
+    _, roster = next(FIVE["histories"]())
+    later, now = rows["0/0/0"], rows["0/1/0"]
+    assert later["front"][91] == 173 and now["front"][91] == 171
+    for row in (later, now):
+        assert FIVE["at79"](row, roster, 1, T//6)
+    mixed = dict(later, front=now["front"])
+    with pytest.raises(AssertionError):
+        FIVE["at79"](mixed, roster, 1, T//6)
+
+
 def test_fifth_clock_needs_no_next_operation():
     row, _ = next(FIVE["histories"]())
     word = bytes.fromhex(row["words"]["52"])

@@ -146,6 +146,53 @@ def histories():
             yield row, p["roster"]
 
 
+def at79(row, roster, h, g):
+    """Use the registered 52 reports at 79 only, then compare the matched issues."""
+    word = bytes.fromhex(row["words"]["79"])
+    direct = roster["79"][1].index(52) + 3
+    group = -1
+    earlier = tick = 0
+    received = {}
+    for c in word:
+        tick += c >= 3
+        if c != direct:
+            continue
+        mark = row["front"][tick-1]
+        if earlier:
+            jump = mark - previous
+            assert 2 <= jump <= 6
+            group += (jump + 2)//3
+        if group >= 70:
+            break
+        if group >= 0:
+            received[earlier] = 12*group*UNIT + 13*UNIT//2 + (3*earlier+1)*h
+        previous = mark
+        earlier += 1
+    source = bytes.fromhex(row["words"]["52"])
+    door = roster["52"][0].index(79)
+    predicted = {source[:i].count(door): t + 2*UNIT
+                 for i, t in dates(52, source, h, g) if source[i] == door}
+    assert received == predicted
+    return len(received)
+
+
+def transfer():
+    third = run_path(str(HERE / "third.py"))
+    a, b = third["purchases"]().values()
+    assert a == b and len(a) == 8
+    _, roster = next(histories())
+    marks = payments = agreed = 0
+    for row in a.values():
+        n, m = verify(row, roster)
+        marks += n
+        payments += m
+        n = at79(row, roster, 1, UNIT//6)
+        assert n == at79(row, roster, 0, 0)
+        agreed += n
+    assert (marks, payments, agreed) == (15872, 301536, 488)
+    return marks, payments, agreed
+
+
 def check():
     panels = R["load"](HERE / "replies.json.gz", R["DIGEST"])
     _, roster = next(histories())
@@ -164,3 +211,4 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     print(check())
+    print(transfer())
