@@ -88,6 +88,8 @@ The [changed books](earlier_trigger.json.gz) agree in both traversal orders. The
 
 ## What is timed?
 
+[The other payer at 81](PEER.md) provides a timing comparison at 54 that omits all timing equations touching 81 or 112. Its two new menus test how often the required pair of payers appears.
+
 The earlier B comparison also tested a [relative-rate hypothesis](../../../../../openRSI/switch/transit/intake/dial/rates/README.md). In 33 cases there were three selected source readings. Number the consecutive receipt groups at 14. Under signed handling on the arrows in the payment past of 233[5], **excluding all arrows touching 233**, differences of those group numbers give both source spans in reference rounds. If the three same-depth reports preserve a common relative rate from 14 to 233, their ratio predicts the middle fraction at 233.
 
 In nine of those 33 the later external comparison at 186 with directed prices determined both spans. The predicted counts agreed in all nine. In the other 24 that comparison left at least one span free. In three further cases 186 supplied both but the source test had no answer. Allowing signed handling in the later comparison left no case with both spans fixed. A uniform-delay witness can explain the agreement, so it cannot establish a physical rate. The measured coincidence above needs neither the relative-rate assumption nor equal physical delays.

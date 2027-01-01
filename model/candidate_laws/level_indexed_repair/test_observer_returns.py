@@ -110,3 +110,20 @@ def test_held_out_meeting_and_earlier_miss():
     earlier = lab["control"](src, cases, "31-44-50")
     assert lab["forecast"](earlier)[0] is None
     assert script["insert"](earlier) == (50, (112,))
+
+
+def test_peer_clock_transfer_and_exclusions():
+    lab = run_path(str(PRICE / "peer.py"))
+    ans = lab["ANS"]
+    rows, *_ = ans["archive"]()
+    for menu, arm, tag, mark, naive, rounds, clean in (
+        ("peer", "A", "12-31-46", 187, 35, 35, False),
+        ("B", "B", "31-46-50", 184, None, 34, True),
+    ):
+        _, control, after = next(t for t in lab["purchases"](menu) if t[0] == tag)
+        assert lab["forecast"](control) == (mark, naive, rounds)
+        data = ans["panel"](rows, arm+"/0/02/"+tag, after)
+        assert lab["peer"](data) == (
+            (8, rounds), (8, rounds), (8, rounds if clean else None), clean)
+        sink = rows[ans["LAB"]["LAB"]["SOURCE"][arm]]["sink"]
+        assert lab["phase"](data, mark, sink, changed=True) == rounds
