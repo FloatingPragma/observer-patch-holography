@@ -84,7 +84,7 @@ def layout(width, sense):
     return opening, ids, cells, chart
 
 
-def run(width, sense):
+def run(width, sense, *, opposite=False):
     a, ids, cells, chart = layout(width, sense)
     quiet = A["Settlement"](a).advance()
     assert not quiet.credit.any()
@@ -94,7 +94,10 @@ def run(width, sense):
     records = {}
     fixed = None
     for name, axis, sign, ticket, flip in D["programs"]():
-        phases = [D["schedule"](c, flip) for c in D["source"](axis, sign, ticket)]
+        phases = [
+            D["schedule"](c, flip ^ (i if opposite else 0))
+            for i, c in enumerate(D["source"](axis, sign, ticket))
+        ]
         b = LAB["DRV"]["fork"](quiet)
         lab = LAB["Lab"](b, ids)
         for cell in cells:
@@ -153,9 +156,22 @@ def run(width, sense):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["--opposite"]):
         raise SystemExit("Enable assertions. --record writes only a new archive.")
-    rows = [run(*m) for m in A["MOUNTS"]]
+    opposite = sys.argv[1:] == ["--opposite"]
+    rows = [run(*m, opposite=opposite) for m in A["MOUNTS"]]
+    if opposite:
+        # Disjoint components. Compare with the two corresponding halves.
+        original = json.loads(decompress((HERE / "orders.json.gz").read_bytes()))
+        for lab, base in zip(rows, original, strict=True):
+            assert lab["chart"] == base["chart"] and lab["cells"] == base["cells"]
+            for name, books in lab["records"].items():
+                other = name[:-2] + str(1 - int(name[-2])) + name[-1]
+                for block, key in zip(lab["cells"], (name, other), strict=True):
+                    for site in block.values():
+                        assert books[str(site)] == base["records"][key][str(site)]
+        print("Opposite orders matched every local book.")
+        sys.exit(0)
     raw = json.dumps(rows, sort_keys=True, separators=(",", ":")).encode()
     path = HERE / "orders.json.gz"
     if sys.argv[1:]:
