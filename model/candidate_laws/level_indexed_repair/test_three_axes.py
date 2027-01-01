@@ -24,6 +24,15 @@ def test_readings_between_triples():
         assert between["BOUNDS"]["certificate"](2, period) >= 4*period
 
 
+def test_arbitrary_dates_ring():
+    positives = {0, 1, 2, 4, 6, 12, 14, 20}
+    words = {
+        tuple((start+k) % 24 in positives for k in (7, 9, 15, 17))
+        for start in range(24) if start not in positives
+    }
+    assert len(words) == 16
+
+
 def test_unknown_trigger_rate():
     from fractions import Fraction
 

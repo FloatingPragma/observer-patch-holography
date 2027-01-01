@@ -17,6 +17,10 @@ The last column assumes the energy minimum. Both bounds in
 each row can be attained together. The middle gap in the
 second row is the long one. The order matters here.
 
+[Including the three intervening issues](contacts/README.md)
+separates the two energy budgets on the constant positive word
+using operations that B already recorded.
+
 ## 2a · What B reads
 
 Use the [same C–B registration and archives](README.md) at
@@ -64,6 +68,19 @@ across those dates by translating the comparison of 9 and 10
 by one gap. Thus there are three orthogonal sets of 30 and
 two more vectors at 9 for the empty words. This raises the
 bound to 92.
+
+**Control with arbitrary dates.** Dropping the repeated gaps
+lowers the minimum to 48. At a blank credit, 32 orthogonal
+states give negative X. At credit 9, 16 orthogonal states give
+positive X. The two sets are orthogonal. To attain the bound
+use a separate 24-position ring for each Z, with unitary shift
+by one position per unit of time. A fixed Hamiltonian generates
+this shift by taking phases in the Fourier basis. Read positive
+at positions 0, 1, 2, 4, 6, 12, 14 and 20. The other sixteen
+starting positions give all sixteen words when queried at
+offsets 7, 9, 15 and 17 modulo 24. Use multiples of 24 for
+the intervening credits and add full turns to keep all dates
+strictly increasing. This control uses no energy restriction.
 
 ## Why extra levels cannot lower the energy
 
@@ -274,10 +291,18 @@ are at least 0.585 and 0.74. A trigger displacement of at most
 1/200 changes each by at most \(2\pi\mathbb E x/200<0.035\).
 Inserting 0.550 and 0.705 gives the stated separation.
 
+**Control for a held bit.** At the midpoint the last completed
+credit is 4. Repeating its negative answer would pass the
+upper bound for equal gaps. Also query at \(t=1/8\) on a fresh
+copy. The last completed credit is then 3 for both spacings.
+A held bit gives positive with certainty. At the two energy
+minima P gives \((3+2\sqrt2)/9\) and Q gives 1/2.
+This tests a copy of the last credit, even when there have
+been intervening issues.
+
 For a test, identify the same endpoints and use a separately
-calibrated instrument to trigger the fixed query halfway,
-without waiting for a receipt. Repeating the most recent
-record would just hold the previous bit. One must also test
+calibrated instrument to trigger the fixed query without
+waiting for a receipt. One must also test
 isolation, the energy condition and timing uncertainty. A
 clock mark delivered with another payment supplies none of
 those guarantees by itself. The energy here belongs to a
