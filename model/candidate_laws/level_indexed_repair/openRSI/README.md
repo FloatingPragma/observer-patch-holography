@@ -2,6 +2,8 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can an early path record coexist with interference in the returns?** [One bit from N](switch/PATHS.md) separates all 32 returns selected by W, P and Z. A common two-path instrument predicts 1/12 at every phase for this return. Four local entries constrain the quantum dimension needed to keep all nine terminal answers.
+
 **What can N predict before the next comparison?** [One incoming payment](switch/FORECAST.md) already beats the stationary reversible forecast on both drives. [Choosing the wait in advance](switch/PREDICTABLE.md) and waiting for a selected outcome have different consequences.
 
 **Can 27 predict the lengths of intervals at 12?** [Six returns](switch/RETURNS.md) give four conditional predictions from two references. A control moves all six lengths without changing a single date at 27.

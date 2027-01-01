@@ -75,6 +75,7 @@ def main():
     run("switch/volume.py")
     run("switch/loops.py")
     run("switch/gaps.py")
+    run("switch/paths.py")
     run("switch/forecast.py")
     run("switch/returns.py")
     run("switch/ticks.py")

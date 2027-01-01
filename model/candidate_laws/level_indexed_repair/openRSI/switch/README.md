@@ -6,6 +6,7 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [One bit about the paths](PATHS.md) | Each of the 32 returns identifies a path together with the first payer. Four local entries require nine independent directions per terminal effect. | A different instrument can remove that marker. A phase scan is still open. |
 | [N’s first incoming payment](FORECAST.md) | The previous B and one door beat the reversible prediction. At seven receipts N gets both next readings. | [Selecting a visit by its answer](PREDICTABLE.md) can reproduce certainty. |
 | [Six returns to 27](RETURNS.md) | Five control rounds isolate six intervals at 12 up to one shift and scale. | The response cost can hide a common shift even with known travel time. |
 | [Signal-dependent waiting](TICKS.md) | On the paired tour three marks at 14 and 28 receipts exclude a stationary reversible kernel per receipt. | The programmed stages need not be stationary in receipt time. |
