@@ -1,4 +1,4 @@
-"""Recheck the three OpenRSI comparisons and the related OpenWave measurement."""
+"""Recheck the OpenRSI results and related OpenWave measurements."""
 
 import argparse
 from pathlib import Path
@@ -27,9 +27,15 @@ def main():
         out = args.export or Path(tmp) / "examples"
         run("cuts/verify.py", *opts, "--export", out)
         run("cuts/audit.py", out)
+    run("rays/check.py")
+    run("rays/panel.py")
+    run("measurement/check.py")
+    run("two_dates/bound.py")
+    run("two_dates/records.py")
     run("memory/check.py")
     run("clock/test_clock.py")
     run("../openwave/clock_response/check.py")
+    run("../openwave/clock_response/pause/read.py")
 
 
 if __name__ == "__main__":
