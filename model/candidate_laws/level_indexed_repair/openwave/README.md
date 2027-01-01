@@ -22,7 +22,7 @@
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
 
-**How can four outside observers check the entropy comparison (OW-26)?** [Three joint tables](../openRSI/community/paired/EXTERIOR.md) predict both surveys without either centre or its neighbours. The entrance dates are supplied. Proper area and gravitational response remain open.
+**How can four outside observers check the entropy comparison (OW-26)?** [Three joint tables](../openRSI/community/paired/EXTERIOR.md) predict both surveys without either centre or its neighbours. [Ordered comparisons](../experiments/tidal_shape/reply_area/three/closure/HISTORY.md) predict the next readings without pooling full cycles. The entrance dates are supplied. Proper area and gravitational response remain open.
 
 **Does one survey fix the other at equal conditional frequencies (OW-26)?** [Across 126 cycles](../openRSI/community/paired/WEIGHTS.md) the two measured pair sums obey an exact affine relation when both centres saturate the contact bound. Y has higher entropy throughout. The size of the difference can vary on bounded 202. The comparison uses a controlled mixture.
 

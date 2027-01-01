@@ -4,6 +4,8 @@
 
 [Survey plan](PLAN.md) · [Cycle records](../../../../../openRSI/community/paired/four_cycles.gz) · [New purchases](survey.json.gz) · [Exact proof](geometry.py) · [Replay](read.py)
 
+[Six outside observers](HISTORY.md) can forecast both neighbourhoods before the central books are opened. Directly checking the conditional frequencies at a centre already exposes its contact counts. The balance proof below concerns which values are compatible with those checks. The outside prediction withholds the centres and all their neighbours.
+
 ## Which records?
 
 Use [Community’s placements and short cycles](../../../../../openRSI/community/paired/README.md). X, Y and the balancing observer at position 6 are respectively 38, 33 and 0 on Level 2 and 12, 5 and 0 on bounded Level 202. On each preparation admit one unit at position 1, let the payments clear and repeat. Immediately before each grant register the last numbered issue of each observer. The intake at 1 registers the comparison. An unchanged book gets no extra tick. Neither the service order nor these 865 registrations define a common duration.

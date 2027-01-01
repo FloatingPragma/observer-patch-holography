@@ -220,3 +220,8 @@ def test_uniform_geometry():
 def test_crossing_clearance():
     path = HERE / "tidal_shape/reply_area/three/crossing_dates/clearance.py"
     run_path(str(path))["check"]()
+
+
+def test_predict_unpooled_history():
+    path = HERE / "tidal_shape/reply_area/three/closure/history.py"
+    run_path(str(path))["check"]()
