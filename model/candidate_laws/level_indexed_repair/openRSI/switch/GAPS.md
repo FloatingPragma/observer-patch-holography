@@ -41,6 +41,24 @@ The finite check uses one variable for each local receipt date. Every upper boun
 
 Interpolate the dates of the two solutions. On A or C the interval bounds become $[a,5],[4,2a]$ for any $2\le a\le5$. On B they become $[5,a],[a,6]$ for $5\le a\le6$. This covers every division of the critical product between the two clocks. To make all launches strictly interior, mix in a sufficiently small amount of any strict solution. One exists with uniform X ticks by placing the corresponding Y dates at the midpoints of the increasing X windows and interpolating. With uniform Y ticks, instead assign $X$ at the half-integer launch indices $x_i+1/2$ to equal the corresponding uniform Y dates, then interpolate and extend increasingly. This also handles an endpoint where one clock must remain uniform. Thus for any two allowed spreads at least one and with product above the threshold, choose the division below those caps and make the perturbation. Other local entries can be inserted in order. This certifies one direction only. Other links could impose stronger conditions.
 
+## Four intervals suffice for a direct calibration test
+
+Use A. Let $X(i,j)$ be 27's calibrated interval between receipts $i,j$, and $Y(i,j)$ the corresponding notation at 12. From the strict launch windows alone, an affine map on payments 26–28 requires
+
+$$
+ C=\frac{Y(225,230)\, X(174,176)}{Y(224,225)\, X(176,180)}<1 .
+$$
+
+Indeed the first launch gap exceeds $X(174,176)$ and the second is smaller than $X(176,180)$. The arrival gap ratio would have to equal the launch gap ratio. Each observer can use an arbitrary constant unit. No comparison of their absolute rates is required. On C decrease the sender indices by one.
+
+A way to measure these four inputs is the [free-probe echo construction](../../experiments/tidal_shape/ECHO.md#the-clock-from-a-moving-fourth-tip) separately at each reader. Assume the required freely moving fourth tip, nondegenerate relative motion, range and phase histories and echo registration at these sites. Its [latency control](../../experiments/tidal_shape/ECHO.md#the-waiting-time-control) gives an inferred rate equal to the true one times $h^2$ up to a constant factor, for residual positive echo gain $h$. Thus the inferred duration integrates $h^{-2}$ against true duration up to a common local constant. If the largest to smallest gain ratios over the windows are bounded by $H_X,H_Y$, then
+
+$$
+ C\ \ge\ \widehat C/(H_X H_Y)^2 .
+$$
+
+Each interval ratio incurs at most the ratio of the extreme weights, even for fast variation within a window. Use a lower confidence or certified error bound on $\widehat C$ after other uncertainties. If the quotient reaches one, the affine account fails. As a control, uniform inferred receipt ticks give $\widehat C=5/2$. Even $H_X=H_Y=5/4$ then gives $C\ge128/125>1$. In contrast, an unrestricted gain can enlarge one estimated interval arbitrarily relative to the other. The tick counts and purchase are recorded. Neither the four echo intervals nor the gain bounds have been established on these preparations.
+
 ## A comparison that drops the bound on individual ticks
 
 Keep preparation A and compare the twelve-buyer run with a separate purchase of seven units only at the six stations 5, 12, 27, 46, 31 and 14. The two clock rates may both change. Read three payments on each copy.

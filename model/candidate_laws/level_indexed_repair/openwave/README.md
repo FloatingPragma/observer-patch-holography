@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can a change of clock explain the three marks (OW-03)?** [N's receipts](../openRSI/switch/TICKS.md) exclude equilibrium reversibility per receipt on the paired census even with a class of signal-dependent waits. The driven experiment leaves the autonomous phase law open.
+
 **Which part of the delay can the observers identify (OW-27)?** [27 and 12](../openRSI/switch/GAPS.md) constrain the tick variation needed for a constant rate and delay. [Six readers](../openRSI/switch/ALTERNATING.md) can cancel additive local costs. An independent calibration is still needed to identify propagation times.
 
 **Can rotation imitate a tide (OW-27)?** [Three opposite pairs of light paths and three radial echoes](../openRSI/switch/LOOPS.md) determine the correction on a calibrated pilot. The work records at 18 lack a bound on directional delays.

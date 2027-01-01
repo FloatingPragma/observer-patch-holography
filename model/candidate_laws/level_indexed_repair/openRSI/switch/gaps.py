@@ -90,6 +90,12 @@ def verify_link(label, collar, inside):
             (176 - offset, 225),
             (179 - offset, 230),
         ]
+        # Equal inferred ticks in the four echo intervals. Test the
+        # worst allowed gain ratio at each reader independently.
+        (x0, y0), (x1, y1), (x2, y2) = collar[25:28]
+        contrast = Q((y2 - y1) * (x1 - x0 - 1), (y1 - y0) * (x2 - x1 + 1))
+        assert contrast == Q(5, 2)
+        assert contrast / Q(5, 4) ** 4 == Q(128, 125) > 1
         assert high == (Q(5, 4), 27, 28) and low == (Q(1, 2), 26, 27)
         endpoints = (((5, 5), (4, 10)), ((2, 5), (4, 4)))
         # Two different interventions from the same cut. Both clocks may change gain.

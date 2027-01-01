@@ -2,6 +2,8 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can waits that depend on the current signal rescue a reversible model?** [N's receipt test](switch/TICKS.md) predicts a contrast above 494 for a stationary reversible kernel per receipt, including sampling at visits selected by the current signal. N records 486. The driven command process remains possible.
+
 **Which clock calibrations can explain the same deliveries?** [37 payments from 27 to 12](switch/GAPS.md) give sharp bounds on tick variation without synchronization. [Two alternating sums](switch/ALTERNATING.md) test whether a scale change and local delays explain the six-observer comparison. Equal travel times still explain every ordinal when tick lengths can vary freely.
 
 **[PC-006464](https://openrsi.foundation/openrsi-physics/commons/p/PC-006464/)** · [Changing from scalar to volume readings](switch/VOLUME.md) preserves joint probabilities with a common exposure and coherent data. [A separate branch label](switch/BRANCH.md) cannot keep every sharp probability. This result assumes the solvable loop cosmology.
