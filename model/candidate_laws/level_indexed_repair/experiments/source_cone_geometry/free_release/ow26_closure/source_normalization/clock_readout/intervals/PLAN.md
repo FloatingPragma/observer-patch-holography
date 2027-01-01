@@ -1,0 +1,19 @@
+# Can W distinguish return intervals without a bound on the slowest turn?
+
+**2a and 2b · level-indexed repair v0.1 · bounded Level 202.** Keep the [15 prepared sources, six measured exterior counts and visitor W](../README.md) unchanged. Work from OPH main 1e4fc30e2d. The [first 17 probes](../../../../../../../openwave/ordinary/turns/README.md) allow identical elapsed durations on all 21 routes under positive stationary turn costs. That comparison leaves a particular immediate return free to be very slow.
+
+## A forecast before the new releases
+
+On each of the 15 preparations extend the series to **75 successive single grants**, clearing before the next grant. Use actual signed books, including the first 17 probes as a replay check. Compare the two collar widths 10 and 14. Predict all paths from [the six counts](predict.py) without any new input from W. The old records supply the calibration and the first 255 checks. The remaining 870 paths are new predictions. Check both ends of each payment, the order at each reader and W's signed entries through the closing signal on a separate copy. Fail on any extra, missing or different payment, collector loss, unclosed grant or collar dependence.
+
+Predict 30,793 payments and 1,425 excursions from an issue by W to its next receipt. Expect 128 distinct excursion paths. Encode the entire list of source name, probe number and path in sorted order as in the forecast. Predicted SHA-256 is ae9043ef6775aee4bfa018024030a87e270fadccd9c267e25430dbcbda152432.
+
+## What the forecast implies if the records agree
+
+Assume a positive duration for each launch contact and each ordered turn, common to recurrences. Start on issue and stop on receipt. Do not equate step counts with time. A duration is a consequence of this hypothesis only. No timing data were used to predict the paths.
+
+* Through probe 23 a common duration should still be possible. On probe 24 a sum of two excursions should exceed another sum of two for **every** positive assignment. Take the first excursion on blank 18 and on donor 2 plus no direct sites 9, against the second on direct A 24 and the first on direct BC 24. Predict lengths 12 and 74 against 6 and 8. After matching their launch contacts and turns, 72 positive steps should remain on the first side alone.
+* Allow an independent price table on each preparation. Predict the complete tie will still fail on **each** by 75, even if W may give a separate duration to each ordered pair of launch and return doors.
+* With one price table, let $g$ be a positive lower bound per step. Predict that the smallest possible difference between longest and shortest durations in units of $g$ is 36 through 24 and 80 through 75. For the latter, let each step price also depend on a longer suffix of the route traversed so far, counting contacts including the current one and starting afresh on each excursion. For suffixes of three, four, five and six contacts predict 66, 55, 55 and zero respectively. Longer histories are a control on the premise of repeated prices.
+
+These timings were found by optimizing on the predicted paths. Verify lower and upper bounds exactly on the delivered paths. If a positive assignment contradicts an exclusion or there is no attaining assignment for an asserted minimum, withdraw that conclusion. Distinguish the path test from the interpretation of durations. The final law, proper time, a gravitational cause and a physical unit are open.
