@@ -64,6 +64,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**Can X predict a future reading at Y?** On [two placements](community/paired/README.md) a 156-bit record of who paid X determines Y's next 216 receipt and issue pairs from the first subsequent X payment to Y. The [executable predictor](community/paired/forecast.py) also gives a conditional table. A shorter record leaves the first reply ambiguous.
+
 **What if only two reports matter?** For 32 and 33 the [shortest list on these two buyers](community/sphere/LOCAL.md) has 77,760 positions. [Two complete runs](community/sphere/TWO.md) confirm the joint prediction. Withholding grant order can change which reports belong together even with all local books available.
 
 **How can the readers obtain uniform frequencies?** [Ten sites](community/sphere/TEN.md) suffice for a tour through every last-door pattern on complete Level 0. Nine cannot. The original five preserve a bit that 19 observers can compare.
