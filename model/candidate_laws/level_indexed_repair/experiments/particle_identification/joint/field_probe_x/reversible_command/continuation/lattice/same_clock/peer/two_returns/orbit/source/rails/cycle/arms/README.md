@@ -16,6 +16,8 @@ These are exact counts on the X+ preparation below. The local operation also mov
 
 [Why the frequencies occur and how one reader measures direction](COUNTS.md) · [Which quantum comparisons survive?](CALIBRATION.md) · [Delivery from contact 85 through 108](DELIVERY.md) · [New records](local.json.gz)
 
+[One-unit phase measurement](SINGLE.md) · [Why one qubit misses the intermediate readings](SIZE.md)
+
 ## What P and H see
 
 Use an induced tree of ten working registers on Level 2 and on the bounded Level 202 patch. Other doors pay a collector. Each line denotes a reciprocal contact. A branch includes its near station and one outer neighbour.
