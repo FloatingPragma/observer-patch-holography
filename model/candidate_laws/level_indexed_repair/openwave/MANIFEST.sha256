@@ -1858,6 +1858,7 @@ a5753bb181ffd16c8c786c8901e0fea58accb7cb460136d12f0f22344807cbcd  ../openRSI/swi
 3ba265edece9a61d086d965ee579419c0e61e5fd75e2d38b7f9e72aea9a11ec6  ../openRSI/switch/transit/intake/dial/radar/check.py
 43b9777da3356c769007a32e0384a4c17c1823ad234a083c547abfc93454429c  ../openRSI/switch/transit/intake/dial/radar/compared.json.gz
 f428a657ddfc66afbb045cb9cd0264bb4a7e0f6278650791bd66435bee47cd4e  ../openRSI/switch/transit/intake/dial/radar/dispatch.json.gz
+b36ca91366ca629f6d447d9ab4dda76f972bca606a086938d752fbf0b3d660e1  ../openRSI/switch/transit/intake/dial/radar/payer_marks.json.gz
 7eddee64329dcd1366ebaa36107a3beaf480e88b19548c03d3ca5c16f3d41aee  ../openRSI/switch/transit/intake/dial/radar/dispatch.py
 a71670af6e7e983d4ca80a3762a8a783abad06a48654c2477bb3a7f1273c3cd3  ../openRSI/switch/transit/intake/dial/radar/dispatch_acquire.py
 295bc4f2f7cf3929026057ce2d59990c8d00d12e5afd791de81479d34b9dad31  ../openRSI/switch/transit/intake/dial/radar/extend.py
@@ -1962,9 +1963,11 @@ de6614352063fdc4988fb114fa27788b8fe781fcabf07e36d5d73c3e209aebc5  ../openRSI/swi
 3de76050232d20854c2945823fad44dba894b428536b1e0aee3733f6c3998088  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/issue.py
 78a6fe5b88702311139a48831c829a2656a3c2e9ad881bb21198e7e23046f32c  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/STOPS.md
 989f0fb590f4867f75f7e9ffac8ba2e1cd82906a5e1fc9651d4d67b126891a34  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/stops.py
-0d913e632beb6c0c3ead1194403c460af9c2415ba3f0287f7ce4d35ce9f56efd  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/PAYER.md
+841df744d7607ae83cc8ae8b181a5235b27a2f4429a258987332caf8caf308ae  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/PAYER.md
 ecc0c6abe97f8f075ab8837b8398312d438ff33edc4a489fa347eebd6e5e98e9  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/payer.py
 ed554bbb623f1ec282fc31b8df96d3b4909956f10b14c02850ca4e70e2e0c8a6  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/payer.json.gz
+06c3ecfb61e698aa6a7177008e363f635a10b7536be798b9a073581c6386fdf4  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/DELIVERED.md
+c0fb4782c8f2bc485025afb2a73df8e051892240743c7798a43f746afdcf8af2  ../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/delivered.py
 6ac5f140610131d4999b24a4b361760370c38dcc9e5afe2f8f88456b34a257ff  ../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md
 4e0a9d2b5e00ddd50c837d7c0909265d9aa4b846bb635a5624dd6a5ab51773df  ../openRSI/switch/transit/intake/dial/returns/peer/drift/check.py
 a4137ed6907d737a398cb2e3fdb5025ed6843be3d991e7189e6b2025fe33565d  ../openRSI/switch/transit/intake/dial/returns/peer/drift/dates.json.gz

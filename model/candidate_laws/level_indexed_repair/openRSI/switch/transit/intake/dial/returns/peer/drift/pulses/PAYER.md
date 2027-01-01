@@ -4,6 +4,8 @@
 
 [Replay](payer.py) · [Reached lengths at 135](payer.json.gz) · [Flight bound with four readers](ISSUE.md) · [Tests of candidate timers](STOPS.md)
 
+[Twelve subsequent trials](DELIVERED.md) test the formula unchanged and show how 170 computes its dates from marks on arrival.
+
 ## The choice of outside observer
 
 After 18's receipt 57 let $A_i$ be 131's $i$th receipt from 170, and $B_j$ be 170's $j$th receipt from 135. Match each issue and receipt by direction and ordinal. At either pulse let $N$ count the signed entries of 135 reached by following those links and local order backwards. The count includes issues. It is reconstructed after disclosure.
