@@ -69,6 +69,7 @@ def run():
         "../openRSI/community/flights/check.py",
         "../openRSI/community/path/turn/adaptive.py",
         "../openRSI/community/path/turn/marker.py",
+        "../openRSI/community/path/turn/passive.py",
         "../openRSI/community/path/turn/check.py",
         "../openRSI/community/path/turn/gap.py",
         "../openRSI/switch/ratios.py",

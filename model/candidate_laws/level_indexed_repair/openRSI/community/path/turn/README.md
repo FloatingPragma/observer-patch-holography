@@ -10,6 +10,8 @@ Swapping the two arms at P on Z− tests what the buyers know about the preparat
 
 **What if the start is hidden?** On a separate one-unit preparation [three adaptive sign readings](READERS.md) recover an entire branch word. One earlier payment at D fixes its position in a cycle.
 
+**Can the order be read without a new payment from the laboratory?** On a separate opening, [a partial purchase](PASSIVE.md) makes one carried date depend on the branch. Adding or removing one unit at the buyer erases the distinction.
+
 ## Which comparison counts?
 
 P is 0. H is 33 on Level 2 and 3 on the bounded Level 202 aperture. P pays H and arms A,B once per purchase. H pays P and arms C,D. Each arm has a near station and an outer station. A buyer counts the replies of an arm between successive triples of its own issues. The first block starts at purchase one. In each block compare the **43 individual answers at purchases 16 through 58**, then read the eight [four-sign samples](../../../../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/rails/cycle/arms/CALIBRATION.md) on those same answers. At matched purchases 96 later, A must give the old C answer, C the old B, B the old D, and D the old A. Repeat four times without clearing the books.
