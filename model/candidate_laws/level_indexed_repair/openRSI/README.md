@@ -88,6 +88,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**Can two timing rules agree on eight readings and still make opposite predictions?** [One setting change at C](community/spacing/adaptive/memory/README.md) separates 33 and 32 retained values on 280 starts. Without a round number [one bit](community/spacing/adaptive/memory/ONEBIT.md) allows at most three independent products on this counter.
+
 **Can another reader see the feedback?** [B’s fourth reading](community/spacing/adaptive/returns/README.md) separates the longer waits from any phase-independent schedule. All 20 source workers have two return paths in time. [Changing one question](community/spacing/adaptive/returns/CHALLENGE.md) predicts a different last issue at 0 and a different mask at D. The detector operates separately.
 
 **What if the readers choose when to look?** With the earlier Z signs alone, [eight readings](community/spacing/adaptive/README.md) have every independent probability on four longer releases. A ninth has a sharp minimum error. The choice of waits belongs to the laboratory.
