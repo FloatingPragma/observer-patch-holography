@@ -15,6 +15,8 @@
 
 Two independently switched captures also test the buyer’s response to both at once. An occupied buyer gives an apparent half on two whole units. [Post-capture gates and held transmission test](partition/README.md)
 
+[Two separate purchases at the same local date](HISTORY.md) test how past transfers can affect the grant price. Probing first keeps the 2, 1, 0 prices at W while changing the order of receipts at the traps.
+
 ## 1 · What comes to rest?
 
 On a bounded Level 202 region the laboratory opens two vacancies six contacts apart. It releases one surplus payment from 32670726 or 32674318, both or neither. The first flight travels four contacts to A (32676894), the second two to B (32674330). The launch settings, initially occupied guides and vacant traps are laboratory choices. The [ordinary repair](../../../../SPEC.md#opening-and-service) carries the payments without intervention. No work crosses the outer boundary.

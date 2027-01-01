@@ -68,8 +68,10 @@ if __name__ == "__main__":
             "optical_x/impulse/read.py",
         ):
             run_path(str(HERE / script), run_name="__main__")
+        subprocess.run([sys.executable, "-IBS", str(HERE / "history.py")], check=True)
         controls()
     if options.native_only or options.native:
+        subprocess.run([sys.executable, "-IB", str(HERE / "history.py"), "--native"], check=True)
         subprocess.run([sys.executable, "-IB", str(HERE / "partition/acquire.py")], check=True)
         for setting in (
             "",

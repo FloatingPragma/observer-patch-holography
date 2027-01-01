@@ -451,6 +451,7 @@ def run():
         "../experiments/exchanged_pair/free_clocks/read.py",
         "../experiments/exchanged_pair/free_clocks/equal_work.py",
         "../experiments/particle_identification/energy/rest_pair/hold_clock/read.py",
+        "../experiments/particle_identification/energy/rest_pair/history.py",
         "../experiments/particle_identification/energy/rest_pair/pulse_price/verify.py",
         "../experiments/particle_identification/energy/rest_pair/pulse_price/inlet.py",
         "../experiments/particle_identification/energy/rest_pair/pulse_price/four.py",
