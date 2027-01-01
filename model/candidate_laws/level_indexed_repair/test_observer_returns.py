@@ -62,3 +62,13 @@ def test_two_clock_predictions_and_route_controls():
     b, right = script["measure"](source, "0-5-71", cases["0-5-71"])
     assert a == b
     assert (left, right) == ((61, 17, 18, 10), (60, 18, 19, 11))
+
+
+def test_receipt_groups_and_broken_paths():
+    reader = run_path(str(PRICE / "ticks.py"))
+    source, cases, reports = reader["archive"]()
+    for tag, spans, misses in (("0-5-50", (18, 10), 0), ("0-0", (19, 11), 2),
+                               ("71-71", (19, 10), 1)):
+        counts, result = reader["check"](source, tag, cases[tag], reports[tag])
+        assert result == spans
+        assert counts[106, False] + counts[143, False] == misses
