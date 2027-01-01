@@ -4,6 +4,8 @@
 
 [Records and controls](check.py) · [Exact interval proof](duration.py) · [Local payment tests](local.py) · [A check through 96](../outer/README.md) · [Calibration before launch](../bridge/README.md)
 
+**Which clock can test the assumption?** [Three earlier payments](PULSES.md) allow 131 and 170 to compare ratios on their own clocks. Equal pulse periods on both trains and a repeated delay on their shared direction are incompatible.
+
 ## Three events
 
 Use the [two-extra-buyer menu](../MENU.md) and the extensions below. Start at observer 18’s lifetime receipt 57 as in the [preparation](../../../../CLOCK.md#what-was-measured). Hereafter count lifetime receipts separately at each observer. An intake closes at the last of a consecutive run of receipts. An observer can recognize this retrospectively at its next issue or at settlement. Match the launches and arrivals by contact and payment ordinal.
