@@ -1,6 +1,6 @@
 # The same area change with opposite entropy slopes
 
-**2a and 2b · OPH-15 and OW-26.** Keep observer 33's terminal clocks and the [nine circuits](BUDGETS.md). Let 0 compare its last payment first with 7 and then with 65. At balance a fixed positive average of midpoint areas with one gain can cancel the first pair’s entropy slope on **every variation preserving the mean work volumes separately at each outlet**. The same calibration fails on the other pair. Two changes on either clock suffice to see why.
+**2a and 2b · OPH-15 and OW-26.** Keep observer 33's terminal clocks and the [nine circuits](BUDGETS.md). Let 0 compare its last payment first with 7 and then with 65. At balance a fixed positive average of midpoint areas with one gain can cancel the first pair’s entropy slope on **every variation preserving the mean work volumes separately at each outlet**. The weights use the measured entropy prices. The same budgets can fit any assignment of differences on that pair. The calibration fails on the other pair. Two changes on either clock suffice to see why.
 
 [Signed books and surveys](budgets.json.gz) · [Exact replay](mixture.py) · [Reference prices](README.md) · [Single budgets](BUDGETS.md#why-varying-the-budget-cannot-give-stationarity)
 
@@ -36,7 +36,11 @@ With one common gain let $x,y$ be the gain times the first pair's two difference
 $$
 x-a,\qquad y-b,\qquad y+a,\qquad -x-y-p.
 $$
-An exact fit on 0 and 7 leaves $p,-2p$ on 0 and 65. More generally the first, second and fourth sum to $-2p$. Thus at least one absolute slope error is **at least $\ln(7/2)/162$ nats** per unit of $t$. This is sharp even using one positive weighted mean of midpoint areas on both clocks. Take $x=a-2p/3$ and $y=b-2p/3$. The four residuals in the displayed units become $-2p/3,-2p/3,p/3,-2p/3$. The construction below realizes these differences at both outlets.
+An exact fit on 0 and 7 leaves $p,-2p$ on 0 and 65. More generally the first, second and fourth sum to $-2p$. Thus at least one absolute slope error is **at least $\ln(7/2)/162$ nats** per unit of $t$. This is sharp on these four changes even using one positive weighted mean of midpoint areas on both clocks. Take $x=a-2p/3$ and $y=b-2p/3$. The four residuals in the displayed units become $-2p/3,-2p/3,p/3,-2p/3$. The construction below realizes these differences at both outlets.
+
+### A sharper bound when the end settings can be compared directly
+
+The [new five-purchase exchanges](INSIDE.md#new-orders-including-one-failure) also realize $L$ to $H$ with the ordered terminal payments unchanged. Include these changes in the maximum. The first pair’s $L$ to $H$ residual is $x+y-p$. The second pair’s $M$ to $H$ residual is $-x-y-p$. Their sum is $-2p$, so the new sharp floor is $\ln(7/2)/108$ nats. Budget 18 alone attains it since all areas are constant there and no entropy price difference among these three settings exceeds $p$. This concerns the full last-door outcomes. The [internal contact calculation](INSIDE.md) counts different outcomes.
 
 ## Why an excellent fit on the first pair is possible
 
