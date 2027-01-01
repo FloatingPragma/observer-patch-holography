@@ -4,6 +4,9 @@
 
 | Comparison | What follows | What remains open |
 |---|---|---|
+| [Which doors can W and P predict?](MARKS.md) | Two of W's receipts give the return bit. With the chart P's preceding 22 or 54 repayments or misses predict all four last doors. | Without the chart the cyclic reply history leaves 15 or 9 rotations ambiguous. |
+| [Can consecutive sends carry the change?](BUYER.md) | At P, histories of length 2, 6 or 7 exclude stationarity of the reweighted records. | A physical change could alter the history paired with each exterior pattern. |
+| [What if both ends report receipt counts?](PHASES.md) | Counts modulo nine rule out a common entropy gain on two placements with U at A. | The choice of report and its relation to a physical section. |
 | [What does W add after D reports?](CONDITIONAL.md) | The same gain at two work sections requires a specific rate of change at D. Exact cancellation excludes all rational rates for finite reports at rational probabilities. | The reported tours fix frequencies. The rates are conditional. |
 | [How long does 12 wait?](flights/README.md) | A round trip shared across two releases transfers one wait contrast to six intervals. | Two complete timing assignments reverse an order when round trips can vary. |
 | [Which return belongs to which arm?](path/turn/README.md) | On eight preparations the first unit of a necessary correction can communicate the missing order. | A swapped pair breaks the enrollment rule. Both buyers can signal at a sharp worst cost of ten. |
@@ -36,6 +39,9 @@ These theorems concern the stated experimental probability tables. The reference
 Run from this folder with Python 3.11 or later and NumPy.
 
 ```sh
+python3 -IBS phase_cuts.py
+python3 -IBS forecast.py
+python3 -IBS buyer.py
 python3 -IBS triples.py
 python3 -IBS split.py
 python3 -IBS receiver.py

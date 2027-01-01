@@ -44,6 +44,8 @@
 
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
+**Which branch has W already heard from?** [Two local receipts](community/MARKS.md) supply the return bit for the conditional entropy derivative. [Consecutive sends at P](community/BUYER.md) distinguish selecting entrances from a stationary change on the same histories.
+
 **Which entropy does W add after D shares a record?** [One derivative at D](community/CONDITIONAL.md) would permit a common gain on two work sections. No two finite Shannon reports with rational probabilities and rational rates can achieve that exact cancellation at the measured point.
 
 **Can a final purchase reveal the order without a new grant?** [P's 835th payment from H](community/path/turn/PASSIVE.md) carries 1479 or 1480 on otherwise identical ordinary books. Adding or removing one unit at H erases the distinction.
