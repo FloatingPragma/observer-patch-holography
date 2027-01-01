@@ -11,6 +11,8 @@ The test covers all **2,304** ordered pairs of commands and starting reports per
 
 [Initial prediction](PLAN.md) · [Later comparison](HOLDOUT.md) · [Observer books](same_clock/later.json.gz) · [Exact reader](same_clock/held.py) · [One-block control](SINGLE.md)
 
+[Changing the neighbours’ roles](same_clock/ROTATION.md) lets N predict which neighbours receive extra payments even when the grants are uneven or correlated. The comparison also shows exactly how a full turn can escape both endpoint readings.
+
 ## How N reads the two numbers
 
 Use the [four workers and six buyers](../README.md) after the seventh payment on the measured optical flight. N is 33358336. Its neighbours W, P and Z are 32670721, 33363969 and 33358343. Hold the six buyers passive. Supply one grant at a time. Only the one worker with a surplus pays, continuing until a buyer receives it. The buyer keeps that receipt. The reported counts begin at the commissioned cut on each mounting.

@@ -34,6 +34,16 @@ def test_later_products():
     )
 
 
+def test_rotated_control():
+    rotated = run_path(str(LAB / "same_clock/rotation.py"))
+    results = rotated["check"]()
+    assert set(results) == {"5/1", "6/-1"}
+    for n, failures, opening, residues in results.values():
+        assert (n, failures) == (532, 196)
+        assert tuple(map(sum, opening)) == (41, 40, 40, 41)
+        assert residues == {0: 336, 1: 98, 2: 98}
+
+
 def test_free_count_control():
     check = run_path(
         str(

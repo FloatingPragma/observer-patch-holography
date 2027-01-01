@@ -95,7 +95,7 @@ def decode(word, code):
     assert (ticks - 1) % 14 == 0
 
 
-def audit(lab, record, pairs, answers, later):
+def audit(lab, record, pairs, answers, later, *, payment_count=180657, ledger=None):
     """Replay the full ledger without consulting the acquisition or its controller."""
     home = lab["preparation"]["start"]
     graph = {int(u): x for u, x in lab["chart"].items()}
@@ -174,7 +174,7 @@ def audit(lab, record, pairs, answers, later):
     if "tickets" in record:
         assert reconstructed == record["tickets"]
     else:
-        assert len(reconstructed) == 180657
+        assert len(reconstructed) == payment_count
         assert (
             sha256(
                 json.dumps(reconstructed, separators=(",", ":")).encode()
@@ -183,6 +183,8 @@ def audit(lab, record, pairs, answers, later):
         )
     assert record["words"] == {str(u): word.hex() for u, word in books.items()}
     assert state == record["end"]
+    if ledger is not None:
+        ledger.extend(reconstructed)
     return tuple(observations)
 
 
