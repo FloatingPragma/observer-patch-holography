@@ -1,5 +1,7 @@
 # A phase that two payees can read together
 
+[What one payee can recover from early payments](exterior/README.md) · [Which payment clocks fail on matched histories?](PREFIX.md)
+
 **2a and 2b · Relative phase on a receipt clock.** F pays P and D. After a one-unit intervention, the two payees agree that each still sees the same distribution of entire 80-contact payment sequences. But when they compare P's answer with D's two contacts later, the fraction of disagreements switches between **zero and one half**. This is an observable change in relative timing. A classical pair of repeating payment streams explains it exactly.
 
 The same apparatus also reproduces the five sharp preparations of the [eleven-pair experiment](../../choice/trine/quarter/turns/README.md) with one local feedback decision. Here the two paid turns undo each other. We find a direct test of where the quantum description stops working.
