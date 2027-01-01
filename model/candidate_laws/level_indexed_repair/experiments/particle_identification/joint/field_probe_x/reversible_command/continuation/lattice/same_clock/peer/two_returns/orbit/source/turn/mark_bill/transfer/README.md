@@ -1,5 +1,7 @@
 # One report and one bit predict the next 96 turns
 
+[Both report streams and both prices](BOTH.md) extend this result to the slower branch on the same releases.
+
 [The two modular readings](FLIP.md) follow from the same forecast. Reading a later contact chosen by the first answer also reproduces the proposed 7/12 frequency.
 
 **2a and 2b · Level-indexed repair v0.1.** At cut 32 H keeps the date and number of the last Y report. P supplies one earlier payment bit. Given the planned extra payments, this predicts **784 later reports**, including the round trip of each, and **1,168 purchase prices** at D. The test uses [existing records](../../books.json.gz) from two bounded Level 202 placements, with 16 active and 16 passive histories. The [first prediction](PLAN.md) failed during the drive. The successful calculation below was developed after seeing that control.
