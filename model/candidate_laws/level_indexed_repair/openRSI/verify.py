@@ -148,6 +148,8 @@ def main():
     run("community/planes_chords.py")
     run("community/planes_pair.py")
     run("community/planes.py")
+    run("community/feedback/blocks.py")
+    run("community/feedback/blocks_selection.py")
     run("community/bilocal.py")
     run("community/triples.py")
     run("community/order.py")
