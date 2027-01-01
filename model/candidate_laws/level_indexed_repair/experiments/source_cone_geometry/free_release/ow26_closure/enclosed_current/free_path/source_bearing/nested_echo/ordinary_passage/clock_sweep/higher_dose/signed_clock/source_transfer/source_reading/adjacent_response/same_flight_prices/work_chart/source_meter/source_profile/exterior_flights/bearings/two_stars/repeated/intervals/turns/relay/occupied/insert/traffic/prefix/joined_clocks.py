@@ -94,6 +94,21 @@ def contrast(local, watch):
     return (elapsed[16], elapsed[52], intake[52]-intake[16], answer[16]-answer[52])
 
 
+def gap_test(words, local, h, shift):
+    """Compare two complete intakes in group one and the wait that moves both."""
+    for u, i in ((18, 17), (52, 10), (35, 18)):
+        assert words[u][i:i+3] == bytes((3, 4, 5))
+    a = local[18][18] - local[18][17]
+    x = local[18][19] - local[18][18]
+    y = local[52][11] - local[52][10]
+    z = local[52][12] - local[52][11]
+    assert (a, x) == (UNIT, UNIT//2-3*h+shift)
+    assert (y, z) == (UNIT//2+h//2+shift, UNIT-shift)
+    assert words[35][21] == 1
+    assert local[35][21] - local[35][20] == 3*UNIT//2-2*h+shift
+    return a, x, y, z
+
+
 def compare(row, roster, h, strict):
     watch = {u: [] for u in READERS}
     offset = UNIT//2-h
@@ -102,7 +117,8 @@ def compare(row, roster, h, strict):
         flight_excess={(18, 35): offset, (35, 18): offset},
     )
     words = {u: bytes.fromhex(row["words"][str(u)]) for u in READERS}
-    for shift in (0, UNIT//2 + 3*h):
+    shifts = (0, UNIT//2 + 3*h) if strict else (-UNIT//2 + 3*h, UNIT)
+    for shift in shifts:
         fixed, local = {}, {}
         marks = gaps = 0
         for u, word in words.items():
@@ -124,6 +140,7 @@ def compare(row, roster, h, strict):
         assert C["solve"]((edges, order, fixed), extra, extra, strict)
         early = words[16][1] == 5
         a, b, d, turn = contrast(local, watch)
+        gap_test(words, local, h, shift)
         assert turn == (3*early-2)*h
         assert (b, d) == (6*UNIT-7*h//2, UNIT+3*h)
         assert a-b-d == turn + 3*UNIT + 2*h
@@ -146,6 +163,24 @@ def reversal(word):
     return 0
 
 
+def calendars(pairs):
+    totals = []
+    for row, roster in pairs:
+        sample = compare(row, roster, GAP, True)
+        for h in (0, END):
+            assert compare(row, roster, h, False) == sample
+        totals.append(sample)
+    return tuple(map(sum, zip(*totals, strict=True)))
+
+
+def later(roster):
+    # Pin the decompressed bytes without importing the native acquisition code.
+    digest = "be22f0d30d65ab0327c33bb47f6d4b4894131f6133e4ee530d1fe45c62c6223e"
+    a, b = FIVE["R"]["load"](HERE / "loop_work/earlier.json.gz", digest).values()
+    assert a == b and len(a) == 8
+    return [(row, roster) for row in a.values()]
+
+
 def check():
     pairs = list(FIVE["histories"]())
     late, roster = pairs[1]
@@ -157,20 +192,19 @@ def check():
     assert a == b
     pairs.extend((r, roster) for r in a.values())
     assert len(pairs) == 62
-    totals, caps = [], []
+    failures, caps = 0, []
     for row, roster in pairs:
         word = bytes.fromhex(row["words"]["33"])
         slots = dict(dates(33, word, GAP, 0))
         caps.append(max(3*word[:i].count(4) for i in slots
                         if word[i:i+2] == bytes((4, 5))))
-        sample = compare(row, roster, GAP, True)
-        for h in (0, END):
-            assert compare(row, roster, h, False) == sample
-        totals.append((*sample, reversal(word)))
+        failures += reversal(word)
     assert caps[:2] == [312, 312] and set(caps[2:]) == {300, 303}
-    counts = tuple(map(sum, zip(*totals, strict=True)))
+    counts = (*calendars(pairs), failures)
     assert counts == (279940, 2784198, 95680, 16)
-    return counts
+    transfer = calendars(later(roster))
+    assert transfer == (36160, 304232, 12360)
+    return counts, transfer
 
 
 if __name__ == "__main__":

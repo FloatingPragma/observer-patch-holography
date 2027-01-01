@@ -119,3 +119,23 @@ def test_common_gap_fails_at_the_upper_endpoint_and_after_a_short_burst():
     panel = next(iter(read["load"](HERE / "replies.json.gz", read["DIGEST"]).values()))
     early = bytes.fromhex(panel["arms"]["1/14/0/0"]["words"]["33"])
     assert SEVEN["reversal"](early) and not SEVEN["reversal"](word)
+
+
+def test_scale_free_ratio_and_same_record_control():
+    other = run_path(str(HERE / "issue_pair/reverse/adjust.py"))
+    row, roster = next(FIVE["histories"]())
+    h, unit = SEVEN["GAP"], SEVEN["UNIT"]
+    for book in (row, SEVEN["later"](roster)[0][0]):
+        words = {u: bytes.fromhex(book["words"][str(u)]) for u in (18, 35, 52)}
+        for shift in (-unit//2+3*h, 0, unit//3, unit//2+3*h, unit):
+            local = {u: dict(SEVEN["dates"](u, w, h, shift)) for u, w in words.items()}
+            a, x, y, z = SEVEN["gap_test"](words, local, h, shift)
+            if shift in (-unit//2+3*h, unit):
+                assert min(x, z) == 0
+            else:
+                # 3r > 1+sqrt(7), with r the larger local ratio.
+                p, q = (a, x) if a*z >= y*x else (y, z)
+                assert 3*p > q and (3*p-q)**2 > 7*q*q
+        for u, i, gap in ((18, 17, 1536), (52, 10, 1538)):
+            dates = dict(other["chart"](u, words[u]))
+            assert dates[i+2]-dates[i+1] == dates[i+1]-dates[i] == gap
