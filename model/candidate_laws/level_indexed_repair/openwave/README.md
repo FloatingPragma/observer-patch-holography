@@ -1,5 +1,11 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**How does 215 test the wait at 170 (OW-27)?** Under the stated time transfers [the receipt gap at 215](../openRSI/switch/WAIT.md) must change or one wait at 170 must depend on direction. A possible additional reporter distinguishes the groups.
+
+**What can one timed station predict (OW-26/27)?** [One timing ratio and two sets of bearings](../openRSI/switch/OBLIQUE.md) predict a remote clock rate in a static spherical reconstruction. [The curved shell test](../openRSI/switch/SHAPE.md) can eliminate an unknown change of scale in the 1502 area prediction. The paths and physical source conversion remain open.
+
+**Can a calibration survive V's private sign (OW-03)?** On [three placements](../openRSI/measurement/clock/DISCLOSURE.md) one sign predicts a matched answer. The [sharp error](../openRSI/measurement/clock/REFIT.md) assumes the two indistinguishable balanced preparations receive the same density. The report leaves free evolution open.
+
 **When do both witnesses have the first bit (OW-03)?** At [F’s 43rd receipt from P](../openRSI/measurement/clock/AGREEMENT.md), both have the answer and a delivered count confirming the other has enough evidence too. The second pulse comes after group 64.
 
 **Does a returning signal erase the record (OW-03)?** [W’s three adaptive comparisons](../openRSI/measurement/clock/CHOICE.md) recover both pulses and the opening on 64 releases. The raw advances distinguish two pulses from none at fixed opening.

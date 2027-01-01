@@ -4,6 +4,12 @@
 
 **Can observers test which order is possible?** [Two calibrations](switch/ROUTES.md) characterize finite permutation routes with arbitrary noise in the final label. On an ideal quantum switch, [three pairs of laboratory settings](switch/ORDER.md) separate it from any classical choice of order by at least 0.1 on one of five probabilities. The bound is attained. This is a conditional quantum process theorem.
 
+**How far can a detector see in modular time?** In a [proposed answer to PC-009566](modular_band/README.md), a charged component in one holographic state needs twice the neutral interval. Access to both components restores the shorter threshold. The calculation keeps the geometry fixed.
+
+**Which calibration can be tested without a clock at every station?** [Two oblique tracks](switch/OBLIQUE.md) and two return times at one station predict another's clock rate. [Four bands](switch/SHAPE.md) can test the entropy response on curved references. In a different experiment [a second local book at 215](switch/WAIT.md) tests the assumptions on delays at 170 even without a fastest-journey rule.
+
+**What does one private sign cost?** On three placements [V's first receipt](measurement/clock/DISCLOSURE.md) can predict the answer on a matched preparation. [Refitting every probability](measurement/clock/REFIT.md) leaves a sharp discrepancy if two equal public mixtures must have the same density.
+
 **How early can both observers confirm the answer?** By [F’s 43rd receipt from P](measurement/clock/AGREEMENT.md), U and W each have the first bit and enough evidence that the other can read it. At 42 two releases on each placement still fail this test.
 
 **What returns after two pulses?** [W’s clock](measurement/clock/CHOICE.md) recovers both commands and the opening from three adaptive advances. The click total returns while the complete records distinguish the preparations.
@@ -32,6 +38,7 @@ On the four U57 grant choices, [a change of registered clock](switch/CONTACT.md)
 
 | Public problem | What was established | Scope and outstanding check |
 |---|---|---|
+| [PC-009566 · Probe dependence of modular depth](https://openrsi.foundation/openrsi-physics/commons/p/PC-009566/) | [Two bulk scalars](modular_band/README.md) give distinct positive finite critical intervals. One extra component restores equality. | Fixed large-N holographic example. No difference of extremal surfaces follows. |
 | [PC-001202 · Relative records in indefinite order](https://openrsi.foundation/openrsi-physics/commons/p/PC-001202/) | [Reconstruction and cyclic causal model](switch/ROUTES.md) with an [exact test of competing orders](switch/ORDER.md). | Proposed solution on independently calibrated permutation routes including the switch. Trusted quantum interfaces and a supplied spacetime implementation. |
 | [PC-002472 · Mediation of gravity](https://openrsi.foundation/openrsi-physics/commons/p/PC-002472/) | [Two measured clock ratios and a beat](clock/NESTED.md) predict a joint phase and an independent tidal signal in constrained spherical gravity. | Conditional on pins, boundary clock and dressed operations. The physical implementation of local analyzers remains open. |
 | [PC-002475 · Higher orders in gravity](https://openrsi.foundation/openrsi-physics/commons/p/PC-002475/) | [Any final event probability](clock/LIMIT.md) changes by less than 7 × 10⁻¹⁵ from Newtonian order within the stated budgets, even with feedback. | Reduced hold dynamics only. No bound on new microscopic interactions. |
