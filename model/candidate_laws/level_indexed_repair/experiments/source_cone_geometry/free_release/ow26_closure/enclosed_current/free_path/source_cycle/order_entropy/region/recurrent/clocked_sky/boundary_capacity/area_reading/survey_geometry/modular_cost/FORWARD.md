@@ -6,6 +6,8 @@ On two matched comparisons the extra signed turns total six and nine respectivel
 
 [Arithmetic and records](forward.py) · [Three double circuits](forward.json.gz) · [An independent change on long paths](LONG_PATHS.md)
 
+[One clock at the source](PULSE.md) selects the matched scores on a new comparison. [Counting successive payments](HISTORY.md) tests what the one-path entropy leaves out.
+
 ## An identity for all 51 paths
 
 Use the [four books and payment paths](PATHS.md#which-readings-are-shared) of Level 2, seed 2026, reversed priority. The four homes start with one unit each. Clear each grant through collector 640 before admitting the next. The warm-up is 7,7,33,33,65,65. For one path define these readings.
