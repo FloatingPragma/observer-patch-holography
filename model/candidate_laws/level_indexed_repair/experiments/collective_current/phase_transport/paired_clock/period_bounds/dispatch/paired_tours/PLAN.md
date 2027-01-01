@@ -4,7 +4,7 @@
 correlations together? Can P and Z reproduce their interval ratios from
 their own complete local operation books if N keeps equal fourteen-receipt
 spans? Keep the official repair and the supplied serial laboratory of
-[the earlier experiment](../../../../../../particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/README.md).
+[the earlier experiment](../../../../../../particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/SINGLE.md).
 This design uses finite enumeration of its moves. The new native records
 are reserved for a replay check of those deductions.
 
