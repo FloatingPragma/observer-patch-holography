@@ -209,6 +209,12 @@ def test_funding_correction_keeps_the_omission():
         81, 63, (True, False), (True, True), False)
 
 
+def test_sender_intake_changes_the_advancing_clock_test():
+    proof = run_path(str(PRICE / "scope.py"))
+    results = proof["check"]()
+    assert sum(counts[7] for counts in results.values()) == 62
+
+
 def test_w_source_contrast_and_clock_reports():
     lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
            / "source_normalization/clock_readout/intervals")

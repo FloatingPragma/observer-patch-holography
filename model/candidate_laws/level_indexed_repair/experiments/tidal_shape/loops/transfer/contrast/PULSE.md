@@ -1,6 +1,6 @@
 # Can a clock that agrees on payments predict the replies?
 
-**2a and 2b · level-indexed repair v0.1 · bounded Level 202 · seed 1477 · q97.** On 192 purchases, observer 149 and three neighbors can reproduce every outgoing interval by counting the same traffic. With the offsets and counters specified below, **no clock that advances at every intake close of 149 also agrees on the replies**. One more local reading, whom 149 paid last, removes the discrepancy. We can explain that success entirely by the order of payments. Proper time and the final law remain open.
+**2a and 2b · level-indexed repair v0.1 · bounded Level 202 · seed 1477 · q97.** On 192 purchases, observer 149 and three neighbors can reproduce every outgoing interval by counting the same traffic. Over the full windows, if the offset ignores the sender's intake list and the counters have the form below, **no clock that advances at every intake close of 149 also agrees on the replies**. Allowing that list admits a clock advancing at every close on 62 purchases. Matching by whom 149 paid last removes the discrepancy on all 192. We can explain that success entirely by the order of payments. Proper time and the final law remain open.
 
 [Predictions](RETURN_PLAN.md) · [Native runs](pulse_native.py) · [Replay](pulse.py) · [Integer proof](four_clock.py) · [Earlier experiment](LAUNCH.md)
 
@@ -60,6 +60,25 @@ The bounds allow zero prices. Every nonzero vector has one sign with entries of 
 * Otherwise a pair and a set containing the remaining door require at least half. Split the unit equally over two doors that never occur together to attain half.
 
 This excludes a strictly advancing clock at 149 under these exact assumptions. It leaves variable offsets, clocks with memory and clocks with errors on the outward trip open. The numbers are bounds on interval disagreements, not measured physical delays.
+
+## Which payment comparisons cause the disagreement?
+
+The result above uses windows that extend beyond the run of complete triples at 149. In 1,714 of the 8,027 reply pairs, 149 pays once to each door between every two consecutive intake closes in the interval. **Every outward clock agrees on all 1,714.** The reverse payment count gives $n$ issues to the sender, so each other door also gets $n$ and the interval costs $n(a+b+c)$ on both sides. All 3,009 pairs with a nonzero discrepancy vector contain an incomplete cycle. Some incomplete cycles still agree.
+
+### Let the offset also depend on who paid the sender
+
+Retain the window, prices and receiver condition. Now compare two launches only when their senders have the same ordered intake list as well. This allows different offsets on more finely distinguished payments. The [second replay](scope.py) checks all 192 purchases separately.
+
+| Grant | Comparable reply pairs | Wider outward family | Some original counter fits | Some clock advances at every close of 149 |
+|---|---:|---:|---:|---:|
+| 21 | 391 | 48 | 48 | 0 |
+| 22 | 362 | 48 | 48 | 33 |
+| 23 | 450 | 39 | 42 | 7 |
+| 32 | 733 | 16 | 48 | 22 |
+
+The last three columns count purchases out of 48. A wider family permits a positive weight outside the original six columns on outward payments alone. An original counter fits both directions when some door is absent from every discrepancy support. This happens on 186 purchases. On 42 the vectors are all zero. **On 62 purchases a clock from the full class agrees both ways and advances at every tested close at 149.** The other three observers need only have nonnegative weights. Even those 62 fits establish no elapsed unit.
+
+Each line of the [proof table](scope.txt) is numbered from zero. A purchase gives two line numbers for the wider-family test and the advancing-clock test. A clock line gives nonzero integer weights in blocks for 149, 112, 186 and 190. Each block orders issues by increasing neighbor address, receipts the same way, then the intake price. A stall line gives signed multipliers on the interval equalities in replay order. Their weighted sum has nonnegative coefficients. Every positive coefficient forces that weight to zero. The sum covers either every column outside the original six or every contribution to one interval at 149. A clock line proves feasibility by substitution. The replay also checks that the original six columns alone still impose exactly the three price relations. A numerical search supplied the witnesses. The proof uses only integers.
 
 ## Why one more local reading works
 
