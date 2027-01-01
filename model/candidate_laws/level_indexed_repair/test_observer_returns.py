@@ -127,3 +127,24 @@ def test_peer_clock_transfer_and_exclusions():
             (8, rounds), (8, rounds), (8, rounds if clean else None), clean)
         sink = rows[ans["LAB"]["LAB"]["SOURCE"][arm]]["sink"]
         assert lab["phase"](data, mark, sink, changed=True) == rounds
+
+
+def test_three_observer_order_and_timing():
+    run_path(str(PRICE / "order.py"))["run"]()
+
+
+def test_six_obstructions_to_a_fixed_counter():
+    lab = run_path(str(PRICE / "chains.py"))
+    ans = lab["A"]
+    sources, *_ = ans["archive"]()
+    rows = {}
+    for arm in ("A", "B"):
+        for tag, _, after in lab["P"]["purchases"](arm):
+            key = arm+"/"+tag
+            if key not in lab["SIX"]:
+                continue
+            data = ans["panel"](sources, arm+"/0/02/"+tag, after)
+            n = lab["SIX"][key]
+            assert lab["compare"](key, data, n, rows)
+            lab["withhold"](data, n, {})
+    lab["certificate"](rows)

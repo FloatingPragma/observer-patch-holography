@@ -4,6 +4,8 @@
 
 ## A difference between two timing questions
 
+The [three-observer comparison](ORDER.md) tests whether the same signed entries predict a later payer and a duration ratio, including corrections for the entire ordered intake.
+
 Start with the 77 [paired purchases](MEETING.md) on A. Use the copy where 233 asks for two units upon receipt 5. Observer 81 takes a payment from 112 at receipt 49 and another in the predicted intake at 50, 51 or 52. With [signed adjustments for intake width](HANDLING.md), the full matched payments fix the span between those closes in just three cases. It is five reference rounds for extra buyers 31 and 50, six for 50 and 71 or 71 and 71.
 
 In these three cases the launches at 112 are closes 34 and 37. The intervals at the sender and receiver agree under the delay rule. Delete just the timing equation for the last payment from 112 to 81. In every case the interval at 81 remains fixed and the one at 112 is free, even under the stricter directed rule. A calculation timed this way at 112 would reuse the arrival it was meant to check.
