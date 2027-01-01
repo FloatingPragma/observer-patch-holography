@@ -1,0 +1,9 @@
+# Can one comparison predict the meeting on A?
+
+**2a and 2b · level-indexed repair v0.1 · bounded Level 202 · seed 1477.** On B the [first forecast](MEETING_PLAN.md) got 32 of 36 exact answers. The missing four suggest simplifying the test. Three had the required marks but failed the input selection. One had a reply at 50 before the two stops allowed by the table. Preserve those misses.
+
+Move to A at ordinary priority. Add two units among the original twelve buyers, allowing repetition. Exclude 0, 0 because we already studied it on A. Use all 77 other pairs. Run an ordinary comparison, then on a matched copy give two further units on receipt 5 at 233. Require the same complete path through 186[13], 145[19], 186[14], 149[20], 112[37] to 81. Use only the ordinary books in making each prediction.
+
+Read one source, 14. Take its receipt reaching 233[5] in 81 handoffs. Compare it with the reports at 81 after **87** handoffs. Use the closes at 81 numbered 49, 50 and 51 in order. Require unique reports. Forecast a new receipt from 112. Its close number is **one plus the last credit with a report at or below the source mark**. Include all the existing payments in that intake only if the marks are equal. Keep their order and put 112 last. If all three are lower predict 52 with 112 alone. No width test or second depth enters. Missing inputs, an unordered sequence, a first mark at or above the source mark, any unlisted pattern or a missing output count as a miss.
+
+Compare the exact close and full ordered list of payers against the best constant answer and the same rule with depths 81 and 81. Separately check whether a matched source mark and six more payments explain the agreement, and whether the same ordinal rule repairs the four missed B cases retrospectively. The test attributes no elapsed time to a handoff. The final law remains open.
