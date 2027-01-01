@@ -174,3 +174,8 @@ Run `python3 -IBS read.py` to check the archived comparisons.
 Run `python3 -IB acquire.py` and `python3 -IB marks.py` in the
 native environment to rebuild the two archives, including the
 local journals, delivered marks and both enumeration orders.
+
+A [longer continuation](continuation/README.md) now excludes
+the uneven clock's extra turn even with refitted rates. It gives
+a separate argument independent of the choice of grid for clocks
+that work on all finite extensions.
