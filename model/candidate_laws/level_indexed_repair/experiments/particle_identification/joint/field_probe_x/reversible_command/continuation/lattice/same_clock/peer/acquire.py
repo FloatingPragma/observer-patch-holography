@@ -16,10 +16,11 @@ N, W, P = T["N"], T["W"], T["P"]
 RIG = run_path(str(HERE.parent / "acquire.py"))["RIG"]
 
 
-def register(base, ids):
-    """Reindex the two lanes of N's home together. Receiver priority is physical."""
-    i = ids[N]
-    assert i and i % 2 == 0 and ids[W] % 2 == 1
+def register(base, ids, *, readers=(N, W)):
+    """Move both lanes of the first reader's home. Priorities remain physical."""
+    first, second = readers
+    i = ids[first]
+    assert i and i % 2 == 0 and ids[second] % 2 == 1
     assert base.names[0] == 0 and 2 * base.names[base.bea // 2] + 1 == 7
     order = np.arange(base.sink + 1, dtype=np.int32)
     order[[0, 1, i, i + 1]] = [i, i + 1, 0, 1]
@@ -36,10 +37,10 @@ def register(base, ids):
         mask=base.mask[order],
         active=base.active[order],
         sources=[int(order[x]) for x in base.sources],
-        bea=int(order[ids[W]]),
+        bea=int(order[ids[second]]),
     )
     mapped = {u: int(order[x]) for u, x in ids.items()}
-    assert mapped[N] == 0 and mapped[W] == opening.bea
+    assert mapped[first] == 0 and mapped[second] == opening.bea
     assert all(
         opening.address(mapped[u]) == base.address(x)
         for u, x in ids.items()

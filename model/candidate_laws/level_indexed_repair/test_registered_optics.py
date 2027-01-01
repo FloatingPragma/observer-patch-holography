@@ -69,3 +69,15 @@ def test_six_job_bills():
         assert totals == (275203, 2306)
         assert west[1][-1] == F(49, 256)
         assert second[1][-1] == (F(1, 256) if order == "PNNWWPNNWP" else F(101, 1280))
+
+
+def test_job_location_and_echo():
+    check = run_path(str(PEER / "bills" / "return" / "read.py"))["check"]
+    assert check() == {
+        "direct": 1332,
+        "unanswered": 136,
+        "threshold": 216,
+        "eighth": 48,
+        "paired": 416,
+        "outside": 16,
+    }
