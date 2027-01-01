@@ -56,7 +56,8 @@ def paths(mask, books, ranks, sent):
     return early, late
 
 
-def feasible(books, ranks, sent, unit, flight, gap, radius, *, limits=None, exact=False):
+def feasible(books, ranks, sent, unit, flight, gap, radius, *, limits=None, exact=False,
+             excursions=None, dates=None):
     """Construct dates, then verify every inequality directly with integers."""
     links = defaultdict(list)
     for x, w in books.items():
@@ -74,6 +75,8 @@ def feasible(books, ranks, sent, unit, flight, gap, radius, *, limits=None, exac
             links[receipt].append((issue, -flight))
     for issue, bound in (limits or {}).items():
         links[sent[issue]].append((issue, -bound))
+    for (u, v), weight in (excursions or {}).items():
+        links[u].append((v, weight))
     z = defaultdict(int)
     queue = deque(links)
     pending = set(queue)
@@ -100,6 +103,9 @@ def feasible(books, ranks, sent, unit, flight, gap, radius, *, limits=None, exac
     assert min(durations.values()) >= flight
     assert not exact or set(durations.values()) == {flight}
     assert all(durations[s] <= t for s, t in (limits or {}).items())
+    if dates is not None:
+        assert not dates
+        dates.update(z)
     return durations
 
 
