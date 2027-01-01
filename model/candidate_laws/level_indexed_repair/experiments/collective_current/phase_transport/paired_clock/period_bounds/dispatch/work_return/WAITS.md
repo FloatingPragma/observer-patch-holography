@@ -3,8 +3,8 @@
 **2b · Both probes and all controls.** One constant flight plus variable
 recording waits can account for all 360,986 working transfers. The marks
 and dispatches put an exact lower bound on how variable the waits must
-be **within a proposed family of observer clocks**. That family still
-allows arbitrarily different flight durations.
+be **in units of the price assigned to one issue** in this family.
+The same records allow arbitrarily different flight durations.
 
 ## Which clock is under test?
 
@@ -17,10 +17,12 @@ receipt count, and k its issue count since its last receipt, zero on
 a receipt. The unit is one more issue within the same visit. G counts
 opportunities reconstructed by [following the signed payments](ledger.py)
 under ordinary alternating service. Each matched issue and receipt
-advances G by one. The opening fixes the issuing lane. The alternating
-index is a way to construct compatible dates. **Only the readings
-are measured.** Neither a duration for a service opportunity nor a
-clock shared by all observers is assumed to be a fact.
+advances G by one. The opening fixes the issuing lane. G is a shared
+ordinal of half services reconstructed from the books. By itself it
+gives every transfer the same increment and can tie local entries.
+Pricing those entries separately produces the bound below. Only
+the observers’ own readings are measured. Extending these dates
+over a larger collar checks compatibility of the construction.
 
 For a transfer u to v let δ be v’s credit at recording minus
 u’s receipt count at issue. Try one positive common flight d and a
@@ -63,7 +65,7 @@ for necessity. Keep the deposits, first mount and ordinary priority.
 * At (0,2) with NNNN, X to Y has (k,δ) = (6,2). At (0,0) with NNNN,
   Y to X has (2,−2). Thus 2d ≤ 2L−8.
 * The same X to Y also has (1,2) at (2,1) with PNNW. These two waits
-  on one directed contact differ by five, independent of all prices.
+  on one directed contact differ by five issue units for every allowed L and t.
 * At (0,0) with PNNW, X to 32670751 has (5,2) when X gets the pulse
   and (1,6) when 32670748 gets it. The difference is 4+4t.
 
