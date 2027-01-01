@@ -7,6 +7,8 @@
 
 These are direct responses of the original source to local funding. There is no second detector, common clock or signal of global clearance in this comparison. [Replay the questions](https://ldc.floatingpragma.ai/?view=openwave&experiment=local-phase) · [Payment books](live.json.gz) · [Check](live.py) · [Early forecast and work prices](FORECAST.md) · [What one bit does to the odds](ODDS.md)
 
+[A later choice](late/README.md) also keeps 0’s entire earlier record fixed. With three units split in two batches, 0 can distinguish the two cases on entry five.
+
 ## How to ask
 
 Use the [stream tree](../README.md) on the bounded patch, seed 1478. Each working station starts with one resident and 7 has an extra 80,000. Each station named below acts once at the close of the intake containing its own 520th receipt. In both preparations 19 gets two units. In A, 38 gets one. In C, 23 gets one instead. These are laboratory interventions on local clocks. The three units need not arrive together.
