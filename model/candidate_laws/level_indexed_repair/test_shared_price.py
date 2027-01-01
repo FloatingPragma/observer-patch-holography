@@ -240,3 +240,8 @@ def test_hidden_price_prediction():
 def test_two_terminal_delay():
     path = HERE / "tidal_shape/reply_area/three/echo/ranges/read.py"
     run_path(str(path))["check"]()
+
+
+def test_ring_prediction():
+    path = HERE / "tidal_shape/reply_area/three/echo/ring/read.py"
+    run_path(str(path))["check"]()

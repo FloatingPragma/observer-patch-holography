@@ -85,6 +85,7 @@ def run():
         "../experiments/tidal_shape/reply_area/three/phases.py",
         "../experiments/tidal_shape/reply_area/three/future.py",
         "../experiments/tidal_shape/reply_area/three/balance.py",
+        "../experiments/tidal_shape/reply_area/three/echo/ring/read.py",
         "../experiments/tidal_shape/reply_area/three/echo/ranges/read.py",
         "../experiments/tidal_shape/reply_area/three/echo/hidden/read.py",
         "../experiments/tidal_shape/reply_area/three/echo/pilot/read.py",
