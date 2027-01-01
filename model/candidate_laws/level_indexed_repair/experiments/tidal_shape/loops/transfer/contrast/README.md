@@ -11,6 +11,8 @@
 
 [A forecast at observer 110](RETURNS.md) tests what an earlier mark says about the next reply and two independent books. It predicts 24 of 25 new replies. The same forecast gives both duration ratios in 23 of those 25 under the signed handling model. [A fourth reading](FOURTH.md) shows why even a fixed sum of all delivered credit counts can fail as a clock.
 
+The [three-mark forecast](OFFSETS.md) at 79 predicts all 66 replies at 110 on another opening. A separate comparison on the same books tests which intervals survive shifts of the clock reading that depend on the last payer.
+
 The [exterior comparison](EXTERIOR.md) tests the two duration ratios after allowing a common price table for five local readings as well as a separate price for each contact. Six readers sit out the calibration.
 
 The [handling test](HANDLING.md) allows the time at either end of a contact to depend on how many receipts arrive together. All 205 gaps survive nonnegative extra handling costs. The round comparison on A can change.
