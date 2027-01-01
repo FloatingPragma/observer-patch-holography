@@ -37,6 +37,21 @@ F uses the first intake as a reference. Set $Z=+1$ if Y was silent and $-1$ if i
 
 At each stop a further ordinary contact moves the sharp reading one place around L, M, R, N, L. The recorded distributions of **all eight** signed answers agree with the [earlier preparations](../../choice/trine/quarter/README.md) on each sign. The free releases supply the two Z poles. At j = 30 with positive announcement, the positive R count falls from **4/8 without feedback to 2/8 with it**. The early sign stays fixed on every copy. The timed grants, counting convention and detector comparison are supplied. The special extra source T still needs its own weights.
 
+## Can F see this on just one release?
+
+Yes. Compare the eight groups 14–21 with 26–33 on the **same** feedback run. For example on F = 663005 with q = 2 and Y starting at one, the actual words are
+
+| Payee | Before | After | Advance in contacts |
+|---|---|---|---:|
+| P | 10111011 | 11101110 | 2 |
+| D | 11101110 | 01110111 | 3 |
+
+Each word contains four overlapping windows of length five, with no wrap. Each payee sees the very same four windows once each before and after. Compare the first P bit of each window to the third D bit. The disagreement count rises from **0/4 to 2/4**. The two advances differ, so no common change of starting position fits.
+
+This retrospective comparison holds on **all eight** triggered histories across the two placements. The advances exchange roles at the second placement. On all 24 that do not trigger, the words agree position by position. The result needs no distribution over openings. It counts every possible window once. Keeping the start label distinguishes the before and after words even on a single door. No claim about sampling at equal intervals of proper time follows.
+
+The [three-gap test](TIMING.md) uses different spans on the same two-payee apparatus. Even allowing a separate duration for each kind of payment, a context-independent operation clock and fixed delivery cannot both describe the records.
+
 ## Where the interpretations separate
 
 * **Payment phase.** A [separate purchase experiment](../susceptibility/README.md) leaves a choice of two phase conversions if only ordinary fast steps are used. Its active probe selects one. The two payees jointly identify all eight phases in three groups. Their live records confirm the same conversion in 32 of 32 one-unit comparisons. The other conversion misses by half a cycle every time.
