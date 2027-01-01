@@ -8,6 +8,12 @@ rates. A [quantum speed bound](SPEED.md) gives a stronger test
 with unequal durations. [Comparing their actual clock marks](MARKS.md)
 also exposes where a successful count forecast breaks down.
 
+The [receipt intervals alone](RECEIPTS.md) give a separate
+test without a quantum predictor. If all three paths maximize
+proper time, at least one pair of consecutive receipt gaps
+differs by a factor above 2.6. For repeating gaps the sharp
+lower limit is \(1+\sqrt3\).
+
 The orders below come from settled books. The interpretation
 as proper durations, the closed quantum predictor and its
 energy remain assumptions. The final law is open.

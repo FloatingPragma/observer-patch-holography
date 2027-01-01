@@ -36,6 +36,13 @@ def test_four_payments_and_timing_alternatives():
     }
 
 
+def test_receipt_gap_bound_and_order_witness():
+    reader = run_path(str(HERE / "receipts.py"))
+    assert reader["bound"]() == (171, 602, 149, 290, 306)
+    assert [(level, reader["fit"](books, edges))
+            for level, books, edges in reader["sample"]()] == [(5, 4724), (202, 4845)]
+
+
 def test_three_reports_and_held_payers():
     reader = run_path(str(HERE / "cross.py"))
     marks = reader["compare"]()
