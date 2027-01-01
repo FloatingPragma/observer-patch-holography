@@ -1,0 +1,156 @@
+# The seventeen inequalities
+
+The [proof and replay](README.md) use the order of terms below. Each word denotes one entropy. All coefficients on each side are one. The column omitted from the tight examples is given with the nonzero determinant residue modulo 1009.
+
+## O01
+
+```text
+   ABEF CDEF BCEG BDEG CDEG CFG ABCFG BDFG DEFG
+>= E DE ABF CF BG CG BCDEG DFG ABCEFG BDEFG CDEFG
+```
+
+Omit E. The residue is 363.
+
+## O02
+
+```text
+   ABCF ABEF BCEF CDEF BCEG BDEG CDEG CFG BCFG BCDFG
+>= E DE ABF CF BCF ABCEF BG CG BCDEG CDFG BCEFG BCDEFG
+```
+
+Omit E. The residue is 484.
+
+## O03
+
+```text
+   ABCF CDF ABEF BCEF DEF BCEG BDEG CDEG CFG BCFG BDFG
+>= E DE ABF CF BCF DF ABCEF BG CG BCDEG CDFG BCEFG BDEFG
+```
+
+Omit E. The residue is 270.
+
+## O04
+
+```text
+   BCE ABCF ABEF CDEF BCG BDEG CDEG CFG BDFG DEFG
+>= BC E DE ABF CF ABCEF BG CG BCDEG DFG BDEFG CDEFG
+```
+
+Omit BC. The residue is 19.
+
+## O05
+
+```text
+   ABCF ACEF ABCEF BCG ABDG ABEG CEG BDEG ABFG ACFG AEFG
+>= BC CE AF ACF ABEF G ABG BDG EG ABDEG ABCFG ACEFG ABCEFG
+```
+
+Omit BC. The residue is 881.
+
+## O06
+
+```text
+   BCF ACEF ABCEF BCG CEG BDEG CFG ABDFG AEFG ABEFG
+>= BC CE AF CF ABEF G BDG EG BCFG ACEFG ABCEFG ABDEFG
+```
+
+Omit BC. The residue is 362.
+
+## O07
+
+```text
+   BCDF ACEF ABCEF ABDG BCDG ABEG CEG BDEG ABFG CFG AEFG
+>= BCD CE AF CF ABEF G ABG BDG EG ABDEG BCDFG ACEFG ABCEFG
+```
+
+Omit BCD. The residue is 50.
+
+## O08
+
+```text
+   ACEF ABCEF ADEF ABDG ABEG CEG ADEG BDEG ABFG CFG AEFG
+>= CE ADE AF CF ABEF G ABG BDG EG ABDEG ACEFG ABCEFG ADEFG
+```
+
+Omit CE. The residue is 296.
+
+## O09
+
+```text
+   BCD ABDE ACF ABCF ABDF CDF ABEF ADEF CDEF ACG BCFG
+>= A BD CD ABE AF CF BCF ABCDF DEF ABDEF ACDEF CG ABCFG
+```
+
+Omit A. The residue is 770.
+
+## O10
+
+```text
+   BCD ABDE ABCF ABDF CDF ACDF ABEF CEF ADEF ACG BCFG
+>= A BD CD ABE CF BCF ADF ABCDF EF ABDEF ACDEF CG ABCFG
+```
+
+Omit A. The residue is 420.
+
+## O11
+
+```text
+   BCD ACF ADF BDF CDF BCEF ABDEF ABCG ABDEG CFG AEFG
+>= BC BD ABDE AF CF DF ACDF BCDF EF AG CG ABCEFG ABDEFG
+```
+
+Omit BC. The residue is 878.
+
+## O12
+
+```text
+   BCD ACF ABDF ABEF BCEF ADEF BDEF ABCG ABDEG CFG AEFG
+>= BC BD ABDE AF CF ABCDF AEF BEF DEF AG CG ABCEFG ABDEFG
+```
+
+Omit BC. The residue is 306.
+
+## O13
+
+```text
+   ABCD BCDE ACF ABDF BCEF ABDEF ABCG ABDEG CFG AEFG
+>= BC ABD BDE ABCDE AF CF ABCDF EF AG CG ABCEFG ABDEFG
+```
+
+Omit BC. The residue is 926.
+
+## O14
+
+```text
+   BCD ACF ABDF BCEF BDEF ABCG ABDEG ACFG AEFG
+>= BC BD BDE AF CF ABCDF EF AG ACG ABCEFG ABDEFG
+```
+
+Omit BC. The residue is 294.
+
+## O15
+
+```text
+   ABC ABCE ACDE ADF ACEF ACEG BCEG ADEG CDEG ABFG CEFG
+>= AB BC AD CE ACE AF ACDEF CEG ABCEG DEG ACDEG FG ABCEFG
+```
+
+Omit AB. The residue is 654.
+
+## O16
+
+```text
+   ABC ABCE ACDE ADF ACEF ACDG BCDG ADEG CDEG ABFG CEFG
+>= AB BC AD CE ACE AF ACDEF CDG ABCDG DEG ACDEG FG ABCEFG
+```
+
+Omit AB. The residue is 553.
+
+## O17
+
+```text
+   ABC ABCE ACDE ACDF ACEF BCEG ADEG BDEG ABFG CEFG
+>= AB BC AD CE ACE ACF ACDEF BEG DEG ABCDEG FG ABCEFG
+```
+
+Omit AB. The residue is 1007.

@@ -116,3 +116,6 @@ Run `python3 -IBS fourth_clock.py` here for the complete order
 check and the identities of the returned marks. Use
 `python3 -IB second.py` in the native environment to regenerate
 the second experiment and check every saved prefix after clearance.
+
+[The third payee](THIRD.md) uses the count actually received at 79
+to tell whether one or two runs at 52 separated the payments.

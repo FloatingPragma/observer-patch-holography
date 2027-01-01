@@ -4,6 +4,7 @@
 Level 202 read different features of the same six job bills. On both
 probes one extra qualifying deposit moves the start of the answering
 group one receipt earlier. All **1,296** funded comparisons agree.
+They repeat 30 scores, one per probe and allocation.
 We can account for the difference using ordinary traffic. The
 [clock test](WAITS.md) bounds how much waiting that account needs.
 

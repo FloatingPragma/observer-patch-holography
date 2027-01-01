@@ -2,8 +2,9 @@
 
 **2a and 2b · Bounded Level 202.** P hears two rhythms, H records
 their returns. Can we use one rhythm as a clock, predict the other
-and tell how far a signal travels in a beat? The order of payments
-constrains the frequency ratio. Even with the two periods fixed
+and tell how far a signal travels in a beat? For steady periods,
+seven recorded X intervals give limits of 2 − 1/7 and 2 + 1/7
+on the frequency of Y relative to X. Even with the two periods fixed
 exactly, the direct travel time can take **any fraction strictly
 between zero and one half** of the interval between P contacts at H.
 

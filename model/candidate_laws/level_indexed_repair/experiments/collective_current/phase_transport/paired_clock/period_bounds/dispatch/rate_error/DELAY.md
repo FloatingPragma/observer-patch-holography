@@ -2,11 +2,11 @@
 
 **2a and 2b · Free returns on bounded Level 202.** Q records a payment
 from C between two issues. No other receipt sits ahead of it in that
-intake. Could the whole delay be travel? Two paths give a lower bound
-on the change in delay. It uses intervals on the observers’ own books.
-With the [test calibration](PLAN.md#when-must-a-single-arrival-wait)
-the delay must rise by at least **2/7 of a mean step**. Faster operations
-let every payment take exactly the same time.
+intake. Could the whole delay be travel? Two paths give a bound
+if observers use a common mean step and date every receipt within
+5/7 of a step of its nominal date. With [minimum gaps and deliveries](PLAN.md#when-must-a-single-arrival-wait)
+of 1/7 each the delay must rise by at least **2/7 of a step**.
+Halving the minimum gap permits equal delays.
 
 ## Which records give the bound?
 
@@ -45,10 +45,11 @@ The dates at each junction cancel. In any one additive comparison,
 S adds the nine outward local gaps, one gap at C and one at H.
 F adds the four delays on X to H to C and C to H to X. No
 synchronization enters. A fixed flight time on C to Q cancels even
-if all other directions have different durations. Then D′ − D
-measures the change in waiting before recording. Variable travel
-could also contribute. The comparator assumes durations add along
-these paths. The books alone give their order.
+if all other directions have different durations. In that account
+D′ − D is the assigned change in waiting. Variable travel could also
+contribute. The books give the order. With positive additive durations
+the identity already implies that if D′ ≤ D, X’s 91 gaps on mask 19
+take longer than Q’s 92. Neither reader directly measures a wait.
 
 ## Exact range test
 
@@ -143,8 +144,10 @@ budget or isolates a reader from its neighbours.
 ## A second observer check
 
 At (5,4) the [three predicted issues](PLAN.md) 275, 281 and 287
-gave replies at 280, 286 and 292 on both further openings. Both
-directions have single arrivals. The caller reads the same six
+gave replies at 280, 286 and 292 on both further openings. These
+are three repeated replies. The four participating readers have
+identical operation lists across all four openings. Both directions
+have single arrivals. The caller reads the same six
 codes each time. At (4,3) the request through reply reads 51432,
 51432 and 5142. The payment from (3,3) comes after the third reply.
 Hence a positive price per completed code gives a shorter third

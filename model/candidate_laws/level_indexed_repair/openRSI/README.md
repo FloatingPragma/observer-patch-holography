@@ -1,0 +1,34 @@
+# OpenRSI results on level-indexed repair
+
+**1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
+
+One release supplies the tight examples for **17 seven-party entropy inequalities**. Two other questions ask what can be inferred from a return. One needs a control for hidden memory. The other needs a clock with two identified events. These are local results for review. No external submission or score is recorded here.
+
+## Results by question
+
+| Public problem | What was established | Scope and outstanding check |
+|---|---|---|
+| [OpenPhysics-Bench 14 · Seven-party holographic entropy cone](https://openrsi.foundation/openrsi-physics/tasks/hec-7party/) | [17 facet proofs](cuts/README.md) with [integer inequalities](cuts/INEQUALITIES.md), contraction maps and 126 independent tight examples apiece. Two algorithms agree on all the selected examples. | One mathematical problem, 17 distinct answers. All differ under the full symmetry group from the [103 public inputs](https://github.com/farzadjafarihonar/HEC7-Facets/blob/99dbfcea984da10591f87a36e4c5f63efd095852/comparison/inputs.csv). Comparison with the official frozen list remains unverified. No physical entropy unit is inferred. |
+| [PC-001823 · Markov assumption in return tests](https://openrsi.foundation/openrsi-physics/commons/p/PC-001823/) | [Operational answer](memory/README.md) with exact worst-case bounds and a necessary and sufficient criterion for finite controls. At both placements P sees half return after three contacts. At six contacts two preparations give one quarter and zero. Earlier measurements distinguish them. | The proof covers the specified lag and population, including arbitrary hidden memory. The apparatus must establish how the earlier readings constrain the uninterrupted return. An unrestricted black box need not allow this. |
+| [PC-003957 · Clock observables in linearized gravity](https://openrsi.foundation/openrsi-physics/commons/p/PC-003957/) | [Quantum radar calculation](clock/RADAR.md) for a coherent stationary source, including the joint probability, changes of slicing and the classical limit. Separately, [H's 85 comparisons](clock/README.md) retain both endpoints in every order consistent with the recorded events. | Proposed benchmark solution in the heavy-source test limit. The effective calculation supplies gravity and a quantum optical instrument. Only the event comparison has been established on the repair law. |
+| [PC-001069 · Changing internal clocks](https://openrsi.foundation/openrsi-physics/commons/p/PC-001069/) | [Local dates on two observers](../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/disturbed/offset/README.md) distinguish the date of a return from the cost and duration of a trip. | A finite prerequisite. Changing quantum clocks in a closed gravitational system, including turning points and consistency on overlaps, remains open. |
+
+## What changes for calibration?
+
+* **Which histories to compare.** Pooled single-lag returns and even pooled precursor frequencies can agree when the second return changes. The [block-resolved controls](memory/experiment.md) decide the squared-return inference on these preparations. They do not certify Markov dynamics at other lags.
+* **Which interval to compare.** In 40 paired reports a change of command shifts both dates on H by one. Reusing the old start gives four contacts in place of three. A position in a global ordering also fails on all 85 reports. Only the observer's dates enter the elapsed count.
+* **What drives the phase.** In the [OW-03 experiment](../openwave/clock_response/README.md) the S and X stations need further deposits. Six switches in the measured reply interval also exclude a particular [closed predictor at one rest period](../openwave/clock_response/ENERGY.md). The same observer still needs to compare an undriven phase to independently measured rest energy.
+
+The entropy proofs do not remove a clock or area ambiguity. A useful next test for a proposed material clock is to withhold the replenishing deposits after an identified return, keep an independent reader running and ask whether the phase continues to advance. Check that the reader can detect the same excitation and discriminate two phases after the pause. Silence in a receiver deprived of its own power would decide nothing.
+
+[Strong CP](https://openrsi.foundation/openrsi-physics/commons/p/PC-000002/) and [quantum gravity](https://openrsi.foundation/openrsi-physics/commons/p/PC-000004/) remain long-term questions. The smaller results transfer only where the named records discharge the premises of the larger argument.
+
+## Verify the results
+
+From this directory, with Python 3.11 or later, NumPy, a C compiler and a C++17 compiler, run
+
+```sh
+python3 -B verify.py
+```
+
+The command reacquires the Level 0 books in both orders, checks all the certificates, runs an independent flow calculation on their expanded form and reads the bounded Level 202 archives for the return, clock and OpenWave comparisons. It needs no network access. Pass `--offline` to use the archived Level 0 books too, `--prior /path/to/inputs.csv` to check the public reference file, or `--export NEW_DIRECTORY` to keep the expanded graph and map files. Each study also has its own smaller replay.
