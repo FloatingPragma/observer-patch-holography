@@ -9,6 +9,8 @@
 
 **These changes are minimal for the joint test** among integer purchases at these twelve buyers, counted in units moved at ordinary priority. Both winning comparisons repeat at reversed priority at 27. The purchases were selected by searching the possible payments. The repeats test the orders. This is a finite design result. A clock realizing the assumed prices, a physical time unit and the final law remain open.
 
+The [handling test](HANDLING.md) allows the time at either end of a contact to depend on how many receipts arrive together. All 205 gaps survive nonnegative extra handling costs. The round comparison on A can change.
+
 ## What is compared
 
 Use the [q97 preparations](../../SOURCE.md) at 18's receipt 57, with the same cut, contacts, stocks, hands and seed 1477. A uses the earlier grants $(3,3,0,0,0)$ and B uses $(4,1,1,0,0)$ at 5, 12, 25, 35, 27. The twelve buyers are 0, 5, 12, 14, 25, 27, 29, 31, 44, 46, 50 and 71. All grants arrive at the purchase. Match issues to receipts by ordinal on each directed contact. No further grant intervenes.
