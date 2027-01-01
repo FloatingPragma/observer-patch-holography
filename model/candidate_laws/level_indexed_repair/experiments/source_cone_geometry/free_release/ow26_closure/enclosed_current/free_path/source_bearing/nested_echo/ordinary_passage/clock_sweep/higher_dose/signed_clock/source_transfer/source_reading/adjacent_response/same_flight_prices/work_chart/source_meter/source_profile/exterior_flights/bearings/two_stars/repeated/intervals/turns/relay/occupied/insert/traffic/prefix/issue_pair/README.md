@@ -4,6 +4,8 @@
 
 [Prediction](PLAN.md) · [New journals](prefixes.json.gz) · [Order check](read.py) · [Follow-up prediction](CONTACT.md)
 
+**[Follow-up at 29 and 18](RECEIVER.md).** Charging a fixed gap per actual receipt at 29 requires variable delays under a periodic intake clock. Keeping one slot per neighbour fits all 10,912 receipts. Observer 18 can keep the same spacing between sends if the two flights differ.
+
 ## Who could tell the difference?
 
 Register 16 with 33. At the specified close U on 16's own book, give one unit to 52 or the immediate budget to 54. The budget is one at U8 and U14, two at U60. Supply the balance after the first reply. In each case 33 hears 16 and then the funded sender. It reports the same new count to 16 either way.

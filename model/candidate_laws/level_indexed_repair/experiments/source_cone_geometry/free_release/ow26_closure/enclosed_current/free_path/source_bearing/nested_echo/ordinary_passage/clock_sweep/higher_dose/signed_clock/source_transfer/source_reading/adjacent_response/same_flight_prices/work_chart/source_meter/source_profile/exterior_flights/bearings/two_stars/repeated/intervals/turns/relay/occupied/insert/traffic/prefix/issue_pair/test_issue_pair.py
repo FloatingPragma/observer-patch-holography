@@ -9,6 +9,24 @@ F, R = A["F"], A["R"]
 
 
 class Prefixes(unittest.TestCase):
+    def test_flight_offsets(self):
+        # Two issues at 18 with the receipts two units apart. A two-unit
+        # longer flight on the second would force simultaneous issues.
+        row = {"words": {"18": "0001", "7": "03", "35": "03"}, "loss": 0}
+        roster = {"18": [[7, 35], []], "7": [[], [18]], "35": [[], [18]]}
+
+        def ordered(excess):
+            net = A["C"]["graph"](
+                row, roster, 0, fixed={(7, 0): 10, (35, 0): 12}, flight_excess=excess
+            )
+            return A["C"]["solve"](net, 0, 0, True)
+
+        self.assertTrue(ordered(None))
+        self.assertTrue(ordered({(18, 35): 1}))
+        self.assertFalse(ordered({(18, 35): 2}))
+        self.assertTrue(ordered({(35, 18): 2}))
+        self.assertTrue(ordered({(18, 35): 2, (18, 7): 2}))
+
     @classmethod
     def setUpClass(cls):
         cls.original = next(

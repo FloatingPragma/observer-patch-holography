@@ -27,7 +27,7 @@ def phases(words, early, uniform):
             i += 3
 
 
-def graph(row, roster, early, uniform=True, *, fixed=None, scale=1):
+def graph(row, roster, early, uniform=True, *, fixed=None, scale=1, flight_excess=None):
     words = row["words"]
     marks = dict(phases(words, early, uniform)) if fixed is None else fixed
     keys, targets, edges, special = {}, {}, [], []
@@ -48,10 +48,13 @@ def graph(row, roster, early, uniform=True, *, fixed=None, scale=1):
                 special.append(int(t in ((16, 33), (33, 16))))
             assert not seen[x] & (1 << issue)
             seen[x] |= 1 << issue
+            # Optional extra flight durations in the units of the fixed dates.
+            extra = flight_excess.get(t, 0) if issue and flight_excess else 0
             if prev is not None:
                 # Unknown = receipt date. To date a send subtract the flight.
-                edges[prev].append((x, 4*scale*(issue-old), issue*special[x]-old*special[prev]))
-            prev, old = x, issue
+                base = 4*scale*(issue-old) + extra - old_extra
+                edges[prev].append((x, base, issue*special[x]-old*special[prev]))
+            prev, old, old_extra = x, issue, extra
             if (u, i) in marks:
                 assert not issue and x not in targets
                 targets[x] = marks[u, i]
