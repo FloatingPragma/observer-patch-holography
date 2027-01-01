@@ -79,8 +79,35 @@ At v=(1/2,0) the three forward waits are 4,4,14 closes and the reverse waits are
 
 This last argument concerns continuous thresholds. For rational drift choose an integer sampling period q with qv integral. By continuity choose a rational triangle with strict loop difference. Scale to integral sides and then large enough that the longer sum exceeds the shorter by more than 6q and every wait exceeds 2q. Round the short loop up to multiples of q and the longer one strictly down. The latter still has the larger total, so reduce its gaps by whole periods to equalize the totals while keeping them positive. The resulting three hits and three misses need a chart large enough to hold them. Only the [registered lists](PLAN.md) were measured here.
 
+### Which comparisons would suffice in three spatial dimensions?
+
+The proof works for any two positive subluminal speeds whose factors (1+s)/(1−s) share no positive integer power. For instance 1/2 and 4/5 give factors 3 and 9. The example just given passes both because the second shift is twice the first. More generally if two logarithms are integer multiples of one period, use that period in the width formula. This is an exact criterion for the two speeds to force a quadratic square in the plane. The density argument supplies no error estimate for approximate agreement.
+
+In three spatial dimensions require two independent unit directions e and d, each with a sufficient pair of speeds. Require triangle equality on **all spatial displacements** at each velocity. The proof through step 6 still applies for each direction. The common fixed space for a given pair now projects bijectively to the transverse quotient, so commuting again makes it pointwise fixed by both maps. With G=F² and the linear longitudinal coordinate l_e from that splitting,
+
+    G(z+xe) = G(z) + 2x l_e(z) + x².
+
+Choose a third vector u completing the basis. Apply the formula first along d from zu and then along e. The result is
+
+    G(zu+yd+xe) = z² G(u) + 2yz l_d(u) + y²
+                   + 2xz l_e(u) + 2xy l_e(d) + x².
+
+This is positive quadratic. One direction would leave an arbitrary norm in the transverse plane. A planar roster supplies no evidence of an independent third coordinate. The extra direction and the extent of the displacement survey are hypotheses for a reconstructed volume.
+
+### Which periodic signals can we rule out in advance?
+
+Consider a stationary chart with a finite list of internal states and transitions, repeated by translation. Each transition has a fixed displacement and positive duration. Allow all walks on the resulting finite, strongly connected directed graph, starting at one internal state. Ask for the limiting velocities of individual paths of unbounded duration. This model applies to a first report only if its reach comes from the union of such paths. It does not describe general collective responses.
+
+The limiting set is the convex hull of the mean velocities of the simple directed cycles. Removing cycles leaves a path of bounded length. Displacement and duration add, so in the limit only the cycle velocities, weighted by duration, remain. Conversely repeat each required cycle in proportion to its desired time share divided by its duration. Connect successive blocks by fixed paths and let the number of repetitions grow. The connectors have vanishing weight. There are finitely many simple cycles.
+
+If this hull is a full-dimensional reversible unit ball in the plane, it is polygonal. It cannot satisfy the two-speed conclusion exactly. More quantitatively, suppose the ball has m vertices and its squared norm differs from a positive quadratic form by at most relative error e<1 in every direction. Make the quadratic form Euclidean by a linear change. Then every radius lies between 1/√(1+e) and 1/√(1−e). Two consecutive vertices span an angle at least 2π/m. At the bisector the chord radius is the harmonic mean of their radii times the cosine of half the angle. Hence
+
+    e ≥ (1−cos²(π/m))/(1+cos²(π/m)).
+
+A regular polygon with the scale chosen to balance the two errors attains the bound. Six vertices give 1/7, in agreement with the [continuous calculation](ERROR.md). This limits a proposed explanation by finitely many repeating routes. It places no such limit on the full repair law with changing traffic, on a signed sum with cancellations, or on an independently measured field mode.
+
 ## Which additional reading would set a clock rate?
 
 For a quadratic signal choose a transverse separation p with g(p,v)=0. The stationary round trip takes 2F(p). Along the parallel routes it takes 2F(p)/√(1−Q(v)) in the stationary description. **If** a transported instrument keeps this separation and records the same ticks per such return as at rest, its mean rate relative to the stationary clock must be √(1−Q(v)). Either a changing arm or a changing oscillator can defeat this inference. Loop agreement alone leaves the tick rate free.
 
-There is an independent count to compare under one more hypothesis. Assume a constant density of counted events per chart volume. After choosing the longitudinal axis along the displacement, the resulting continuous family preserves volume and takes a timelike interval to a resting one of duration √(t²−Q(z)). The region between its two signal cones therefore has volume proportional to (t²−Q(z))^(3/2) in the plane, by scaling. The [actual contact count](../VOLUME.md) has a different dependence. Neither the density assumption nor a transverse material standard has been established by the first reports. Extending an argument to three spatial directions, to a quantum field or to a source-dependent metric requires separate evidence.
+There is an independent count to compare under one more hypothesis. Assume a constant density of counted events per chart volume. After choosing the longitudinal axis along the displacement, the resulting continuous family preserves volume and takes a timelike interval to a resting one of duration √(t²−Q(z)). The region between its two signal cones therefore has volume proportional to (t²−Q(z))^(3/2) in the plane, by scaling. The [actual contact count](../VOLUME.md) has a different dependence. Neither the density assumption nor a transverse material standard has been established by the first reports. Finding a third spatial coordinate, a quantum field or a source-dependent metric requires separate evidence.
