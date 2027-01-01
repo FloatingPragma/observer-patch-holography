@@ -44,6 +44,7 @@ The preparations differ. Only the three single-release comparisons at R, V and J
 
 ## Which signs can observers predict?
 
+* [PC-4369](feedback/README.md) has a necessary size for a mutually influencing group in a Bell violation with compatible demands. The bound holds for arbitrarily many groups.
 * [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size. [Earlier feedback](equatorial/EDGE.md) wins in a band with a sharp low noise edge for Shen’s family.
 * For PC-91359 a [shared assignment inequality](COUPLING.md) shows why optimizing each pair separately can underestimate the required number of reversals. The [exact six-setting construction](SIX.md) attains the joint minimum on a continuous family with any additional Alice directions.
 * [PC-91359](PLANES.md) has a [construction across arbitrarily many scales](SCALES.md) on both lists provided each nonaxial direction clears a gap proportional to the weak coefficient. An [exact four-setting test](EXTENDED.md) shows why extending that construction to an interior angle requires new correlations. It also admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
@@ -116,6 +117,8 @@ python3 -IBS planes_sectors.py
 python3 -IBS planes_chords.py
 python3 -IBS planes_pair.py
 python3 -IBS planes.py
+python3 -IBS feedback/blocks.py
+python3 -IBS feedback/blocks_selection.py
 python3 -IBS bilocal.py
 python3 -IB order.py
 ```
