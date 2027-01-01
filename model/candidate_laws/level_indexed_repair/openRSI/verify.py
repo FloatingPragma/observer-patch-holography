@@ -72,6 +72,7 @@ def main():
     run("community/phase_cuts.py")
     run("community/forecast.py")
     run("community/buyer.py")
+    run("community/paired/weights.py")
     run("community/paired/predict.py")
     run("community/sphere/buyers.py")
     run("community/sphere/sharp.py")

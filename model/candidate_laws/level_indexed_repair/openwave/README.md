@@ -20,6 +20,8 @@
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
 
+**Does one survey fix the other at equal conditional frequencies (OW-26)?** [Across 126 cycles](../openRSI/community/paired/WEIGHTS.md) the two measured pair sums obey an exact affine relation when both centres saturate the contact bound. Y has higher entropy throughout. The size of the difference can vary on bounded 202. The comparison uses a controlled mixture.
+
 **Can X forecast what Y records at a shared payment (OW-26)?** [156 payer bits at X](../openRSI/community/paired/README.md) determine 216 signed pairs at Y on two placements. All 60 four-worker feeder comparisons pass. The next crossing fails on all 60. The prediction identifies a contact and an ordering on local books. The response of proper area to a weighed source remains open.
 
 **Which records need to agree for the exit comparison (OW-26)?** [Two buyers suffice](../openRSI/community/sphere/LOCAL.md) for the collector marks at 32 and 33. Their [77,760 matched readings](../openRSI/community/sphere/TWO.md) include exactly 23,104 joint marks as predicted from issue counts. Exchanging two grants can change a comparison while leaving every local book intact. The experiment supplies their order and one-unit clearance. Proper time and gravitational response remain open.

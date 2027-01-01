@@ -23,6 +23,8 @@ python3 -IBS forecast.py 2 11100111110101101110111100111110101101110111100111100
 
 The command returns all 216 pairs, with payer first. It also gives the nonzero conditional frequencies of Y's last payee given its three neighbours' numbered last doors. Each row lists the triple, payee and frequency. The frequencies use equal weights over a complete 865-entry cycle at position 1. They describe comparison counts in this preparation. The command builds the dictionary from the contact chart and finite rule. It needs no measured Y entries for the trial.
 
+**What does the same preparation tell us about the work survey?** Under simultaneous conditional uniformity the [pair sums obey an exact linear relation](WEIGHTS.md). It holds across all 126 cycles with common weights. On bounded 202 the entropy ordering survives even when its size is uncertain.
+
 ## What the finite proof checks
 
 1. Enumerate last doors on the [twelve-worker tree](../../../experiments/tidal_shape/reply_area/three/orbits.py). A path fails to reach collection exactly when two neighbours last paid each other. The enumerator retains all 108,990 admissible patterns per placement, including the distinct doors of a leaf.
@@ -62,6 +64,8 @@ Cut the contact between the marked neighbour and X. On X's side keep eleven work
 Indeed position 1 has one door to X and two others going to collection on the controlled chart. Immediately before a grant at 1 sends to X, its last door is the preceding collector door. Fixing that door extends every rooted pattern of the eleven workers uniquely to such a starting pattern. The subsequent trip on the eleven is identical. If X pays back, 1's next door ends that payment at collection. Until 1 pays X again, all intervening payments at 1 are invisible to the eleven. Thus any such sequence of separated admissions is reproduced by the controlled chart, with the same order on X and Y's books.
 
 The reader checks all 43,092 extensions per placement in 126 cycles of 342 admissions at this cut. The cut argument transfers the signed sequence. It supplies no weights for sampling last doors at the original twelve-worker entrances. Alternation on a short X window alone need not establish separation of the eleven.
+
+The [separate short-feeder tests](../../../experiments/tidal_shape/reply_area/three/FUTURE.md) give a control. With two to four feeder workers the forecast holds even when some trips overlap upstream. With one feeder worker there are two false forecasts among the dictionary hits. A matching word without the separation premise can fail.
 
 ## Which comparisons require an ordered record?
 
