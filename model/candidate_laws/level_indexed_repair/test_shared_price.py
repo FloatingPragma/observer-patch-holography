@@ -98,3 +98,22 @@ def test_acknowledgement_entropy_slope():
 def test_one_early_span_predicts_six_later_intervals():
     for name in ("anchor.py", "bypass.py"):
         run_path(str(HERE/"tidal_shape/loops"/name))["check"]()
+
+
+def test_measured_section_at_fixed_work_volume():
+    for name in ("reply_area/read.py", "reply_area/four/read.py"):
+        run_path(str(HERE/"tidal_shape"/name))["check"]()
+
+
+def test_prediction_from_two_shapes_and_one_ray():
+    run_path(str(HERE/"tidal_shape/station.py"))["check"]()
+
+
+def test_rotated_launches_and_clocks_shared_by_two_senders():
+    for name in ("rotation.py", "prices.py"):
+        run_path(str(HERE/"tidal_shape/loops"/name))["check"]()
+
+
+def test_extra_input_and_held_return():
+    for name in ("read.py", "reserve.py"):
+        run_path(str(HERE/"tidal_shape/echo_feed"/name))["check"]()
