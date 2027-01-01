@@ -51,6 +51,9 @@ class Anonymous(unittest.TestCase):
                 "invalid": 1,
                 "missed if H omitted": 40,
                 "matched P": 20,
+                "matched X": 40,
+                "traced": 108,
+                "crossed": 2,
             },
         )
         expected = {

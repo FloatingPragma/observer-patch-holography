@@ -1,6 +1,7 @@
 """Reconstruct both passive registers and every posted payment through settlement."""
 
 from collections import Counter, defaultdict
+from itertools import groupby
 
 
 def replay(lab, chart, key):
@@ -21,6 +22,9 @@ def replay(lab, chart, key):
     known = {x: Counter(), h: Counter()}
     marks = {x: [], h: []}
     clock = Counter()
+    # Post hoc identity audit. Store each strict increase in the X record
+    # along the return route, indexed by the observer's own receipt number.
+    seen = {v: {} for v in (s, p, h)}
 
     def issue(u):
         assert stock[u] > 1
@@ -36,6 +40,8 @@ def replay(lab, chart, key):
         stock[v] += 1
         counts[v] += 1
         words[v].append(3 + slot)
+        if v in seen and known[x][u] > known[x][v]:
+            seen[v][known[x][u]] = (u, counts[v])
         for reader, latest in known.items():
             latest[v] = counts[v] if reader == v else max(latest[v], latest[u])
             if v != reader and v in marks:
@@ -122,4 +128,35 @@ def replay(lab, chart, key):
     assert run["marks"] == [marks[x], marks[h]]
     assert run["words"] == {str(u): w.hex() for u, w in words.items()}
     assert run["loss"] == stock[-1] and all(v == 1 for u, v in stock.items() if u >= 0)
-    return counts.total()
+
+    # Locate the P intake and H count of each X mark without the service order.
+    def ordinal(v, origin):
+        tag = 3 + chart[v][1].index(origin)
+        total = 0
+        out = [0]
+        for op in words[v]:
+            if op >= 3:
+                total += op == tag
+                out.append(total)
+        return out
+
+    local = ordinal(h, p)
+    # H may follow S inside P's intake, so number complete incoming groups.
+    intake = [0]
+    for incoming, group in groupby(words[p], lambda code: code >= 3):
+        if incoming:
+            t = intake[-1] + 1
+            intake.extend(t for _ in group)
+
+    replies = {}
+    for m, (sender, j) in seen[h].items():
+        q = local[j]
+        if not 73 <= q <= 89:
+            continue
+        assert sender == p and seen[p][m][0] == s and seen[s][m][0] == x
+        assert marks[h][j - 1] == m and q - local[marks[x][m - 1]] == 3
+        t = intake[seen[p][m][1]]
+        assert q == t + 1 + targets.count(h)
+        assert q not in replies
+        replies[q] = (t, m)
+    return counts.total(), replies

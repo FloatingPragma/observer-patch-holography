@@ -54,6 +54,11 @@ The [reader](read.py) reconstructs all eight sign triples from the [earlier buye
 
 If the apparatus may change which members receive the six detector grants after learning the requested setting, ask the straight source at $(a\oplus c,a,a\oplus b)$ instead of $(a,b,c)$ in low-bit-first order. This transpose of the split map gives every turned **product** on all 64 programs and eight settings. Changing the physical questions is detectable from the paid contacts. To test a change to the source itself keep the detector grants fixed and intervene before the first-issue restriction applies, for example while fresh instructions are still in transit. The bound concerns this finished cavity on one copy.
 
+[A public clock test](PUBLIC.md) gives two settings that expose
+any extra ticket information in a passive record if all six
+balanced preparations are compared. Five preparations can miss
+a signal that raises the score to 9/10.
+
 ## Replay
 
 Run `python3 -IBS read.py` here. It checks the earlier archive, every new issue and receipt with a separate service replay, all 27 cases and the detector-remapping control. With the reference dependencies, `python3 -IB acquire.py` repeats the native acquisition. Two runs matched byte for byte after decompression. The new archive has 40 distinct writer programs times five detector choices on each of three mounts. The weighted questions reuse those 600 trials. No duration is inferred from service order.

@@ -34,10 +34,31 @@ Assume a closed quantum predictor that answers the two questions sharply from a 
 | One clock, four such starting delays, adding the two-grant book | ≥ 1.780 | 31/16 |
 | One clock, fixed delay of at most eight contacts per grant, through seven grants | > 2 | 63/16 |
 | Same restriction, including the eighth grant | > 9/4 | 71/16 |
+| [Through sixteen grants](LEVELS.md), including the longer check | > 17/4 | 135/16 |
 
-The last two examples cover the repeated F grants. The [proof](PROOF.md) gives the assumptions and constructions. In particular, a clock with just eight distinguishable positions cannot freely absorb the extra phase as a timing offset. A controller that independently changes an arm remains possible at a much lower clock budget. A classical controller already does this in the [local calculation](../COUNTS.md).
+The last three examples cover the repeated F grants. The [proof](PROOF.md) gives the assumptions and constructions. In particular, a clock with just eight distinguishable positions cannot freely absorb the extra phase as a timing offset. A controller that independently changes an arm remains possible at a much lower clock budget. A classical controller already does this in the [local calculation](../COUNTS.md).
 
 **No energy was inferred from the cost of the grants.** These are restrictions on competing explanations of P's records. An independent upper bound on the energy of the same closed predictor, together with a duration for δ, could separate them. The actual apparatus receives payments. Its records establish neither a closed quantum source nor proper time, and the joint phase alone has a classical explanation.
+
+## How much clock memory is necessary?
+
+[Eight more grant counts](LEVELS.md) raise the exact minimum from 72
+to 136 distinct occupied energies for a sharp predictor using one
+fixed delay. The new records test contacts 57 through 104 on both
+placements. A separate setting still allows a 32-position model.
+
+Asking for [all operations and omissions](GRID.md) excludes a
+delay of one direct flight on all three proposed grids. A finer
+delay still fits both nine-position accounts of the flight time.
+With [59 positions per contact](FLIGHT.md) one flight per grant
+works even if every delivery takes the same time. Two such
+clocks assign flights that differ by a factor of three.
+With free phases and no budget ceiling every fraction of a
+contact strictly between zero and one half remains possible
+apart from 39 exact ratios. Even the [least possible number
+of occupied energies](FLIGHT.md#does-the-smallest-predictor-select-one-flight)
+allows flight fractions of 1/17 and 2/17. Both clock shapes
+transfer to the measured source intervals at 16 and 7.
 
 ## Replay
 

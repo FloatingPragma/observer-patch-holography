@@ -94,7 +94,7 @@ def constants(m):
     return lower, equal
 
 
-def check():
+def archives():
     original = archive(
         HERE.parent / "books.json.gz",
         "f9e2f99c56551fe117744ebf8a60c8326e8474ee79156c7ddf73e5b089b29773",
@@ -108,6 +108,11 @@ def check():
         "fec8bf36aba7e6ed5f246133e13546409475731e03a5034cee040a7b7eb8f340",
     )
     assert len(original) == len(trials) == len(eighth) == 2
+    return original, trials, eighth
+
+
+def check():
+    original, trials, eighth = archives()
     out = {}
     for lab, follow, control in zip(original, trials, eighth, strict=True):
         sites = lab["sites"]
