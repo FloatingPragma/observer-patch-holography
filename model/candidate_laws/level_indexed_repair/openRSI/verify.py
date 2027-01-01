@@ -105,6 +105,8 @@ def main():
     run("community/buyer.py")
     run("community/paired/weights.py")
     run("community/paired/exterior.py")
+    run("community/spacing/twins/check.py")
+    run("community/spacing/twins/pulses.py")
     run("community/spacing/adaptive/memory/check.py")
     run("community/spacing/adaptive/returns/check.py")
     run("community/spacing/adaptive/returns/challenge.py")
