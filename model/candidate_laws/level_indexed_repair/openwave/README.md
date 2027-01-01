@@ -58,6 +58,8 @@
 
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.
 
+**Can a purchase predict a later rhythm (OW-02, OW-03 and OW-27 calibration)?** [Two prices](../openRSI/relay_work/README.md) predict how 19 or 40 groups eight returns over sixteen turns for receipt thresholds 5 through 100 on ten openings. Changing the grant reverses the ordering. Rest energy, a free clock and signal duration remain open.
+
 **What can a station learn from an extra payment opportunity (OW-27 calibration)?** [Two extra units](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/reserve/VISITS.md) let 69 and 96 distinguish one visit from two on matched purchases. The proof uses the ordinary payer list and the observed response of neighbours. Duration per visit remains open.
 
 **How much earlier history does the local clock need (OW-27 calibration)?** [On five menus](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/reserve/TRANSFER.md) a passive reader of the next five signed partners needs at least four earlier signs at common fixed positions. Two cheaper rules break on the new purchases. The paired test with two units still works.
