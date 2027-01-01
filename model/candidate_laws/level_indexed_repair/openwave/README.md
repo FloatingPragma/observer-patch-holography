@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) give bounds on six durations from the other clocks and the order at 12. Three issue dates would determine the durations if the net travel asymmetry vanished. The first link rules out constant travel with fixed positive entry prices.
+
 **Can one terminal rate reveal coherence (OW-03)?** [The first payer and a return](../openRSI/switch/PATHS.md) identify the path on each of the 32 returns in 384 selected windows. When the bit stays available a common two-path instrument gives 1/12 at every phase. No free oscillation or phase preparation is established.
 
 **When does N learn the next pair (OW-03)?** [The first incoming payment](../openRSI/switch/FORECAST.md) beats a reversible prediction. At seven receipts N predicts all the pairs scored by W, P and Z. [Waiting for a selected visit](../openRSI/switch/PREDICTABLE.md) remains an alternative for those counts. The controller supplies the drive.
