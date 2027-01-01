@@ -45,3 +45,7 @@ def test_contact_geometry_and_consecutive_forecasts(monkeypatch):
     for name in ("sections.py", "window.py"):
         monkeypatch.setattr("sys.argv", [name])
         run_path(str(ROOT / name), run_name="__main__")
+
+
+def test_six_work_ranges_predict_two_independent_return_counts():
+    run_path(str(ROOT / "mixed.py"))["check"]()
