@@ -55,6 +55,7 @@ def main():
     run("arrow/check.py")
     run("arrow/fragment.py")
     run("arrow/untimed.py")
+    run("community/injections/check.py")
     run("community/equatorial/geo.py")
     run("community/equatorial/edge.py")
     run("community/planes_sectors.py")

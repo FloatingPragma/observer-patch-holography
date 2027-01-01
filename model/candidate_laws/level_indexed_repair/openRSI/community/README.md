@@ -19,6 +19,10 @@
 
 The preparations differ. Only the three single-release comparisons at R, V and J use a common apparatus, and the pole and entropy tests use different weights. The sequence and filter tests draw on Qingyun Qian's results. The sampling test checks an assumption in Bo Chen's reconstruction.
 
+## Can local observers match one shared detector?
+
+[PC-91725](injections/README.md) asks the observers to guess the entire ordered sequence of distinct labels. A proposed proof rules out even approaching the joint optimum at each allowed size and overlap. The key is what that same detector must do on inputs with repeated labels.
+
 ## Which signs can observers predict?
 
 * [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size. [Earlier feedback](equatorial/EDGE.md) wins in a band with a sharp low noise edge for Shen’s family.
@@ -39,6 +43,7 @@ python3 -IBS exterior.py
 python3 -IBS path/check.py
 python3 -IB path/acquire.py
 python3 -IBS identify.py
+python3 -IBS injections/check.py
 python3 -IBS equatorial/geo.py
 python3 -IBS equatorial/edge.py
 python3 -IBS planes_sectors.py
