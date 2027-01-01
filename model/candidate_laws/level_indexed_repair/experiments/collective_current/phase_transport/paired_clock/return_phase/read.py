@@ -22,6 +22,7 @@ DATES = range(3, 28, 3)
 class Reader:
     def __init__(self, word, marks):
         self.marks = marks
+        self.payers = []
         self.close = {}
         self.triples = set()
         n = 0
@@ -29,6 +30,7 @@ class Reader:
         for incoming, group in groupby(bytes.fromhex(word), lambda b: b % 8 >= 3):
             if incoming:
                 pending = [b % 8 - 3 for b in group]
+                self.payers.extend(enumerate(pending, start=1))
                 n += len(pending)
             elif pending:
                 self.close.update(dict.fromkeys(range(n - len(pending) + 1, n + 1), n))

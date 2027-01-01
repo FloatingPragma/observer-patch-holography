@@ -66,3 +66,9 @@ def test_shared_twelve_intervals():
     assert bounds[19] == bounds[25] == (Fraction(3, 4), Fraction(4, 3))
     assert bounds[22] == (Fraction(5, 7), Fraction(4, 3))
     assert bounds[28] == (Fraction(3, 4), Fraction(7, 5))
+
+
+def test_local_spacing():
+    test = run_path(str(HERE / "return_phase/spacing.py"))
+    assert test["local"]() == 24
+    test["controls"]()

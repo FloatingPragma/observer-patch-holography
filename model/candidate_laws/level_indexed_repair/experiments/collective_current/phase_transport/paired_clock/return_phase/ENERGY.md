@@ -2,6 +2,8 @@
 
 **The sharp lower bound is 11/2 in units of h per twelve-credit period.** Even the coarser four-mark predictor needs at least 3/2 in those units. These are tests of a proposed autonomous quantum description of the [return signal](README.md). The observer records establish distinguishability. Uniform elapsed intervals, a Hamiltonian and an independently measured energy remain premises. We have no rest-energy measurement here.
 
+The [three-gap calculation](SPACING.md) relaxes equal spacing in the minimal predictor using a finer local reading.
+
 ## 2a · The question the clock must answer
 
 On each credit, did an intake of all three payers end here? The next local entry confirms the answer. On bounded Level 202 the first 27 credits of A and B each follow a rotation of

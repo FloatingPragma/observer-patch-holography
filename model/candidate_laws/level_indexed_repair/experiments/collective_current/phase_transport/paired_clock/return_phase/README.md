@@ -2,6 +2,8 @@
 
 **Level-indexed repair v0.1 · 2a and 2b.** On a prepared Level 202 patch, observer 65180 reads two bits. A quarter turn of that pair predicts both readers’ later intakes and the clock mark test in **112 of 112** reserved comparisons. A signal with twice the frequency is visible in the same records. The joint records explain why one detector can look phase sensitive even when it is blind to quantum coherence. The final law and physical calibration remain open.
 
+[How the energy of a minimal predictor could select A’s tick spacing](SPACING.md)
+
 [Forecast plan](PLAN.md) · [Held books](held.json.gz) · [Reader](read.py) · [Two loops](../loop_test/README.md) · [Clock bounds](../period_bounds/README.md) · [Energy test](ENERGY.md)
 
 ## What A can predict

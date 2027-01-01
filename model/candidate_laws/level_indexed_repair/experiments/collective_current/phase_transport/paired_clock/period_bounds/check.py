@@ -27,7 +27,7 @@ def comparisons(books, marks):
     return pairs
 
 
-def witness(edges, periods, strict, affine=()):
+def witness(edges, periods, strict, patterns=None):
     """For fixed integer periods, construct dates by raising lower bounds."""
     graph = defaultdict(dict)
     for x, i, y, j in edges:
@@ -38,10 +38,11 @@ def witness(edges, periods, strict, affine=()):
         key = (y, s)
         if key not in row or row[key] < weight:
             row[key] = weight
-    for x in affine:
-        step, rem = divmod(periods[x], P)
-        assert not rem and step > 0
+    patterns = patterns or {}
+    for x, gaps in patterns.items():
+        assert len(gaps) == P and min(gaps) > 0 and sum(gaps) == periods[x]
         for r in range(1, P):
+            step = gaps[r - 1]
             left, right = (x, r - 1), (x, r)
             graph[left][right] = max(step, graph[left].get(right, step))
             graph[right][left] = max(-step, graph[right].get(left, -step))
@@ -67,10 +68,8 @@ def witness(edges, periods, strict, affine=()):
         return dates[x, r] + k * periods[x]
 
     assert all(date(x, i) + int(strict) <= date(y, j) for x, i, y, j in edges)
-    for x in affine:
-        assert all(
-            P * (date(x, i + 1) - date(x, i)) == periods[x] for i in range(1, P + 1)
-        )
+    for x, gaps in patterns.items():
+        assert all(date(x, i + 1) - date(x, i) == gap for i, gap in enumerate(gaps, 1))
     return dates
 
 
@@ -124,7 +123,22 @@ def joint_bounds(sites, panels, cert):
     }
     names = {x for x, _, _, _ in joint}
     assert len(names) == 3 + 4 * 82
-    witness(joint, dict.fromkeys(names, P * 1000), True, ((0, A), (0, B), (0, C)))
+    # Same dates per named reader across masks. These alternatives each
+    # satisfy the order constraints, including all the measured delays in credits.
+    uniform = (1000,) * P
+    for pattern in (
+        (1000, 1000, 1000),
+        (500, 500, 2000),
+        (500, 2000, 500),
+        (2000, 500, 500),
+    ):
+        for other in {uniform, pattern * 4}:
+            witness(
+                joint,
+                dict.fromkeys(names, P * 1000),
+                True,
+                {(0, A): pattern * 4, (0, B): other, (0, C): other},
+            )
     lower = dict.fromkeys(names, 11)
     lower[0, A], lower[0, B] = 12, 10
     assert lower[0, A] * 5 == lower[0, B] * 6
