@@ -43,6 +43,24 @@ Start at buyer zero along a single arm. At depth $r$ consider consecutive receip
 
 We inferred the fourth-station pattern on the first books and tested the sixth with new registrations. The second-station failures divide equally between one too high and one too low. The check stops at the last matched buyer issue through 1,100. With two buyers six initial receipts have no preceding chain from the selected buyer. They are counted separately. No ordinary receipt was discarded on the basis of its measured gap.
 
+## When the local gap rule has to work
+
+For the single buyer the exact fourth and sixth depth results can be proved before opening a book. Use a simple passive path with one resident each, empty excess, a buyer sending once per triple without pause and no other funding. At depth $r$ the local guess holds for all starting doors and cyclic orders in the following finite ranges.
+
+| Depth | Number of passive workers, including the reader | First longer example checked that fails |
+|---|---|---|
+| 2 | 2 to 3 | 4 |
+| 3 | 3 to 6 | 7 |
+| 4 | 4 to 14 | 15 |
+| 5 | 5 to 6 | Open here |
+| 6 | 6 | Open here |
+
+Here is the finite induction used in [prefix.py](prefix.py). Cut just before station $r$. Each input reaches the first $r-1$ stations by the same recursion as in the [reply test](README.md). For each store its next door, the age of its latest forward mark in buyer purchases and whether a reply is due to the preceding station on the next front. No return toward the buyer can carry a newer mark than the latest forward receipt. Stop on the first payment reaching $r$. Call the stored list at that point $s$.
+
+Until another payment arrives beyond the cut there is at most one unit there to spend. On the way out it either drains or turns once. On the way back a station that just paid forward can only drain or pay back. With $m$ workers beyond the reader, a response therefore reaches the last station of the prefix on front 1 through $m+1$ after the outward payment, or it never returns. Try each possibility from $s$, including no reply. In every case the next outward payment is at least $m+1$ fronts later. Thus a second unit cannot join the excursion, even in the no-reply case. The list returns to $s$ and the difference of outgoing marks equals the local guess. This closes the induction. There are $6^{r-1}$ lists of initial door orders to check.
+
+For each longer example in the table let all prefix doors start back, then forward, then outside. Starting at the reader and up to the penultimate station use forward, back, outside. The last station starts back. The first excursion returns at the latest possible front. The next gap is one larger than the local guess. These are counterexamples calculated on the rule. No extrapolation to arbitrary depths, a second buyer or branched contacts is used.
+
 ## Where the correction comes from
 
 For each marked arrival match the corresponding payment at the preceding reader by ordinal. At that payment trace its latest receipt from one step nearer the buyer. Continue to the buyer. At a successful trace ending at purchase $k$ the delivered partner date is $k-1$. Indeed the partner has heard $k-1$ payments when it pays the buyer before purchase $k$, once the exchange is underway. No other path bypasses a reader and no return can carry a newer partner report from farther down the chain. The reader checks this offset directly.

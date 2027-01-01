@@ -59,6 +59,8 @@ Test the shorter arm first. It fixes the last link without the penultimate one. 
 
 ## Replay
 
+The [independent purchase test](../../../../loops/transfer/contrast/README.md) asks which changes of funding determine all the intake gaps at two readers under a fixed price per directed contact within a purchase.
+
 Run **python -IBS read.py** here. The [reader](read.py) checks every prediction, the [period and individual date tests](DATES.md) and the [whole-sphere tests](ECHO.md). The [separate replay](replay.py) checks issues, receipts, priorities, funding, settlement and the two directions of every date registration.
 
 The [books](books.json.gz) give layout index, priority reversal, hand setting and drive, followed by the hand offsets, door destinations, incoming order, eight words as hex, registrations and physical addresses. A registration lists both sites and the increments of the latest foreign receipt number seen by each. The uncompressed SHA-256 is fixed in the reader. Run **python -IB acquire.py** with the native dependencies for all 216 registrations in both service traversals. The archived trials are deterministic. Repeated settings, overlapping dates and copied runs do not constitute independent samples.
