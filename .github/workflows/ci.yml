@@ -49,8 +49,8 @@ jobs:
   law:
     name: Repair law and model tests
     runs-on: ubuntu-latest
-    # A slow runner needs more than 20 minutes for this suite. GitHub shows a timed-out run on main as a failing commit.
-    timeout-minutes: 40
+    # A slow runner needs about 28 minutes for this suite. GitHub shows a timed-out run on main as a failing commit.
+    timeout-minutes: 60
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
