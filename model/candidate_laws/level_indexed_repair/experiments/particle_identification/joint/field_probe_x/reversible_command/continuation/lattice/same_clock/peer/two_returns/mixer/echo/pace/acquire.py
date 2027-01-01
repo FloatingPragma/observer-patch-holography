@@ -13,41 +13,48 @@ F = MIX["F"]
 ORDERS = ("FS", "FX", "YS", "YX", "VS", "VX", "WS", "WX")
 
 
-def acquire(echo):
+def acquire(echo, *, extra=False):
     base, ids, _ = F["OPT"]["DRIVE"]["mount"](5, 1, "flight", "V-first")
     data = []
     for sites in MIX["APP"]["SITES"]:
         y, h = sites[6], sites[1]
         a, lookup = F["REG"]["register"](base, ids, readers=(y, h))
         lab = dict(sites=sites, w=y, chart={}, runs={})
-        orders = (("VS" if y == 662980 else "FS"),) if echo else ORDERS
-        for pair in orders:
+        if extra:
+            tasks = [("FS", q) for q in (95, 111, 127, 135)]
+        elif echo:
+            tasks = [("VS" if y == 662980 else "FS", echo)]
+        else:
+            tasks = [(pair, None) for pair in ORDERS]
+        for pair, contact in tasks:
             for reverse in (False, True):
-                for suffix in (("early", "late") if echo else ("112",)):
-                    if echo:
+                for suffix in (("early", "late") if contact else ("112",)):
+                    if contact:
                         chart, run = ECHO["release"](
-                            a, lookup, sites, pair, echo, int(suffix == "early"),
-                            reverse, True, budget=112,
+                            a, lookup, sites, pair, contact, int(suffix == "early"),
+                            reverse, not extra, budget=112,
                         )
                     else:
                         chart, run = MIX["release"](a, lookup, sites, pair, reverse, 112)
                     for u, v in chart.items():
                         assert lab["chart"].setdefault(u, v) == v
-                    assert lab["runs"].setdefault(pair + suffix, run) == run
-            print(y, pair, flush=True)
+                    key = f"{contact}{suffix}" if extra else pair + suffix
+                    assert lab["runs"].setdefault(key, run) == run
+            print(y, pair, contact, flush=True)
         data.append(lab)
     return data
 
 
 if __name__ == "__main__":
+    targets = {"extra": None, "late": 98, "double": 66, "books": None}
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. --record creates a missing archive.")
-    for label, echo in (("late", 98), ("double", 66), ("books", None)):
+        raise SystemExit("Enable assertions. --record creates missing archives.")
+    for label, echo in targets.items():
         raw = json.dumps(
-            acquire(echo), sort_keys=True, separators=(",", ":")
+            acquire(echo, extra=label == "extra"), sort_keys=True, separators=(",", ":")
         ).encode()
         path = HERE / (label + ".json.gz")
-        if sys.argv[1:] and not path.exists():
+        if sys.argv[1:] == ["--record"] and not path.exists():
             with path.open("xb") as out:
                 out.write(compress(raw, mtime=0))
         assert decompress(path.read_bytes()) == raw

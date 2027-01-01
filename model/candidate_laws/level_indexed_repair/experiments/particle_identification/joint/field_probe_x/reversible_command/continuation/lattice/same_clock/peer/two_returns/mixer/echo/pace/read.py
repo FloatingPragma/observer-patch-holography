@@ -12,6 +12,7 @@ MIX = ECHO["R"]
 LINKS = run_path(str(HERE.parents[2] / "clock_budget.py"))["G"]
 EQUAL = run_path(str(Path(LINKS["__file__"]).with_name("equal_flights.py")))
 HASHES = {
+    "extra": "c8b25e493ccd24582c3b9c012ca4c9c06986101eeacba6caa036faa8302fceba",
     "late": "f99bb7807e83f677233b9f0784f54e4afe03a7bcfa7465cc11f41e48a851531e",
     "books": "200928f409bdbc5ed1194d92183f4557facf79122e331259350d5affda7077d1",
     "double": "c2a1443b21514a3096f25acb60cb504065e950478e596b5c4e95f3f3fbfde60a",
@@ -81,14 +82,14 @@ def calibration():
     return sum(k * n for k, n in sizes.items())
 
 
-def score(lab, key, table, echo):
+def score(lab, key, table, echo, *, double=True):
     sites = lab["sites"]
     p, h, d, _, _, f, y = sites
     run = lab["runs"][key]
     marks = run["marks"][0]
     prediction = read_y(marks, table)
     chart = {int(k): v for k, v in lab["chart"].items()}
-    kwargs = dict(echo=echo, double=True, echo_budget=112) if echo else {}
+    kwargs = dict(echo=echo, double=double, echo_budget=112) if echo else {}
     MIX["replay"](lab, chart, key, {}, **kwargs)
     books = {int(u): bytes.fromhex(w) for u, w in run["words"].items()}
     sent, receipts = LINKS["match"](chart, books)
@@ -102,7 +103,7 @@ def score(lab, key, table, echo):
     assert list(prediction.values()) == sorted(set(prediction.values()))
     later = [j for j, k in prediction.items() if k >= 93]
     expected = 51 if echo == 98 else 48
-    assert len(later) == expected and len(prediction) == (99 if echo else 96)
+    assert len(later) == expected and len(prediction) == (99 if echo and double else 96)
     misses = sum(52 * (marks[j - 1] + 10) // 113 != prediction[j] for j in later)
     assert scale(books[h]) == table
     sample = {j: (marks[j - 1], k) for j, k in prediction.items()}
@@ -182,9 +183,45 @@ def changed(lab, pair):
     ]
 
 
-def flights(sites, chart, books, sent, receipts, sample):
+def relay(word, station, y_door, sign, period, flight, strict):
+    """Local gaps from the previous three codes and the newly observed code."""
+    spacing = 3 if strict else 0
+    pair = sorted((flight, flight + sign * spacing))
+
+    def phase(history):
+        x = history[-1]
+        if x == 3:
+            return 10 if strict else flight
+        if x >= 4:
+            return pair[x - 4]
+        # A burst contains at most three consecutive issues in cyclic order.
+        n = 1
+        while n < len(history) and history[-n - 1] < 3:
+            n += 1
+        ahead = (y_door - history[-n]) % 3
+        return period // 2 + spacing * (n - 1 - ahead)
+
+    dates = {}
+    start = [i for i, x in enumerate(word) if x == 4]
+    first, last = start[28], start[156]
+    t = 29 * period + pair[0]
+    dates[station, first + 1] = t
+    for i in range(first + 1, last + 1):
+        before, after = word[i - 3 : i], word[i - 2 : i + 1]
+        wraps = word[i] in (3, 4) and word[i - 1] < 3
+        gap = phase(after) - phase(before) + period * wraps
+        assert gap >= int(strict)
+        t += gap
+        dates[station, i + 1] = t
+    assert t == 157 * period + pair[0]
+    return dates
+
+
+def flights(sites, chart, books, sent, receipts, sample, *, reader=None):
     """Exhibit dates on every contact. These dates are possible explanations."""
     p, h, d, _, _, f, y = sites
+    if reader is None:
+        reader = y
     incoming = {v: u for u, v in sent.items()}
     events = [(u, i) for u, w in books.items() for i in range(1, len(w) + 1)]
     turns = {}
@@ -196,7 +233,7 @@ def flights(sites, chart, books, sent, receipts, sample):
     for m, k in scale(books[h]).items():
         turns[h, receipts[h][m - 1]] = k - 1
     for j, (_, k) in sample.items():
-        turns[y, receipts[y][j - 1]] = k
+        turns[reader, receipts[reader][j - 1]] = k
 
     # A reply from F to P must fit between two consecutive P launches.
     door = chart[f][0].index(p)
@@ -214,8 +251,9 @@ def flights(sites, chart, books, sent, receipts, sample):
         (2, 1, (0, 0, 1, 2), False),
         (100, 25, (0, 3 * sign, 26, 75), True),
     ):
-        phase = dict(zip((p, d, h, y), offsets, strict=True))
+        phase = dict(zip((p, d, h, reader), offsets, strict=True))
         dates = {x: period * k + phase[x[0]] for x, k in turns.items()}
+        dates.update(relay(books[f], f, chart[f][0].index(y), sign, period, flight, strict))
         assert EQUAL["exact"](events, dates, sent, incoming, flight, strict)
     return len(sent)
 

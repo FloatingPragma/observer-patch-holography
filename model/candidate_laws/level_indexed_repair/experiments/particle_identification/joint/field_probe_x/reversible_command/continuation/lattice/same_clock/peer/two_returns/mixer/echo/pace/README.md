@@ -2,6 +2,8 @@
 
 [A comparison without fixed delivery times](RATES.md) brackets 99 Y receipt intervals between 126 and 130 sender intervals.
 
+[How much must F remember?](MEMORY.md) The last three operations and the current operation suffice for a strictly increasing clock with a regular incoming stream. Two prior operations can fail. The [same calibration on a different branch](#changing-the-source-and-the-recipient) predicts the marks at X.
+
 **2a and 2b · Level-indexed repair v0.1.** On four reserved releases Y predicted how many payments F would receive between a particular deposit and its next reply. **All 248 counts agreed.** Moving a grant changed the wait by two receipts at F. Y could read that change even though its own sequence of payment doors stayed identical. The observations measure a delay in F's local credits. The same records still allow a continuous range of travel times. The final law remains open.
 
 [Forecasts in order](PLAN.md) · [Calibration and control runs](books.json.gz) · [Two moves](double.json.gz) · [Later moves](late.json.gz) · [Reader](read.py)
@@ -111,6 +113,25 @@ The [date checker](../../../../../../../../../../../../collective_current/phase_
 
 For a P launch, a reply via F and the next P launch, let W be the wait at F plus the time P spends after receiving the reply until launching again. Then $2d + W = 1$ in periods. An independent measurement of **the sum of those two waits** would determine d in this model. Counting credits at F alone leaves both the duration of a credit and the wait at P open. The records here do not establish proper time or distance.
 
+## Changing the source and the recipient
+
+The [source experiments](../../../orbit/source/README.md) start P with 321 units and change the funding of the branches. Keep the two FS tables from this experiment. [Before scoring](PLAN.md#transfer-to-bernhards-payment-source) we expected H's mark to depend on the count of P deposits in the paying relay's book, including on the slow branch. On that branch S takes the place of F and X takes the place of Y. No X observations enter the calibration.
+
+The relay counts arrivals from P. When paying the leaf after k such arrivals, for 29 through 156, it predicts the mark of H's preceding close. The [reader](transfer.py) compares both the receipt ordinal and the mark in the leaf's book. It also checks for extra marks dating into this window and for changes to H's calibration.
+
+| Branch | Source releases | Correct marks | Misses of the earlier straight line |
+|---|---:|---:|---:|
+| F to Y | 256 | 25,248 | 4,060 |
+| S to X | 32 | 1,536 | 256 |
+
+These are comparisons on existing releases. They share the code, the calibration and many early payments. In the first placement X 662830 receives mark 63 at receipt 13 in `00slow0` and 61 in `00slow1`. The table reads 33 and 32. On the fast branch, `00four` and `00free` have identical unmarked Y words on each placement. Receipt 24 carries 55 or 61, corresponding to 29 or 32 P deposits.
+
+During full funding P pays each branch once in a triple. It has already received H's previous close. The leaf can return earlier information to its relay. The check would fail if such a return displaced the predicted mark, if a relay fell behind P or if H's sequence changed. The rule concerns these preparations and this interval.
+
+The three timing assignments above, including the [local clock at F](MEMORY.md), also fit all **5,615,711** matched deliveries across these 288 releases. On the slow branch X takes the leaf's timing assignment. This tests the same arrival comparison across two different paths. The actual elapsed time between arrivals remains undetermined.
+
 ## Replay
 
-Run `python3 -IBS read.py` here. It checks the archive digests, independently replays the extended releases, matches the books and checks all timing assignments. With the reference dependencies, `python3 -IBu acquire.py` reruns the [native acquisition](acquire.py) in both enumeration orders and compares the decompressed bytes with all three archives.
+Run `python3 -IBS read.py` and `python3 -IBS gap.py` here. They check the digests, independently replay the extended releases, match the books and check the timing assignments. With the reference dependencies, `python3 -IBu acquire.py` reruns the [native acquisition](acquire.py) in both enumeration orders and compares the decompressed bytes with all four archives.
+
+Run `python3 -IBS transfer.py` for the other source and all its delivery checks. It uses the two [source archive digests](../../../orbit/source/read.py). The focused test checks all the mark predictions and controls. The complete timing replay on those separate archives runs in the standalone command.

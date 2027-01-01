@@ -18,6 +18,28 @@ def test_transferred_credits_and_all_matched_flights():
     assert PACE["check"]() == (1356, 382, 248, 384531)
 
 
+def test_extra_receipt_and_relay_memory():
+    gap = run_path(str(HERE / "gap.py"))
+    assert gap["check"]() == (1536, 255672)
+
+
+def test_transfer_to_other_source_and_slow_branch():
+    other = run_path(str(HERE / "transfer.py"))
+    assert other["check"](timing=False) == {
+        "runs": 288, "books": 25248, "slow": 1536, "misses": 4316,
+    }
+
+
+def test_a_clock_charging_for_each_issue_cannot_hide_a_third_issue():
+    gap = run_path(str(HERE / "gap.py"))
+    # Independent example. No receipt 3 in these repeated synthetic intervals.
+    bursts = ((0, 1), (0, 1, 2), (1, 2), (1, 2, 0), (2, 0), (2, 0, 1))
+    book = b"".join(bytes((4, 5, *s)) for s in bursts) * 27
+    assert sum(gap["bound"](book).values()) == 3
+    with pytest.raises(AssertionError):
+        gap["bound"](bytes((4, 5, 0, 1, 2)) * 160)
+
+
 def test_duration_bracket_in_the_presence_of_arbitrary_waits():
     rates = run_path(str(HERE / "rates.py"))
     assert rates["check"]() == (64534, Fraction(63, 64), Fraction(65, 64))
