@@ -1,0 +1,9 @@
+# Can the junction count splits without the private books?
+
+**2a and 2b · Before native acquisition.** Use all 64 instructions of the [three pairs](../../../README.md), straight order only, on the same three mounts. Keep the gate and the two grants per pair. Change the permission sequence before closing the gate. Compare both enumeration orders. No viewer may read a permission, a grant time or an instruction label as a positive answer.
+
+Give the first member of each pair a requested sign. At the first receipt fund that member to pay twice if and only if its own sign matches. Then run the usual five gate payments. On hearing the gate, the second member pays twice with two new units if and only if this was its first receipt. Otherwise it has already heard its partner. Resume ordinary repair. The permissions, grant mechanism and order relative to gate service are supplied. A transfer records the earlier decision at the partner.
+
+At 1028 or 32674306 read the three signs on arrival by door. In each pair predict the requested sign if the two signs were opposite and the original first sign if the two were equal. Require the same three answers for each instruction on all mounts. On the all-positive request predict three positives on 22 of 32 Z trials, 17 of 32 L trials and 33 of 64 T trials. These trials reuse the earlier census. Run all eight requests on the same distribution. The moments of the disagreement with the requests should identify the frequencies of **all eight** splits, regardless of sign orientations. Compare against the instructions only after reconstruction.
+
+This is a source calibration on copies. It must distinguish some equal mixtures of opposite preparations that the ordinary phase readings cannot. It cannot be treated as another balanced qubit effect. With the earlier first payer fixed and no decision on receipt, the same calibration should lose its split information.
