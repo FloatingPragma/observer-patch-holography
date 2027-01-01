@@ -143,3 +143,38 @@ def test_fixed_work_volume_and_two_entropy_readings():
 def test_local_receipt_forecast_and_dispatch_decoding():
     for name in ("read.py", "wait.py", "relay.py"):
         run_path(str(HERE / "tidal_shape/loops/transfer/return" / name))["check"]()
+
+
+def test_interleaved_turns_and_repeatable_travel():
+    phase = HERE / "tidal_shape/loops/transfer/return/phase"
+    for name in ("read.py", "flights/read.py"):
+        run_path(str(phase / name))["check"]()
+
+
+def test_two_independently_measured_grants():
+    run_path(str(HERE / "tidal_shape/loops/transfer/return/phase/funds/read.py"))["check"]()
+
+
+def test_return_with_both_source_books_hidden():
+    run_path(str(HERE / "tidal_shape/loops/transfer/return/phase/funds/forecast/read.py"))["check"]()
+
+
+def test_paid_volume_and_separate_report_times():
+    for name in ("reply_area/extension", "work_reports"):
+        run_path(str(HERE / "tidal_shape" / name / "read.py"))["check"]()
+
+
+def test_return_with_matched_available_work():
+    path = HERE / "tidal_shape/loops/transfer/return/phase/funds/forecast/contrast.py"
+    run_path(str(path))["check"]()
+
+
+def test_intake_clocks_and_the_unseen_receiver():
+    path = HERE / "tidal_shape/loops/transfer/return/phase/funds/forecast"
+    for name in ("ordering/read.py", "lag/read.py", "lag/chart.py", "lag/single.py"):
+        run_path(str(path / name))["check"]()
+
+
+def test_counts_and_last_exits():
+    path = HERE / "tidal_shape/reply_area/four/turns/read.py"
+    run_path(str(path))["check"]()

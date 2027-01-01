@@ -4,6 +4,17 @@
 
 | Comparison | What follows | What remains open |
 |---|---|---|
+| [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
+| [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [Selecting the 144 weights](mixtures/SELECTION.md) | Two joint reports, measured counts and 41 successive report pairs suffice. Short cycles have the same count responses. | Stationarity and both covariances are measured on the full tours. Forty pairs can leave a nonuniform alternative. |
+| [Seven entries later](mixtures/SEVEN.md) | After clearance W identifies E’s neighbour from a 27-unit purchase regardless of earlier funding. | Sharp for one integer batch on a fresh book with no signal of the end. |
+| [A first receipt at W](mixtures/HIDDEN.md) | W can predict two or three receipts at U and a work section with the source split and total hidden. The two minimum prices are 20 and 10. | Fixed local trigger on two placements. Without the purchase even the combined B and W books can agree. |
+| [Two grants together](mixtures/README.md) | At 18 receipts for B, W gets 27 or 30. The relative rate conversion fitted on each source separately fails on every positive mixture with restored hands. | Grant counts must agree independently. Rescaling one source can hide the difference in the ratio. |
+| [One payment, two receipt counts](FLOW.md) | From P's count 59 any matched pair of dates identifies the attachment. All 6,880 comparisons fit the bounds. | A unique asymptotic rate requires all independently funded sources to have the same ratio. |
+| [W on the controlled drive](SWITCH_MARKS.md) | C can recover D's last door locally. A may need one bit from B. | Direct grants to D break the ordinary two-receipt test. |
+| [Which doors can W and P predict?](MARKS.md) | Two of W's receipts give the return bit. With the chart P's preceding 22 or 54 repayments or misses predict all four last doors. | Without the chart the cyclic reply history leaves 15 or 9 rotations ambiguous. |
+| [Can consecutive sends carry the change?](BUYER.md) | At P, histories of length 2, 6 or 7 exclude stationarity of the reweighted records. | A physical change could alter the history paired with each exterior pattern. |
+| [What if both ends report receipt counts?](PHASES.md) | Counts modulo nine rule out a common entropy gain on two placements with U at A. | The choice of report and its relation to a physical section. |
 | [What does W add after D reports?](CONDITIONAL.md) | The same gain at two work sections requires a specific rate of change at D. Exact cancellation excludes all rational rates for finite reports at rational probabilities. | The reported tours fix frequencies. The rates are conditional. |
 | [How long does 12 wait?](flights/README.md) | A round trip shared across two releases transfers one wait contrast to six intervals. | Two complete timing assignments reverse an order when round trips can vary. |
 | [Which return belongs to which arm?](path/turn/README.md) | On eight preparations the first unit of a necessary correction can communicate the missing order. | A swapped pair breaks the enrollment rule. Both buyers can signal at a sharp worst cost of ten. |
@@ -21,12 +32,12 @@ The preparations differ. Only the three single-release comparisons at R, V and J
 
 ## Can local observers match one shared detector?
 
-[PC-91725](injections/README.md) asks the observers to guess the entire ordered sequence of distinct labels. A proposed proof rules out even approaching the joint optimum at each allowed size and overlap. The key is what that same detector must do on inputs with repeated labels.
+[PC-91725](injections/README.md) asks the observers to guess the entire ordered sequence of distinct labels. A proposed proof rules out even approaching the joint optimum at each allowed size and overlap. The key is what that same detector must do on inputs with repeated labels. An [exchange of letters](injections/GAP.md) gives explicit lower bounds on the loss.
 
 ## Which signs can observers predict?
 
 * [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size. [Earlier feedback](equatorial/EDGE.md) wins in a band with a sharp low noise edge for Shen’s family.
-* [PC-91359](PLANES.md) has a [construction across arbitrarily many scales](SCALES.md) on both lists provided each nonaxial direction clears a gap proportional to the weak coefficient. It also admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
+* [PC-91359](PLANES.md) has a [construction across arbitrarily many scales](SCALES.md) on both lists provided each nonaxial direction clears a gap proportional to the weak coefficient. An [exact four-setting test](EXTENDED.md) shows why extending that construction to an interior angle requires new correlations. It also admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
 * [PC-11629](BILOCAL.md) has an exact independent-source test for a relay with failures and a proposed experiment with a success threshold of 39/41. A physical trial closing the three loopholes remains open.
 
 These theorems concern the stated experimental probability tables. The reference law has yet to supply those apparatuses and probabilities.
@@ -36,17 +47,36 @@ These theorems concern the stated experimental probability tables. The reference
 Run from this folder with Python 3.11 or later and NumPy.
 
 ```sh
+python3 -IBS trees.py
+python3 -IBS receipts.py
+python3 -IBS phase_cuts.py
+python3 -IBS forecast.py
+python3 -IBS buyer.py
+python3 -IBS mixtures/selection.py
+python3 -IBS mixtures/windows.py
+python3 -IBS mixtures/seven.py
+python3 -IB mixtures/tour.py
+python3 -IBS mixtures/hidden.py
+python3 -IB mixtures/observe.py
+python3 -IBS mixtures/check.py
+python3 -IB mixtures/acquire.py
+python3 -IBS flow.py
+python3 -IBS switch_marks.py
 python3 -IBS triples.py
 python3 -IBS split.py
 python3 -IBS receiver.py
 python3 -IBS exterior.py
 python3 -IBS path/check.py
+python3 -IBS path/tally/check.py
+python3 -IB path/tally/acquire.py
 python3 -IB path/acquire.py
 python3 -IBS identify.py
 python3 -IBS injections/check.py
+python3 -IBS injections/gap.py
 python3 -IBS equatorial/geo.py
 python3 -IBS equatorial/edge.py
 python3 -IBS planes_scales.py
+python3 -IBS planes_extended.py
 python3 -IBS planes_sectors.py
 python3 -IBS planes_chords.py
 python3 -IBS planes_pair.py

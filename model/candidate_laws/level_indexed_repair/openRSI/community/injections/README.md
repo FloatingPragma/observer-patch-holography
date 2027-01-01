@@ -110,6 +110,10 @@ $$
 
 This argument allows any number of finite rounds and takes their supremum. There is no assertion of a uniform gap as $s$ tends to zero or one.
 
+## How much success is lost?
+
+[A second proof by exchanging local inputs](GAP.md) gives an explicit positive bound for each allowed triple. For three labels at overlap one half the certified losses exceed 0.00006 at length two and 0.000008 at length three. These are conservative lower bounds.
+
 ## Finite checks
 
 OpenAI Codex agents developed and reviewed this proposed proof. It has no external adjudication here.

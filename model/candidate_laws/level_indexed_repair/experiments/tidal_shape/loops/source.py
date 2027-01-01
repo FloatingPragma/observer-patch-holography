@@ -11,11 +11,13 @@ RING = (5,12,27,46,31,14)
 A,B,C = ("3,3,0,0,0","4,1,1,0,0","4,0,1,0,1")
 
 
-def settle(roster, sink, trial, grants):
+def continue_opening(roster, sink, opening, grants):
     # The settled opening continues with the odd lane first, as witnessed
     # by the first paying lane on the fully occupied purchase.
-    stocks = {int(u):v[0]+grants.get(int(u),0) for u,v in trial["opening"].items()}
-    hand = {int(u):v[1] for u,v in trial["opening"].items()}
+    stocks = {int(u):v[0]+grants.get(int(u),0) for u,v in opening.items()}
+    initial = sum(stocks.values())
+    occupied = {u for u,n in stocks.items() if n > 0}
+    hand = {int(u):v[1] for u,v in opening.items()}
     out = defaultdict(bytearray)
     loss, idle, lane = 0,0,1
     while idle<2:
@@ -39,6 +41,14 @@ def settle(roster, sink, trial, grants):
             out[u].extend(sorted(slots))
             stocks[u] += len(slots)
         lane = 1-lane
+    assert loss + sum(stocks.values()) == initial
+    # A calibration can cover more stations than the later purchase reaches.
+    assert all(n == int(u in out or u in occupied) for u,n in stocks.items())
+    return out, loss, stocks
+
+
+def settle(roster, sink, trial, grants):
+    out, loss, stocks = continue_opening(roster, sink, trial["opening"], grants)
     assert loss == trial["loss"] and set(stocks.values()) == {1}
     assert {str(u):w.hex() for u,w in out.items()} == trial["words"]
     return out
