@@ -11,6 +11,40 @@ CHECK = run_path(str(HERE / "certificate.py"))
 READ = CHECK["LAB"]
 
 
+def test_readings_between_triples():
+    between = run_path(str(HERE / "between.py"))
+    between["tolerance"]()
+    assert between["panels"]() == {
+        ("train", 1, True): 32,
+        ("new", 1, False): 32,
+        ("held", 0, True): 16,
+        ("held", 2, False): 16,
+    }
+    for period in (1, 2, 4):
+        assert between["BOUNDS"]["certificate"](2, period) >= 4*period
+
+
+def test_arbitrary_dates_ring():
+    positives = {0, 1, 2, 4, 6, 12, 14, 20}
+    words = {
+        tuple((start+k) % 24 in positives for k in (7, 9, 15, 17))
+        for start in range(24) if start not in positives
+    }
+    assert len(words) == 16
+
+
+def test_unknown_trigger_rate():
+    from fractions import Fraction
+
+    candidates = run_path(str(HERE / "between.py"))["mean_candidates"]
+    # Exact design values with a conservative simultaneous error allowance.
+    e = Fraction(1, 50)
+    assert candidates(([1] + [Fraction(1, 9)]*3)*16, e) == {"111"}
+    assert candidates([1, Fraction(1, 2), 0, Fraction(1, 2)]*16, e) == {"121"}
+    assert candidates([1, 0]*32, e) == {"111", "121"}
+    assert candidates([1, 1, 1, 0]*16, e) == set()
+
+
 def test_joint_reading_and_other_openings():
     for kind in ("train", "held", "new"):
         for key, rows in READ["panel"](kind).items():

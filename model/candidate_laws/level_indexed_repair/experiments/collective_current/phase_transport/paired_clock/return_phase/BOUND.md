@@ -12,6 +12,10 @@ The unequal column minimizes over allowed shapes. For the specific ratio 1,1,2 t
 
 Use the [same hypotheses and records](SPACING.md). A reads its payer slot and position in the intake. Three positive gaps repeat, L is their sum, and T=4L refers only to A. The predictor is closed, has one time-independent Hamiltonian and answers a fixed query with certainty, with no outside tick index, feedback or new input. Extra unoccupied dimensions are allowed. None of these energy costs has been measured on the physical apparatus.
 
+The [fixed 1, 1, 4 spacing](EXTRA_LEVELS.md) costs at least
+9.5 even without a dimension bound or a return assumption.
+That calculation also bounds the effect of imperfect answers.
+
 ## 2a · The extra four positions
 
 Use sixteen equally weighted levels 0 through 15 in units h/T, starting in their equal superposition. The sixteen Fourier positions at spacing T/16 are orthogonal. Sample the positions numbered 0,1,2 modulo four, which gives gaps 1,1,2 in these fine steps. Assign each sampled position its reported answer, group equal answers into one projector and label the four unused positions arbitrarily. The four starts are translates by multiples of L. The whole state returns at T.
