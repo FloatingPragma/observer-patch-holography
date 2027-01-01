@@ -91,6 +91,7 @@ def run():
         "../openRSI/community/phase_cuts.py",
         "../openRSI/community/forecast.py",
         "../openRSI/community/buyer.py",
+        "../openRSI/community/mixtures/hidden.py",
         "../openRSI/community/mixtures/check.py",
         "../openRSI/community/flow.py",
         "../openRSI/community/switch_marks.py",

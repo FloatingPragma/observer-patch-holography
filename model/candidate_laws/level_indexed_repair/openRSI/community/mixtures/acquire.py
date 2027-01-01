@@ -16,7 +16,7 @@ np = X["np"]
 DOSES = ((18, 54), (54, 18), (72, 72), (71, 71), (17, 54), (18, 53))
 
 
-def runs(row):
+def apparatus(row):
     # Use the identical registered contact reduction, not a rewire after priming.
     orig = X["prepare"](row["level"], seed=1477, reverse_priority=row["priority"])
     sites = row["sites"]
@@ -41,6 +41,12 @@ def runs(row):
         mask=np.zeros_like(orig.mask),
         stock=2 * active.astype(np.int32),
     )
+    return orig, opening
+
+
+def runs(row):
+    orig, opening = apparatus(row)
+    sites = row["sites"]
     result = []
     for reverse in (False, True):
         base = X["Settlement"](opening).advance(reverse=reverse)

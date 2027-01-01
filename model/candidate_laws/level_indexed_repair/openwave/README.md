@@ -8,6 +8,8 @@
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
 
+**What if W cannot see either grant (OW-26)?** A [purchase triggered by W’s first receipt](../openRSI/community/mixtures/HIDDEN.md) predicts the receipt count at U and selects one of two work areas at fixed reader volume. The count survives the disturbance on these openings. Its physical interpretation remains open.
+
 **What do B and W predict together (OW-26)?** With independently counted grants, [the smallest mixed purchase returning every hand on both charts](../openRSI/community/mixtures/README.md) defeats a relative receipt calibration that fits either source alone. B records 18 in each opening. W records 27 or 30. Turning these counts into elapsed time and a gravitational prediction remains open.
 
 **What if the laboratory pays D directly (OW-26)?** [One bit from B](../openRSI/community/SWITCH_MARKS.md) fixes a return that A and P together cannot identify. This verifies the return frequency on the switch drive. Its slope of 5 in the chosen normalization disagrees with the required 1.00787.
