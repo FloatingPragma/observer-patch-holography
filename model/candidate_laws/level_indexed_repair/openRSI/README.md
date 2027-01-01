@@ -56,6 +56,8 @@
 
 **What must a receiver remember?** [V’s third receipt](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/README.md#a-third-receipt-that-separates-the-trials) carries 103 or 102 after identical local entries and earlier reports of 94 and 97. One earlier comparison at 8 predicts which. A shorter release gives 100 in both trials. The peer makes no new receipts.
 
+**Which observer pair can use the same area rule?** [On 33’s clocks](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/MIXTURE.md) a positive combination of fifteen budgets can fit any required differential on the first pair at fixed mean volumes. Changing the second observer reverses the sign required by a matched section change.
+
 **What do the cuts between purchases reveal?** [One payment question](community/paired/EXPOSURE.md) fixes two entropy slopes even when the signed histories of seven observers agree in distribution. On a separate four-home experiment [three area readings](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/BUDGETS.md) suffice to identify a modular price. The separate histograms can miss it.
 
 **Which reports let 131 forecast a reading at 170?** [A third partner](switch/transit/intake/dial/returns/peer/drift/pulses/REMOTE.md) resolves an ambiguity on two additional purchases. The unchanged table passes eight comparisons and leaves fifteen new inputs unanswered.

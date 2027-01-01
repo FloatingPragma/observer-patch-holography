@@ -4,6 +4,8 @@
 
 [New signed purchases and funding runs](budgets.json.gz) · [Exact checks](budgets.py) · [Return measurement](README.md) · [Earlier exchange at budget 17](WORK_ANGLE.md)
 
+[A second inside pair](MIXTURE.md) tests a common area calibration against a different comparison on precisely these marks. A positive mixture can fit one pair and fails to transfer.
+
 ## What changes at a mark
 
 Use the same Level 2 mounting, seed 2026 with reversed priority. After six warm-up purchases, a circuit of 648 grants visits every one of the 54 recurrent settings with each of the four buyers three times. Pay one at a time and clear. At 33's terminal payment through outlet $c$ record the most recent numbered issues at 0 and 7 as the inside outcome. Each of 33’s two clocks gives 108 marks. At balance the two inside tables agree. Write $w$ for the number of occurrences of a particular outcome divided by three. Its probability is $w/36$ and its [price from recurrence](README.md#how-a-clock-measures-the-reference-price) is $K=\ln(36/w)$.
