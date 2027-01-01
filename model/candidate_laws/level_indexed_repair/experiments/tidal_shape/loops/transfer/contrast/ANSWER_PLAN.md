@@ -1,0 +1,9 @@
+# Can 186 date two payments from 233?
+
+**2a and 2b · level-indexed repair v0.1 · bounded Level 202 · seed 1477.** Use the [paired menu](CLOCKS.md) on moved B. Keep the 45 purchases with a distinct pair from the first ten buyers and one extra unit at 71. Use ordinary priority. At 233 give two additional units on receipt five and let the repair settle. Repeat with reverse traversal. Only this follow-up is new. The purchases without this response have already been studied. The final law remains open.
+
+The design used moved A and B, a search including all pairs with repetition on B, and some triples with 50. It also used the comparison of the two answers at 233 in [the earlier records](MIDDLE.md). Freeze these tests before running the 45 new answers.
+
+* **Payments.** After 233's fourth and fifth receipts, predict its payments into closes 11 and 13 of 186 respectively. Predict that 186 pays 145 from close 13, reaching 145 at close 19, and gets an immediate return at 186's close 14. Check each payment and both predictions together. A missing close counts as a miss.
+* **Timing.** Use only expanded matches in the payment past of 233's sixth receipt, excluding every arrow touching 233. Under one positive delay per directed contact in that purchase, test whether the other matches force four rounds between 186's closes 11 and 13. Also test whether they fix the span from 9 to 12 in rounds. Report the two counts and how many fully date the split via the matched payments, including the two deliveries from 186 at 9 and 12 into 233 at 3 and 5. Repeat allowing signed intake adjustments. Check the full order separately.
+* **Control.** No direction, round price or handling cost transfers from a different purchase. A failure to determine a delay differs from a forced different value. A timed prediction here concerns the proposed relation on those payments. The records alone establish the payment response.
