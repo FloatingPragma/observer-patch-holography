@@ -27,20 +27,22 @@ def archive(name="books"):
     return json.loads(raw)
 
 
-def replay(lab, chart, key, panels, *, echo=None, double=False):
+def replay(lab, chart, key, panels, *, echo=None, double=False, echo_budget=56):
     p, h, d, s, x, f, y = sites = lab["sites"]
     w = lab["w"]
     late = echo is not None or key[2:] == "56"
-    assert w == (y if late else chart[h][0][1])
+    assert w == (y if late or key[2:] == "112" else chart[h][0][1])
     run = lab["runs"][key]
     stock = Counter(dict(zip(sites, (28, 321, 321, 1, 1, 1, 1), strict=True)))
-    plan = {16: (s if key[1] == "S" else x, 1), 28: (p, 56 if late else int(key[2:]))}
+    budget = echo_budget if echo is not None else int(key[2:])
+    plan = {16: (s if key[1] == "S" else x, 1), 28: (p, budget)}
     if echo is not None:
         assert key[2:] in ("early", "late")
         plan[echo - int(key.endswith("early"))] = (f, 1)
         if double:
-            assert echo == 66
-            plan.update({69: (f, 7), 82 - int(key.endswith("late")): (f, 1)})
+            assert echo in (66, 98)
+            plan[echo + 3] = (f, 7)
+            plan[echo + 16 - int(key.endswith("late"))] = (f, 1)
     buyers = (p, d) if echo is not None else ((d,) if late else (p,))
     first = {"F": (2, 0), "Y": (0, 2), "V": (1, 2), "W": (0, 1)}[key[0]]
     early = False
@@ -130,7 +132,7 @@ def replay(lab, chart, key, panels, *, echo=None, double=False):
         expected.get(key[2:], set()) if echo is None else {echo - 1, echo, echo + 1}
     )
     if double:
-        target.update((81, 82, 83))
+        target.update((echo + 15, echo + 16, echo + 17))
     assert early and stops == target and not plan
     assert run["marks"] == [marks[r] for r in readers]
     assert logs[d].count(TRIPLE) >= 92 and logs[h].count(TRIPLE) >= 92

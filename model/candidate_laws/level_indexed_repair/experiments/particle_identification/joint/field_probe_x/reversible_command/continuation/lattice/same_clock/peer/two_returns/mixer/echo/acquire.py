@@ -16,7 +16,7 @@ APP = run_path(str(HERE.parents[1] / "acquire.py"))
 F, C = APP["F"], APP["C"]
 
 
-def release(a, ids, sites, name, q, advance, reverse, double):
+def release(a, ids, sites, name, q, advance, reverse, double, *, budget=56):
     p, h, d, s, x, f, y = sites
     stock = np.zeros_like(a.stock)
     for u, n in zip(sites, (28, 321, 321, 1, 1, 1, 1), strict=True):
@@ -31,21 +31,22 @@ def release(a, ids, sites, name, q, advance, reverse, double):
     plan = {
         8: {f: 1, y: 2} if name == "VS" else {f: 2},
         16: {s: 1},
-        28: {p: 56},
+        28: {p: budget},
         q - advance: {f: 1},
     }
     if double:
-        assert q == 66
-        plan.update({69: {f: 7}, 81 + advance: {f: 1}})
+        assert q in (66, 98)
+        plan.update({q + 3: {f: 7}, q + 15 + advance: {f: 1}})
     reserve = Counter()
     for give in plan.values():
         reserve.update({ids[u]: n for u, n in give.items()})
     b = C["reserve"](F["Settlement"](opening), dict(reserve))
     bills = {}
     last = 0
-    for t in sorted(
-        set(plan) | {q - 1, q, q + 1, 92} | ({81, 82, 83} if double else set())
-    ):
+    bids = {q - 1, q, q + 1}
+    if double:
+        bids.update((q + 15, q + 16, q + 17))
+    for t in sorted(set(plan) | bids | {92}):
         b.advance(limit=2 * (t - last), reverse=reverse)
         for v, u in ((p, h), (h, p), (f, p)):
             code = 3 + list(a.priority[ids[v]]).index(ids[u])
@@ -55,7 +56,7 @@ def release(a, ids, sites, name, q, advance, reverse, double):
             cut = {str(u): len(b.words(ids[u])) for u in sites}
         if t in plan:
             C["advance_reserved"](b, {ids[u]: n for u, n in plan[t].items()}, limit=0)
-        if q - 1 <= t <= q + 1 or (double and 81 <= t <= 83):
+        if t in bids:
             bills[str(t)] = APP["purchase"](b, ids, (p, d))
         last = t
     b.advance(reverse=reverse)

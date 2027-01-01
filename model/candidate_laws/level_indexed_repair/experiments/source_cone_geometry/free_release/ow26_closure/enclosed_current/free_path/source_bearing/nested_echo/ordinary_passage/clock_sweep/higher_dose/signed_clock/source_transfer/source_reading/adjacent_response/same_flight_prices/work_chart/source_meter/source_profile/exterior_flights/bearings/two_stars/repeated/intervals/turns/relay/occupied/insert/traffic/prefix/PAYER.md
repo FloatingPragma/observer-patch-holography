@@ -103,6 +103,11 @@ windows and every choice in the timing rule limit the inference.
 
 The new count restores compatibility at four named observers.
 It provides neither the physical time unit nor a unique range.
+
+The [five-clock comparison](FIVE.md) also requires 16 to date its
+launches from its own record. Two identical prefixes then force
+a difference in travel under the rule above. Applying the correction
+only to receipts from 52 permits a fixed flight on each link.
 In particular, a rule using this count has to be tested on new
 contacts and on an independent work or frequency reading before
 using it to infer gravity.
