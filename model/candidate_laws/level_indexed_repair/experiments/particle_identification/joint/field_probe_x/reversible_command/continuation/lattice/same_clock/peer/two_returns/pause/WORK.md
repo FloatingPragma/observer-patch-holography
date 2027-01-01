@@ -1,5 +1,7 @@
 # Seven bill changes identify both return phases
 
+[How to read the relative phase without knowing where a turn began](harmonic/README.md)
+
 **2a · Work and local readings.** P can infer which of two branches pays in each of the next groups from seven odd or even changes in the bill for the same job. In the [two Level 202 placements](README.md), this also fixes the relative phase and the starting position within a turn. P needs no common time with either payer. The experiment uses level-indexed repair v0.1, a reference candidate. The final law remains open.
 
 ## What P can buy
