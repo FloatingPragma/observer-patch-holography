@@ -1,5 +1,7 @@
 # A reversible reading at a fixed contact
 
+[Keeping both of H's answers](PAIRS.md) excludes an equal-rank interpretation of the second detector with a unitary step and full support after reading zero.
+
 **2a and 2b · Level-indexed repair v0.1.** P checks whether F paid it. H checks whether its latest Y number stayed unchanged. After a two-unit command, H's second reading gives **14 yes answers out of 24** on the second placement. This is the [predicted 7/12](../../../calibration/modular/JOINT.md) at a contact fixed before either answer was known. Repeating the command restores the measured phase and a three-valued record at F in all **48** cases across the two placements.
 
 [Prediction before collection](PLAN.md) · [New journals](books.json.gz) · [Controller](acquire.py) · [Independent payment replay](verify.py) · [Readings](response.py)

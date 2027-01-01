@@ -24,6 +24,7 @@ def audit(lab):
     out = Counter()
     reversed_pairs = {}
     census = defaultdict(list)
+    paired = defaultdict(list)
     odd = {}
     last = {}
     after = Counter()
@@ -38,6 +39,7 @@ def audit(lab):
                 for i in range(1, 49)
             )
             assert c[49] == ref[1][49] and marks[49] == ref[3][49]
+            paired[mode].append((c[48], c[56]))
             for t in (48, 49, 56, 64):
                 census[mode, t].append((b[t], c[t]))
             assert prices(data[mode], 48) == prices(data["idle"], 48)
@@ -104,7 +106,31 @@ def audit(lab):
             (3 * a, 3 * b0, c0 // 3, e // 3) if mode == "flip" else expected
         )
     assert one == changed == 6 and freq["flip", 49] == (0, 0, 6, 18)
-    print(p, "joint", expected, freq["flip", 56], "price differences", after)
+    measured = {m: R["frequencies"](v) for m, v in paired.items()}
+    assert measured["idle"] == measured["together"] == (6, 0, 0, 18)
+    assert measured["odd"] == (3, 3, 3, 15)
+    assert measured["flip"] == ((0, 6, 2, 16) if p == 662994 else (0, 6, 10, 8))
+
+    def c_answer(z):
+        return int(not wheel[(z[0] - 2) % 8][1])
+
+    assert Counter(map(c_answer, starts)) == (
+        {0: 2, 1: 10} if p == 662994 else {0: 4, 1: 8}
+    )
+    reconstructed = [
+        (c_answer(z), c_answer(reversed_pairs[z])) for z in starts.elements()
+    ]
+    assert Counter(reconstructed) == Counter(paired["flip"])
+    print(
+        p,
+        "joint",
+        expected,
+        freq["flip", 56],
+        "paired",
+        measured["flip"],
+        "price differences",
+        after,
+    )
     if p == 1728332:
         # Retrospective equal mixtures. Verify the whole four-payment reference,
         # final C, label and both bills before opening the alternative question.
