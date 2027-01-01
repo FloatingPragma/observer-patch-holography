@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
+
 **Can the same entropy gain work at two sections (OW-26)?** [If D reports first](../openRSI/community/CONDITIONAL.md), a common gain predicts how often D must pay W as the shape changes. The reference tour fixes neither that rate nor the entropy assigned to the section.
 
 **Can one branch be identified without a later grant (OW-03)?** [P's last comparison](../openRSI/community/path/turn/PASSIVE.md) distinguishes two openings with identical ordinary entries. It measures a branch choice in a finite release. A free frequency remains open.

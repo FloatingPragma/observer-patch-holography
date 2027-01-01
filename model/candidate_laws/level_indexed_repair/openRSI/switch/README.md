@@ -6,6 +6,7 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [Two paths to D and back](RECIPROCITY.md) | A, B, C and D find the same 1, 3, 8 counts on either exit per 55 entrances. [One chart](GROUND.md) fits all six distances among the readers. | Treating the auxiliary ground as a fifth point fails in three dimensions. Reciprocity through a change of shape is still a hypothesis. |
 | [One bit from N](PAIRING.md) | With the leaf address it keeps 13/27 of the information about hidden changes of donor pairing. Three receipts with issues and address recover everything. | The three-receipt word alone and the address alone each miss both changes. |
 | [One date per intake](INTAKES.md) | The bound survives grouping at 5, 44 and 46. [Changing relative floors](BANDS.md) has a sharp limit even on moved A alone. | Grouping drops 1,066 intervals. A change in a minimum can also come from the local process. |
 | [Fixed reciprocal travel](FIXED_LEGS.md) | Reversed priority forces a strict inequality between six flights. | Both specified ratios at 5 and 46 can vary independently with every flight fixed. |

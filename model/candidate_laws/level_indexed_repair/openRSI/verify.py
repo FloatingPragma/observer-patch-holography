@@ -37,6 +37,7 @@ def main():
     run("community/path/four.py", *([] if args.offline else ["--native"]))
     run("community/path/arms.py")
     run("community/path/memory.py")
+    run("switch/reciprocity.py")
     run("community/cut_entropy.py")
     run("community/flights/check.py")
     run("community/path/turn/gap.py", *([] if args.offline else ["--native"]))
