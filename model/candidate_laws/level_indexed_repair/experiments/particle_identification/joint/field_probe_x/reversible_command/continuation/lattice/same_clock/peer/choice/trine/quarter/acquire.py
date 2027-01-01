@@ -29,8 +29,8 @@ def prepare(quiet, ids, cells, config, flip):
     for c in cells:
         for key in D["RETIRE"]:
             app.park(c[key])
-    assert b.credit.sum() == b.debit.sum() == 33
-    assert b.stock[-1] == 24 and b.stock[:-1].max() == 1
+    assert b.credit.sum() == b.debit.sum() == 11 * len(cells)
+    assert b.stock[-1] == 8 * len(cells) and b.stock[:-1].max() == 1
     assert not b.page.any()
     return b
 
@@ -52,7 +52,7 @@ def release(b, ids, cells, choices, sense):
         )
         == 0
     )
-    assert shot.settled and shot.stock[-1] == 24
+    assert shot.settled and shot.stock[-1] == b.stock[-1]
     assert shot.debit.sum() == shot.credit.sum()
     return shot
 
