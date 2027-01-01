@@ -60,6 +60,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**Do the response predictions survive an ordinary opening?** [On a complete Level 0 sphere](community/sphere/README.md) nine of 15 pairs have positive covariance where the count prediction is negative. [Four neighbours](community/sphere/ORDER.md) can predict the original reports from two ordered purchases under arbitrary weights.
+
 **Which reports force the uniform table?** [Two covariance comparisons](community/mixtures/SELECTION.md) and a shift test on 41 report pairs suffice. A counterexample passes both comparisons and the shift test at 40. [W’s seventh entry after a reply](community/mixtures/SEVEN.md) identifies the opening after any cleared history on these paths.
 
 **Can W predict U’s reading without seeing the funding?** [A purchase on W’s first receipt](community/mixtures/HIDDEN.md) distinguishes two openings at any scale in the stated family. The count of receipts among U’s first twelve entries survives the intervention. U’s twelfth entry alone can change.

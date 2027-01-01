@@ -63,6 +63,9 @@ def main():
     run("community/phase_cuts.py")
     run("community/forecast.py")
     run("community/buyer.py")
+    run("community/sphere/reports.py")
+    run("community/sphere/witnesses.py")
+    run("community/sphere/order.py")
     run("community/mixtures/selection.py")
     run("community/mixtures/windows.py")
     run("community/mixtures/seven.py")
@@ -79,6 +82,8 @@ def main():
     run("community/path/check.py")
     run("community/path/tally/check.py")
     if not args.offline:
+        run("community/sphere/acquire.py")
+        run("community/sphere/continuous.py")
         run("community/mixtures/tour.py")
         run("community/mixtures/observe.py")
         run("community/mixtures/acquire.py")
