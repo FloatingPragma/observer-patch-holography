@@ -132,3 +132,14 @@ def test_two_replies_before_next_issue():
 
 def test_ordinary_intake_rank():
     assert run_path(str(LEVEL202 / 'paired_tours/rank.py'))['check']() == 64
+
+
+def test_priority_transfer():
+    data = json.loads((LEVEL4 / 'reorder.json').read_text())
+    rows = data['partners']
+    assert sum(r['calls'] for r in rows.values()) == 26608
+    assert sum(r['turn_changed'] for r in rows.values()) == 15514
+    assert sum(r['arrival_changed'] for r in rows.values()) == 22501
+    assert data['possible'] == {'1': 4054, '2': 6666, '3': 15888}
+    assert data['shift'] == {'-1': 115, '0': 4107, '1': 6551, '2': 15835}
+    assert rows['25']['example'] == [2432, 2433, 2448, 2450, 2448, 2450]
