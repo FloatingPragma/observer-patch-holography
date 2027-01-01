@@ -81,6 +81,7 @@ def main():
     run("community/buyer.py")
     run("community/paired/weights.py")
     run("community/paired/exterior.py")
+    run("community/paired/local_rule.py")
     run("community/paired/entry.py")
     run("community/paired/predict.py")
     run("community/sphere/buyers.py")

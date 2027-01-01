@@ -6,6 +6,7 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [X tests the sampling rule](paired/LOCAL_RULE.md) | On one cycle the work calibration changes the frequency of two consecutive passive returns. | Selection of the sampled entrances. |
 | [Four exterior readers](paired/EXTERIOR.md) | Three triples recover both hidden surveys. Every exterior pair and fourteen contact counts together can miss an entropy reversal. | Sampling on a free release. |
 | [X forecasts the next payment and 216 pairs at Y](paired/README.md) | A binary payer word of length 156 is sufficient. With a previous neighbour histogram 123 suffice. | Two placements, continued separated admissions. The signed prediction transfers to 60 four-worker feeder records. |
 | [Which buyers suffice?](sphere/LOCAL.md) | Two for the collector bits at 32 and 33, four for all their doors. [Both 77,760-position runs](sphere/TWO.md) reproduce the predicted joint exit frequency. | One unit at a time. The local books still allow 2,688 or 151,200 grant orders on the two runs. |
@@ -61,6 +62,7 @@ python3 -IBS buyer.py
 python3 -IBS paired/weights.py
 python3 -IBS paired/exterior.py
 python3 -IB paired/date_exterior.py
+python3 -IBS paired/local_rule.py
 python3 -IBS paired/entry.py
 python3 -IBS paired/predict.py
 python3 -IB paired/acquire.py

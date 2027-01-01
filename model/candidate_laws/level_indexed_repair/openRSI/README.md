@@ -68,6 +68,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**Can X reconstruct the work counts from one cycle?** A [rule on 156 bits](community/paired/LOCAL_RULE.md) can do so by changing the weights of the entrances. X can detect the required change using the frequency of two consecutive returns.
+
 **Can four exterior readers predict both surveys?** [Three simultaneous tables](community/paired/EXTERIOR.md) recover the hidden probabilities for every common mixture of complete cycles. With every pair alone the entropy ordering can reverse.
 
 **How early can X start with arbitrary first doors?** [At issue 157](community/paired/ENTRY.md) X can use its last 156 receipt bits. At issue 156 even two identical signed books can precede different first replies at Y. The sharp threshold requires separated trips on X's side.
