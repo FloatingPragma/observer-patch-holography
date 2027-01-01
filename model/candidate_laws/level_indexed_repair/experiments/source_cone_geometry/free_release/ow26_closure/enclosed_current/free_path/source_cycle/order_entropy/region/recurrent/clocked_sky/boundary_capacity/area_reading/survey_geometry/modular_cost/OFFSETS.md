@@ -6,6 +6,8 @@ This tests replacing the three tables in [the path entropy law](PATHS.md) by loc
 
 [Exact replay](offsets.py) · [Six native banks at fixed outlet sweeps](offsets.json.gz) · [Nine native banks for pooled entropy](pooled.json.gz)
 
+[A six-bin change](LONG_PATHS.md) fixes even every one- and two-issue path frequency. [Together the changes](FORWARD.md) show why two shared counts are needed for the pooled entropy slope.
+
 ## The experiment
 
 Use the same cleared Level 2 grants, reversed priority and seed 2026. After the common warm-up start each block at next doors 0000 in order $0,7,33,65$. Give one grant at 33 to reach 0010. Use one of the following three-grant orders there. Let $P=(33,0,7)$ and $Q=(0,33,0,7)$ denote **issuing homes** on a single path.

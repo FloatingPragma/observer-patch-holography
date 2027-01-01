@@ -6,6 +6,8 @@ The short-path condition matters. Even with both tables fixed, a mixture of meas
 
 [Exact reader](volume.py) · [35 native banks](volume.json.gz) · [What individual books miss](OFFSETS.md) · [Separate outlet law](PATHS.md)
 
+[Counting forward turns at 0](FORWARD.md) explains the difference between the two signed sweep coefficients on a comparison with identical directed work.
+
 ## Which measurements enter?
 
 Use the [same cleared purchases](PATHS.md#which-readings-are-shared) on the reversed Level 2 aperture, seed 2026. After the six warm-up grants, match issues and receipts by directed edge and ordinal. Count all 51 possible paths, keeping the numbered terminal outlet in the outcome. The reference visits all 54 recurrent openings equally often for each of four buyers. Its probabilities are $q_p=m_p/216$, using the [multiplicities from the independent survey](PATHS.md#predicting-every-reference-count-from-the-work-survey). Use probabilities per **grant** throughout. The earlier calculation conditioned on a single outlet.
