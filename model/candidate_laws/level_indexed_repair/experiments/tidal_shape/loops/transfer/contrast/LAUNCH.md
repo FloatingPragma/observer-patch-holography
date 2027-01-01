@@ -4,6 +4,8 @@
 
 [Plan](LAUNCH_PLAN.md) · [Earlier purchases](CHAINS.md) · [Native runs](launch_native.py) · [Exact comparison](launch.py)
 
+The [four-observer test](PULSE.md) checks repeated costs at the funded station, then withholds the replies to 149 and tests whether local counters can predict them.
+
 ## What is actually recorded?
 
 Use ordinary priority on the [48 earlier matches](PEER.md). An intake closes at the last of a group of consecutive receipts. Brackets give lifetime receipt numbers. The launch is the close before a payment, with up to the first three issues counted as first service. All comparisons use the settled signed entries and their matches. The funding and the registration of reports from 112 at 81 are supplied apparatus.

@@ -169,3 +169,41 @@ def test_two_launch_intervals_in_one_purchase():
     # receipt has no matching first service. The second has no later payer.
     data = next(lab["LAB"]["LAB"]["archive"]())[2]
     assert lab["service"](data, (28, 6), (49, 1)) == (1, ())
+
+
+def test_four_observer_clock_and_withheld_replies():
+    lab = run_path(str(PRICE / "pulse.py"))
+    proof = lab["FOUR"]
+    rows, *_ = lab["A"]["archive"]()
+    archive, extra = lab["pulse_archive"](), lab["replies"]()
+    for key, variant, at_22, at_23 in (
+        ("A/12-25", 0, (0, 1), (1, 2)),
+        ("A/46-71", 1, (1, 2), (1, 2)),
+        ("peer/12-25-46", 0, (1, 2), (2, 3)),
+    ):
+        row = lab["LAB"]["source"](rows, key)
+        low, high = lab["pair"](row, key, archive[key])
+        new = lab["further"](row, key, high, extra[key])
+        for data, expected in ((low, (1, 2)), (high, at_22), (new, at_23)):
+            choice, best, (_, _, misses, total, kept) = proof["verify"](data, lab["LAB"])
+            assert (choice, best) == (variant, expected)
+            assert misses and 0 < kept < total
+            # A second calculation on the simplex. Sixths include all
+            # candidate optima, including the stalled boundary solution.
+            _, returns, _ = proof["comparisons"](data, lab["LAB"])
+            prices = ((i, j, 6-i-j) for i in range(7) for j in range(7-i))
+            worst = min(max(abs(sum(a*b for a, b in zip(p, v, strict=True)))
+                            for v, _, _ in returns) for p in prices)
+            assert worst*best[1] == 6*best[0]
+
+
+def test_funding_correction_keeps_the_omission():
+    lab = run_path(str(PRICE / "pulse.py"))
+    key = "peer/12-25-46"
+    rows, *_ = lab["A"]["archive"]()
+    row = lab["LAB"]["source"](rows, key)
+    case = lab["LAB"]["upstream"]()[key][str(lab["DOSE"])]
+    data = lab["LAB"]["purchase"](row, key, case, lab["DOSE"])
+    assert lab["repeat"](data, lab["DOSE"])
+    assert lab["arrival"](data, row, case, 36, lab["elapsed"](data)) == (
+        81, 63, (True, False), (True, True), False)
