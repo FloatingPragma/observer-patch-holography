@@ -68,6 +68,8 @@
 
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.
 
+**Which entropy predicts the exit at 33 (OW-26 calibration)?** [Matching three tables](../openRSI/shared_entropy/README.md) fixes the work volume. Equal weights on distinct histories predict more exits through door 1 on a specified route than equal weights on grant orders. Observers 0 and 33 can test this together. The physical ensemble remains open.
+
 **How far can two receipt clocks depart from a fixed conversion (OW-27 calibration)?** [On one history](../openRSI/relay_work/SPANS.md) a gap at 40 contains three at 23 and the next fits inside three. The sharp spread bound depends on the grant split and two early payers. Proper time and a gravitational cause remain open.
 
 **Which clocks and purchases predict the same future payments (OW-27 calibration)?** [Two turn counts and four job reports](../openRSI/relay_work/PAYMENT.md) distinguish 220 classes on the stated continuations. Sixteen early counts predict 1,944 prices at a sponsor's 71st receipt. Physical durations and conversion of grants to energy remain open.

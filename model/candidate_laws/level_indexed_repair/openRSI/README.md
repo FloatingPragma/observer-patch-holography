@@ -110,6 +110,8 @@
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
 
+**Does it matter which histories we count?** [Four observers](shared_entropy/README.md) can hold all three work and purchase tables fixed and distinguish equal weights on histories from equal weights on grant orders. [One count at issue 109](shared_entropy/PROOF.md#a-short-reading-with-a-restricted-menu) tests the difference on four possible records. [Proof](shared_entropy/PROOF.md) · [Check](shared_entropy/count.py)
+
 **Can two clocks keep a fixed relative period on one history?** [Three receipts at each reader](relay_work/SPANS.md) exclude that calibration on 168 histories. Two earlier payers and a local issue count predict the sharp product bound. [Records](relay_work/spans.json.gz) · [Check](relay_work/span_check.py)
 
 **Can different histories agree on every later payment?** [Two turn counts and four reports](relay_work/PAYMENT.md) distinguish 220 classes under specified interventions. Earlier receipts can still differ within a class. Sixteen early counts predict 1,944 purchases on continuing histories. [Records](relay_work/spend.json.gz) · [Separation test](relay_work/jobs.json.gz) · [Check](relay_work/payment.py)
