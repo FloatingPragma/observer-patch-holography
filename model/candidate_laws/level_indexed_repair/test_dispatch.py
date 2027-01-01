@@ -86,3 +86,7 @@ def test_missed_turns():
     assert (report['transfers'], report['issues']) == (8436, 116)
     assert report['ceilings'] == {Fraction(3, 100): Fraction(23, 200),
                                   Fraction(51, 100): Fraction(3, 200)}
+
+
+def test_projected_intake_clock():
+    assert run_path(str(LEVEL202 / 'intake.py'))['check']() == [32, 32, 32, 0, 32]

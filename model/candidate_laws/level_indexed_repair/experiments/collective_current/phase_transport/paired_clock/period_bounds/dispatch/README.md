@@ -86,3 +86,7 @@ a bound on the mean flight duration.
 report after a pair of receipts from the intermediate reading. A
 [direct route](OPTICAL.md) bounds missed pointer turns. The
 [exterior check](EXTERIOR.md) restores paths through the other journals.
+
+[Registering Y directly with Z](INTAKE.md) tests 32 later reports across
+every admissible setting of a proposed clock. Three payments at U and V
+rule out extending that clock to every reader.
