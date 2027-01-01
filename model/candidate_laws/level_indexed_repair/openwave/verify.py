@@ -128,6 +128,8 @@ def run():
         "../openRSI/switch/transit/intake/dial/relay/check.py",
         "../openRSI/switch/transit/intake/dial/flight/check.py",
         "../openRSI/switch/transit/intake/dial/phase/check.py",
+        "../openRSI/switch/transit/intake/dial/returns/check.py",
+        "../openRSI/switch/transit/intake/dial/returns/transfer.py",
         "../openRSI/switch/transit/read.py",
         "../openRSI/switch/control_path/discrimination.py",
         "../openRSI/switch/returns_clock/clock.py",

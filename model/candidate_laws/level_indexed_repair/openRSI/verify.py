@@ -76,6 +76,8 @@ def main():
     run("switch/transit/intake/dial/flight/check.py")
     run("switch/transit/intake/dial/fork/check.py")
     run("switch/transit/intake/dial/phase/check.py")
+    run("switch/transit/intake/dial/returns/check.py")
+    run("switch/transit/intake/dial/returns/transfer.py")
     run("switch/transit/read.py")
     run("switch/control_path/discrimination.py")
     run("switch/returns_clock/clock.py", *([] if args.offline else ["--native"]))
