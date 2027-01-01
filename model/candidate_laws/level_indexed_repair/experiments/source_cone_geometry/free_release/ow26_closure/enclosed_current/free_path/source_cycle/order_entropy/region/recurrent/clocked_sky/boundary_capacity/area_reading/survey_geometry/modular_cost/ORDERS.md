@@ -6,6 +6,8 @@ The sum of the two intervals can miss the distinction between ensembles. If the 
 
 [Exact inverse and rank checks](orders.py) · [Signed records](openness.json.gz) · [Clock and ceiling](OPENNESS.md)
 
+[A continuing experiment](ROUNDS.md) uses four further purchases and starts the next round without a reset.
+
 ## Which observations suffice?
 
 Keep each source and opening at weight $1/162$, with the same single label, cleared payments, books and inquiry at 0 as in [the counting experiment](OPENNESS.md#which-records-fill-the-boundary). The full menu has 324 outcomes. Relative to equal odds write $t_{c,s}$ for the probability transferred from early to late at source $c$ and opening $s$. Each transfer lies between $-1/324$ and $1/324$. Count paths per original trial, four in total. Use the differences of exact frequencies from the reference.
