@@ -1,5 +1,7 @@
 # Which reading will survive the next payment?
 
+[An outside observer detects two pulses](outside/README.md) · [How an earlier count reveals the relative timing](outside/COUNTS.md)
+
 [An outside clock finds the moved payment](WITNESS.md) · [A delayed question distinguishes two mixtures](WITNESS.md#a-single-delayed-question-about-the-three-preparations)
 
 **2a and 2b · Two bounded Level 202 placements and a separate complete Level 4 instrument.** F can select eight dates as the payments arrive. One earlier receipt matters. Two detectors agree on all 24 immediate tests on every completed book. On 48 of 256 books they predict different answers one payment group later. F and the payees can settle the difference using their own records.
