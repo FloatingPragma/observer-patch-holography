@@ -22,7 +22,7 @@
 
 **What if 18 removes the local response (OW-26/27)?** [The centred direction test](../openRSI/switch/CENTRED.md) admits spatial balance and predicts unequal incident energies for a common product mass on the specified branch. The controlled readings are work counts.
 
-**Do four unprompted cycles predict a fifth (OW-03/27)?** [X and D alternate as caller](ordinary/README.md) in two ordinary Level 202 releases. The same four-entry clock calibration fits the four cycles and fails on the next reply. Keeping the fixed delays requires at least 57 local entries. With separate delays for the two trials, 52 are necessary and sufficient.
+**Do four unprompted cycles predict a fifth (OW-03/27)?** [X and D alternate as caller](ordinary/README.md) in two ordinary Level 202 releases. The same four-entry clock calibration fits the four cycles and fails on the next reply. Keeping the fixed delays requires at least 57 local entries. With separate delays for the two trials, 52 are necessary and sufficient. [A third neighbour](ordinary/README.md#the-third-neighbour-changes-the-first-four-cycles) requires 53 entries even for the first four cycles.
 
 **Which clock gives the entropy balance (OW-03/26)?** On [three paths](../openRSI/community/path/README.md) a single deposit gives the same 21 readings on two successive tours, with return gaps 6, 9, 9. The entrance count uniquely gives the balance within a family of receipt weights. The conversion to proper time and a response at fixed physical volume remain open.
 

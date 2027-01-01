@@ -1,6 +1,6 @@
 # A change of caller in an ordinary release
 
-**2a and 2b · OW-03.** On two ordinary Level 202 releases, X and D agree on **four cycles** of a local signal. First D calls and X answers. Then X calls and D answers. Each observer sees the reversal in its own book. The work available to X alternates in step. A third observer, P, repeats its payment record twice per cycle. All three count six incoming payments per full cycle.
+**2a and 2b · OW-03.** On two ordinary Level 202 releases, X and D agree on **four cycles** of a local signal. First D calls and X answers. Then X calls and D answers. Each observer sees the reversal in its own book. The work available to X alternates in step. A third observer, P, repeats its payment record twice per cycle. All three count six incoming payments per full cycle. [Adding X’s last neighbour](#the-third-neighbour-changes-the-first-four-cycles) shows why the two halves have unequal durations under a fixed delay calibration.
 
 Use the [radius-44 openings](../../experiments/collective_current/phase_transport/radiated_phase/ordinary/README.md) with four units per worker and the original seeded doors. The [native acquisition](../../experiments/collective_current/phase_transport/radiated_phase/ordinary/acquire.py) settles the `blank` arm with no early payment, later funding or intervention. The sites come from the [prepared half-rate experiment](../../experiments/collective_current/phase_transport/half_rate/README.md). Here there are no prepared stripes. The interval was found retrospectively.
 
@@ -31,7 +31,7 @@ Use the [compact slots](../../SPEC.md) with 0–2 for issues and 3–5 for recei
 
 On seed 1478 at marks 1–8, P also gives 203451 eight times and X starts with 345201. X then **stays** on 345201. The repeated payer word and X's first block therefore do not force the reversal. P's repeated word changes at mark 754 on both positive releases. At 755 only seed 1488 still gives the predicted X block.
 
-## Four entries suffice to keep one period
+## Four entries suffice on two links
 
 Can clocks give a common period to the two alternating readings? Assign a positive duration to each tick, from one receipt to the next. Suppose the tick length depends only on the last $k$ compact entries ending at the first receipt, with one rule per station across both releases. Use common units. Suppose delivery occurs a fixed interval after the sender's **last receipt** on each directed link. This includes the wait to issue.
 
@@ -44,7 +44,7 @@ Write $x_i$ for successive tick lengths at X starting at credit 2236, and $d_i$ 
 
 Also, without a memory bound, the product of the two clocks' longest-to-shortest tick ratios must be at least **6 on 1481 and 9 on 1488**. In each case one X tick covers three D ticks. One D tick covers two X ticks or three, respectively.
 
-**A sharp example.** Take all X and P ticks to be one. The [four-entry rule](check.py) for D gives the repeating lengths $(2,1/3,1/3,1/3,3/2,3/2)$ on 1481 and $(1,1,1/3,1/3,1/3,3)$ on 1488. Put X's credit 2236 at zero, D's first sending credit half a unit earlier and P's first sending credit another unit earlier. The model gives **six time units per cycle**. All 32 named deliveries per trial arrive half a unit after the sender's last receipt.
+**A sharp example.** Take all X and P ticks to be one. The [four-entry rule](check.py) for D gives the repeating lengths $(2,1/3,1/3,1/3,3/2,3/2)$ on 1481 and $(1,1,1/3,1/3,1/3,3)$ on 1488. Put X's credit 2236 at zero, D's first sending credit half a unit earlier and P's first sending credit another unit earlier. The model gives **six time units per cycle**. All 32 named deliveries and the closing P mark per trial arrive half a unit after the sender’s last receipt.
 
 These times witness compatibility only on the stated contacts. They were chosen after inspection. Already on mark 754 in both trials the same construction dates P's receipt of X's return half a unit **before** the sending credit.
 
@@ -85,6 +85,31 @@ For 52 slots start from those dates. On 1488 double every date and every offset.
 | D | 2253, 2254 | 1, 2 |
 
 The [exact check](check.py) forms one dictionary per station from both trials together. Each 52-slot suffix gives one positive tick length wherever it occurs. Unseen inputs may take unit length. All 37 contacts agree under each construction. This proves sharpness on the named contacts. The clocks were fitted to these records, so an independent prediction still needs a further trial with a frozen rule.
+
+## The third neighbour changes the first four cycles
+
+Who must agree on the dating? Add **C = 65183**, X's remaining neighbour, to the same trials. Include X to C and C to X, ordinals 747 through 754 in both directions, and close with P's mark 754. For the longer comparison include ordinal 755 on both C contacts and close with P's mark 755. All offsets are fixed per direction. Only the last column below allows those offsets to differ between trials.
+
+| Observers | Matched deliveries per trial | Minimum slots with shared offsets | Minimum with separate offsets |
+|---|---:|---:|---:|
+| X, P, D over four cycles and closing mark | 33 | 4 | 4 |
+| X, P, D with the next return and closing mark | 37 | 57 | 52 |
+| X, P, D, C over four cycles and closing mark | 49 | 53 | 53 |
+| X, P, D, C with the next return and closing mark | 55 | 57 | 53 |
+
+### Two intervals that P alone could miss
+
+On 1481, X receives from C and pays both C and P at each of its credits 2252, 2255 and 2258. These are ordinals 752, 753 and 754 on all three directed contacts. At P the corresponding receipts are also at credits 2252, 2255 and 2258. Fixed offsets on X to P make the two durations at P the respective durations at X. A rule reading at most 52 slots would give them **equal** durations. For each of their three successive ticks the preceding 52 slots at P agree exactly, including the receipt starting the tick.
+
+C alone distinguishes the intervals. When C receives payment 752 it pays back on the **same credit**, 2255. When it receives 753 at credit 2256 it pays back at 2258. Thus X's first interval equals the sum of the two C link offsets. Its second interval exceeds that sum by **two positive ticks at C**. This proves the 53 lower bound entirely within one trial. P's next earlier slot differs. The separate 57 lower bound for the longer comparison with shared offsets still applies.
+
+The contradiction tests the specified tick rule. The 53 lower bound uses a rule reading just the local slots. P's absolute credit number or stored phase could distinguish these two beginnings. The two-trial test at X holds even at equal absolute credit.
+
+### Dates that fit every named contact
+
+Run `python3 -IBS all_three.py` for the [exact construction](all_three.py). For fixed offsets the first four periods at X each have length seven. Starting at 2235 its six tick lengths are $(1,1,1,1,2,1)$, repeated. P's ticks starting at its first sending credit are $(1,1,1,2,1,1)$, repeated. The P and D link offsets are half a unit per direction, those for C are three halves. The two intervals above last three and four units. A matching C clock interpolates evenly between its specified readings. The replay checks the D clock, the extra return and a separate construction allowing different offsets. It verifies that **one function per station** assigns all tick lengths from the claimed suffixes across both trials. This establishes existence on the listed payments.
+
+The shorter two-neighbour fit gave three units to both intervals. Adding C rejects that prediction. Equal full periods remain possible even though P repeats a six-slot word twice per cycle and the two copies take different times.
 
 ## Exposure and limits
 
