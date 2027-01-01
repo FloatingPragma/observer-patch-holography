@@ -44,3 +44,8 @@ def test_work_and_door_entropy(monkeypatch):
     monkeypatch.setattr(sys, "argv", [str(path)])
     run_path(str(path), run_name="__main__")
     run_path(str(FORKS / "source_price.py"), run_name="__main__")
+
+
+def test_local_inference_and_path_forecasts():
+    for name in ("cut.py", "rival.py", "sharp.py", "recover.py"):
+        run_path(str(FORKS / "source" / name), run_name="__main__")
