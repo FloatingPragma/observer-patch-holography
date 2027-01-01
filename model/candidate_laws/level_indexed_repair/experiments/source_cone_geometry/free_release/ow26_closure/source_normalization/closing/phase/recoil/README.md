@@ -4,6 +4,8 @@
 
 [Preparation](../README.md) · [Single calls](../MENU.md) · [Paired records and work probes](books.json.gz) · [Reader and acquisition](check.py) · [Earlier four-flight method on a separate guide](../../../../../../../particle_identification/energy/guide_balance/reactions/contrasts/README.md)
 
+[The report comparison](IMPULSE.md) tests the timing at both outputs and identifies exactly which new clock readings can spoil cancellation at a single station.
+
 ## Which grant enabled which payment?
 
 Start from each clearance in the [402/405 comparison](../README.md), with the same earlier history for all four trials **within** an arm. Grant one unit to either 2 or 48. Also fund V (…576131) once, jointly or after the first grant clears. The serial prefix reproduces the donor's [single-call record](../menu.json.gz). Count ordinary signed payments until clearance. The two monitors are U and V as in the [earlier registration](../native.py). At V the first two reports of U are 94 and 97. V's third is 103 on the paid arm and 102 on the blank, independent of both choices. U gets no new receipt.

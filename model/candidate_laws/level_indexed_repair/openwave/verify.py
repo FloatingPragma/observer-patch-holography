@@ -198,6 +198,7 @@ def run():
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/compare.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/series/clocks.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/series/repeat.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/recoil/impulse.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/recoil/check.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/menu.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/native.py",

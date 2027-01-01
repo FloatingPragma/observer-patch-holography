@@ -52,6 +52,8 @@
 
 **Can 233 choose between its clocks with separate measurements?** [Seven two-level probes](switch/transit/intake/dial/seven/README.md) suffice for a uniform advantage if they share one winding. At 1/242 turn of uncertainty the phase sets meet. The probe and the calibration are supplied.
 
+**When does a caller become distinguishable?** [On the four releases](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/recoil/IMPULSE.md), the clock reports available at V already identify the caller at its first issue on one order. M’s earlier sum predicts a change at L of zero or twelve independent of the caller.
+
 **Which records settle an ambiguity about the source?** [Eight purchases](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/series/README.md) classify 64 clock selections. A complete pair of second neighbours can recover donor 2’s funding. In a [separate test of fresh grants](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/recoil/README.md) switching the reporting clock to 120 lets V tell two callers apart from its third receipt.
 
 **How many extra readings does V need?** [One bit from 61](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/MENU.md) suffices on all 453 single grants. The two preparations defeat any forecast from the common offers, the three receipt counts, V and 61’s signed entries and V’s earlier reports alone.
