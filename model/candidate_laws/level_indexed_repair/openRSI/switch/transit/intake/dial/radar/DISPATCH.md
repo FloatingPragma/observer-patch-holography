@@ -2,6 +2,8 @@
 
 **2a and 2b · level-indexed repair v0.1 · bounded Level 202 · q97 · seed 1477.** In 64 settings, payment 14 from 170 to 131 spends longer in flight than payment 12 under every calibration in the family below. Flight means the interval between the signed issue and its matching receipt. The sender may wait any amount compatible with the records. If the relative clock rates can change with the preparation, even the sign can reverse.
 
+[A later test](WITHIN.md) removes the need for rates to transfer between trials on twelve fresh purchases. It uses payments 17 and 28.
+
 [Preparation and earlier clocks](README.md) · [Native runs](dispatch_acquire.py) · [Reconstruction and checks](dispatch.py) · [Compared records](compared.json.gz)
 
 ## What the observers can check

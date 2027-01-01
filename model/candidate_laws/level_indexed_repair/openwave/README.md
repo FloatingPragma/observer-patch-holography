@@ -30,6 +30,8 @@
 
 [The later flight comparison](../openRSI/switch/transit/intake/dial/radar/DISPATCH.md) admits arbitrary handling times compatible with order. The flight ordering in 64 settings requires a transferable rate ratio and a common contribution from four journals. Physical calibration and a source comparison remain open.
 
+[Two flights within one run](../openRSI/switch/transit/intake/dial/radar/WITHIN.md) remove transfer between purchases on 12 new settings. The interpretation still needs a common contribution from matched records and a bound on relative rate changes during the comparison.
+
 **Can reported clock marks settle a delay (OW-26 and OW-27)?** [An extra return through 108](../openRSI/switch/transit/intake/dial/split/README.md) is visible to 79. Under repeated directed delays, two reports reaching 147 agree on the outer interval while their changes in delivery age differ by one round. An independent fraction at 147 would distinguish the competing early ratios at 110. [Two local phase tests](../openRSI/switch/transit/intake/dial/split/PHASE.md) separate one, two and three rounds conditionally.
 
 **Can clocks be compared within one purchase (OW-26 and OW-27)?** [Reports from 67 and 3](../openRSI/switch/transit/intake/dial/rates/README.md) fix every local interval ratio across five preparations under repeated directed delays and one rate per source and receiver. Changing opposite delays on 1–4 preserves every round trip and changes the predicted wait at 4. Physical rate stability remains open.

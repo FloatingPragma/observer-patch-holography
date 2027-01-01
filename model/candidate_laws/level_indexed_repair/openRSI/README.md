@@ -72,6 +72,8 @@
 
 **Can waiting explain the later delay?** [Direct dispatch comparisons](switch/transit/intake/dial/radar/DISPATCH.md) force a longer flight in 64 settings if the local pulse ratio transfers and both readers use a common function of four signed histories.
 
+[Within a single purchase](switch/transit/intake/dial/radar/WITHIN.md), twelve fresh trials give a flight ordering even with separate rates for each trial. Six controls show why the signed histories matter.
+
 **Why can more time bring fewer updates?** [Two returns at 110](switch/transit/intake/dial/split/README.md) separate the extra reply inside one trip from the number of learned marks. Under repeated directed delays, the early ratios 2 and 23 survive and give disjoint predictions at 147. At 131 and 170, [one extra bit](switch/transit/intake/dial/split/PHASE.md) resolves an ambiguity that survives both completed records.
 
 **Can one purchase supply its own clock comparison?** [Two stages on the original records](switch/transit/intake/dial/rates/README.md) recover every local ratio on five purchases under repeated directed delays and stable rates for matched reports. The later intervention is avoidable. The rate assumption still needs a physical test.

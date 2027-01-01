@@ -282,3 +282,8 @@ def test_three_pulse_trains():
 def test_later_dispatches():
     path = HERE.parent / "openRSI/switch/transit/intake/dial/radar/dispatch.py"
     run_path(str(path))["check"]()
+
+
+def test_flights_in_one_purchase():
+    path = HERE.parent / "openRSI/switch/transit/intake/dial/radar/within.py"
+    run_path(str(path))["check"]()

@@ -129,6 +129,7 @@ def run():
         "../openRSI/switch/transit/intake/dial/split/phase.py",
         "../openRSI/switch/transit/intake/dial/radar/check.py",
         "../openRSI/switch/transit/intake/dial/radar/dispatch.py",
+        "../openRSI/switch/transit/intake/dial/radar/within.py",
         "../openRSI/switch/transit/intake/dial/marks/check.py",
         "../openRSI/switch/transit/intake/dial/relay/check.py",
         "../openRSI/switch/transit/intake/dial/flight/check.py",
