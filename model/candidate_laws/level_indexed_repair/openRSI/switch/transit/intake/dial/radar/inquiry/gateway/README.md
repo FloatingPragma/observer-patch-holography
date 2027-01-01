@@ -58,7 +58,7 @@ Why $T/12$? In a recorded short exchange, 19 pays 8 and receives a reply before 
 
 ## Tests on the complete books
 
-For each setting the replay fixes every sponsor issue and receipt. Each other issue receives an unknown date and its matched receipt receives that date plus $d$. It checks every local adjacency and every payment. At $T=6000$ it exhibits weak assignments at $d=0,500$ and a strict one at $d=200$. Interpolation with the strict assignment makes every local inequality strict at every interior delay. The boundaries themselves are excluded. These assignments certify existence on the finite records. They allow other stations’ intervals to vary by run.
+For each setting the replay fixes every sponsor issue and receipt. Each other issue receives an unknown date and its matched receipt receives that date plus $d$. It checks every local adjacency and every payment, including a family of placements covering the midpoint convention below. These assignments certify existence on the finite records. They allow other stations’ intervals to vary by run.
 
 | Panel | Settings |
 |---|---:|
@@ -71,10 +71,33 @@ All 4,796 entries pass. Deduplicating the eight signed words together gives **4,
 
 **Failed control.** The earlier alignment based on the two starting doors alone, $p=T/2+(h_{40}-h_{19})T/6-sT$, passes the 360 and 240 settings at $d=200$. It fails even weak order on 8 of the 282 original settings and 64 of the 512 paired drives. We used these conflicts to construct the revised comparison.
 
-## What this would predict
+## Can the receipts move?
 
-At 40 with starting door 1 the proposed receipt phase gives a turnaround $T/2$ to its next working issue. At 19 with door 0 it gives $5T/6$. In the [pulsed echo test](../arrival/README.md), remove both endpoint waits using the last eligible dispatches. The two leg sums are then **$11T/3$ and $14T/3$** in either orientation. Changing $d$ anywhere in the allowed range leaves these predictions intact. The ten link times sum to $10d$ in each case. Within this family the one-turn excess comes entirely from intermediate service.
+Yes. Keep the issue dates and the alignment above fixed. Work in comparison units with $T=6000$. Retain the original range $0<d<500$ for this test. Remove both midpoint assumptions. Place the receipt at 19 at $2000h_{19}+x$ after its preceding working issue. At 40 use $2000h_{40}+y_{h_{40}}$. Use the same $x$ at 19 for all starting doors and one $y$ per starting door at 40 across the whole panel. Each is the position within a gap of length 2000.
 
-The first gateway and echoed label are native readings. The halfway placement, common turn length and equal transfer time are still hypotheses. An independent measure of the gap at 40 could distinguish other placements inside the same third of the turn. This timing example supplies neither a metric distance nor a gravitational delay.
+The **exact allowed positions in this family** are
+
+$$
+500+d<x<1000+d,\qquad 2d<y_0<2000,\qquad
+0<y_1,y_2<2000.
+$$
+
+**Necessity.** The two opposing chains above give $5000<6000-x+d$ and $5500>6000-x+d$. At door 0 a working payment from 40 reaches 23, which pays back after receiving it. The receipt at 40 is in that same turn, so $2d<y_0$. For instance, with ordinary priority, empty sources, no pulse and starting doors $(0,1,0,2,1,1,0,0)$, entry 9 at 40 reaches entry 5 at 23. Entry 6 at 23 reaches entry 10 at 40, counting from one. The remaining bounds follow from the local order. A corresponding return to 19 requires $2d<x$, already implied on this interval.
+
+**Sufficiency.** Each setting uses just one of the three $y$ values. At $d=0,500$ take both limits of $x$ and both limits of that $y$. The replay exhibits weak assignments at all eight corners and a strict one at $(d,x,y)=(200,1000,1000)$. Every interior point is a convex combination with positive weight on this strict witness. All date equalities are affine, so interpolation preserves every payment and makes each local order strict. Interior service times can differ between runs.
+
+**One common convention.** If 19 must use the same $x$ for *every* possible $d$ in this range, taking the two limits forces $x=1000$. That recovers its midpoint conditional on this additional requirement. At 40 the middle third stays completely free. A single realized delay does not justify imposing robustness over the whole interval. The upper limit 500 was proved with the midpoint at 19. We make no exclusion above 500 when $x$ can change.
+
+## Which prediction survives?
+
+At 40 with starting door 1 the gap to the next working payment can be anywhere in the middle third of a turn. In the [pulsed echo test](../arrival/README.md) remove both endpoint waits using the last eligible dispatches. The replay checks the sums of the two legs in either orientation,
+
+$$
+L_1=3T+x+(2000+y_1),\qquad L_2=4T+x+(2000+y_1).
+$$
+
+The midpoint example gives $11T/3$ and $14T/3$. With one calibration across paired runs the extra duration is **exactly one turn**, wherever the two receipts fall in the allowed region. Even if only $y_1$ varies between runs, the excess lies strictly between $2T/3$ and $4T/3$. Both bounds are sharp since the two positions can approach opposite ends independently. The ten link times sum to $10d$ in each case. Relay service can account for the entire difference.
+
+The gateway and echoed label are native readings. Regular issues, a common period, the alignment and equal transfer times remain hypotheses. An independent measurement of the gap at 40 could distinguish the surviving placements. This example supplies neither a metric distance nor a gravitational delay.
 
 Run `python3 -IBS check.py` here. With the model dependencies run `python -IB acquire.py` to reproduce the stopped records.

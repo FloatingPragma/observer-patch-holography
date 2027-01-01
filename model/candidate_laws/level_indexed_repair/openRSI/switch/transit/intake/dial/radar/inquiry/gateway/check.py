@@ -119,6 +119,21 @@ def certificate():
             assert turns(books[7])[2] == 7
 
 
+def shift_receipts(dates, book, delta):
+    return [t + (delta if op >= 3 else 0) for op, t in zip(book, dates, strict=True)]
+
+
+def phase_region(books, paid, dated, hand):
+    # Keep the same issue dates. The only changes are the two receipt offsets.
+    for d in (0, 500):
+        for x in (500 + d, 1000 + d):
+            left = shift_receipts(dated[0], books[0], x - 1000)
+            for y in (2 * d if hand == 0 else 0, 2000):
+                right = shift_receipts(dated[7], books[7], y - 1000)
+                R["witness"](books, paid, d, 0, clocks={0: left, 7: right})
+    R["witness"](books, paid, 200, 1, clocks=dated)
+
+
 def echo(dated, row, paid, books):
     # Reuse measured k,j,n and last dispatches, with the clock read independently.
     _, pair, _, _, m, source, _, _, views = row
@@ -129,17 +144,25 @@ def echo(dated, row, paid, books):
     k = 53 - incoming[2]
     j = bisect_left(outgoing, k) + 1
     n = bisect_left(incoming, j) + 1
-    spans = []
+    endpoints = []
     for u, r, v, s in ((home, k, far, j), (far, j, home, n)):
         start = paid[u][r - 1][0]
         t = dated[u][start]
         latest = max(D["options"](paid, u, r, v, s))
         work = [x for x in turns(books[u]) if x > start]
-        sent = dated[u][work[latest - 1]]
+        endpoints.append((u, work[latest - 1], v, paid[v][s - 1][0]))
         if v == home:
             assert dated[u][work[0]] - t == (3000 if u else 5000)
-        spans.append(dated[v][paid[v][s - 1][0]] - sent)
-    assert sum(spans) == (22000 if source == pair[0] else 28000)
+    # Every duration is affine in the receipt position. Test both extremes.
+    assert [next(t for t in books[u] if t < 3) for u in (0, 7)] == [0, 1]
+    for x in (500, 1000, 1500):
+        for y in (0, 1000, 2000):
+            reading = {
+                0: shift_receipts(dated[0], books[0], x - 1000),
+                7: shift_receipts(dated[7], books[7], y - 1000),
+            }
+            total = sum(reading[v][r] - reading[u][i] for u, i, v, r in endpoints)
+            assert total == 20000 + x + y + 6000 * int(source != pair[0])
 
 
 def held():
@@ -155,7 +178,7 @@ def check():
     certificate()
     success = Counter()
     fails = Counter()
-    short = 0
+    short = Counter()
     prior = set()
     new = set()
     trials = iter(B["load"]())
@@ -169,9 +192,7 @@ def check():
         assert bit == int(pr)
         start = 6000 * int(first == 19)
         dated = clocks(b, 5000 - 2000 * a + 500 * bit - start)
-        # The same two weak endpoints and a single strict interior point.
-        for d in (0, 500, 200):
-            R["witness"](b, paid, d, int(d == 200), clocks=dated)
+        phase_region(b, paid, dated, z)
         success[menu] += 1
         if menu == "exchange":
             continue
@@ -179,8 +200,9 @@ def check():
             row = next(trials)
             assert b == tuple(map(bytes.fromhex, row[7]))
             echo(dated, row, paid, b)
-        if a == 0 and R["short"](paid, [turns(book) for book in b], 0):
-            short += 1
+        for u, hand in ((0, a), (7, z)):
+            if hand == 0 and R["short"](paid, [turns(book) for book in b], u):
+                short[u] += 1
         old = clocks(b, 3000 + 1000 * (z - a) - start)
         try:
             R["witness"](b, paid, 200, 1, clocks=old)
@@ -194,7 +216,8 @@ def check():
                 fails[menu] += 1
             else:
                 raise
-    assert short > 0 and next(trials, None) is None
+    assert short[0] > 0 and short[7] > 0 and next(trials, None) is None
+    print("Prompt returns when the working door is third", short)
     assert success == {
         "rotations": 360,
         "echo": 240,
