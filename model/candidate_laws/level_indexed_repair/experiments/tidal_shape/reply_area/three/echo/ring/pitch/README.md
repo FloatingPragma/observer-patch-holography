@@ -25,6 +25,8 @@ The new panel includes unmodified openings at seeds 1485 and 1486 and two target
 
 **Control.** Apply the same rule to $D^2$ on both copies. In 136 of 2,187 opening pairs the leading bin changes from 11 to 9 instead of the predicted 14. The rule misses 2 of 32 earlier pairs and 6 of 16 new pairs, including both priorities at unmodified bounded Level 202 seed 1486.
 
+[A decay test](transfer/README.md) fits the first four correlations exactly. Later readings rule out all positive mixtures of decay rates on that clock.
+
 ## How much must 8 remember?
 
 In the [counting model](../read.py) use the supplied cyclic door orders and enumerate all $3^6$ common openings apart from the sponsor, which pays every door, and all three new worker openings. Allow every starting position in the original repeating cycle. **27 consecutive signed readings suffice to predict the new signed bin.** With only 26, identical histories can lead to 18 or 23. With the sign erased, 39 readings suffice for that same signed prediction and 38 can still tie. These are follow-up bounds for a lookup using the entire ordered prefix. They do not repair the squared peak rule.
