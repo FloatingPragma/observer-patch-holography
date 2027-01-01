@@ -6,6 +6,7 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [Ten buyers on a complete sphere](sphere/TEN.md) | A scheduled sequence of single grants visits every Level 0 pattern once. Up to 828 grants reach any chosen pattern directly. | The short route preserves last doors. Earlier payment histories can differ. Nine fixed sites preserve a parity. |
 | [Joint readings on the sphere](sphere/README.md) | On the cold panel nine of 15 signs disagree with the product prediction. [Two orders](sphere/ORDER.md) recover every hidden pair from exterior counts. | Complete Level 0, supplied grant boundaries. The exact two-order prediction needs no uniform sampling. |
 | [Selecting the 144 weights](mixtures/SELECTION.md) | Two joint reports, measured counts and 41 successive report pairs suffice. Short cycles have the same count responses. | Stationarity and both covariances are measured on the full tours. Forty pairs can leave a nonuniform alternative. |
 | [Seven entries later](mixtures/SEVEN.md) | After clearance W identifies E’s neighbour from a 27-unit purchase regardless of earlier funding. | Sharp for one integer batch on a fresh book with no signal of the end. |
@@ -53,6 +54,8 @@ python3 -IBS receipts.py
 python3 -IBS phase_cuts.py
 python3 -IBS forecast.py
 python3 -IBS buyer.py
+python3 -IBS sphere/registers.py
+python3 -IB sphere/schedule.py
 python3 -IBS sphere/reports.py
 python3 -IBS sphere/witnesses.py
 python3 -IBS sphere/order.py

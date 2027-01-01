@@ -4,6 +4,8 @@
 
 On the ordinary stock-four preparation, observers 32 and 33 report their collector doors together **more often** than the product of their separate frequencies. The proposed rule from their two mean responses predicts **less often**. The sign disagrees on nine of fifteen pairs in this finite experiment, including distinct homes. A [different measurement by four neighbours](ORDER.md#on-one-running-bank) predicts both hidden reports on every tested bank, without assuming a sampling distribution.
 
+**Which preparation gives the predicted covariance?** A [schedule with ten buyers](TEN.md) visits every allowed pattern once. Nine buyers leave a detectable parity unchanged.
+
 ## The prediction being tested
 
 Use all 38 working registers at Level 0, placement 1. At the supplied clearance each worker holds one resident unit. At 32 through 37, door 1 goes to the collector. Let $X_i$ indicate that this was $i$’s last issue. On a copy give $i$ one extra unit and count the additional issues at $j$ through clearance. Let $C_{ij}$ be their mean over the same opening list. All counts use the named worker’s own book. At an unfunded worker they also equal additional receipts. No time per issue or receipt is assumed.

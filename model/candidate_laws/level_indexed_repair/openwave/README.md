@@ -14,6 +14,8 @@
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
 
+**Which controlled sampling gives the product prediction (OW-26)?** On Level 0 [a schedule at ten sites](../openRSI/community/sphere/TEN.md) gives the full table. Every fixed set of nine misses at least half the patterns from a single start. The sampling rule for an unprepared history is still open.
+
 **Does the product of the measured responses predict both reports (OW-26)?** On the [whole Level 0 sphere](../openRSI/community/sphere/README.md) nine of 15 signs disagree on the ordinary panel. [The two payment orders](../openRSI/community/sphere/ORDER.md) recover the missing reading on every tested bank. This tests a sampling premise of the work calculation.
 
 **Which sampling gives the work section (OW-26)?** [Two exit comparisons](../openRSI/community/mixtures/SELECTION.md) and stationarity checked with 41 report pairs force uniform weights. The shorter tours reproduce the same mean count responses and fail the joint test. [W’s 27-unit purchase](../openRSI/community/mixtures/SEVEN.md) identifies the opening on either tour. The physical area calibration is still open.

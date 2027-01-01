@@ -63,6 +63,7 @@ def main():
     run("community/phase_cuts.py")
     run("community/forecast.py")
     run("community/buyer.py")
+    run("community/sphere/registers.py")
     run("community/sphere/reports.py")
     run("community/sphere/witnesses.py")
     run("community/sphere/order.py")
@@ -82,6 +83,7 @@ def main():
     run("community/path/check.py")
     run("community/path/tally/check.py")
     if not args.offline:
+        run("community/sphere/schedule.py")
         run("community/sphere/acquire.py")
         run("community/sphere/continuous.py")
         run("community/mixtures/tour.py")

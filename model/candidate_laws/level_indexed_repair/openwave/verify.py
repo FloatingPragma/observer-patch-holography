@@ -105,6 +105,7 @@ def run():
         "../openRSI/community/phase_cuts.py",
         "../openRSI/community/forecast.py",
         "../openRSI/community/buyer.py",
+        "../openRSI/community/sphere/registers.py",
         "../openRSI/community/sphere/reports.py",
         "../openRSI/community/sphere/witnesses.py",
         "../openRSI/community/mixtures/selection.py",
