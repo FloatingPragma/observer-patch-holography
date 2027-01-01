@@ -245,3 +245,4 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     R["main"](check)
+    run_path(str(RACE / "durations.py"))["check"]()

@@ -299,6 +299,8 @@ def check():
     run_path(str(HERE / "inquiry/arrival/orders.py"))["check"]()
     run_path(str(HERE / "inquiry/arrival/ledger.py"))["check"]()
     run_path(str(HERE / "inquiry/arrival/flip.py"))["check"]()
+    for name in ("contrast", "side", "spans", "threshold"):
+        run_path(str(HERE / f"inquiry/arrival/{name}.py"))["check"]()
 
 
 if __name__ == "__main__":
