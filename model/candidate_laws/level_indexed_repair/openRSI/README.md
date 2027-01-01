@@ -34,6 +34,8 @@
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
+**What is the price of identifying a return?** [An early payment or silence](community/path/turn/README.md) lets P and H turn all four signals for six or eight units. With both orders possible on Z− the sharp worst first cost is ten.
+
 **Can a single release supply the frequencies?** [A counts entrances from P](community/path/README.md) and sees all 21 door triples once per tour. Seven attempts, scored for a reply or its absence, let A predict C’s numbered door when reached. Every receipt taken together would give different weights.
 
 **Can exterior observers recover the preparation without a prior?** On two L+ and one Z+ enrollment [two added settings](community/IDENTIFY.md) predict J's comparison at receipt six. Three determine all 64 frequencies. Both bounds are tight for fixed direct settings with one registered writer.
