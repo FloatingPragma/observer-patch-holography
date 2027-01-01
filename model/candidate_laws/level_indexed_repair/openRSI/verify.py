@@ -80,6 +80,7 @@ def main():
     run("community/forecast.py")
     run("community/buyer.py")
     run("community/paired/weights.py")
+    run("community/paired/exterior.py")
     run("community/paired/entry.py")
     run("community/paired/predict.py")
     run("community/sphere/buyers.py")
@@ -106,6 +107,7 @@ def main():
     run("community/path/tally/check.py")
     if not args.offline:
         run("community/sphere/two_native.py")
+        run("community/paired/date_exterior.py")
         run("community/paired/acquire.py")
         run("community/sphere/schedule.py")
         run("community/sphere/acquire.py")
