@@ -36,7 +36,7 @@ def pair(source, emitters, reverse):
     return dict(opening18=start,shots=shots,journal18=full.get("18",""))
 
 
-def acquire(sequences=None):
+def acquire(sequences=None, *, follow=None):
     if sequences is None:
         sequences = {"/".join(map(str, emitters)): emitters for emitters in D["PAIRS"]}
     frozen = json.loads((HERE/"forecast.json").read_text())
@@ -63,6 +63,8 @@ def acquire(sequences=None):
             else:
                 key, = [k for k,v in profiles["cases"].items() if v["funding"]==admission]
                 assert science == profiles["cases"][key]["science"]
+            if follow is not None:
+                follow(source, P["DESIGN"]["FLIGHTS"]["label"](case), reverse)
             scenarios = {}
             for name, emitters in sequences.items():
                 run = pair(source,emitters,reverse)
