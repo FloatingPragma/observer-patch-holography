@@ -8,7 +8,7 @@
 
 Give each observer six constant nonnegative increments, three for receipts $a$ and three for issues $b$ on gateways 0, 1 and 7 in that order. Use $X$ for 7 and $Y$ for 18. At every journal event sum the increments through that event plus a local origin. Require each payment to arrive strictly after issue. A **common** increasing conversion of these sums to optical dates leaves all comparisons unchanged. The increments include any constant conversion of units. No price is attached to admitting a grant.
 
-This tests the common-rate branch of the [interval clock proposition](THIRD.md#why-four-changes-are-decisive). When the optical rates agree as functions of optical date, integrating the reciprocal gives one index up to additive offsets. Three shared rate equalities suffice for quadratic rates. The comparison here assumes the common conversion. The earlier exclusion with separate quadratic rates used equal weights within a kind of entry. Independently varying rates together with gateway prices remain open.
+This tests the common-rate branch of the [interval clock proposition](THIRD.md#why-four-changes-are-decisive). When the optical rates agree as functions of optical date, integrating the reciprocal gives one index up to additive offsets. Three shared rate equalities suffice for quadratic rates. The comparison here assumes the common conversion. The earlier exclusion with separate quadratic rates used equal weights within a kind of entry. [Longer histories](CURVATURE.md) also exclude separate quadratic rates with fixed gateway prices even when only receipts are dated.
 
 ## What the direct payments require
 
