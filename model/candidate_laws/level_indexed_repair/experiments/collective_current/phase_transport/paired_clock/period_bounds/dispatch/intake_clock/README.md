@@ -135,3 +135,6 @@ and a free issue have the same physical price. It leaves the
 open.
 
 Run `python3 -IBS clock.py` here with Python 3.11 or later.
+
+[Timing a direct reply](ECHO.md) applies these clocks to four marked
+round trips, including a change of issue rank at fixed contact.

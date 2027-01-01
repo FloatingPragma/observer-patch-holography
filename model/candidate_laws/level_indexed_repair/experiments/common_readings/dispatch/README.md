@@ -78,3 +78,8 @@ The [full replay](read.py) checks the retained JSON, including every alternative
 [Reversing receiving priority](REORDER.md) moves 22,501 of the 26,608
 indirect return positions. Every first returning intake is unchanged,
 and the original signed books predict every new position.
+
+[Tracing each launch](LAUNCH.md) separates the wait for Ada to send
+from the later traffic. Reversal changes the first successful issue
+4,379 times. The newest Ada credit by the close of the partner’s
+intake gives a stable comparison on every call.

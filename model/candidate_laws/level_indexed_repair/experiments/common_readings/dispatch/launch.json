@@ -1,0 +1,267 @@
+{
+  "bea": {
+    "ordinary": {
+      "calls": 3338,
+      "later_reply": 6,
+      "later_reply_group": 6,
+      "later_turn": 39
+    },
+    "reversed": {
+      "calls": 3338,
+      "later_reply": 66,
+      "later_reply_group": 6,
+      "later_turn": 47
+    }
+  },
+  "changed": {
+    "ada_receipt": 22501,
+    "closing_issue": 3038,
+    "first_issue": 4379,
+    "first_mark": 1545,
+    "partner_receipt": 15514
+  },
+  "examples": {
+    "2439": {
+      "first_eligible": 2442,
+      "first_issues": [
+        2443,
+        2446
+      ],
+      "newest": 2444,
+      "ordinary": [
+        2446,
+        2444
+      ],
+      "partner": 25,
+      "return_start": 2451,
+      "reversed": [
+        2443,
+        2441
+      ]
+    },
+    "2687": {
+      "first_eligible": 2690,
+      "first_issues": [
+        2692
+      ],
+      "newest": 2689,
+      "ordinary": [
+        2692,
+        2689
+      ],
+      "partner": 25,
+      "return_start": 2697,
+      "reversed": [
+        2692,
+        2689
+      ]
+    }
+  },
+  "ordinary": {
+    "calls": 26608,
+    "closing_several_issues": 3477,
+    "first_issue_absent": 8734,
+    "later_credit": 8483,
+    "later_issue": 9972,
+    "receipt_several_issues": 3014,
+    "receipt_several_paths": 7675,
+    "several_hits": 3121,
+    "several_issues": 4770,
+    "several_marks": 1563,
+    "several_paths": 9583
+  },
+  "reversed": {
+    "calls": 26608,
+    "closing_several_issues": 3477,
+    "first_issue_absent": 8734,
+    "later_credit": 7600,
+    "later_issue": 10958,
+    "receipt_several_issues": 4098,
+    "receipt_several_paths": 8890,
+    "several_hits": 3121,
+    "several_issues": 4770,
+    "several_marks": 1563,
+    "several_paths": 9583
+  },
+  "spans": {
+    "close": {
+      "8": [
+        4,
+        22
+      ],
+      "25": [
+        1,
+        12
+      ],
+      "32": [
+        7,
+        52
+      ],
+      "50": [
+        6,
+        39
+      ],
+      "151": [
+        13,
+        106
+      ],
+      "194": [
+        11,
+        72
+      ],
+      "200": [
+        10,
+        88
+      ],
+      "781": [
+        16,
+        120
+      ]
+    },
+    "ordinary": {
+      "8": [
+        4,
+        22
+      ],
+      "25": [
+        1,
+        12
+      ],
+      "32": [
+        7,
+        52
+      ],
+      "50": [
+        6,
+        39
+      ],
+      "151": [
+        13,
+        108
+      ],
+      "194": [
+        11,
+        72
+      ],
+      "200": [
+        10,
+        88
+      ],
+      "781": [
+        16,
+        120
+      ]
+    },
+    "reversed": {
+      "8": [
+        4,
+        22
+      ],
+      "25": [
+        1,
+        12
+      ],
+      "32": [
+        7,
+        52
+      ],
+      "50": [
+        6,
+        39
+      ],
+      "151": [
+        13,
+        106
+      ],
+      "194": [
+        11,
+        72
+      ],
+      "200": [
+        10,
+        90
+      ],
+      "781": [
+        16,
+        120
+      ]
+    }
+  },
+  "waits": {
+    "close": [
+      6713,
+      6660,
+      6512,
+      1633,
+      1502,
+      1406,
+      513,
+      487,
+      461,
+      174,
+      156,
+      148,
+      57,
+      56,
+      53,
+      24,
+      20,
+      20,
+      4,
+      4,
+      3,
+      1,
+      1
+    ],
+    "ordinary": [
+      6759,
+      6702,
+      6545,
+      1628,
+      1497,
+      1399,
+      500,
+      474,
+      448,
+      163,
+      144,
+      135,
+      52,
+      51,
+      48,
+      20,
+      16,
+      16,
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    "reversed": [
+      7074,
+      6996,
+      6814,
+      1409,
+      1277,
+      1177,
+      434,
+      413,
+      391,
+      150,
+      132,
+      125,
+      49,
+      48,
+      45,
+      23,
+      19,
+      19,
+      4,
+      4,
+      3,
+      1,
+      1
+    ]
+  }
+}

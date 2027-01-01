@@ -110,3 +110,9 @@ opportunity permits one proposed price rule for all 85 readers. In the
 [driven comparison](leaf_clock/README.md) W can count every completed
 window at N from its own words. Locating each cut also takes information
 about the particular run.
+
+## Separating launch, reply and work
+
+* [Complete Level 4](../../../../../common_readings/dispatch/LAUNCH.md) identifies which outgoing payment can set the first qualifying mark. Use the latest mark by intake close for the comparison across priorities.
+* [Direct returns on mask 28](intake_clock/ECHO.md) show how timing from an issue changes the inferred delay after subtracting the other reader’s wait.
+* [The six job bills](outlet_value/README.md) rule out interpreting either signal as a conserved outlet price with equally valued worker grants.

@@ -143,3 +143,20 @@ def test_priority_transfer():
     assert data['possible'] == {'1': 4054, '2': 6666, '3': 15888}
     assert data['shift'] == {'-1': 115, '0': 4107, '1': 6551, '2': 15835}
     assert rows['25']['example'] == [2432, 2433, 2448, 2450, 2448, 2450]
+
+
+def test_outgoing_issue():
+    launch = json.loads((LEVEL4 / 'launch.json').read_text())
+    assert launch['changed']['first_issue'] == 4379
+    assert launch['changed']['first_mark'] == 1545
+    assert sum(launch['waits']['close']) == 26608
+    assert len(launch['waits']['close']) == 23
+    assert launch['ordinary']['first_issue_absent'] == 8734
+
+
+def test_reply_wait():
+    assert run_path(str(LEVEL202 / 'intake_clock/echo.py'))['check']() == (12, 40)
+
+
+def test_conserved_price():
+    assert run_path(str(LEVEL202 / 'outlet_value/check.py'))['check']() == 9224
