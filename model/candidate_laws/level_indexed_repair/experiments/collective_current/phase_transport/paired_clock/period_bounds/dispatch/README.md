@@ -103,3 +103,10 @@ circuits preserves P and Z’s whole operation books while reversing the
 duration comparison forced by equal fourteen-receipt windows at N.
 [Two finished books](exterior_clock/PAIR.md) including W can recover
 their paid positions at each cut.
+
+On the [free service](intake_clock/README.md) four payments reveal an
+empty intake that U's local operation count missed. Counting that
+opportunity permits one proposed price rule for all 85 readers. In the
+[driven comparison](leaf_clock/README.md) W can count every completed
+window at N from its own words. Locating each cut also takes information
+about the particular run.

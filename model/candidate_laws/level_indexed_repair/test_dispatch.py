@@ -109,3 +109,13 @@ def test_swapped_tours():
     assert ab[0][33363969][1] == (292, 339, 340)
     assert ba[0][33363969][1] == (292, 311, 312)
     assert ab[1] == ba[1]
+
+
+def test_inferred_empty_intake():
+    check = run_path(str(LEVEL202 / 'intake_clock/clock.py'))['check']
+    assert check() == (21312, 19)
+
+
+def test_single_neighbour():
+    run_path(str(LEVEL202 / 'leaf_clock/check.py'))['check']()
+    run_path(str(LEVEL202 / 'leaf_clock/marked.py'))['check']()
