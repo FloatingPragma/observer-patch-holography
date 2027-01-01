@@ -6,6 +6,8 @@ The shortest nonempty restoring lists have six grants. Of 211 such lists, **exac
 
 [Eleven native banks](local.json.gz) · [Classification and replay](local.py) · [Longer survey read in both directions](BLIND.md)
 
+[Without the surveys](PASSIVE.md) even the four books together can leave three different registered prices at one terminal issue. The path still has a unique reconstruction.
+
 ## Local decoding
 
 At Level 2, seed 2026, reversed priority, the warm-up 7,7,33,33,65,65 leaves the next doors at 0000 and writes six entries at 0. The observer knows that warm-up, the door chart and the fixed survey. Withhold the science list, purchase boundaries, number of purchases, funding, collector and every other observer's book. The end of the book is the end of a complete survey.
