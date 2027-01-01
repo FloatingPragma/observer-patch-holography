@@ -135,8 +135,56 @@ def sharp(edges, a, d):
             assert min(left, 4*middle-left-right, right) >= 0
 
 
+def transferable(panel):
+    """Use one list of tick lengths per home. Origins may change on each copy."""
+    def limiting(q):
+        return ((1, 14-2*q, 14, 16, 18, 18+2*q, 20+2*q),
+                (16, 22, 20+q, 18+2*q),
+                (*range(21), 20+q, 20+2*q, 21+2*q))
+
+    # Integer example strictly inside every order cone. Spread at most four.
+    interior = ((17, 94, 214, 244, 274, 388, 418),
+                (242, 338, 362, 386),
+                (*range(0, 315, 15), 360, 420, 435))
+    for dates_at_home in interior:
+        gaps = [b-a for a, b in zip(dates_at_home, dates_at_home[1:])]
+        assert 0 < max(gaps) <= 4*min(gaps)
+
+    for key in panel.runs:
+        words = histories(panel, key, OTHER)
+        batch = dict(panel.batch(key, 2, 27))
+        skip = []
+        for u, full in zip(OTHER, words):
+            tail = bytes.fromhex(batch[panel.index[u]])
+            assert full.endswith(tail)
+            skip.append(sum(d >= 3 for d in full[:-len(tail)]))
+        assert skip[1:] == [0, 0] and skip[0] in (0, 1)
+        edges = {(a, b): [(i+skip[a], j+skip[b]) for i, j in pairs]
+                 for (a, b), pairs in orders(panel, key, OTHER).items()}
+        if key == "012":
+            assert (3, 13) in edges[0, 2] and (21, 2) in edges[2, 1]
+            assert (4, 6) in edges[1, 0]
+        if key == "blank":
+            assert (17, 1) in edges[2, 1] and (22, 3) in edges[2, 1]
+            assert (1, 3) in edges[1, 0] and (6, 23) in edges[0, 2]
+
+        # A cycle with nonnegative total required shift prevents strict origins.
+        # For weak comparisons only a strictly positive cycle prevents a fit.
+        for points, strict in ((interior, True), (limiting(Fraction(7, 2)), False),
+                               (limiting(4), False)):
+            cost = {(a, b): max(points[a][i-1]-points[b][j-1] for i, j in pairs)
+                    for (a, b), pairs in edges.items() if pairs}
+            for size in (2, 3):
+                for homes in permutations(range(3), size):
+                    path = list(zip(homes, homes[1:]+homes[:1]))
+                    if all(edge in cost for edge in path):
+                        total = sum(cost[edge] for edge in path)
+                        assert total < 0 if strict else total <= 0
+
+
 def check():
     panel = LAB["Panel"]()
+    transferable(panel)
     matched(panel)
     assert CASES.keys() == panel.runs.keys()
     for key, (x, *witness) in CASES.items():

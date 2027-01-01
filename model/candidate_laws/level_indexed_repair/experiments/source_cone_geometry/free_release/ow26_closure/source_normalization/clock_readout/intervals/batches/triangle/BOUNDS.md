@@ -85,3 +85,53 @@ The positive root of the equality is a strict lower bound. To see it is sharp, t
 Both slopes are positive. Their ratio is $r$ since $2(N-r^2)=hr(2r+r^2)$. The W and V ticks also have ratio $r$. To verify every other path, bracket the root between successive thousandths by exact substitution. Each later label minus earlier label is a polynomial $p$ of degree at most two in $r$. At the ends $l,u$ and midpoint $m$, the check verifies $p(l),p(u),4p(m)-p(l)-p(u)\ge0$. These are the coefficients in the nonnegative basis $(1-t)^2,t^2,t(1-t)$ with $r=l+t(u-l)$. So every weak comparison holds at the root.
 
 As before, mix in a vanishing fraction of any strict ordering. All within-home tick lengths remain positive and their ratios approach the table limits. No strict fit attains the limit. The spread applies to these receipt labels in a common coordinate. It cannot say which observer's physical clock runs differently or what caused the differences.
+
+## One clock rule across all 15 preparations
+
+A different question gives a stronger bound. Can each home use **one list of positive tick lengths indexed by its own receipt number since formation**, whatever the preparation? Let the three origins change independently on every copy. Test only paths within the uninterrupted batch as before. An observer may use a different list from its neighbours. A list cannot depend on the preparation, payer, prior issue record or a laboratory mark. This tests a particular class of clocks.
+
+Let $r$ be the largest within-home ratio of longest to shortest tick. Then
+
+$$
+r>1+\sqrt{7}\simeq 3.646 .
+$$
+
+This limit is sharp for the entire menu. It already follows from **two** openings. The index convention matters. On direct ABC, U has one receipt before the batch. On blank it has none. V and W start the batch with no receipts on either. All indices below count from formation.
+
+| Opening | Paths inside the batch |
+|---|---|
+| Direct ABC | $U_3<W_{13},\quad W_{21}<V_2,\quad V_4<U_6$ |
+| Blank | $W_{17}<V_1<U_3,\quad W_{22}<V_3,\quad U_6<W_{23}$ |
+
+Translate the origins however needed on each copy. The span $X=U_6-U_3$ stays the same, as do the three successive V ticks $a,b,c$. Write $P,Q,R,S$ for the W gaps between successive members of the list $13,17,21,22,23$. Use the shortest W tick as unit. Then $P,Q\ge4$ and $R,S\le r$.
+
+Direct ABC gives $X>P+Q+b+c$. On blank, $X<Q+R+S$ and $X<a+b+S$. Comparing the first bound with each of the other two gives
+
+$$
+4+2a/r\le P+b+c<R+S\le 2r,\qquad
+8\le P+Q<a-c+S\le (1-1/r)a+r .
+$$
+
+Thus $a<r(r-2)$ and $8<r^2-2r+2$, as claimed. This argument needs only the indicated common spans. It never compares an absolute date on one copy with a date on the other.
+
+### Attaining the limit with weak comparisons
+
+Put $q=1+\sqrt7$. Before choosing origins, give the three observers these labels in receipt order.
+
+| Home | Labels |
+|---|---|
+| U | $1,\ 14-2q,\ 14,\ 16,\ 18,\ 18+2q,\ 20+2q$ |
+| V | $16,\ 22,\ 20+q,\ 18+2q$ |
+| W | $0,1,\ldots,20,\ 20+q,\ 20+2q,\ 21+2q$ |
+
+The ratio at U is $2q/2$, at V it is $6/(q-2)=q$ and at W it is $q$. The [check](clocks.py) verifies the existence of origins independently for each opening at both $q=7/2$ and $q=4$. For each ordered pair take the largest required origin shift. No two- or three-home cycle has positive total. The labels are affine in $q$, so interpolating the origins gives a weak fit at the desired root.
+
+A **single** strict fit across all openings is needed for sharpness. Use the same three lists on every copy, again allowing separate translations.
+
+| Home | Strict example |
+|---|---|
+| U | $17,94,214,244,274,388,418$ |
+| V | $242,338,362,386$ |
+| W | $0,15,30,\ldots,300,360,420,435$ |
+
+Now every cycle present on each copy has negative total. Mix any small positive fraction of this example into the weak fit, including the corresponding translations. Strict comparisons hold on all openings and the largest ratio tends to $q$. The example is a control. A clock rule independent of the source can explain the entire set of orders. Different lower bounds on different preparations alone therefore do not establish that the source changed the rate of a physical clock.

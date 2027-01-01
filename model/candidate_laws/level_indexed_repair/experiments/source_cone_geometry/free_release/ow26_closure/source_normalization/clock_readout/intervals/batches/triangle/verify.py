@@ -12,7 +12,7 @@ PRED = run_path(str(HERE / "predict.py"))
 LAB = PRED["LAB"]
 
 
-def check_registration(panel, case, key):
+def check_history(panel, case, key):
     # The registered pair is now 8 and C. Check that the signed record is unchanged.
     for phase in ("formation", "pulse"):
         assert case[phase] == panel.source["cases"][key][phase]
@@ -23,6 +23,10 @@ def check_registration(panel, case, key):
     for cut, label in ((4, "before"), (5, "after")):
         assert case[label] == [LAB["PEER"]["OLD"]["project"](parts[:cut], reader, peer)
                                for reader, peer in ((8, LAB["C"]), (LAB["C"], 8))]
+
+
+def check_registration(panel, case, key):
+    check_history(panel, case, key)
     a, b = case["before"]
     x, y = case["after"]
     assert (len(a), len(b), len(x), len(y)) == (1, 2 if key == "1" else 3, 16, 8)

@@ -244,6 +244,10 @@ def test_w_three_clocks_and_simultaneous_grants():
            / "source_normalization/clock_readout/intervals/batches/triangle")
     verify = run_path(str(lab / "verify.py"))
     assert verify["check"]() == (957, 9480)
+    span = run_path(str(lab / "span.py"))
+    assert span["check"]() == (15, 14)
+    with pytest.raises(ValueError):
+        span["reading"](8, [0]*15)
     clocks = run_path(str(lab / "clocks.py"))
     assert clocks["check"]() == 8
 

@@ -43,9 +43,16 @@ def capture(width, reverse, mode):
                 for j, i in enumerate((0, bank.a.bea))]
 
     result = {}
-    menu = (("1", 25),) if mode == "third" else ((TEST["FIRST"], 7), (TEST["SECOND"], 2))
-    for key, source in menu:
-        begin, formed = rig["source_bank"]([source])
+    menu = {"1": [25]} if mode == "third" else {TEST["FIRST"]: [7], TEST["SECOND"]: [2]}
+    if mode == "span":
+        menu = {}
+        for key, row in TEST["LAB"]["Panel"]().source["cases"].items():
+            donors = len(bytes.fromhex(row["formation"].get("2", "")))
+            direct = [u for u, bid in row["source"] if len(bid) == 1
+                      and str(u) not in row["formation"]]
+            menu[key] = [2]*donors + direct
+    for key, grants in menu.items():
+        begin, formed = rig["source_bank"](grants)
         pulse = rig["fund"](begin, [2]*3)
         once = pay(pulse, W)
         start = pay(once, W)
@@ -58,13 +65,21 @@ def capture(width, reverse, mode):
                                four=compact(base, pay(base, 2, 2, 2, 2)))
             continue
 
-        def probe(*sources):
-            return compact(base, pay(base, *sources))
-
         result[key] = dict(
             formation=formed, pulse=book(begin, pulse),
             first=book(pulse, once), second=book(once, start),
             batch=book(start, base), before=front(start), after=front(base),
+        )
+        if mode == "span":
+            first = pay(base, 2, C)
+            second = pay(first, *([25]*5))
+            result[key].update(joint=compact(base, first), later=compact(first, second))
+            continue
+
+        def probe(*sources):
+            return compact(base, pay(base, *sources))
+
+        result[key].update(
             singles=[probe(u) for u in sites],
             doubles=[probe(u, v) for u, v in combinations_with_replacement(active, 2)],
         )
@@ -73,7 +88,8 @@ def capture(width, reverse, mode):
 
 
 if __name__ == "__main__":
-    modes = {(): "responses", ("--turns",): "turns", ("--third",): "third"}
+    modes = {(): "responses", ("--turns",): "turns", ("--third",): "third",
+             ("--span",): "span"}
     flags = sys.argv[1:]
     mode = modes.get(tuple(flags[:-1] if flags[-1:] == ["--record"] else flags))
     if not __debug__ or not mode:
