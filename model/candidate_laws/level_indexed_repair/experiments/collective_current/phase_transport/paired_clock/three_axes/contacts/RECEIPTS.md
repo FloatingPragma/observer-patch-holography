@@ -210,8 +210,9 @@ that assigns comparable intervals to **every** receipt.
 
 The line is an order witness. It supplies neither a measured
 global clock nor a reconstructed spacetime. The sharp limit
-uses repetition only over the selected 24 receipts. For
-varying gaps the 2.6 bound need not be sharp. The final law
-remains open.
+uses repetition only over the selected 24 receipts. The
+[calculation allowing drift](DRIFT.md) narrows the limit at
+(1,3,4) to between 2.7165368 and 2.7165369, and covers the
+other 17 orders. The final law remains open.
 
 Run `python -IBS receipts.py` in this directory.

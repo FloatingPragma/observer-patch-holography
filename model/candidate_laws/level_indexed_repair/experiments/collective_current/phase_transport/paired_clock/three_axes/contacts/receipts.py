@@ -68,6 +68,11 @@ def check_order(books, edges, c, s, r):
             a, b = row[j]
             anchors[x, i] = a+k*period[0], b+k*period[1]
 
+    verify_order(books, edges, anchors)
+    return "steady" if steady else max(left, right)
+
+
+def verify_order(books, edges, anchors):
     # Every pair of comparable anchors must be strictly ordered.
     # An unmarked vertex carries the latest anchor in its past.
     graph = {}
@@ -83,7 +88,6 @@ def check_order(books, edges, c, s, r):
         else:
             latest[node] = prior
     assert len(latest) == sum(map(len, books.values()))
-    return "steady" if steady else max(left, right)
 
 
 def orders():

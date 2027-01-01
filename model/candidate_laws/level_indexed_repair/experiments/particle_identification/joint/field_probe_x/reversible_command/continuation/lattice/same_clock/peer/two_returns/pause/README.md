@@ -32,6 +32,7 @@ Assume a closed quantum predictor that answers the two questions sharply from a 
 | One clock, four such starting delays, adding the two-grant book | ≥ 1.780 | 31/16 |
 | One clock, fixed delay of at most eight contacts per grant, through seven grants | > 2 | 63/16 |
 | Same restriction, including the eighth grant | > 9/4 | 71/16 |
+| [Through sixteen grants](LEVELS.md), including the longer check | > 17/4 | 135/16 |
 
 The last two examples cover the repeated F grants. The [proof](PROOF.md) gives the assumptions and constructions. In particular, a clock with just eight distinguishable positions cannot freely absorb the extra phase as a timing offset. A controller that independently changes an arm remains possible at a much lower clock budget. A classical controller already does this in the [local calculation](../COUNTS.md).
 

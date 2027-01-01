@@ -72,6 +72,26 @@ def upper(rows, tilt):
     return max(scores.values())
 
 
+def separate_checks():
+    """An artificial bit can pass two separate fairness checks and improve the score."""
+    axis, ticket, results = Counter(), Counter(), {}
+    for i, setting in TURN.items():
+        answers = {}
+        for pole in (0, 1):
+            for v, x in QUERY["enroll"](i, bool(pole)):
+                y = x ^ ((setting & 2) & v)  # two first members already committed
+                for toss in (0, 1):
+                    mask = toss if i == 0 else int(i in (1, 2))
+                    bit = (x & 1) ^ int(v == 5) ^ mask
+                    axis[i] += (-1)**bit
+                    ticket[v, x, pole] += (-1)**bit
+                    answers.setdefault((y, bit), Counter())[pole] += 1
+        assert sum(a.total() for a in answers.values()) == 128
+        results[i] = sum(max(a.values()) for a in answers.values())
+    assert len(axis) == 5 and not any(axis.values()) and not any(ticket.values())
+    return results
+
+
 def private(lab, books):
     """First receipts at six private readers. No exterior access is assumed."""
     def bit(u):
@@ -116,8 +136,8 @@ def score(lab, completed):
         for i, s in TURN.items():
             won = 0
             for v, x in QUERY["enroll"](i, negative):
-                # If the first triple is disclosed and the query is 7,
-                # a reader knows the split before being told the question.
+                # If the first triple is disclosed, the buyer can combine
+                # it with the answer to query 7 to recover the split.
                 all_second = ordinary[f"{v}{x}07"]
                 opening, first = private(lab, all_second)
                 split = first ^ triple(lab, all_second)
@@ -137,6 +157,7 @@ def score(lab, completed):
 
 def check():
     rows = weights()
+    assert separate_checks() == {0: 128, 1: 96, 2: 128, 4: 112, 7: 112}
     assert rank(rows[:5]) == 4 and rank(rows) == 5
     assert [sum(t*h for t, h in zip(row, H)) for row in rows] == [0]*5 + [-F(3, 8)]
     assert dimensions(rows, [0]) == 8

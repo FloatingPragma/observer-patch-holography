@@ -67,6 +67,18 @@ def test_receipt_priorities():
                 assert bound == 1
 
 
+def test_free_drift_limits():
+    checked = run_path(str(HERE / "drift.py"))["check"]()
+    for level in (5, 202):
+        assert checked[level, 1, 3, 4] == "CR"
+        assert {k[1:] for k, v in checked.items() if k[0] == level and v == "C"} == {
+            (1, 3, 5), (1, 3, 6)
+        }
+        assert {k[1:] for k, v in checked.items() if k[0] == level and v == "R"} == {
+            (1, 4, 4), (2, 3, 4), (2, 4, 4), (3, 3, 4), (3, 4, 4)
+        }
+
+
 def test_three_reports_and_held_payers():
     reader = run_path(str(HERE / "cross.py"))
     marks = reader["compare"]()

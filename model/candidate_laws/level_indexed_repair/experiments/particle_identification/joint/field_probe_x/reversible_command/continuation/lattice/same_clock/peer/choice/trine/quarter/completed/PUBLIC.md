@@ -114,6 +114,26 @@ at a fixed straight setting are included. Consequently
  \Pr(\text{correct})\le 33/40+2d/5\le 9/10.
 \]
 
+## Why separate checks of randomness can fail
+
+Any independent coins allowed to the gate must be independent of
+the **joint** choice of input axis and ticket. This includes all
+the coins taken together. Consider a deliberately supplied bit on
+the five sharp pools. Use the low bit of x, flip it on split 5,
+then flip it again for axes 1 and 2. At axis 0 randomize the last
+flip fairly. At axes 4 and 7 omit it.
+
+The result is fair at each axis. It is also fair at every fixed
+ticket and pole when the five axes are mixed with equal weight.
+Yet it depends on their combination. In the completed protocol
+the buyer obtains the low bit of x. Knowing the axis and the extra
+bit can now reveal whether the split was 5. Counting the more
+frequent pole for each observed triple and bit gives 128, 96,
+128, 112 and 112 correct out of 128 per axis, or **9/10** overall.
+The [checker](public_record.py) counts both fairness checks and
+the scores. This violates the requirement of one common writing
+channel and shows why it matters.
+
 ## A control using private receipts
 
 The six members of the three pairs each have an initial receipt
