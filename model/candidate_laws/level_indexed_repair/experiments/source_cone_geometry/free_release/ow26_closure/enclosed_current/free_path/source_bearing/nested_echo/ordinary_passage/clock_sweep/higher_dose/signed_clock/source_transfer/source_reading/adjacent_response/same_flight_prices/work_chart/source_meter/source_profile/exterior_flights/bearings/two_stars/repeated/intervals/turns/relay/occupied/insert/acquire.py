@@ -16,15 +16,17 @@ S, A = P["S"], P["A"]
 step = A["advance_reserved"]
 
 
-def peer_sources(peer=7):
-    """Swap the indices of homes 0 and 8, keeping their physical lanes and doors."""
+def peer_sources(peer=7, *, anchor=16):
+    """Register the even anchor and peer by swapping whole homes, preserving lanes and doors."""
     a = A["prepare"](202, seed=1477)
     idx = np.arange(a.sink+1, dtype=np.int32)
-    idx[[0, 1, 16, 17]] = [16, 17, 0, 1]
+    assert anchor in (16, 52) and peer not in (0, 1, anchor, anchor+1)
+    idx[[0, 1, anchor, anchor+1]] = [anchor, anchor+1, 0, 1]
     stock = np.zeros_like(a.stock)
     stock[list(A["layers"](a))] = 1
     names = a.names.copy()
-    names[0], names[8] = names[8], names[0]
+    home = anchor // 2
+    names[0], names[home] = names[home], names[0]
     priority = a.priority[idx]
     remap = replace(a, names=names, bea=peer, sources=[int(idx[u]) for u in a.sources],
                     near=idx[a.near[idx]], priority=np.where(priority < 0, -1, idx[priority]),
@@ -39,7 +41,7 @@ def peer_sources(peer=7):
             assert not mid.settled
             step(mid, limit=1, reverse=reverse)
         step(mid, [18], reverse=reverse)
-        opened, _ = S["E"]["shot"](mid, 16, 1, reverse=reverse)
+        opened, _ = S["E"]["shot"](mid, anchor, 1, reverse=reverse)
         for case in S["P"]["DESIGN"]["CASES"]:
             label = S["P"]["DESIGN"]["FLIGHTS"]["label"](case)
             grants = {u: n for u, n in zip((5, 12, 25, 35, 27), case, strict=True) if n}
