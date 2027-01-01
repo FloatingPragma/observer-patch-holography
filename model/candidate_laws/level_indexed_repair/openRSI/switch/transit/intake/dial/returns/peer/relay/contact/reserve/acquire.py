@@ -21,7 +21,7 @@ EXTRA = run_path(str(HERE.parent / "extra.py"))
 STOPS = {69: (73, 82, 91), 96: (69, 81)}
 
 
-def capture(reverse):
+def capture(reverse, *, orders=None, reference=None):
     physical = LAB["prepare"](202, seed=1477)
     stock = np.zeros_like(physical.stock)
     stock[list(LAB["layers"](physical))] = 1
@@ -55,26 +55,30 @@ def capture(reverse):
         i = ix[int(label)]
         assert [base.credit[i], base.debit[i], base.stock[i], base.hand[i]] == value
 
-    raw = decompress((HERE.parent / "addition.json.gz").read_bytes())
-    assert (
-        sha256(raw).hexdigest()
-        == "9b7017a63574444d4ab90335e85211d15277fc893004cde1c4142e3374bcc1d9"
-    )
-    old = json.loads(raw)
-    menu = EXTRA["orders"](ROW["start"])
-    assert menu.keys() == old.keys()
+    if orders is None:
+        assert reference is None
+        raw = decompress((HERE.parent / "addition.json.gz").read_bytes())
+        assert (
+            sha256(raw).hexdigest()
+            == "9b7017a63574444d4ab90335e85211d15277fc893004cde1c4142e3374bcc1d9"
+        )
+        reference = {k: v[0] for k, v in json.loads(raw).items()}
+        orders = {
+            k: p + ((None, 54, 1),) for k, p in EXTRA["orders"](ROW["start"]).items()
+        }
+    assert orders.keys() == reference.keys()
     start = base.credit + base.debit
     result = {}
-    for label, changes in menu.items():
+    for label, changes in orders.items():
         funds = Counter({int(k): v for k, v in ROW["collar"]["grants"].items()})
-        for src, dst, units in changes + ((None, 54, 1),):
+        for src, dst, units in changes:
             if src is not None:
                 funds[src] -= units
             funds[dst] += units
         assert min(funds.values()) >= 0
         run = LAB["reserve"](base, key(funds))
         LAB["advance_reserved"](run, key(funds), limit=0)
-        original = old[label][0]["words"]
+        original = reference[label]["words"]
         rows = {}
         while not run.settled:
             before = {u: int(run.credit[ix[u]]) for u in STOPS}
