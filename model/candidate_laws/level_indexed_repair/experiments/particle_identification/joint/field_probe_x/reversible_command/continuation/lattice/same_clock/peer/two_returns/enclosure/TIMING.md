@@ -58,4 +58,18 @@ The first S reply then lasts $(1+w)/2$, the first Y reply lasts 1 and the second
 
 Changing units cannot alter the ratio. Within this family an independent measurement R of the first Y / S ratio would fix $T=15+4/R$ in these slots and predict the second Y duration $1+2/R$. Assigning each reply the same time for its single outgoing payment would put the answer into the clock. Even a successful comparison would still leave the broader equal-flight premise to test.
 
+### A third phase reading to reserve
+
+The family makes a prediction even if a probe misses whole turns. Call the three intervals above A (S114 to S115), B (Y29 to Y30) and C (Y25 to Y26 on the second placement). For every weight w,
+
+$$C=B+2A.$$
+
+Suppose the observers can transport one passive transition across all three intervals. Require the same rate in the proposed units, the same orientation and a reproducible phase zero at the first event. Let a, b and c be the unit complex responses. Multiplication adds phase, so **reserve c and predict it from the first placement alone**.
+
+$$c=b a^2,\qquad |\hat c-\hat b\hat a^2|\le 4\epsilon.$$
+
+Here each measured unit response has complex error at most $\epsilon$. The square contributes at most $2\epsilon$ by factorization, and the other readings contribute at most $\epsilon$ each. This test requires neither the transition frequency in hertz nor an unwrapped phase. A failure challenges the family together with the probe assumptions. A pass would still allow whole turns and other timing assignments.
+
+For the endpoints, equality predicts $b=a$ and doubling predicts $b=a^2$. The two error bounds are $2\epsilon$ and $3\epsilon$. They cannot both hold when $|1-\hat a|>5\epsilon$. A useful control would reverse the sense of the probe and separately bound the phase change caused by the receipt and issue themselves. An issue counter would advance once in all three intervals. These books contain no independent measurement of such a transported transition. The prediction concerns a future probe on the specified releases.
+
 Run `python3 -IBS dates.py` here. It also checks the reserved release against the independent [payment replay](read.py). The six booleans follow the order of the first table.
