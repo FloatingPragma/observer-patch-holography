@@ -25,6 +25,7 @@ def audit(sites, chart, funds, rotation, run, leaf=0):
     credit = Counter()
     known = {u: Counter() for u in (h, y)}
     seen = {u: [] for u in (h, y)}
+    carried = [0]
     lane = idle = 0
     while idle < 2:
         incoming = defaultdict(list)
@@ -48,6 +49,8 @@ def audit(sites, chart, funds, rotation, run, leaf=0):
             assert len(doors) == len(set(doors))
             for slot in sorted(doors):
                 u = chart[v][1][slot]
+                if v == h and u == p:
+                    carried.append(known[y][p])
                 credit[v] += 1
                 logs[v].append(3 + slot)
                 stock[v] += 1
@@ -60,7 +63,7 @@ def audit(sites, chart, funds, rotation, run, leaf=0):
     assert stock[-1] == run["loss"] and max(n for u, n in stock.items() if u >= 0) == 1
     assert {str(u): w.hex() for u, w in logs.items()} == run["words"]
     assert run["marks"] == [seen[y], seen[h]]
-    return sum(credit.values())
+    return sum(credit.values()), carried
 
 
 def reports(p, h, chart, run, marks):
@@ -177,7 +180,8 @@ def check():
         assert set(lab["runs"]) == {f"{n}/{r}" for n in (1, 49, 321) for r in range(3)}
         for arm, run in lab["runs"].items():
             funds, rotation = map(int, arm.split("/"))
-            seen += audit(sites, chart, funds, rotation, run)
+            count, carried = audit(sites, chart, funds, rotation, run)
+            seen += count
             if arm == "321/0":
                 assert run["words"] == ref["runs"]["free"]["words"]
                 assert run["marks"] == ref["marks"]["Yfree"]
@@ -201,6 +205,7 @@ def check():
                     and tails[k + 1] == (j + 1, 0)
                 )
                 assert p_age == 3 + int(skip)
+                assert carried[t + p_age - 1] < k == carried[t + p_age]
                 assert via == p or (via == 1728322 and skip)
                 direct[p_age, via == p] += 1
 

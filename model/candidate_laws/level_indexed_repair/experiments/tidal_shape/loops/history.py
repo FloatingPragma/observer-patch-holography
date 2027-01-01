@@ -96,9 +96,9 @@ def compare(w, row, keys):
         yield from P["intervals"](w, row, s, lambda u, i: keys.get((u, i)))
 
 
-def accept(cases, graphs, n, receipt, proof, weak=False):
+def accept(cases, graphs, n, receipt, proof, weak=False, reader=labels):
     costs, origins = proof
-    by_trial = [labels(w, n, receipt) for w, _ in cases]
+    by_trial = [reader(w, n, receipt) for w, _ in cases]
     keys = sorted(set().union(*(set(t.values()) for t in by_trial)))
     assert all(type(x) is int and x >= int(not weak) for x in costs)
     prices = dict(zip(keys, costs, strict=True))

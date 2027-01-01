@@ -121,3 +121,7 @@ def test_extra_input_and_held_return():
 
 def test_local_memory_and_the_range_of_a_receipt_ratio():
     run_path(str(HERE/"tidal_shape/loops/history.py"))["check"]()
+
+
+def test_delivered_bit_and_comparison_on_one_release():
+    run_path(str(HERE/"tidal_shape/loops/advance.py"))["check"]()

@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-27.** On two releases, 27 and 5 compare four chains of delivered payments. Each sees an interval of its own clock tucked inside another observer’s interval. The roles reverse between releases. If 5 assigns equal durations to the two matching stretches below, **one interval at 27 must outlast two others together**. The records and the clock class fix this inequality. Every ratio above one remains possible.
 
-[Two senders](PRICES.md) · [Eight preparations](HIDDEN.md) · [Proof reader](history.py) · [Integer tables](history.json)
+[With a delivered mark, nine suffice](ADVANCE.md) · [Two senders](PRICES.md) · [Eight preparations](HIDDEN.md) · [Proof reader](history.py) · [Integer tables](history.json)
 
 ## The four chains
 
