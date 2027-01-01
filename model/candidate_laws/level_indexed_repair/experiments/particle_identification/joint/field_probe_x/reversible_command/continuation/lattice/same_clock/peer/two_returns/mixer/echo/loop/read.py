@@ -9,17 +9,17 @@ ECHO = run_path(str(HERE.parent / "read.py"))
 BASE = run_path(str(HERE.parents[2] / "enclosure/dates.py"))["BASE"]
 
 
-def extension(todo, incoming, sends, ys, line, error, floor, strict):
+def extension(todo, incoming, sends, ys, line, error, floor, strict, *, period=84):
     """Solve lower bounds in order, then verify every payment and local edge."""
-    # One dispatch interval is 84 units. A strict step consumes an extra
-    # fraction smaller than 1/84 of a period across the entire graph.
+    # Dates and bounds are integral in the supplied units. Across the
+    # graph the strict steps together consume less than one such unit.
     n = len(todo) + 1
-    pins = {event: (84 * j, 84 * j) for stream in sends for j, event in stream.items()}
+    pins = {event: (period * j, period * j) for stream in sends for j, event in stream.items()}
     for m, event in ys.items():
         pins[event] = line(m) - error, line(m) + error
-    assert len(pins) == 183
+    assert len(pins) == sum(map(len, sends)) + len(ys)
     times = {}
-    before = -n * n * (84 + 1)
+    before = min(lo for lo, _ in pins.values()) * n - n * (floor * n + 1)
     for node in todo:
         u, i = node
         low, high = pins.get(node, (None, None))
@@ -86,6 +86,7 @@ def audit(lab, key, double):
         via_f(stream[30], reply)
 
     def accepts(line, error, floor=0, strict=True):
+        assert sum(map(len, sends)) + len(ys) == 183
         return extension(todo, incoming, sends, ys, line, error, floor, int(strict))
 
     if not double:

@@ -1,5 +1,7 @@
 # Can a recipient tell how long a relay waited?
 
+[A comparison without fixed delivery times](RATES.md) brackets 99 Y receipt intervals between 126 and 130 sender intervals.
+
 **2a and 2b · Level-indexed repair v0.1.** On four reserved releases Y predicted how many payments F would receive between a particular deposit and its next reply. **All 248 counts agreed.** Moving a grant changed the wait by two receipts at F. Y could read that change even though its own sequence of payment doors stayed identical. The observations measure a delay in F's local credits. The same records still allow a continuous range of travel times. The final law remains open.
 
 [Forecasts in order](PLAN.md) · [Calibration and control runs](books.json.gz) · [Two moves](double.json.gz) · [Later moves](late.json.gz) · [Reader](read.py)

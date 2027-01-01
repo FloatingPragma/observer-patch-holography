@@ -1,4 +1,5 @@
 """Cross-check the transferred clock and its limit on the Level 202 echo."""
+from fractions import Fraction
 from pathlib import Path
 from runpy import run_path
 
@@ -15,6 +16,11 @@ PACE = run_path(str(HERE / "read.py"))
 
 def test_transferred_credits_and_all_matched_flights():
     assert PACE["check"]() == (1356, 382, 248, 384531)
+
+
+def test_duration_bracket_in_the_presence_of_arbitrary_waits():
+    rates = run_path(str(HERE / "rates.py"))
+    assert rates["check"]() == (64534, Fraction(63, 64), Fraction(65, 64))
 
 
 def test_missing_calibration_does_not_drop_a_receipt():
