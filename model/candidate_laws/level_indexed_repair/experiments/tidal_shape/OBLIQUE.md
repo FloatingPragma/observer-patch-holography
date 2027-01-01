@@ -52,6 +52,10 @@ frame or propagate a bound on this term. With an angular rate
 bound $s$ in radians per unit pilot phase, the possible absolute
 error in $Y$ is at most $2s^2$.
 
+With two extra moving tips, [fourteen ranges](FIVE.md) can
+separate spin from tides even for unknown initial velocities.
+The existing six-home survey fails the motion test.
+
 The [two paths from 18](loops/README.md) test opposite senses
 on one receipt clock. The [six-observer comparison](loops/SOURCE.md)
 identifies which variation in relay timing can mask a circulation.

@@ -58,6 +58,10 @@ def test_tidal_shape_and_two_opposed_pilots():
     run_path(str(HERE/"tidal_shape/oblique.py"))["check"]()
 
 
+def test_five_free_probes_and_three_work_surveys():
+    run_path(str(HERE/"tidal_shape/five.py"))["check"]()
+
+
 def test_reversed_returns_and_fixed_source_collar():
     for file in ("read.py","source.py"):
         run_path(str(HERE/"tidal_shape/loops"/file))["check"]()
