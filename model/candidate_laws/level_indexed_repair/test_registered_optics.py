@@ -128,6 +128,11 @@ def test_three_receipt_quarter_turn():
     assert run_path(str(quarter / "check.py"))["check"]() == (1, F(5, 8), 1)
 
 
+def test_public_record_on_balanced_preparations():
+    gate = PEER / "choice" / "trine" / "quarter" / "completed"
+    assert run_path(str(gate / "public_record.py"))["check"]() == (64, 56, 64, 56, 48) * 2
+
+
 def test_quiet_gate_and_outlet_jobs():
     quarter = PEER / "choice" / "trine" / "quarter"
     peak, rates = run_path(str(quarter / "completed" / "read.py"))["check"]()
