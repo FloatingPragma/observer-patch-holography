@@ -178,3 +178,5 @@ def test_turn_cost_and_two_door_comparison():
     # Includes the separate job-bill and delayed-probe checks.
     reader = PEER / "two_returns" / "orbit" / "read.py"
     assert run_path(str(reader))["check"]() == ((2, 5152, 16), (3, 5152, 16))
+    bounds = run_path(str(reader.with_name("intervals.py")))["check"]()
+    assert bounds == (F(24, 5), F(36, 5))
