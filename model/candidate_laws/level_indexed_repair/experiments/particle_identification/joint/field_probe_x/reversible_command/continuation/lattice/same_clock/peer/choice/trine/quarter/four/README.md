@@ -6,7 +6,7 @@
 
 The laboratory supplies the source, its frequencies and the access rules. A general origin of quantum probabilities in free repair remains open.
 
-[Plan](PLAN.md) · [Signed books](books.json.gz) · [Proof and access conditions](PROOF.md) · [Seven calibration tests](CALIBRATION.md)
+[Plan](PLAN.md) · [Signed books](books.json.gz) · [Proof and access conditions](PROOF.md) · [Seven calibration tests](CALIBRATION.md) · [Checking correlated writers](PANELS.md)
 
 ## What the observers do
 
