@@ -61,3 +61,5 @@ at $x=0$, the transverse equation is $x''=-2(\dot U)^2x$ and $R_{UU}=2$. Use pha
 A change to constant curvature with isotropic $E=(2/3)I$ imitates the instantaneous trace at O. At C its normalized value is $2/9$. This rival changes the source interpretation. Both responses are evaluated by the same finite instrument. [Exact error budgets and numerical controls](common.py) keep the rival viable at O and reject it at C, including independent changes of local clock units. Run `python3 -IBS common.py`.
 
 A trace cannot fix the Weyl response. The [four-date test](FOUR.md) asks for more of the tidal matrix using initially diverging probes. A classical wave can also pass this three-observer test. The [quantum echo comparison](ECHO.md) needs an independent mode preparation and coherent meter. The free radiative calculation and the sourced comparison use different preparations. Combining them requires the same calibrated field, records and gravity law.
+
+[Two triads at two phase readings](TRIADS.md) cancel a changing common spatial readout. Their shape tests unequal stretching. The sum needs one further comparison of intervals on each observer’s own clock.
