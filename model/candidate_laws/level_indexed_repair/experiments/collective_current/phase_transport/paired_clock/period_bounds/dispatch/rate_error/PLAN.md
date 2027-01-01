@@ -31,3 +31,15 @@ winning duration convention follows from passing a bound.
 The registered acquisition uses both earlier widths and opposite
 sender enumeration. Report any effect of the outer boundary. Clock
 indices here count receipts, never the acquisition limit.
+
+## Additional test after the 96-credit comparison
+
+The 96-credit marks also fit equal steps for an error just above
+one half. Keep both choices of steps and their original limits.
+For the native priority on masks 19 and 25 extend X and Y through
+at least credit 150 if the paired bounded preparations permit.
+Compare the longest common prefix on each reader, restricting
+cross-book paths to matched operations. Stop treating the two
+widths as equivalent at the first disagreement. Score the earliest
+violation of each system of inequalities. Allow all offsets. A tied
+success or a joint failure leaves the choice unsettled.

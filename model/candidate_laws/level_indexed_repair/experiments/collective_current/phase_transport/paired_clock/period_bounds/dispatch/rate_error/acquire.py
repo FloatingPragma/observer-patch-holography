@@ -11,7 +11,7 @@ C = run_path(str(HERE.parent / 'intake_clock/clock.py'))
 L, R = C["LAB"], C["R"]
 
 
-def measure():
+def measure(*, stop=116, reference=C["Z"], target=C["Y"]):
     lab = L["LAB"]
     sys.path.insert(0, str(lab["HERE"].parents[6]))
     sys.path.insert(0, str(lab["HERE"].parents[3]))
@@ -24,7 +24,7 @@ def measure():
             for reverse in (False, True):
                 _, sites, keep, _, offsets = lab["panel"](202, 1, reverse)
                 pairs, words = lab["capture"](mirror, registration, (202, 1, descending, 4, mask),
-                                              reverse, (C["Z"],), target=C["Y"], stop=116)
+                                              reverse, (reference,), target=target, stop=stop)
                 books = {}
                 for x, raw in zip(keep, words, strict=True):
                     h = sites[x]
