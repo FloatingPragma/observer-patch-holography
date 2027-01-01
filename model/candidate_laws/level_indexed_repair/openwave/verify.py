@@ -123,6 +123,7 @@ def run():
         "../openRSI/community/forecast.py",
         "../openRSI/community/buyer.py",
         "../openRSI/community/paired/weights.py",
+        "../openRSI/community/paired/exterior.py",
         "../openRSI/community/paired/entry.py",
         "../openRSI/community/paired/predict.py",
         "../openRSI/community/sphere/buyers.py",
