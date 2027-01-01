@@ -4,6 +4,8 @@
 
 ## What is being tested
 
+The [six-setting comparison](ORIENTATIONS.md) checks the equal orientations from the buyer's records with controlled permutations of the input signs.
+
 * One input consists of a split v from 1,2,5,6,7 and three first signs x. A channel may process all the private books as well as the exterior books. For a given instruction its outcome probabilities must be the same in every enrollment. No extra label telling the channel how the instruction was chosen is allowed.
 * Use the [six pairs](../../PROOF.md) Z,L,R,M,N,T with the four equally counted orientations at each product. In each pair pool the two opposite preparations equally. Call a measurement balanced if its entire announced outcome has the same distribution across these six pools. Apply the test to the full record available to the stated readers. Checking a marginal does not certify undisclosed information.
 * On the [extended preparation domain](splits/README.md) two frequency tests, a fair setting 3 and equal fractions at 5 and 6, suffice in addition to the split and orientation conditions. The result allows arbitrary sign probabilities consistent with those tests. It includes the two timing inputs in the new experiment.
