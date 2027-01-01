@@ -109,6 +109,8 @@ def main():
     run("community/equatorial/geo.py")
     run("community/equatorial/edge.py")
     run("community/planes_scales.py")
+    run("community/planes_coupling.py")
+    run("community/planes_six.py")
     run("community/planes_extended.py")
     run("community/planes_sectors.py")
     run("community/planes_chords.py")

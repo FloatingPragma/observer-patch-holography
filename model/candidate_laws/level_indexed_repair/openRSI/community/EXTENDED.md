@@ -39,6 +39,8 @@ On the initial five-by-four menu $\delta=4pS/(1+S)$. Adding $\pm\gamma_*$ strict
 
 Existence for four Bob settings is already known from [issue 14906](https://github.com/OpenRSI-Foundation/physics-commons/issues/14906). The bound constrains how often any model must assign both outer signs opposite to the axis sign when the two axis signs agree. That joint assignment concerns alternative settings and cannot itself be read on a single trial. For $S\le1/16$, $\tan(\beta/2)=\sqrt{S/(1+C)}\ge11S/4$, whereas $\tan(\alpha/2)=S/(R+K)<11S/4$. On trials with agreeing axes, the [many-scale construction](SCALES.md) gives $X\mathbb E[B_{+\beta}+B_{-\beta}\mid\text{shared variables}]\ge0$. This follows from equal activation probabilities at the two orientations and opposite signed means when active. Conditional on the shared variables, Bob can couple his two private draws to make the two $-X$ events disjoint. This preserves each conditional marginal and every product comparison with Alice, including added Alice choices using the same shared data and independent private randomness. It would give zero probability to the required reversal. Thus an extension must abandon this conditional-mean property or let Alice use additional common data. Changing only the weak-channel sign correlations, the auxiliary endpoint or the branch with disagreeing axes cannot suffice while this property holds. The full disk question remains open.
 
+With two pairs on Bob's list the two separate minima can be [incompatible](COUPLING.md). The [six-setting theorem](SIX.md) finds their sharp joint replacement on a continuous family.
+
 ## A certificate from sign comparisons
 
 Write $J=A_0 B_0$ and introduce half-sums and half-differences by
