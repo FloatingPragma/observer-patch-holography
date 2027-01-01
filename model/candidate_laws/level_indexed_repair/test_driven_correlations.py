@@ -52,3 +52,29 @@ def test_free_count_control():
         )
     )
     assert len(check["check"]()) == 4
+
+
+def test_consecutive_receipts():
+    trial = run_path(str(LAB / "same_clock/batch.py"))
+    expected = {
+        (
+            "records",
+            1,
+        ): "0d0f7da49f9c34ff3d15aa2ae279ed6c111904b8b7c50385fc6beab374265002",
+        (
+            "later",
+            1,
+        ): "3060f343cb935a9f6c2945dd160691444238cbfdcfb34a3e1f8a95baea47d97c",
+        (
+            "later",
+            12,
+        ): "77c611888d9956fdc98f9fa39dc6b9c6f2c057b72a3a078e4ce2723ec2998f02",
+    }
+    outputs = trial["check"]()
+    assert len(outputs) == 6
+    for (series, count), digest in expected.items():
+        for mount in ("5/1", "6/-1"):
+            assert outputs[series, mount, count][-1] == digest
+    threshold = trial["RETURNS"]["threshold"]
+    assert threshold() == Fraction(9715, 17394)
+    assert threshold(Fraction(1, 8)) == Fraction(262925, 278283)

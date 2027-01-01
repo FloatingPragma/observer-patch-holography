@@ -29,6 +29,8 @@ Even **both** endpoint instruments can miss a full turn. Intervals 6 and 13 give
 
 The equal-weight assumption of the [two decay rates](../MODES.md) has dropped out of this comparison. The paired drive, orientation, funded clearances and endpoint correction remain supplied. Both measurements admit the classical explanation above. This does not establish a quantum phase, an autonomous frequency or a physical second.
 
+In a [separate clock test](BATCH.md), changing when one grant arrives keeps the neighbours’ entire books fixed. It changes which assignments of elapsed time can account for their payments.
+
 ## Replay
 
 Run `python3 -IBS rotation.py` here to read the [six recorded books and their matched ledgers](rotation.json.gz). The [reader](rotation.py) verifies the predictions before scoring them against reconstructed signed payments, with each complete ledger checked against its deposited digest. With the native dependencies run `python3 -IB run_rotation.py` to repeat the [acquisition](run_rotation.py) and check all six runs byte for byte.
