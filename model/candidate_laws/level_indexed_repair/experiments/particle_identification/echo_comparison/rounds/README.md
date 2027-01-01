@@ -151,3 +151,8 @@ remain possible. A physical signal, independent ranging and the
 response to a measured source are still needed to infer gravity.
 
 [Comparing all ten clocks at once](CALENDARS.md) bounds two intervals on 0’s book and shows why testing every pair separately can miss an inconsistency.
+
+[Two orders of the same routes](affine/README.md) exclude even fixed
+affine transfers for the first reports on five triples of a fresh
+opening. [Two separate counters](prompt/README.md) use prompt returns
+to predict a shared intake for 241 distinct payments on another opening.
