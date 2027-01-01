@@ -2,6 +2,8 @@
 
 **2a and 2b · [Observer records](books.json.gz) · [Acquisition](acquire.py) · [Independent replay](check.py)**
 
+[Replay in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=leaf-order) · OW-03
+
 Observer P, register 0, counts payments from H. On the eighth payment P reads the number of receipts H had recorded when issuing it. In the **reference** setting, exchanging the opening supplies of D’s two leaves preserves P’s and H’s complete local books. In the **comparison** setting the same exchange always flips P’s reading between **15 and 16**. The only change of setting is D’s first door at opening. There are no later grants, commands or random draws.
 
 | Leaf exchanges at opening | Reference date | Comparison date |

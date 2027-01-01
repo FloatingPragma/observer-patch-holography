@@ -6,6 +6,8 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [The fourth sign at B](spacing/adaptive/returns/README.md) | B reads 33/64 negatives while all eight product signs have the independent distribution. Two complete returns fit every gap. | Registered source clocks agree. A channel for the detector reply remains open. |
+| [Eight independent signs](spacing/adaptive/README.md) | Earlier Z signs choose the next wait. All 255 conditional fractions are 1/4. The best nine-sign error is 1/1024. | No hidden phase or fresh draw. Four longer single deposits. The first four readings also work on the original books. |
 | [Three independent signs](spacing/README.md) | On positive L every three-sign frequency is exact at gaps 303 and 305. No fixed four offsets suffice. | Four signed books, including every start. The laboratory supplies the spacing and decoder. |
 | [One answer reverses the entropy order](loop/README.md) | On a loop, 25 is harder to predict than 8 until observer 0 answers one adaptive question. The last paths give all work minors. | One free circuit. [Three bits](loop/SPHERE.md) rule out a common Gram matrix on the complete Level 0 cold panel. |
 | [Which inlets sample the whole survey?](paired/INLETS.md) | Five of twelve positions. Two new free releases recover all 2,448 or 16,398 joint cells under both priorities. | Physical selection of inlet and survey. |
@@ -67,6 +69,7 @@ python3 -IBS buyer.py
 python3 -IBS paired/weights.py
 python3 -IBS paired/exterior.py
 python3 -IB paired/date_exterior.py
+python3 -IBS spacing/adaptive/check.py
 python3 -IBS spacing/check.py
 python3 -IBS loop/read.py
 python3 -IBS loop/sphere.py
@@ -74,6 +77,8 @@ python3 -IBS paired/feeder.py
 python3 -IBS paired/inlets.py
 python3 -IBS paired/free.py
 python3 -IBS paired/registration.py
+python3 -IB spacing/adaptive/design.py
+python3 -IB spacing/adaptive/acquire.py
 python3 -IB loop/acquire.py
 python3 -IB paired/inlet_books.py
 python3 -IB paired/native_cuts.py

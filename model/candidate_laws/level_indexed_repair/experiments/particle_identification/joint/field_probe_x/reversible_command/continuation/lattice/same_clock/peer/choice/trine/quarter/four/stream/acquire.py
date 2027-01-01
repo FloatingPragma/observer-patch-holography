@@ -65,7 +65,7 @@ SITES = {
 }
 
 
-def acquire(level, reverse_priority):
+def acquire(level, reverse_priority, deposit=1_340_000):
     ids = SITES[level]
     p = prepare(level, seed=1477, reverse_priority=reverse_priority)
     assert p.active[ids].all()
@@ -79,7 +79,7 @@ def acquire(level, reverse_priority):
     active = np.zeros(sink + 1, dtype=bool)
     active[ids] = True
     stock = active.astype(np.int32)
-    stock[7] += 1_340_000
+    stock[7] += deposit
     a = replace(
         p,
         names=p.names[: sink // 2],
@@ -95,7 +95,7 @@ def acquire(level, reverse_priority):
 
     def release(reverse):
         b = Settlement(a).advance(reverse=reverse)
-        assert b.settled and b.stock[sink] == 1_340_000 and (b.stock[ids] == 1).all()
+        assert b.settled and b.stock[sink] == deposit and (b.stock[ids] == 1).all()
         return [b.words(u).tobytes().hex() for u in ids]
 
     books = release(False)

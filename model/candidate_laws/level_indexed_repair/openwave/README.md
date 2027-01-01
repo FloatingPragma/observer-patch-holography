@@ -8,7 +8,11 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**How much of its history must 186 keep (OW-26 and OW-27)?** [Eight passive registrations](../openRSI/switch/transit/intake/dial/returns/README.md) check a timing test on five matching signed words. A monotone function of the last five sets of delivered counts fails even with separate units and origins. A fit with six uses reports reconstructed across registrations. [A comparison of three returns](../openRSI/switch/transit/intake/dial/returns/TRANSFER.md) distinguishes transfer of the mean from transfer of individual delays. Physical clocks and geometric response remain open.
+
 **Can the clock comparison isolate travel time (OW-26 and OW-27)?** On B the [two returns at 227](../openRSI/switch/transit/intake/dial/relay/README.md) predict a directional difference around a relay under the uninterrupted three-level clock hypothesis. [Equal flight on every leg](../openRSI/switch/transit/intake/dial/flight/README.md) still fits both clock minima. Six local reports would separate flight from handling. [Delivered counts](../openRSI/switch/transit/intake/dial/marks/README.md) distinguish the trials and leave the elapsed reading open. The [phase comparison](../openRSI/switch/transit/intake/dial/phase/README.md) requires an independent probe. No gravitational response follows from the delay alone.
+
+**Can clocks be compared within one purchase (OW-26 and OW-27)?** [Reports from 67 and 3](../openRSI/switch/transit/intake/dial/rates/README.md) fix every local interval ratio across five preparations under repeated directed delays and one rate per source and receiver. Changing opposite delays on 1–4 preserves every round trip and changes the predicted wait at 4. Physical rate stability remains open.
 
 **How many earlier intervals can a later purchase select (OW-26 and OW-27)?** [Two intakes at 207 readers](../openRSI/switch/transit/intake/dial/fork/README.md) fix a common round in the new experiment under repeatable directed delays. Transferring normalized circuit sums selects every earlier gap on the two purchases. Agreement of different follow-ups cannot establish that transfer.
 
@@ -183,6 +187,8 @@
 **Two readings of one prepared response (OW-02, OW-03).** P can [read and restore the response](clock_response/pause/repeat/README.md) with at most six grants to S or X. A fixed probe needs eight. The second reading changes in every seven-grant control. H funds the markers separately. This is a price of interrogation on the mounted apparatus.
 
 **A powered reader during a pause (OW-02, OW-03).** On [32 bounded Level 202 histories](clock_response/pause/README.md) the branch at its last identified reply has no work left for P's purchase. P distinguishes eight prepared responses with an independent probe. Their answers stay fixed over zero to eight receipts from H. This measures retained distinctions. The reading gives neither an undriven frequency nor rest energy.
+
+**Does the reading schedule matter (OW-03 control)?** At [B’s fourth U outlet](../openRSI/community/spacing/adaptive/returns/README.md) the negative fraction moves from 1/2 to 33/64 with the choice of waits. Eight product signs still pass every independence check. The waits admit two round trips on the source. Neither transmission of the detector answer nor a free material phase follows.
 
 **What sustains the eight-payment response (OW-03).** On [170 bounded Level 202 releases](clock_response/README.md) S and X have spent their spare units at each identified return. Further deposits predict all 18,148 subsequent S receipts at P. Six changes of answer [exclude one proposed energy and period assignment](clock_response/ENERGY.md) for a closed predictor even with unequal spacing. The observed pair is driven. An undriven material phase and its independent energy calibration remain open.
 

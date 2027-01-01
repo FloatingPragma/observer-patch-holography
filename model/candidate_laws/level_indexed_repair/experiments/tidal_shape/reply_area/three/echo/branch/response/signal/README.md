@@ -2,6 +2,8 @@
 
 **2a and 2b · OPH-09 and OW-27.** A small paid experiment at 18 predicts when a change beyond it first affects 8 on a different copy. At the same work distances that difference can first appear at mark **64 or 137**. The prediction also gives every intervening reply and continues through mark 1,000.
 
+[Replay in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=probe-delay) · OW-27
+
 ## What they compare
 
 Keep the [bounded Level 202 apparatus](../README.md), seed 1477, one resident each and 300 extra units at S (19 or 21). Use both receipt priorities. The variable outlet of 18 leads to the collector or to the first one, two or three workers of 35–56–83. Try all opening doors at these workers. This gives $1+3+9+27=40$ choices per payer and priority.

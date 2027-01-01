@@ -50,7 +50,11 @@
 
 **Can 233 choose between its clocks with separate measurements?** [Seven two-level probes](switch/transit/intake/dial/seven/README.md) suffice for a uniform advantage if they share one winding. At 1/242 turn of uncertainty the phase sets meet. The probe and the calibration are supplied.
 
+**What must a clock remember at 186?** With identical signed histories a [single report from 131](switch/transit/intake/dial/returns/README.md) identifies five preparations at lifetime receipt 10. Three elapsed dates would separate the five under repeatable directed intake delays. A monotone function of recent delivered counts needs six snapshots to fit all 13 dates with free scales and origins, eight with a fixed local reference. [Individual round trips](switch/transit/intake/dial/returns/TRANSFER.md) can change substantially when their mean hardly changes. This tests which comparisons survive a change of clock for PC-001069.
+
 **Can 233 tell the trials apart or date receipt 4?** On the same eleven signed payments a [delivered report from 2](switch/transit/intake/dial/marks/README.md) distinguishes A and B at the first receipt. No single remote count gives either minimum clock fraction to within 0.04. [Two returns at 227](switch/transit/intake/dial/relay/README.md) would test the two minimum clocks on B. With an unknown whole number of turns a [calibrated phase probe](switch/transit/intake/dial/phase/README.md) needs exactly 91 parallel uses for a certain choice between the two fractions. This tests which readings a clock must preserve for PC-001069. The independent probe and duration calibration are supplied.
+
+**Can one purchase supply its own clock comparison?** [Two stages on the original records](switch/transit/intake/dial/rates/README.md) recover every local ratio on five purchases under repeated directed delays and stable rates for matched reports. The later intervention is avoidable. The rate assumption still needs a physical test.
 
 **How far does one clock comparison reach?** [Three returns and a 207-reader test](switch/transit/intake/dial/fork/README.md) select a split of six rounds and four at 233 under repeatable directed delays. A perfect isolated clock for those three stops needs six dimensions. Extending the result to all earlier intervals needs the circuit sums to transfer across loads.
 
@@ -83,6 +87,10 @@
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
+
+**Can another reader see the feedback?** [B’s fourth reading](community/spacing/adaptive/returns/README.md) separates the longer waits from any phase-independent schedule. All 20 source workers have two return paths in time. [Changing one question](community/spacing/adaptive/returns/CHALLENGE.md) predicts a different last issue at 0 and a different mask at D. The detector operates separately.
+
+**What if the readers choose when to look?** With the earlier Z signs alone, [eight readings](community/spacing/adaptive/README.md) have every independent probability on four longer releases. A ninth has a sharp minimum error. The choice of waits belongs to the laboratory.
 
 **Can fixed gaps give the independent sign probabilities?** [Three reports can](community/spacing/README.md) on the continuing positive-L experiment. Four cannot for any fixed gaps. Requiring a fresh Z probability at every hidden phase costs four supplied bits per independent identically distributed increment.
 

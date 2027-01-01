@@ -38,7 +38,7 @@ H = (
 )
 
 
-def words(row):
+def words(row, deposit=1_340_000):
     ids = row["ids"]
     assert ids[0] == 0 and ids[21] == 7 and len(set(ids)) == 22
     sites = ids + [row["sink"]]
@@ -60,18 +60,18 @@ def words(row):
                 count += 1
             else:
                 assert b - 3 < len(order[i])
-        assert 2 * count - len(w) == 1_340_000 * (i == 21)
+        assert 2 * count - len(w) == deposit * (i == 21)
         for k, j in enumerate(near[i]):
             transfers[i, j] += w.count(k)
         for k, j in enumerate(order[i]):
             transfers[j, i] -= w.count(3 + k)
-    assert sum(transfers.values()) == 1_340_000
+    assert sum(transfers.values()) == deposit
     assert not any(v for (i, j), v in transfers.items() if j != 22)
     return books, near, order
 
 
-def marks(row, extra=3):
-    books, near, order = words(row)
+def marks(row, extra=3, deposit=1_340_000):
+    books, near, order = words(row, deposit)
     # Neither the feeder nor its causal past enters the passive observer set.
     charges = [(H[i] - H[a], H[c] - H[i], 0) for i, (a, _, c) in enumerate(near)]
     read = [0] * 21

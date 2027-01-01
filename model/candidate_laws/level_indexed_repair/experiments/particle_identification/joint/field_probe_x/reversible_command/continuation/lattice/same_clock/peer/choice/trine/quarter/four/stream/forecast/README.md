@@ -39,6 +39,8 @@ Suppose earlier results sort the current positive L preparation into conditional
 
 **Why the measured count is zero.** In the [source calculation](../read.py) the residue $s$ modulo $2^{19}$ advances by $h=10448955$ on each receipt. Read $w$ as the low nine bits of $s$ shifted right by one on even starts or ten on odd starts. On positive L the U product is positive precisely for $32\le w\bmod128<64$. Two marks preserve the chosen shift. The increment modulo 128 is 59 on even starts and 56 or 57 on odd ones, so the interval never overlaps its image. This contradiction survives every change of clock units. It concerns this preparation protocol and the transfer of its single-trial equivalence to larger notebooks.
 
+[Four deliberately spaced readings](SPACING.md) pass every pair and triple test. The fourth gives away the dependence even with independent sign errors.
+
 ## How to predict every outlet
 
 For each of the 262,144 targets from receipt 262,657 through 524,800 use the following earlier signs. These are actual earlier marks, without wrapping. Write 0 for plus and 1 for minus. A string of four bits starts with A.
