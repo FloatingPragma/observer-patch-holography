@@ -961,7 +961,7 @@ dc8828b1ad044d30e66b2cdd5391fa4b0f25a829c18eb12d579cd078e1c23a4a  ../openRSI/mea
 dcdf9ac1f2c260ea9311e69feacee25c0019164597b4b5aee309902dc26ccaf2  ../openRSI/switch/ACTIVE.md
 c3ed0e099d689bf622c0d9f95ff03ec27964622955dc870b66a56d25fd6116ac  ../openRSI/switch/CONTACT.md
 7d46eb3ec49eca3471a58f42d7a1c95a96e892cc26e800a94c47978f56bd6dd6  ../openRSI/switch/GRAPHS.md
-7e026a716f872e49fa93b1235ebff02458bea28383fac82f70474320c49a6740  ../openRSI/switch/README.md
+e6d8f7d40cb44ed246c005896f2708f384a73e24e3ba8933a22a846ff201ed53  ../openRSI/switch/README.md
 5a465bb69ddbf98f2019dc6500c722e07cc24b38b7461758e41ea05eeffe4605  ../openRSI/switch/TIDAL.md
 2449449f5b3bdde7dcd444b0d75fe8c11e96c52432b7ca1b92f0b308443bd166  ../openRSI/switch/active.py
 58aa0e5b2f2d0f2880a004e091e476c2567b9291c052e2b7c4d0527a6cf7de8d  ../openRSI/switch/contact.py
@@ -1979,7 +1979,7 @@ f0cf5d47180c70ab0776b553a19604981015ed5bd933c36becc471e01af85b45  ../experiments
 e8a5392e49d788617074c7c7a18add4d27d2505fc7c01ec3b77306a7810f5d6c  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/local/late/README.md
 ed64e0e4d8f15acf05e0ccb31114591a882a286f6f6a2377ec6a700b336633cd  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/local/late/check.py
 cdb88e434738bc61c8583d8ba9f4c539d87f4c7bb2286cefbb1666e57d91ce98  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/local/late/late.json.gz
-e5811f755b6880bd9c43da032ddf707906c2c35c31558de642871229d6b17f4f  ../openRSI/switch/transit/intake/dial/returns/peer/relay/README.md
+d90ebd771cd0dc710d08b4c3e3be2d99f6dfa73fba3c0988bb50ea68e38d42d9  ../openRSI/switch/transit/intake/dial/returns/peer/relay/README.md
 16c80c811e7eb680effa8a8c8bd0cf1d6e4ec57fb6cca527462b7c57ae0b1eca  ../openRSI/switch/transit/intake/dial/returns/peer/relay/check.py
 27a6d2df90c2e078e683f2ae00a8f8c14ae4c7bd6ad012073305b7039f381e19  ../openRSI/switch/transit/intake/dial/returns/peer/relay/duration.py
 d27206351255f00ac52ace81828c2f77b70d0720ab9c93c86a29226859430306  ../openRSI/switch/transit/intake/dial/returns/peer/relay/local.py
@@ -2024,3 +2024,18 @@ c2f68b4d22a988918e435d816acdece6ab15ba628719a30d7ac42c186edbdda1  ../openRSI/swi
 782cf6236e1507caa10507d95d4e44f69ed0a8f40842872efeb15f8eac0bee05  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/local/late/silent.json.gz
 5d045921bbc46fce2ca53e3b973b40b209fe38699ad9a0b9f74deaf4762c394e  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/local/late/waits.py
 4289c28e1c04f6917b2ddc8df4cc67687bb8facd52774b672a5fc85777cfed20  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/local/late/WAITS.md
+070946a7e72dd5d626cf4074fd57d28126c6f1e2e7c8127fa9fb0e59c5433d32  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/README.md
+726a454f1e637330953a256f6f2d57cf278360707cf26cd94bd781a093bc65fb  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/MEMORY.md
+d3f2c0a04ae783803ed3c5fecf12df948854cd12634df4e642179714790cd3c0  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/SHARED.md
+a462ac9c7d445bb805b023a58471a1fd4afc44bf83d68f0ff363260085df0dd6  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/acquire.py
+0d12a86969d97b6393e547a783146ed89b36dab18d63d1fd7b95ea30be81c3c1  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/check.py
+372174c970d7885fea0ebc6e45a54f61beb4a021184d3334bfd16de686891485  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/memory.py
+ebcfdf44ac2847cba015fd8a048c579f9b3fca84f461bf679f0c027fdb44ae52  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/paths.py
+55591ad559772299154d0f017620d46f3b8f10b52318c74d5f80eedf0e4cbd88  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/read.py
+021ad5d12bbc133bc40b75c693c05221d351a894cc8c920ae5ef878b8aeabed0  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/shared.py
+0d536b4a9ef9bea5afc81ea26fa47e3941ca059a3f168d2f56c8e6a502fcd590  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/records.json.gz
+6142639e9daa3967982fff95e901f30c5de5dfea7c339d6fb254070e7b9bce38  ../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/nine.json.gz
+6efca52d9b6e07cd8d302b9b61badc7c3eb4f1a5a57841cd3c0eb1ceb800b77d  ../openRSI/switch/transit/intake/dial/returns/peer/relay/pendulum/README.md
+bbe36ef88e0c0e2ff4663bfa6800d03e007684b7e7d566937d6c14aef4f9bb22  ../openRSI/switch/transit/intake/dial/returns/peer/relay/pendulum/LOCAL.md
+dfe3b398aaf95a874f9c253251fe5d36bfe7bb9f527e22d37828153a6cd7cda0  ../openRSI/switch/transit/intake/dial/returns/peer/relay/pendulum/compare.py
+a8f9d9c52a9a4705c1f9f57e06ea5186b896b4bb7eca1c4338d446629405ff11  ../openRSI/switch/transit/intake/dial/returns/peer/relay/pendulum/local.py

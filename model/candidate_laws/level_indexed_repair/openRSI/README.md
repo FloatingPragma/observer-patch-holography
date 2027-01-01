@@ -1,6 +1,6 @@
 # OpenRSI results on level-indexed repair
 
-**1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
+**2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
 **Which changes of drive are invisible at the endpoints?** [One bit from N](switch/PAIRING.md) with the leaf address detects both hidden changes. Through three receipts the complete local word and the address together recover the command. [PC-000416](response/README.md) gives a separate precision theorem for calibrated quantum detectors.
 
@@ -55,6 +55,8 @@
 **What would two regular clocks predict?** On [two five-buyer releases](switch/transit/intake/dial/returns/peer/drift/pulses/README.md) at least one of the signed changes in delivery time must exceed 8/15 of a period at 131 if the relative rate transfers. [Only 407 interval comparisons](switch/transit/intake/dial/returns/peer/drift/pulses/WEAK.md) give a different limit on six books.
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
+
+**Can an observer predict a shared count before the final pulse?** [Four entries at 170](switch/transit/intake/dial/returns/peer/relay/contact/README.md) predict a longest chain of 24 or 26 payments. Both 170 and 131 verify it on 2,904 purchases and controls. The forecast passed all 96 trials on the new nine-buyer menu. A change of one grant separates the count from another proposed clock. The [memory comparison](switch/transit/intake/dial/returns/peer/relay/contact/SHARED.md) gives distinct bounds for a supplied bit and a supplied qubit.
 
 **Can both pulse clocks tick regularly if the link delay repeats?** [Three matched payments](switch/transit/intake/dial/returns/peer/relay/PULSES.md) require equal interval ratios at 131 and 170 under a repeatable delay. Regular pulses instead predict 4 and 5. The wider timing equations give a common ratio of 4 or 13/3 and passed 48 further purchases. Which intervals an independent clock measures remains open.
 
