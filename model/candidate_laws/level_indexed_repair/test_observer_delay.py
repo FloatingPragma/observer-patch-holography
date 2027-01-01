@@ -55,3 +55,7 @@ def test_two_clocks_with_five_comparisons_and_two_followups():
 def test_repeatable_turns_and_variable_handling_on_one_train():
     path = Path(__file__).parent / "openwave/ordinary/turns/thirty.py"
     run_path(str(path))["check"]()
+
+
+def test_direct_turnaround_and_two_complete_timing_controls():
+    run_path(str(ARRIVAL / "turnaround.py"))["check"]()
