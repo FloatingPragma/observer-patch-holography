@@ -1,5 +1,7 @@
 # One observer measures a shift. Another dates a reply.
 
+[F chooses eight dates as payments arrive](live/README.md) · [Two half turns on a complete sphere](rails/README.md)
+
 [How H and P predict D's price](turn/mark_bill/README.md) · [Reports and prices through eight interventions](turn/mark_bill/transfer/README.md)
 
 [P's three-payment operation](turn/README.md) · [One delayed payment at H](threshold/README.md) · [When the calibrated detector fits](support/README.md) · [A test of elapsed-time sampling](hold/README.md)
