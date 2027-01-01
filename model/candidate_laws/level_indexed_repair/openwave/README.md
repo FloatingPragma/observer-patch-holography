@@ -22,6 +22,8 @@
 
 **Does one survey fix the other at equal conditional frequencies (OW-26)?** [Across 126 cycles](../openRSI/community/paired/WEIGHTS.md) the two measured pair sums obey an exact affine relation when both centres saturate the contact bound. Y has higher entropy throughout. The size of the difference can vary on bounded 202. The comparison uses a controlled mixture.
 
+**Can X start without a known opening (OW-27)?** Under separation on the eleven-worker side the [first guaranteed forecast](../openRSI/community/paired/ENTRY.md) is at X issue 157. Even the full signed prefix can fail at 156. All 38,340 subsequent checks on the eligible two-worker feeder records agree. The result concerns crossings and counts on local books.
+
 **Can X forecast what Y records at a shared payment (OW-26)?** [156 payer bits at X](../openRSI/community/paired/README.md) determine 216 signed pairs at Y on two placements. All 60 four-worker feeder comparisons pass. The next crossing fails on all 60. The prediction identifies a contact and an ordering on local books. The response of proper area to a weighed source remains open.
 
 **Which records need to agree for the exit comparison (OW-26)?** [Two buyers suffice](../openRSI/community/sphere/LOCAL.md) for the collector marks at 32 and 33. Their [77,760 matched readings](../openRSI/community/sphere/TWO.md) include exactly 23,104 joint marks as predicted from issue counts. Exchanging two grants can change a comparison while leaving every local book intact. The experiment supplies their order and one-unit clearance. Proper time and gravitational response remain open.

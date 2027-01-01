@@ -64,6 +64,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**How early can X start with arbitrary first doors?** [At issue 157](community/paired/ENTRY.md) X can use its last 156 receipt bits. At issue 156 even two identical signed books can precede different first replies at Y. The sharp threshold requires separated trips on X's side.
+
 **Can X predict a future reading at Y?** On [two placements](community/paired/README.md) a 156-bit record of who paid X determines Y's next 216 receipt and issue pairs from the first subsequent X payment to Y. The [executable predictor](community/paired/forecast.py) also gives a conditional table. A shorter record leaves the first reply ambiguous.
 
 **What if only two reports matter?** For 32 and 33 the [shortest list on these two buyers](community/sphere/LOCAL.md) has 77,760 positions. [Two complete runs](community/sphere/TWO.md) confirm the joint prediction. Withholding grant order can change which reports belong together even with all local books available.
