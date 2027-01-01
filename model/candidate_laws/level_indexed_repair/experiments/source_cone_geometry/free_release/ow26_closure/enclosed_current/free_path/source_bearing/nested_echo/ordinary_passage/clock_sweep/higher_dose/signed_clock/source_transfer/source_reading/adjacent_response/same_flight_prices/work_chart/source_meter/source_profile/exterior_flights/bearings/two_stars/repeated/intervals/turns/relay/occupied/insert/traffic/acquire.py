@@ -15,7 +15,7 @@ A, P, step = (BASE[k] for k in ("A", "P", "step"))
 SHORT = {"3,3,0,0,0", "4,0,1,0,1"}
 
 
-def prepare(src, idx, reverse, early, extra):
+def prepare(src, idx, reverse, early, extra, j=86):
     second = dict(P["LATE"])
     second[33] += int(not early)
     grants = [P["PILOT"], {7: 2, 33: 1+early}, {} if early else {16: 1},
@@ -25,7 +25,7 @@ def prepare(src, idx, reverse, early, extra):
     for g, n in zip(batches[:-1], (2, 1, 1, 1, 1), strict=True):
         step(b, g, limit=n, reverse=reverse)
     u = int(idx[16])
-    trigger = int(src.credit[u]+src.debit[u]) + 522 + early
+    trigger = int(src.credit[u]+src.debit[u]) + 6*(j+1) + early
     while b.credit[u]+b.debit[u] < trigger:
         assert not b.settled
         step(b, limit=1, reverse=reverse)
