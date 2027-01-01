@@ -113,3 +113,25 @@ def test_extra_travel_or_local_phase_on_the_same_work_records():
 def test_dates_fixed_as_each_receipt_arrives_at_33():
     lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/read.py"))
     assert lab["check"]() == (72, 1358148)
+
+
+def test_fourth_observer_reverses_the_order_of_two_arrivals():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/reversal.py"))
+    assert lab["check"]() == (4, 31, 36)
+
+
+def test_clock_comparison_after_adding_the_last_receipt():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/common.py"))
+    # Exercise both arms of the new intervention. The standalone check
+    # covers all 38 lists and both pricing choices through clearance.
+    reader = lab["R"]
+    old = reader["load"](lab["HERE"].parent / "books.json.gz", reader["T"]["DIGEST"])
+    data = reader["load"](lab["HERE"] / "middle.json.gz", reader["MIDDLE"])
+    for name in old:
+        for early in (True, False):
+            row = data[name]["arms"][f"{int(early)}/33/0/1"]
+            net = lab["graph"](row, old[name]["roster"], early)
+            assert lab["solve"](net, 2, 4, True)
+            assert not lab["solve"](net, 0, 0, True)
+            net = lab["graph"](row, old[name]["roster"], early, False)
+            assert lab["solve"](net, 0, 2, True)
