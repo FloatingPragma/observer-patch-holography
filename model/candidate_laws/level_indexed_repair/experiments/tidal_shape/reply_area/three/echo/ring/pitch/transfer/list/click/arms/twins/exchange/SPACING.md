@@ -45,14 +45,22 @@ For example, at $T=3000$ use $p=2500$ or $-500$ according to the start. Both $d=
 
 ## What 23 can tell about 40's working issue
 
-There is a local ambiguity even with both sponsors active. Keep the [original 21/38 preparations](../README.md) with both sponsors funded at release. Independently vary the starting doors at 19 and 40. Among their three issues per turn, one reaches the ring and two go to the collector. Can 23 tell whether 40's payment came first, second or third?
+**Observer 23 can tell on its very first receipt when registered directly with 40.** The earlier comparison omitted a field visible to the receiver. We compared the signed payments and the carried receipt counts. Those agree. The direct frame also carries the sender's first paid door.
 
-**All nine choices agree on the six other workers' complete signed books and all receipt-count reports reconstructed from them and the sponsor books.** At the sponsors the receipt positions and reports also agree. Their own issue doors distinguish the choices. In particular, 40 can report which issue reached 23. It takes just the first triple. Thus equal records at 23 leave the sender's working position open.
+Keep the [original 21/38 preparations](../README.md) with both sponsors funded at release. Vary the starting doors of 19 and 40 independently. Of each sponsor's three issues per turn, one reaches the ring and two go to the collector. Stop immediately after 40 pays 23 and before 23 issues. Read 23's first journal entry. Resume until 40 receives the reply at its own entry ten.
 
-This follows through every complete triple in this apparatus. Fix the inputs to the start of service. Each sponsor can afford three issues. The working payment carries the same known receipt counts wherever it occurs within that triple, because no receipt intervenes. The remaining two payments go to the collector. Rotation therefore leaves the recipient, its incoming payment and its carried marks unchanged. With the same receipt priority the other workers see the same inputs and make the same responses. The additional grant at 23 is triggered by the same numbered receipt and the argument repeats. It relies on full triples and on triggers that cannot inspect a sponsor's issue position.
+| First door reported to 23 | Latest credit of 40 known at 23 | Which issue reached 23? | Echo at 40 | Initial preparations |
+|---:|---:|---:|---:|---:|
+| 0 | 0 | Third | 0 | 24 |
+| 1 | 0 | Second | 1 | 24 |
+| 7 | 0 | First | 7 | 24 |
 
-The [control](door.py) checks all 40 groups of nine. Vary priority, leave the sources empty or fill either or both directly, and omit the pulse or pay 23 after payment 64, 65, 66 or 67 from 40. We [register 23 with 40](door.json.gz) in 360 fresh releases under both service traversals. Both report lists agree exactly with reconstruction, as do the earlier reports for 19 with 40. Use `python3 -IBS door.py` or add `--native` with `python3 -IB`.
+The values 0, 1 and 7 are door labels. The working door at 40 is the third in that cycle. This predicts the ordinal in the table from 23's `peerFirstGateway` alone. The sender's `firstGatewayEcho` is absent at the first stop and returns the same label at the second. See the [direct transfer](../../../../../../../../../../../../../service.c#L52-L63) and the [journal](../../../../../../../../../../../../../engine.py#L330-L341). The [native records](frames.json.gz) cover all 72 distinct initial preparations under both service traversals. The control without a pulse and the four later pulse choices have the same prefix. [Check the inference](frame.py) with `python3 -IBS frame.py` or repeat the stops with `python3 -IB frame.py --native`.
 
-A deterministic interval ratio read solely from 23's tested book and marks must agree across these preparations. This establishes a premise for testing local clock proposals. A physical duration that uses a further comparison with 40's issue positions can still differ.
+**Mask the frame and repeat.** All nine combinations of starting doors agree on the signed books of the other six workers and every reconstructed receipt-count list. Each sponsor can pay a complete triple. No receipt intervenes between its three issues. Rotating the starting door therefore leaves unchanged the recipient of the working payment, the receipt counts it carries and the two payments to the collector. With fixed priority the other workers see the same transfers. The optional grant at 23 is triggered by the same numbered receipt and the argument repeats. This uses full triples and triggers insensitive to the door label.
+
+The [masked control](door.py) checks 40 groups of nine. Vary priority, leave the sources empty or fill either or both directly, and omit the pulse or pay 23 after payment 64, 65, 66 or 67 from 40. We [register 23 with 40](door.json.gz) in 360 releases. Both receipt-count lists agree with reconstruction, as do the earlier lists for 19 with 40. Run `python3 -IBS door.py` or `python3 -IB door.py --native`.
+
+An interval estimate using only these masked records must agree across rotations. A clock using the actual direct frame can distinguish the rotations. This supplies an issue position. The duration between two issues remains open.
 
 [Replay the door comparison in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=issue-door)
