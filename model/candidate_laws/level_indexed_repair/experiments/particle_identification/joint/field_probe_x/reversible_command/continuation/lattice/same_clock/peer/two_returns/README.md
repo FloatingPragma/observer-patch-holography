@@ -1,5 +1,7 @@
 # Two rhythms, one return time and two independent job bills
 
+[Two fair answers at H reveal a relative phase](mixer/README.md) · [Predicting D's bill and Y's return](mixer/LATER.md)
+
 [Which interval contains the other after swapping the funding?](enclosure/README.md) · [Two clocks that still fit](enclosure/TIMING.md)
 
 **2a and 2b · Ordinary release on two boundary placements of one Level 202 patch.** P sees two repeating streams. H times their returns with a separate notebook. Given the slower period, the number of inputs and the local door order, the payment rule predicts the faster period, the arrival of the next message and the work delivered over 64 contacts.
