@@ -4,6 +4,7 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [Centred directions](CENTRED.md) | Three local books at 18 bound a kinetic energy ratio if the species transfer. | The same positive incident energy cannot work for both arrivals under those assumptions. |
 | [P’s reply dates](BEATS.md) | A common period and known reply order predict 18 of 24 withheld dates. | Changing placement allows two uniform clocks on identical one-way reports. |
 | [Three work directions](RECOIL.md) | The paid comparison gives a sharp lower bound on the missing recoil. | The [two-track prediction](COLLISION.md) requires a physically balanced launch. |
 | [A second clock at 215](WAIT.md) | Three transferred durations and two reversed turns fix a sign. | Identical words can conceal a distinction available to an extra reporter. |

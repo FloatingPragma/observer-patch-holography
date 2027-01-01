@@ -39,6 +39,8 @@ def run():
         "../openRSI/switch/beats.py",
         "../openRSI/switch/recoil.py",
         "../openRSI/switch/collision.py",
+        "../openRSI/measurement/clock/prefix.py",
+        "../openRSI/switch/centred.py",
         "../openRSI/measurement/clock/agreement.py",
         "../openRSI/measurement/clock/choice.py",
         "../openRSI/switch/ring.py",
