@@ -8,6 +8,8 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**Can the clock test tolerate error (OW-26 and OW-27)?** [Four pairs of readings](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/STOPS.md) rule out the mixed counters with errors below 1/96 of a local pulse unit on each date. A fifth pair tests pricing by partner.
+
 **Can 71 use only receipts (OW-26 and OW-27)?** That choice fits 18 trials. [A single earlier trial](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/ISSUE.md) excludes it in the shared timing formula. The contribution of an outgoing message has a lower bound and no upper bound from order.
 
 **Which timing measurement is missing (OW-26 and OW-27)?** The [sharp flight thresholds](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/PRICE.md) specify how much the rate ratio can vary at a given bound on the value of each outside entry. Order alone cannot set this bound.

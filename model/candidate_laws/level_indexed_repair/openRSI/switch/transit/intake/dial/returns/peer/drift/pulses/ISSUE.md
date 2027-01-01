@@ -4,6 +4,8 @@
 
 [Original clock family](../../../../radar/DISPATCH.md) · [Replay](issue.py) · [Different test at 106](PRICE.md)
 
+[A separate clock comparison](STOPS.md) tests how accurately prices from the signed books can reproduce these dates.
+
 ## The two purchases
 
 Use the signed books after 18's receipt 57. With the usual priorities give each buyer seven extra units and add one more each to the indicated pair on the named opening. At 131 count receipts $A_i$ from 170. At 170 count receipts $B_j$ from 135. Write $D_i$ for the issue at 170 matched to $A_i$ and $F_i=t(A_i)-t(D_i)$ for its flight.
