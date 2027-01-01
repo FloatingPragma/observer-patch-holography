@@ -27,7 +27,9 @@ under continued illumination would be a different finding.
 Observer 18 can also [predict all six ranges from its own book](LOCAL.md).
 For changes caused by purchases elsewhere, the three counts have
 only two independent components. The direction of the angular shift
-survives this restriction.
+survives this restriction. [Pooling 18 and 9](joint/README.md)
+gives three outside responses and predicts [clock differences](joint/CLOCKS.md)
+for another payment on the same route.
 
 ## Predicting three distances before reading them
 

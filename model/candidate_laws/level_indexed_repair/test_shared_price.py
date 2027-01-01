@@ -43,7 +43,8 @@ def test_relay_history_and_next_contact():
 
 def test_local_work_sky_and_reference_transfer():
     sky = (READERS.parents[4]/"source_meter/source_profile/exterior_flights/bearings/two_stars/sky")
-    for reader in ("read.py", "radial.py", "transfer.py", "local.py"):
+    for reader in ("read.py", "radial.py", "transfer.py", "local.py",
+                   "joint/read.py", "joint/orders.py", "joint/later.py"):
         run_path(str(sky/reader))["check"]()
 
 

@@ -2,6 +2,7 @@
 from fractions import Fraction as Q
 from itertools import combinations
 from pathlib import Path
+from math import acos, degrees, sqrt
 from runpy import run_path
 
 HERE = Path(__file__).resolve().parent
@@ -102,6 +103,15 @@ def compare(row, blank, roster):
     assert max(map(abs,err[6:])) <= Q(65,64) < 24
     assert all(abs(d[k]-p[k]) > 24 for k in PAIRS if k[1] in IN)
     positive(d, ALL, 24)
+    for label, chart in (("remote",p),("all purchases",d)):
+        b = chart[18,9]
+        angles = []
+        for i in [7,35]:
+            a = chart[i,18]
+            cos = (a+b-chart[i,9])/(2*sqrt(a*b))
+            angles.append(round(degrees(acos(cos)),3))
+        print(label,"angles to 9",angles)
+    print("Forecast",[float(pred[k]) for k in PAIRS[6:]])
     return d
 
 
