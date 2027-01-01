@@ -17,3 +17,5 @@ Observer 27 weighed the surplus as 12 received it. Later, observer 12 weighed it
 This transfers one recoverable work unit between the particle-style balance and the gravity preparation under the stated exterior apparatus. The reference sites have separate contact neighborhoods. Their physical separation, the source’s inertial mass and the elapsed proper time per turn remain to be calibrated.
 
 Run `python3 -IBS forecast.py` and `python3 -IBS read.py` here. In the reference simulator environment, `python -IB acquire.py` reacquires all records.
+
+[Three readers on the same balance](three_readers/README.md) keep identical local payment words when the probe buyer changes. The order of two receipts reverses. The same clock conversion and reciprocal flight sums cannot both transfer.

@@ -149,3 +149,5 @@ rules out a particular stationary translation of these records.
 [Fixed flights with variable waits](../../../common_readings/dispatch/README.md#what-a-fixed-travel-time-can-still-explain)
 remain possible. A physical signal, independent ranging and the
 response to a measured source are still needed to infer gravity.
+
+[Comparing all ten clocks at once](CALENDARS.md) bounds two intervals on 0’s book and shows why testing every pair separately can miss an inconsistency.
