@@ -64,6 +64,8 @@
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
 
+**When can an observer know the ratio?** Under the stated delay comparisons [the earliest determination](switch/transit/intake/dial/returns/peer/relay/contact/WHEN.md) at 170 comes at least nine receipts after the final pulse. [A regular clock at 215](switch/transit/intake/dial/returns/peer/relay/contact/NEIGHBOUR.md) would reject both calendars. Under the short-wait premise [an autonomous clock predicting 170’s next payee](switch/transit/intake/dial/returns/peer/relay/contact/HAND.md) needs six distinguishable preparations.
+
 **How much handling must repeat?** [Matching the later payers](switch/transit/intake/dial/returns/peer/relay/contact/WAITING.md) weakens the delay premise on the six 168 trials. On one of them the ratio at 170 differs from 13/2 by exactly the weighted sum of two delay changes divided by four times the first gap. Using final receipts alone leaves all six ratios undetermined.
 
 **How many observers can exhibit the four longest paths?** [Two sets of eleven](switch/transit/intake/dial/returns/peer/relay/contact/ELEVEN.md) work across 3,018 matched trials. Four purchases already rule out every smaller fixed set. The revised forecast identified the 57 matches in a new set of 120 and predicted all four counts in each. Those local records repeated under the new funding. The assumed conversion to elapsed time remains independently testable.

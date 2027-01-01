@@ -124,6 +124,10 @@ The three selected payments alone do not force a ratio. In the unit assignment t
 
 For example, a phase counter at 170 with independently established constant rate and recorded whole turns could read $\phi_2,\phi_3,\phi_8$. Put $x=\phi_3-\phi_2$ and $y=\phi_8-\phi_3$. At ratios 4 and 13/3, $6y-25x$ equals $-x$ and $+x$ respectively. If the error of each phase reading is at most $\epsilon$, the error of this test is at most $62\epsilon$. A true first gap greater than $62\epsilon$ suffices to distinguish the signs. With the grant at 96 compare $y/x=13/2$ against 5 from regular B pulses. No such independent phase calibration is used here. Neither pure flight times nor curvature follow from the path calculation.
 
+### What can be learned before and after the last pulse?
+
+[The first determination](WHEN.md) comes after the last pulse under the short-wait equations. [A clock at 215](NEIGHBOUR.md) would test the two calendars using intermediate pulses if its ticks were independently regular. [The next payee at 170](HAND.md) puts a lower bound on memory for an autonomous clock reproducing these readings under the timing assumptions.
+
 ## Reproduction
 
 Run `python3 -IBS window.py`, `python3 -IBS outside.py`, `python3 -IBS panel.py` and `python3 -IBS challenge.py` here in addition to the [original checks](README.md#reproduction). Use `python3 -IB ten.py` with NumPy and the reference build tools to reproduce the archives in both traversal orders. The optional `--record` only creates missing archives.
