@@ -53,6 +53,8 @@ def main():
     run("community/phase_cuts.py")
     run("community/forecast.py")
     run("community/buyer.py")
+    run("community/flow.py")
+    run("community/switch_marks.py")
     run("community/flights/check.py")
     run("community/path/turn/gap.py", *([] if args.offline else ["--native"]))
     run("community/path/turn/adaptive.py")

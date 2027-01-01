@@ -90,6 +90,8 @@ def run():
         "../openRSI/community/phase_cuts.py",
         "../openRSI/community/forecast.py",
         "../openRSI/community/buyer.py",
+        "../openRSI/community/flow.py",
+        "../openRSI/community/switch_marks.py",
         "../openRSI/community/flights/check.py",
         "../openRSI/community/path/turn/adaptive.py",
         "../openRSI/community/path/turn/marker.py",

@@ -170,6 +170,34 @@ def checked_restart(outer, counts, n):
         yield path
 
 
+def predict(outer, counts):
+    """One tour of exterior answers and P's count through its closing launch."""
+    n = len(outer)
+    gain = counts[n] - counts[0]
+
+    def q(i):
+        turns, r = divmod(i, n)
+        return counts[r] + turns * gain
+
+    positions = defaultdict(list)
+    for j, x in enumerate(outer):
+        positions[x].append(j)
+    for i in range(36 * n):
+        group = positions[outer[i % n]]
+        d = len(group)
+        h, lo = divmod(q(i) % 36, 6)
+        if (2 + lo + h) % d:
+            yield None
+            continue
+        move = group.index(i % n) + 1 + lo
+        tours, r = divmod(move, d)
+        ordinary = i // n * n + tours * n + group[r]
+        assert ordinary > i
+        extra = ((6 * lo + h - q(ordinary)) * pow(gain, -1, 36)) % 36
+        minimum = (lo + h + 2) // d + extra
+        yield 36 * ((minimum + 35) // 36)
+
+
 def extend(short, long):
     assert all(short[k] == long[k] for k in short if k not in ("books", "funds"))
     n, gain, states, counts = read(short)
@@ -178,15 +206,37 @@ def extend(short, long):
     assert len(full) >= 159 * n
     assert states[: 54 * n] == full[: 54 * n] and counts[: 54 * n] == ledger[: 54 * n]
     outer = [(x[0], *x[2:]) for x in full]
+    forecasts = list(predict(outer[:n], counts[: n + 1]))
     old = list(compare(outer[: 54 * n], counts, range(36 * n)))
     new = list(checked_restart(outer, ledger, n))
     costs = Counter()
+    doubles = Counter()
     for (start, j, k, third, *_), path in zip(old, new, strict=True):
+        finish = path[1][0]
+        assert (ledger[finish] - ledger[start]) % 36 == 0
+        if n == 55:
+            assert path[0][0] - start != 55
+        same = full[finish][1] == full[start][1]
+        assert same == (forecasts[start] is not None)
+        if same:
+            assert finish - start == forecasts[start] * n
+            assert (finish - start) % (36 * n) == 0
+            doubles[(finish - start) // n] += 1
         for (t, extra), match in zip(path, (j, k, third), strict=True):
             assert (t - match) % n == 0 and full[t] == states[match]
             costs[extra] += 1
     assert sum(costs.values()) == 108 * n
-    return max(costs)
+    assert set(doubles) <= {36, 72}
+    assert sum(doubles.values()) == 36 * (9 if n == 21 else 24)
+    if n == 55:
+        group5 = short["sites"][-2] == 5
+        assert (
+            doubles[36]
+            == {(7, False): 670, (7, True): 668, (13, False): 708, (13, True): 684}[
+                gain, group5
+            ]
+        )
+    return max(costs), gain, doubles[36], doubles[72]
 
 
 def main():
@@ -202,8 +252,8 @@ def main():
     for short, long in zip(json.loads(raw), json.loads(longer), strict=True):
         cases[check(short)] += 1
         costs[extend(short, long)] += 1
-    assert costs == {35: 24}
-    print("Largest extra waits in complete tours across 24 pairs of releases", costs)
+    assert all(k[0] == 35 for k in costs)
+    print("Max extra tours, gain, second returns after 36 and 72 tours", costs)
     assert len(cases) == 3 and sorted(cases.values()) == [6, 6, 12]
     print(
         "period, tally gain, group sizes, first repeats, clock repeats, expected disagreements"
