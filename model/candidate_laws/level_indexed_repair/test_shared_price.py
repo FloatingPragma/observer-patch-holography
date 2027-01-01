@@ -167,3 +167,9 @@ def test_paid_volume_and_separate_report_times():
 def test_return_with_matched_available_work():
     path = HERE / "tidal_shape/loops/transfer/return/phase/funds/forecast/contrast.py"
     run_path(str(path))["check"]()
+
+
+def test_intake_clocks_and_the_unseen_receiver():
+    path = HERE / "tidal_shape/loops/transfer/return/phase/funds/forecast"
+    for name in ("ordering/read.py", "lag/read.py", "lag/chart.py", "lag/single.py"):
+        run_path(str(path / name))["check"]()
