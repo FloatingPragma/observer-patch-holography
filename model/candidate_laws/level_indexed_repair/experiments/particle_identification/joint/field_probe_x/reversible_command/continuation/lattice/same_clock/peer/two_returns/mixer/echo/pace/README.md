@@ -44,6 +44,26 @@ After P deposit 99 the first schedule gives the longer wait. After 115 the secon
 | 662980 | 204 / 207 | 242 / 239 |
 | 1727670 | 204 / 206 | 241 / 239 |
 
+## Comparing the waits without synchronizing clocks
+
+At F start a wait with P deposit k and stop at the next issue to Y. On the first schedule the wait after 99 crosses deposit 100. The wait after 115 ends before 116. On the second schedule these comparisons reverse. This order test uses only F's book. With strictly positive local gaps, each long wait exceeds the local interval to the next P receipt and each short wait is smaller than its corresponding interval.
+
+A stronger inference needs a rate premise. Suppose the P launches are steady, and that equal increments of Y's decoded scale correspond to equal durations. Allow the two rates and origins to differ. Suppose each of the two links has stable travel time in this run. Use the P period as unit. Then the dates **at F** are
+
+* $k+A$ for the arrival of P deposit k,
+* $rs+B$ for the issue that Y dates s.
+
+Here r is unknown. A and B include the origins and flights. The reader checks on both late schedules that Y's receipts 23 and 121 date issues after 29 and 156 deposits. At each endpoint s, the issue follows arrival s and precedes arrival s+1. Subtract the two inequalities to obtain $127 |r-1| < 1$. This constrains a rate ratio without assuming that the periods agree.
+
+Let W be the duration from the P arrival to the next issue to Y. The following comparisons are within each run. They cancel both unknown offsets.
+
+| Schedule | Slots of the next issues after deposits 99 and 115 | $W_{99}-W_{115}$ |
+|---|---|---|
+| First | 100, 115 | $16-15r$, within $15/127$ of +1 |
+| Second | 99, 116 | $16-17r$, within $17/127$ of −1 |
+
+For a timing error allowance e, let the sum of the worst absolute arrival and issue errors be at most e in these units. Include flight variations in those errors. The two endpoint constraints give $127 |r-1| < 1+2e$. The two tolerances in the table become $15(1+2e)/127 + 2e$ and $17(1+2e)/127 + 2e$. Both signs survive for $e<55/144$. The books supply the endpoint order and the slots. They provide no independent bound on e or guarantee of steady rates.
+
 ## Why a constant conversion failed
 
 The original 28 releases give 1,356 comparisons. For a delivered mark m the integer part of 52(m + 10)/113 fits every one. It maximizes the minimum distance to an edge of the unit slot [k, k+1] over affine functions of m. The closest edges have distance 5/113. To see optimality use the (m, k) pairs (79, 40), (127, 63), (192, 92). The middle mark is the average of the others with weights 65/113 and 48/113. Averaging the two upper limits and comparing with the middle lower limit leaves only 10/113 to divide between the two margins.
@@ -87,7 +107,7 @@ For the converse, date the kth launches at P and D, the kth close at H and a Y p
 
 The [date checker](../../../../../../../../../../../../collective_current/phase_transport/paired_clock/period_bounds/dispatch/rate_error/equal_flights.py) replaces each receipt by the corresponding issue plus the flight, propagates the order constraints and checks the dates on all **384,531 matched payments** through settlement. Divide by the period in each row. Between the middle row and either endpoint take a weighted average of all dates with positive weight on the middle row. Every required equality survives and every local gap stays positive. The endpoint rows alone are inadmissible.
 
-This proves compatibility of the decoded clock with a family of timing assignments. Counting the wait at F does not give the duration of a credit in launch periods. An independent measurement of the turnaround duration on a matched return would constrain the two flights. The records here do not establish proper time or distance.
+For a P launch, a reply via F and the next P launch, let W be the wait at F plus the time P spends after receiving the reply until launching again. Then $2d + W = 1$ in periods. An independent measurement of **the sum of those two waits** would determine d in this model. Counting credits at F alone leaves both the duration of a credit and the wait at P open. The records here do not establish proper time or distance.
 
 ## Replay
 

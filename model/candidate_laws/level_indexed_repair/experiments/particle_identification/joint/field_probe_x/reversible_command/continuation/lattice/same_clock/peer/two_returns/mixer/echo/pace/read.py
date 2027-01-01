@@ -131,12 +131,13 @@ def limits(sample, y):
     assert min(residuals) == slack and max(residuals) == period - slack
 
 
-def waiting(sites, chart, books, sample):
+def waiting(sites, chart, books, sample, early):
     """Predict an F receipt interval from Y. Then check F's own book."""
     p, _, d, _, _, f, y = sites
     word = books[f]
     outgoing, incoming = chart[f]
     slots = sorted((k, j) for j, (_, k) in sample.items())
+    assert (slots[0], slots[-1]) == ((29, 23), (156, 121))
     target = {}
     predicted = {}
     for k in range(93, 155):
@@ -144,6 +145,9 @@ def waiting(sites, chart, books, sample):
         assert nxt - k in (0, 1)
         target[k] = j
         predicted[k] = int(y == 662980) + 2 * (nxt - k)
+
+    replies = sample[target[99]][1], sample[target[115]][1]
+    assert replies == ((100, 115) if early else (99, 116))
 
     issues = [i for i, op in enumerate(word) if op == outgoing.index(y)]
     counts = Counter()
@@ -243,7 +247,7 @@ def check(full=True):
                 misses, records = score(source, key, scales[lab["sites"][1]], echo)
                 errors[echo] += misses
                 if echo == 98:
-                    waits.update(waiting(*records[:3], records[-1]))
+                    waits.update(waiting(*records[:3], records[-1], key.endswith("early")))
                 if full:
                     contacts += flights(*records)
     assert errors == {None: 254, 66: 64, 98: 64}
