@@ -47,3 +47,16 @@ def test_w_alone():
     assert n == 2305
     assert waiting == {0: 1536, 1: 576, 2: 192}
     assert paid == {33358336: 1536, 33358340: 768}
+
+
+def test_fresh_optical_sources():
+    forecasts = run_path(str(PEER / "free_release" / "read.py"))["check"]()
+    assert sum(n for (nine, _), n in forecasts.items() if not nine) == 243
+    assert sum(n for (nine, _), n in forecasts.items() if nine) == 27
+
+
+def test_first_credit_controls():
+    detector = run_path(str(PEER / "phase" / "read.py"))
+    table = detector["check"]()
+    assert len(table) == 10
+    assert table["NPNPP"] == {"00": 2, "01": 1, "10": 1, "11": 1}
