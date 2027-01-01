@@ -12,6 +12,8 @@
 
 **What if 18 removes the local response (OW-26/27)?** [The centred direction test](../openRSI/switch/CENTRED.md) admits spatial balance and predicts unequal incident energies for a common product mass on the specified branch. The controlled readings are work counts.
 
+**Can exterior clocks predict a private phase comparison (OW-03)?** [Two extra settings](../openRSI/community/IDENTIFY.md) give J's 32 matches in 96. Delaying the reports yields 96 matches. A third setting identifies the entire prepared distribution. These are repeated preparations. Spontaneous phase recurrence and a rest-energy comparison on one released excitation remain open.
+
 **Which entropy could source a gravitational response (OW-26)?** [V and R](../openRSI/community/ENTROPY.md) read opposite entropy slopes on the same change of preparation. A later probe of ordinary payments and pages cannot distinguish the arms. The physical aperture, stress, calibration and response of a freely moving probe remain open. [Changing the records included in the entropy rule](../openRSI/community/OPTIMUM.md) also changes its optimum.
 
 **When does a phase detector disturb the proposed probes (OW-03)?** [R's sixth receipt](../openRSI/community/RECEIVER.md) on two Level 202 placements rules out exact preservation of two calibrated probes if the notebook is retained. Receipt fourteen excludes even their destructive measurement. The prepared comparison leaves spontaneous recurrence of the same excitation and its rest-energy calibration open.
