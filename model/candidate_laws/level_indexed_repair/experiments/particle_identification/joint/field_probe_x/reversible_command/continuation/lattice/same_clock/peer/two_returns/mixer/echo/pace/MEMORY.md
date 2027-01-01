@@ -61,6 +61,28 @@ The clock adds the phase difference, crossing a period boundary at the first rec
 
 The same local rule for crossing the boundary applies. Interpolate the normalized gaps and the dates of all other operations with positive weight on the strict assignment. Positivity and the memory limit are preserved. The reply inside a single sender period still requires twice the flight to be less than one period. Thus **every common flight time strictly between zero and half a sender period still fits**, even with the three-code restriction at F.
 
+## Can we dispense with regular launches?
+
+Yes, for a test using only three pairs of intervals. This follow-up selected the comparisons after inspecting the [source records](../../../orbit/source/README.md). Take the second placement of `00home`. Neither sender needs a steady clock. Let P 1728332 and D 1727676 each number its issues to F 1727667. An interval numbered i starts at issue i and ends at issue i+1. Match the receipts at F by sender and ordinal.
+
+The first digit of every string below is the preceding operation, included so a two-code clock can price the first gap. The interval runs **from the second digit through the last**. On the sender's side both intervals in a row have the same string. F sees two different strings.
+
+| Sender | Compare i minus j | At the sender | At F for i | At F for j |
+|---|---|---|---|---|
+| P | 34 minus 93 | 50123450 | 4520145 | 4512345 |
+| D | 106 minus 87 | 12345012 | 3451204 | 245014 |
+| D | 85 minus 31 | 12345012 | 24501234 | 145204 |
+
+For example, the first interval on P runs from one issue 0 to the next. At F it runs from receipt 5 to the next 5. Add the three differences at F by counting consecutive triples in each column. Once again only $g(012)+g(120)+g(201)$ survives. The [reader](transfer.py) checks the sender strings, both ends of each payment and the cancellation. A [second calculation](gap.py) finds the same sum using four pairs in the first placement with the earlier grant at 95.
+
+Let A be the sum of the three launch interval differences in the table. For each launch interval let B be the flight time of its second payment minus that of its first. Write C for the sum of the three differences of B. Matching the two ends of each payment requires
+
+$$
+A+C=g(012)+g(120)+g(201).
+$$
+
+This compares durations in common units. Each local origin cancels separately. Any rule that assigns equal durations to the two matched sender strings in each row gives $A=0$, even with different rules at P and D. If F uses a positive two-code clock, the changes in the flight times then have to sum to a **strictly positive** C. With a minimum gap m the lower bound is $3m$. Constant flight times on each link would give zero. In that case the clock at F needs more history, or at least one pair of identical sender strings must have unequal durations. The records alone do not decide which. The three-code assignment above gives a solution with equal sender intervals and constant flights.
+
 ## If a local operation takes at least m, how long can a flight take?
 
 Use the same sender and H rates, Y dates and common flight d as above. Measure durations in sender periods. Put a lower bound m on the gaps between consecutive operations at F, from receipt 4 number 29 through number 157. For the 40 releases taken together the exact region is

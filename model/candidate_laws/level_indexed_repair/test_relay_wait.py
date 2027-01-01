@@ -26,7 +26,7 @@ def test_extra_receipt_and_relay_memory():
 def test_transfer_to_other_source_and_slow_branch():
     other = run_path(str(HERE / "transfer.py"))
     assert other["check"](timing=False) == {
-        "runs": 288, "books": 25248, "slow": 1536, "misses": 4316,
+        "runs": 288, "books": 25248, "slow": 1536, "misses": 4316, "witness": 1,
     }
 
 

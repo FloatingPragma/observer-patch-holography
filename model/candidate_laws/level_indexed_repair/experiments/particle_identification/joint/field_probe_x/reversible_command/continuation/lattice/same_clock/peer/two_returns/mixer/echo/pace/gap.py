@@ -58,9 +58,35 @@ def bound(w):
     return {tuple(k): n for k, n in excess.items() if n}
 
 
+def matched(sites, chart, books, sent, pairs):
+    """Cancel unknown launch intervals, retaining the preceding code at both ends."""
+    f = sites[5]
+    excess = Counter()
+    for u, i, j, expected, first, second in pairs:
+        door = chart[u][0].index(f)
+        launches = [k for k, c in enumerate(books[u], 1) if c == door]
+        for k, receiver, add in ((i, first, excess.update), (j, second, excess.subtract)):
+            a, b = launches[k - 1 : k + 1]
+            assert books[u][a - 2 : b] == bytes(map(int, expected))
+            left, right = sent[u, a], sent[u, b]
+            assert left[0] == right[0] == f
+            word = books[f][left[1] - 2 : right[1]]
+            assert word == bytes(map(int, receiver))
+            add(contexts(word))
+    assert {tuple(k): n for k, n in excess.items() if n} == {
+        (0, 1, 2): 1, (1, 2, 0): 1, (2, 0, 1): 1
+    }
+
+
 def travel_limit(sites, chart, books, sent, receipts, sample):
     """Two placements of the Y issue give both upper bounds on the clock gap."""
     p, _, d, _, _, f, y = sites
+    matched(sites, chart, books, sent, [
+        (p, 99, 29, "50123450", "3451204", "145204"),
+        (p, 31, 97, "501240", "2450134", "245014"),
+        (d, 96, 31, "01234501", "4501245", "4501345"),
+        (d, 32, 38, "0124501", "4520145", "451245"),
+    ])
     assert chart[f] == [[y, d, p], [y, p, d]]
     launches = [i for i, x in enumerate(books[p], 1) if x == 0]
     for k, j, span in ((95, 72, "4501234"), (99, 76, "451204")):
