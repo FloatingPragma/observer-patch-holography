@@ -34,20 +34,20 @@ def test_identically_priced_clocks_at_the_initial_neighbours():
         (2, 9, Fraction(151, 16)), (-2, 9, Fraction(151, 16))]
 
 
-def test_phase_proportions_from_the_grant_experiment():
-    lab = run_path(str(HERE / "turns/read.py"))
-    # Period, phases, flight and source delivery, all in half slots.
-    grids = (
-        (122, (0, 4, 30, 90, 92, 118), 29, 13),
-        (204, (0, 4, 10, 114, 116, 122), 12, 6),
-        (204, (0, 4, 10, 114, 128, 134), 24, 12),
-    )
-    for grid in grids:
-        measured = lab["check"](*grid)
-        assert {k: v[:3] for k, v in measured.items()} == {
-            "3,3,0,0,0": (130, 320, 342), "4,1,1,0,0": (132, 332, 346),
-            "4,0,1,0,1": (130, 320, 342)}
-    # Before buying the source both ends use their third issue.
-    assert [2*(p[3]-p[2])-t for t, p, _, _ in grids] == [-2, 4, 4]
-    first = run_path(str(HERE / "turns/opening/read.py"))
-    assert first["opening"](grids[1:]) == (620, 162)
+def test_enclosed_reply_and_mark_controls():
+    from fractions import Fraction as F
+
+    lab = run_path(str(HERE / "turns/relay/read.py"))
+    assert lab["check"]() == (
+        {"free": 112, "pilot": 110629, "control": 110533},
+        [(F(32, 137), F(32, 135)), (F(256, 1225), F(256, 1207))])
+
+
+def test_later_continuations_constrain_the_original_reply():
+    from fractions import Fraction as F
+
+    lab = run_path(str(HERE / "turns/relay/continuation/read.py"))
+    assert lab["check"]() == (2, 2049, [
+        (F(1024, 4353), F(1024, 4351)),
+        (F(8192, 38921), F(8192, 38903)),
+        (F(20449280, 20480009), F(20449280, 20479991))])

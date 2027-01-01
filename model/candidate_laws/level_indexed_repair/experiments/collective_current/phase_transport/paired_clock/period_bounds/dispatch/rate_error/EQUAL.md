@@ -99,3 +99,7 @@ can instead preserve the reporting delay.
 Run `python3 -IBS equal_flights.py` for these assignments and the
 specific payments. The underlying replay commands are in
 [the original](TWO_RETURNS.md) and [the follow-up](crossed/README.md).
+
+A [comparison at F](leaf_prices/README.md) tests two additional
+duration assumptions on the original releases. They would fix the
+answer time at Y from an interval on the slow branch.

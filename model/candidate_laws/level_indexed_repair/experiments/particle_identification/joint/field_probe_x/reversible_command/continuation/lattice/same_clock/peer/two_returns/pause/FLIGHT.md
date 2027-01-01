@@ -306,9 +306,11 @@ at 7. The phases coincide through issue 2. At H, the interval
 from issue 2 to receipt 3 when present would be 52 slots on
 the first clock and 46 on the second. An independent measurement
 of that interval as a fraction of a contact would separate them.
-A further grant would also test the interpretation. At k = 17
-the proposed elapsed time advances by one or two whole contacts,
-contrary to an unchanged slow pattern if it persists.
+[One more grant](NARROW.md) tests this prediction. At k = 17
+the proposed time advances by one or two whole contacts. The
+slow pattern stays fixed. The same test excludes every clock
+minimizing first the number of energies and then their width
+on the original seventeen preparations.
 
 ## What does the larger paid network add?
 
@@ -333,15 +335,15 @@ word takes one turn and the same proportions apply, the two nested
 spans require twice the gap from code 2 to code 3 to exceed one
 period. The 61-position assignment fails since twice 30 is 60.
 Both surviving 102-position assignments give twice 52, or 104.
-The [transfer test](../../../../../../../../../../..//test_source_intervals.py) checks both
+The [transfer test](../../../../../../../../../../../test_grant_clocks.py) checks both
 against the opening records, allowing free gaps at the other sites.
 
-Thus even this additional comparison allows two flights at the
-least predictor size. At H compare the interval between receipt
-codes 3 and 4 when both are present. The two surviving 102-position
+Thus on k = 0 through 16 this comparison allows two flights at
+the least predictor size. At H compare the interval between receipt
+codes 3 and 4 when both are present. The two 102-position
 clocks assign one and seven slots respectively. This test needs a
 calibrated interval reading on the same book. The continuous range
 argument above concerns the smaller copies only.
 
-Run `python -IBS flight.py` here and `python -m pytest -q test_source_intervals.py`
+Run `python -IBS flight.py` here and `python -m pytest -q test_grant_clocks.py`
 in the law directory for the transfer checks.
