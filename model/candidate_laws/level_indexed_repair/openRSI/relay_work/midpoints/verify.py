@@ -11,6 +11,7 @@ HERE = Path(__file__).resolve().parent
 M = run_path(str(HERE / "design.py"))
 LIMITS = run_path(str(HERE / "limits.py"))
 T = run_path(str(HERE / "timing.py"))
+ANCHORS = run_path(str(HERE / "anchors.py"))
 SHA = "8fd47338bcbc5292f71ad15d45a6e518e3e5598260fb6d283ef3f424c17c07e4"
 
 
@@ -198,6 +199,7 @@ def check():
                                      doors, rev_doors, issue, receipt)
         print("sharp cycle", cycle)
         T["calendars"](graph, count)
+        ANCHORS["verify"](count)
         LIMITS["read_control"](rows[i], controls[i//2], a, match)
         changed = 0
         for key, (k, credit, arms) in a.items():

@@ -4,7 +4,7 @@
 
 These are readings of [level-indexed repair v0.1](../../../SPEC.md). A pair means one payment in each direction on one working contact, matched by ordinal. A group collects the same numbered pair on each contact at a station. The [timing argument](TIME.md) gives conditions under which every station would agree on the elapsed interval between group midpoints. The records determine which group carries a mark. They leave the spacing of the groups free. Physical proper time, a gravitational cause and the final law remain open.
 
-[Forecast before acquisition](PLAN.md) · [Native runs](acquire.py) · [Signed books](books.json.gz) · [Checks](verify.py) · [Change of order](ORDER.md) · [Different preparation at 23](TRANSMITTER.md)
+[Forecast before acquisition](PLAN.md) · [Native runs](acquire.py) · [Signed books](books.json.gz) · [Checks](verify.py) · [Instrument count](ANCHORS.md) · [Change of order](ORDER.md) · [Different preparation at 23](TRANSMITTER.md)
 
 ## 2a · Predict the first receipt
 
