@@ -195,3 +195,8 @@ def test_two_surveys_on_one_release():
 def test_opposite_drive_and_phase_selection():
     path = HERE / "tidal_shape/reply_area/three/phases.py"
     run_path(str(path))["check"]()
+
+
+def test_future_after_the_next_crossing():
+    path = HERE / "tidal_shape/reply_area/three/future.py"
+    run_path(str(path))["check"]()

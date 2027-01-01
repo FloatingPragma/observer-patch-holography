@@ -24,7 +24,7 @@ def setup(level, priority, kind, extension=None):
     p = prepare(level, seed=1477, reverse_priority=priority)
     ids = SITES[level][: dict(long=16, short=15, work=12)[kind]]
     if extension is not None:
-        assert kind == "long" and len(extension) == 4
+        assert kind == "long" and 1 <= len(extension) <= 4
         ids = ids[:12] + extension
     assert p.active[ids].all()
     # Trim only an idle suffix. Preserve both lanes and all register labels.
@@ -81,7 +81,7 @@ def measure(a, ids, kind, reverse):
     return result
 
 
-def collect(extensions=None, phases=False):
+def collect(extensions=None, phases=False, budgets=None):
     records = []
     for n in SITES:
         for priority in (False, True):
@@ -89,16 +89,25 @@ def collect(extensions=None, phases=False):
             trials = [(k, None) for k in kinds]
             if phases:
                 trials = [("long", j) for j in range(14)]
+            if budgets:
+                assert not phases
+                trials = [("long", depth) for depth in range(1, len(budgets) + 1)]
             for kind, j in trials:
                 extra = None if extensions is None else extensions[n]
+                if budgets:
+                    extra = extra[:j]
                 a, ids = setup(n, priority, kind, extra)
-                if j is not None:
+                if budgets:
+                    a.stock[ids[-1]] = 1 + budgets[j - 1]
+                elif j is not None:
                     a.stock[ids[-1]] = 100001
                     a.stock[ids[7]] += j
                     a.sources = [ids[7], ids[-1]] if j else ids[-1:]
                 row = measure(a, ids, kind, False)
                 assert row == measure(a, ids, kind, True)
-                if j is not None:
+                if budgets:
+                    row["depth"] = j
+                elif j is not None:
                     row["phase"] = j
                 row.update(
                     kind=kind,
@@ -123,10 +132,10 @@ def collect(extensions=None, phases=False):
     return json.dumps(records, sort_keys=True, separators=(",", ":")).encode()
 
 
-def main(filename="books.json.gz", extensions=None, phases=False):
+def main(filename="books.json.gz", extensions=None, phases=False, budgets=None):
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. Optional --record writes once.")
-    raw = collect(extensions, phases)
+    raw = collect(extensions, phases, budgets)
     path = HERE / filename
     if sys.argv[1:]:
         with path.open("xb") as out:
