@@ -22,6 +22,10 @@ P pays through all three doors twice. Its first three issues leave three units. 
 
 The [reader](check.py) compares X's opening, contact keys, doors, clocks, packet labels, peer marks and peer's first gateway through settlement. P can distinguish the trials. The two readers can establish the order together by comparing P's receipt for X's second issue. X alone is missing precisely the distinction between the two possible positions of that receipt. The opening hands of the distant stations and P's own journal are outside the stipulated information at X.
 
+### How many different journals?
+
+The four plain star preparations above, including priority reversal, give **one X journal and four P journals**. Across the 24 preparations including the controls below, X has three distinct journals at Level 2 and four on the bounded 202 patch. One serialized journal occurs on both levels, giving six distinct byte descriptions or seven when the level is specified. P has 20 different journals. There are 20 different tuples of all working journals with level recorded. The native replay counts these separately from the supplied apparatus choices. Traversal order adds no records.
+
 ## A test that allows the delays to change between trials
 
 Write $I_1,I_2$ for X's elapsed intervals from credit 1 to 2 and from 2 to 3. Every receipt tick has positive length. Assume that, on each direction between X and P, a delivery date is the date of the sender's last receipt plus a constant. Within a trial use one positive affine conversion per observer to a common additive time scale. Allow different offsets, origins and units in the other trial. Independent gains in opposite directions would change the equation. Let $b$ be the sum of the two constants in that trial.
