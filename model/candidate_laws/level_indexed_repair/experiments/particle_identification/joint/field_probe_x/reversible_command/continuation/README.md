@@ -56,6 +56,8 @@ Two controls show why both readings matter. W+P+2Z and 2N+2Z give the six buyers
 
 This resolves an ambiguity in the work calibrations. A physical identification of the electron still needs an independently calibrated electromagnetic coupling and an inertial measurement on the same excitation. These 54 classes depend on which workers pay and which buyers are held. They give no particle multiplicity.
 
+[Two decays on N’s own 14-receipt clock](lattice/README.md) · [Why the ungrouped drive fails a joint reflection test](lattice/SINGLE.md)
+
 ## Replay
 
 [Initial plan](PLAN.md) · [Complete ticket checks](read.py). The intact and changed routes, the two-price identity and the four equal readings are follow-ups. Run `python3 -IBS sector.py`, `python3 -IBS read.py` and `python3 -IBS compare.py`. For the native experiments run `python3 -IB` on each of [acquire.py](acquire.py), [intact.py](intact.py), [fork.py](fork.py) and [three.py](three.py).

@@ -1,0 +1,44 @@
+"""Observer-only decoding, conditional controls and measured lag-two products."""
+
+from fractions import Fraction
+from pathlib import Path
+from runpy import run_path
+
+LAB = (
+    Path(__file__).parent
+    / "experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice"
+)
+
+
+def test_single_inquiries():
+    module = run_path(str(LAB / "check.py"))
+    first, later, ticks = module["local_reader"]()
+    assert len(first) == len(later) == 54
+    assert ticks == {3: 135, 4: 60, 5: 15, 6: 6}
+    module["verify_transfers"](later)
+    assert len(module["real_modes"]()) == 14
+
+
+def test_positive_pair_and_clock_calibration():
+    module = run_path(str(LAB / "modes.py"))
+    assert len(module["verify_modes"]()) == 18
+    assert module["census"]() == (864, 216)
+    assert module["adjusted"]() == 144
+
+
+def test_later_products():
+    held = run_path(str(LAB / "same_clock/held.py"))
+    assert held["correlations"]() == (
+        (1, Fraction(7, 16), Fraction(49, 256)),
+        (1, Fraction(1, 16), Fraction(1, 256)),
+    )
+
+
+def test_free_count_control():
+    check = run_path(
+        str(
+            Path(__file__).parent
+            / "experiments/collective_current/phase_transport/paired_clock/three_axes/outward.py"
+        )
+    )
+    assert len(check["check"]()) == 4

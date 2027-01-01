@@ -67,6 +67,8 @@ The gains between operations 48 and 50 and between 50 and 52 are 3 then 0, or 0 
 
 [Changing only U’s priority](PRIORITY.md) moves the intermediate mark at U in three of six settings and leaves B’s entire retained record unchanged.
 
+[Two enclosing intervals](OUTWARD.md) test whether a count calibrated by six buyers can measure the duration of the unforced pulse.
+
 ## Replay
 
 Run `python -IBS read.py` and `python -IBS certificate.py` here with Python 3.11 or later. They check the hashes of the [original](../circuit_train.json.gz), [additional orientations](../return_phase/held.json.gz) [first prospective archive](new.json.gz) and [pair follow-up](pair.json.gz). With the law’s dependencies and a C compiler, run `python -IB acquire.py` to reproduce the first prospective archive. Add `--pair` for the fresh Level 5 set. Running `python -IB dispatch.py` verifies the extra registration and its recorded marks. Both traversals run to settlement and check the retained prefixes. The evidence concerns those prefixes on prepared trials. A patch is not the complete Level 202 sphere. The counts are exact comparisons with shared preparations, with no estimate of a population frequency or a physical second.

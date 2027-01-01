@@ -81,6 +81,7 @@ Each clock is an observer’s own count of receipts. Which comparisons between c
 
 | Experiment | Reading to reproduce |
 | --- | --- |
+| [Two decays on N’s own clock](experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/README.md) | Recover two decay rates from the same payments and check the 28-receipt predictions against a classical diffusion. |
 | [B reads a neighbour’s clock](experiments/collective_current/phase_transport/paired_clock/three_axes/README.md) | Forecast five later detector answers from four received marks. Compare the joint readings with a rotating qubit. |
 | [Two local signs and a second rhythm](experiments/collective_current/phase_transport/paired_clock/return_phase/README.md) | Predict the next two intakes and a clock report. Compare [two surrounding loops](experiments/collective_current/phase_transport/paired_clock/loop_test/README.md) and test the [energy cost of a sharp predictor](experiments/collective_current/phase_transport/paired_clock/return_phase/ENERGY.md). |
 | [Stationary and travelling pairs](experiments/collective_current/phase_transport/paired_clock/README.md) | A later observer predicts the next three-payer intake on the same opening. [Three clock reports](experiments/collective_current/phase_transport/paired_clock/ECHO.md) distinguish a single branch by a delay that disappears with both branches. |
