@@ -33,6 +33,11 @@ def main():
     run("measurement/clock/prepare.py")
     run("measurement/clock/effects.py")
     run("measurement/clock/public.py")
+    run("measurement/clock/joint.py")
+    run("measurement/clock/reciprocity.py")
+    run("relay/check.py")
+    run("switch/race.py")
+    run("switch/records.py")
     run("switch/contact.py", *([] if args.offline else ["--native"]))
     if not args.offline:
         run("switch/active.py")
