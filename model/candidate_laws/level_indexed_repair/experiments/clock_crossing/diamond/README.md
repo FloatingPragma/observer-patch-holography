@@ -123,3 +123,8 @@ store physical addresses, opening details and settlement
 fingerprints. The readers pin the decompressed bytes by SHA-256.
 [Tests](../../../test_diamond_clock.py) include a separate path
 check, the negative controls and the exact inequalities.
+
+[Moving lists and stationary returns](drift/README.md) test whether
+dates and fixed local delays can make the earliest reports reciprocal
+under translation. The [inverse calculation](drift/SIGNAL.md) gives
+a condition on a signal that would select a quadratic spatial form.
