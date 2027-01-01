@@ -33,9 +33,11 @@ def main():
     run("community/receiver.py")
     run("community/exterior.py")
     run("community/identify.py")
+    run("../openwave/ordinary/two_echoes/check.py")
     run("community/path/check.py")
     if not args.offline:
         run("community/path/acquire.py")
+        run("../openwave/ordinary/two_echoes/acquire.py")
     run("community/equatorial/geo.py")
     run("community/planes_chords.py")
     run("community/planes_pair.py")
