@@ -127,7 +127,11 @@ L at A choose proper duration min(L,Hx), and likewise at B with
 Hy. Then L is at most G times the chosen duration. The same
 out-and-back construction works. Hence some scales work exactly
 when \((GH)^2 > \alpha\beta\). The restriction to G,H ≥ 1
-remains. When H = 1 and β is positive, the period ratio lies
+remains. In particular at fixed H the infimum of GH is
+max(H, √(αβ)). It is attained exactly when H² > αβ, at G = 1.
+The [three-reader comparison](../clock_crossing/MOTION.md)
+has a different lower bound and the same restriction G ≥ 1.
+When H = 1 and β is positive, the period ratio lies
 strictly between α/G and G/β. If β vanishes there is no upper
 bound.
 

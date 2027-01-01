@@ -234,6 +234,7 @@ indices. The observers infer the lower bound without them.
 
 ## Replay
 
+Use Python 3.11 or later with assertions enabled.
 Run `python -IBS read.py` here for the reported counts, including
 wrong forecasts and how many dates were available. Run
 `python -IB acquire.py` with NumPy and a C11 compiler to settle
