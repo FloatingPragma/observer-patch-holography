@@ -24,6 +24,11 @@ tests whether this frame transfers to the actual reference receipt.
 The table describes the first pair. A displacement that persists
 under continued illumination would be a different finding.
 
+Observer 18 can also [predict all six ranges from its own book](LOCAL.md).
+For changes caused by purchases elsewhere, the three counts have
+only two independent components. The direction of the angular shift
+survives this restriction.
+
 ## Predicting three distances before reading them
 
 On fresh copies of each incoming event, 18, 7, 35 and 9 each buy
