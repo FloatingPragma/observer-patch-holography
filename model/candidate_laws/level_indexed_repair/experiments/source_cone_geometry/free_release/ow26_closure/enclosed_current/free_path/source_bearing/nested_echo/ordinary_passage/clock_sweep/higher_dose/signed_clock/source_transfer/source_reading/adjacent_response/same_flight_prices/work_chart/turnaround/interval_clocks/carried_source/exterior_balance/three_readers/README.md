@@ -1,4 +1,4 @@
-# Three identical local books and an order that reverses
+# Three identical payment words and an order that reverses
 
 **2b · Level-indexed repair v0.1 · bounded Level 202, seed 1477.**
 After 12 [weighs the moving surplus at 25](../README.md), buy one
@@ -8,6 +8,12 @@ probes. Still, **46 receives its third payment before 14 receives
 its fourth on the probe from 7, and after it on the probe from 52**.
 The two orders require different clock conversions or a change
 in the difference between outward and return flight times.
+
+The [reports carried on these payments](STAMPS.md) already differ
+at the first receipt. The exclusion below concerns conversions
+based on the compact payment words. A reader retaining the reports
+has more information. [What 31 learns from one receipt](TRANSFER.md)
+checks 168 buyers with that extra information.
 
 ## Which events match?
 
@@ -107,7 +113,7 @@ at 12 or 25 removes the third receipt at 46. Withdrawal at rest
 leaves both probe paths unchanged. A source-dependent gravitational
 delay would require an independently identified signal and a
 physical clock comparison on matched paths. This test distinguishes
-timing assumptions at fixed source. The final repair law remains open.
+timing assumptions at fixed source. The physical interpretation remains open.
 
 Run **python3 -IBS check.py** here. It checks the parent weighing
 and both purchases, follows every signed transfer and verifies both
