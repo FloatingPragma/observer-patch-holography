@@ -121,3 +121,6 @@ Run `python3 -IBS read.py` here. It independently settles the
 deliveries, the registered marks and the exact inequalities.
 Run `python3 -IB acquire.py` in the reference environment for
 the native replay with both sender orders and both registrations.
+
+[Extra travel or a shift at 33?](FLIGHT.md) tests the same
+comparisons on six contacts using the closes at 7 and 33.

@@ -103,3 +103,8 @@ def test_traffic_switch_on_the_same_two_observer_books():
 def test_interchanging_the_two_readers_shortages():
     lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/blocks.py"))
     assert lab["check"]() == (4, 255, 2040)
+
+
+def test_extra_travel_or_local_phase_on_the_same_work_records():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/flight.py"))
+    assert lab["check"]() == (2, 260165, 662)
