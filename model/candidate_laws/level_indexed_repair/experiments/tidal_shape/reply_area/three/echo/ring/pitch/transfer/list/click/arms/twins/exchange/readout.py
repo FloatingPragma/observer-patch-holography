@@ -30,20 +30,28 @@ def grants(pair, mask, q):
     return g
 
 
-def run(A, a, idx, key, src, mask, q, rev):
+def run(A, a, idx, key, src, mask, q, rev, *, residents=None, threshold=None):
     _, pair, hand, first = key
     h = a.hand.copy()
     s = a.stock.copy()
     for i, v in enumerate(IDS):
         h[idx[v]] = hand[i]
-        s[idx[v]] = int(v not in pair)
+        s[idx[v]] = int(v not in pair if residents is None else v in residents)
     native = A["N"]
-    b = native["reserve"](native["Settlement"](replace(a, stock=s, hand=h)), [idx[src]])
-    A["FUND"](b, [idx[src]], reverse=rev)
+    dep = [idx[src]] if src is not None else []
+    b = native["reserve"](native["Settlement"](replace(a, stock=s, hand=h)), dep)
+    if dep:
+        A["FUND"](b, dep, reverse=rev)
+    else:
+        b.advance(reverse=rev)
     assert b.settled and not b.credit.any() and not b.debit.any()
     x, y = map(int, (idx[first], idx[59 - first]))
     count = C["T"]["BUDGET"]
-    todo = {int(idx[u]): n for u, n in grants(pair, mask, q).items()}
+    schedule = grants(pair, mask, q)
+    if threshold is not None:
+        assert mask == 0 and q and len(schedule) == 1
+        schedule[next(iter(schedule))] = threshold
+    todo = {int(idx[u]): n for u, n in schedule.items()}
     r = native["reserve"](b, {x: count, y: count, **dict.fromkeys(todo, 1)})
     offset = (first - int(r.progress[0])) % 2
     A["FUND"](r, {x: count}, limit=1 + offset, reverse=rev)
@@ -59,14 +67,14 @@ def run(A, a, idx, key, src, mask, q, rev):
             r.advance(limit=1, reverse=rev)
         at += 1
         pay = {}
-        for i, threshold in list(todo.items()):
-            if r.credit[i] >= threshold:
+        for i, target in list(todo.items()):
+            if r.credit[i] >= target:
                 pay[i] = 1
                 del todo[i]
     A["FUND"](r, pay, limit=end - at, reverse=rev)
     assert not r.remaining and not r.settled and r.debit[x] == r.debit[y] == 480
     log = []
-    for u in grants(pair, mask, q):
+    for u in schedule:
         loc = [
             cut
             for (worker, cut), gifts in r.funding_log.items()
@@ -87,7 +95,7 @@ def run(A, a, idx, key, src, mask, q, rev):
         ] == [[count]]
         cuts = [i + 1 for i, e in enumerate(pages) if e["kind"] == "credit"]
         assert [pages[i - 1]["latestForeignCredit"] for i in cuts] == reports[j]
-        k = 2 * (q or 16)
+        k = (threshold + 3) // 3 if threshold else 2 * (q or 16)
         hashes.append(
             [
                 P["digest"](pages),

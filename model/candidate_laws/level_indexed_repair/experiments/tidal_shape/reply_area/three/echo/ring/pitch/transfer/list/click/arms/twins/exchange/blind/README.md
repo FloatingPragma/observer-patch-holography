@@ -1,6 +1,8 @@
-# The first difference is a joint reading
+# When the retained payments first differ
 
-**2a and 2b · Bounded Level 202, seed 1486.** Can 23 tell where the single unit started? In the [previous experiment](../READOUT.md) the relay could already tell before the probe. Here **every prior intake and issue at 23 agrees** across two placements and three operations at a fixed opening. At one intake, counting the side arrivals gives the answer under either active operation. Moving one grant suppresses this reading.
+**2a and 2b · Bounded Level 202, seed 1486.** Can 23 tell where the single unit started? In the [previous experiment](../READOUT.md) the relay could already tell before the probe. Here **the prior payer and issue lists at 23 agree** across two placements and three operations at a fixed opening. At one intake, counting the side arrivals gives the answer under either active operation. Moving one grant suppresses this reading.
+
+**Which record?** With 19 and 40 registered, the incoming marks already differ at 23 before the joint reading, even though 23 keeps no mark in its journal. [Registering 23 with 38](MARKS.md) reveals the placement on their first direct payment. [A second experiment](../FRESH.md) requires agreement even on the incoming sponsor marks.
 
 [Native records](books.json.gz) · [Reader and acquisition](blind.py) · [Opening selection](../README.md) · [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=blind-intake)
 
