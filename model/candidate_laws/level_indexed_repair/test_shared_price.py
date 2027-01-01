@@ -215,3 +215,8 @@ def test_three_nested_returns():
 def test_uniform_geometry():
     path = HERE / "tidal_shape/reply_area/three/closure/read.py"
     run_path(str(path))["check"]()
+
+
+def test_crossing_clearance():
+    path = HERE / "tidal_shape/reply_area/three/crossing_dates/clearance.py"
+    run_path(str(path))["check"]()
