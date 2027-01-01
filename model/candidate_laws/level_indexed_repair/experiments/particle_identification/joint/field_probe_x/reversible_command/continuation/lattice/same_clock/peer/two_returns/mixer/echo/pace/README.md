@@ -1,0 +1,94 @@
+# Can a recipient tell how long a relay waited?
+
+**2a and 2b · Level-indexed repair v0.1.** On four reserved releases Y predicted how many payments F would receive between a particular deposit and its next reply. **All 248 counts agreed.** Moving a grant changed the wait by two receipts at F. Y could read that change even though its own sequence of payment doors stayed identical. The observations measure a delay in F's local credits. The same records still allow a continuous range of travel times. The final law remains open.
+
+[Forecasts in order](PLAN.md) · [Calibration and control runs](books.json.gz) · [Two moves](double.json.gz) · [Later moves](late.json.gz) · [Reader](read.py)
+
+## How Y dates a payment
+
+Use the [same two bounded Level 202 placements](../../README.md#the-apparatus). P and D pay F. F also receives replies from Y. Y and H register each other. Each payment reaching Y carries the latest H receipt number known there. The experimenter gives P 112 units after contact 28, twice the [earlier grant](../README.md). The opening, preparations, registration, grants and copies are supplied.
+
+| Y | H | F | P | D |
+|---:|---:|---:|---:|---:|
+| 662980 | 662999 | 663005 | 662994 | 663006 |
+| 1727670 | 1728345 | 1727667 | 1728332 | 1727676 |
+
+1. On a separate FS preparation at each placement, H counts receipts up to the start of its qth triple of issues. Pair this credit with the number q + 1 for q from 28 through 155. Freeze the table before using it on the other preparations.
+2. On a test copy Y looks up each arriving H mark from 55 through 332. Its answer k predicts that F had received exactly k payments from P and k from D before sending this payment. No opening label, remote book from the test copy or schedule enters this reading.
+3. At F count both deposits independently up to that issue. Match the issues to the receivers by door and ordinal through settlement. The reader also checks that the local window selects exactly the payments after 29 through 156 P deposits. An unknown mark would fail the test.
+
+Why add one? During full funding P receives H's report of its previous close and passes the report to F. If F pays Y in this group, Y learns the mark of that close. The prediction requires H's sequence of close credits to transfer across preparations and requires no later report to overtake it. The [replay](read.py) checks both the credit table and the deposit counts. Even combining the two tables gives **186 distinct marks with no conflicting dates**. This last comparison uses both calibrations.
+
+| Test in the extension beyond 92 deposits | Copies | Correct pairs of counts |
+|---|---:|---:|
+| Ordinary preparations, excluding the two FS calibrations | 14 | 672 / 672 |
+| Opposite moves around groups 66 and 82 | 4 | 192 / 192 |
+| Opposite moves around groups 98 and 114 | 4 | 204 / 204 |
+
+The 1,068 comparisons share calibration data and overlap within histories. They are exact counts on this preparation. No sampling or extrapolation to a whole sphere is assumed.
+
+## A wait on F's clock
+
+On the last four copies give F doses 1, 7 and 1 after its P contacts 97, 101 and 114, or 98, 101 and 113. Keep VS at the first placement and FS at the second. For each k from 93 to 154, Y takes its first decoded value at least k. Call the excess over k the number of skipped groups. Y predicts twice that excess plus one credit on the first placement, or twice the excess on the second.
+
+At F start immediately after the kth receipt from P. Stop at F's next issue to Y. Count intervening receipts. At the first placement D pays after P in the same intake. At the second it pays before P. This accounts for the one-credit difference. If F skips Y there is one more intake with P and D and no intervening leaf reply. The receiver would be wrong if another payment intervened. The reader checks the actual word at F.
+
+| F receipts before the reply | 0 | 1 | 2 | 3 |
+|---|---:|---:|---:|---:|
+| Predicted and observed | 100 | 100 | 24 | 24 |
+
+After P deposit 99 the first schedule gives the longer wait. After 115 the second does. Counting from either P or D, the difference at F is **two credits and four operations** including the final issue. On each placement all payment words outside F agree when the marks are removed. H's complete registration agrees. Only two delivered marks change at Y.
+
+| Y | Receipt 75, first / second schedule | Receipt 90, first / second schedule |
+|---|---:|---:|
+| 662980 | 204 / 207 | 242 / 239 |
+| 1727670 | 204 / 206 | 241 / 239 |
+
+## Why a constant conversion failed
+
+The original 28 releases give 1,356 comparisons. For a delivered mark m the integer part of 52(m + 10)/113 fits every one. It maximizes the minimum distance to an edge of the unit slot [k, k+1] over affine functions of m. The closest edges have distance 5/113. To see optimality use the (m, k) pairs (79, 40), (127, 63), (192, 92). The middle mark is the average of the others with weights 65/113 and 48/113. Averaging the two upper limits and comparing with the middle lower limit leaves only 10/113 to divide between the two margins.
+
+Frozen on the 16 extended ordinary copies including FS, the rule missed **254 of 768** payments. It missed 64 in each set of four double moves. The following test allows a different conversion even on a single copy.
+
+Assume P launches to F one period apart. Take each of the flights from P to F and F to Y to have its own fixed duration. At F the issue to Y lies strictly between the kth and (k+1)th P arrivals. Hence a date at Y affine in its own receipt ordinal j and the delivered H credit m must satisfy
+
+$$
+ k < a j + b m + c < k+1.
+$$
+
+The origin and both flights are absorbed in c. On **each** double move around 66 and 82 at Y 1727670 the following four readings suffice.
+
+| j | m | k | Weight |
+|---:|---:|---:|---:|
+| 23 | 55 | 29 | 621 |
+| 48 | 127 | 63 | −724 |
+| 69 | 177 | 86 | −159 |
+| 120 | 328 | 154 | 262 |
+
+The weighted sums of j, m and the constant column all vanish. Use the upper limit for positive weights and the lower limit for negative ones. Their weighted sum is −46. Even widening each end by e periods requires 0 < −46 + 1766e. Thus **e must exceed 23/883**. The formula (29j + 394m + 4176)/883 reaches the limiting weak bounds on all 99 payments, so the infimum is sharp for this test. At Y 662980 the formula (60j + 472m + 4925)/1078 clears both edges by at least 75/1078. The exclusion concerns one placement and the stated timing assumptions.
+
+## How much of the period can be travel?
+
+Here is a separate, conditional timing question. Assign a unit period to P's and D's launches to F from 29 through 157, to H closes 28 through 155 and to increments of the decoded number at Y. The observers may use separate origins. Require **every** matched payment to take the same positive duration d and all local operations to be strictly ordered. Under these assumptions the exact range is
+
+$$
+ 0 < d < 1/2.
+$$
+
+On every release P sends to F, F receives and sends back, and P takes that reply before its next launch for at least one pair of consecutive launches. This puts two flights and positive local gaps inside one period.
+
+For the converse, date the kth launches at P and D, the kth close at H and a Y payment decoded as k by k times the period plus the offset below. The sign for D is positive on the first placement and negative on the second.
+
+| Period | Flight | P | D | H | Y | Local order |
+|---:|---:|---:|---:|---:|---:|---|
+| 2 | 0 | 0 | 0 | 0 | 1 | ties allowed |
+| 100 | 25 | 0 | ±3 | 26 | 75 | strict |
+| 2 | 1 | 0 | 0 | 1 | 2 | ties allowed |
+
+The [date checker](../../../../../../../../../../../../collective_current/phase_transport/paired_clock/period_bounds/dispatch/rate_error/equal_flights.py) replaces each receipt by the corresponding issue plus the flight, propagates the order constraints and checks the dates on all **384,531 matched payments** through settlement. Divide by the period in each row. Between the middle row and either endpoint take a weighted average of all dates with positive weight on the middle row. Every required equality survives and every local gap stays positive. The endpoint rows alone are inadmissible.
+
+This proves compatibility of the decoded clock with a family of timing assignments. Counting the wait at F does not give the duration of a credit in launch periods. An independent measurement of the turnaround duration on a matched return would constrain the two flights. The records here do not establish proper time or distance.
+
+## Replay
+
+Run `python3 -IBS read.py` here. It checks the archive digests, independently replays the extended releases, matches the books and checks all timing assignments. With the reference dependencies, `python3 -IBu acquire.py` reruns the [native acquisition](acquire.py) in both enumeration orders and compares the decompressed bytes with all three archives.

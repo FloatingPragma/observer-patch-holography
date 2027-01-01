@@ -1,0 +1,38 @@
+"""Cross-check the transferred clock and its limit on the Level 202 echo."""
+from pathlib import Path
+from runpy import run_path
+
+import pytest
+
+HERE = (
+    Path(__file__).parent
+    / "experiments/particle_identification/joint/field_probe_x"
+    / "reversible_command/continuation/lattice/same_clock/peer"
+    / "two_returns/mixer/echo/pace"
+)
+PACE = run_path(str(HERE / "read.py"))
+
+
+def test_transferred_credits_and_all_matched_flights():
+    assert PACE["check"]() == (1356, 382, 248, 384531)
+
+
+def test_missing_calibration_does_not_drop_a_receipt():
+    lab = PACE["archive"]("books")[0]
+    h = lab["sites"][1]
+    reference = lab["runs"]["FS112"]["words"][str(h)]
+    table = PACE["scale"](bytes.fromhex(reference))
+    marks = PACE["archive"]("late")[0]["runs"]["VSearly"]["marks"][0]
+    assert PACE["read_y"](marks, table)[75] == 98
+    del table[204]
+    with pytest.raises(KeyError):
+        PACE["read_y"](marks, table)
+
+
+def test_unmarked_payments_cannot_date_the_same_receipt():
+    for lab in PACE["archive"]("late"):
+        y = str(lab["w"])
+        first, second = sorted(lab["runs"].values(), key=lambda r: r["marks"][0][74])
+        assert first["words"][y] == second["words"][y]
+        assert first["marks"][0][74] < second["marks"][0][74]
+        assert first["marks"][0][89] > second["marks"][0][89]
