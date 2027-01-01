@@ -8,6 +8,8 @@ The signed area swept between successive working leaves prices every allowed cha
 
 [Omitting the middle purchase](OMISSION.md) changes the measured area comparison even when the retained work counts have the same joint distribution. Six grants suffice to restore the later paths at equal clock cost across choices.
 
+When work per buyer varies, [pooling all paths](VOLUME.md) gives a different entropy law at fixed work volume and short frequency. [Shifting the relative timing of two leaves](OFFSETS.md) tests which outlet comparisons matter.
+
 ## Which readings are shared?
 
 Use the Level 2 aperture, seed 2026, reversed priority, with one resident unit per home. Clear each grant before admitting the next. After warm-up at 7, 7, 33, 33, 65, 65 the next doors are all zero. The doors cycle in the following order.
