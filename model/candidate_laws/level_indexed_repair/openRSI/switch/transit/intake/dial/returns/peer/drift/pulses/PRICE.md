@@ -21,6 +21,8 @@ $$
 
 The proof needs this only on the indicated comparable pairs. The examples attaining the limits use the same nonnegative price on all four readers. No causal order can upper bound such a price by itself. Increasing the coefficient of any of these prefix lengths preserves every ordered pulse comparison because the prefixes are nested along causal paths.
 
+[A separate test at 71](ISSUE.md) bounds the contribution of an issue to a particular receiver.
+
 ## The sharp limits on a single purchase
 
 Let $S_i$ be 170's issue of payment $i$ to 131 and $F_i=t(A_i)-t(S_i)$ its flight. The table gives a function $g(c)$ for each setting. Up to and including the last column, the sharp infimum of $F_{14}-F_{12}$ is $2g(c)$. The actual difference is strictly larger. Above that threshold both signs are feasible. Use a fresh $p$ per purchase.

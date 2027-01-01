@@ -116,6 +116,8 @@ Thus every fixed nonnegative mixture of these two local counts with a positive f
 
 The second choice predicts intervals 814 then 4252 at 131 and 808 then 4268 at 170. The [eleven-reader hypothesis](#what-the-timing-assumption-buys) gives ratio $13/2$ at each observer instead. Even without a shared unit, timing the two gaps at just 170 would test $4268/808$ against $13/2$. This compares two specific rules for assigning durations to the same records. It does not establish either as physical time.
 
+**Does the later payer matter?** [A separate handling test](WAITING.md) allows different delays for different issue positions and subsequent payers. On five of these six trials, payments with at most one later payer already force the ratio. The sixth leaves a single weighted comparison. Using only final receipts permits an explicit change of ratio on all six.
+
 ## How to distinguish durations
 
 The three selected payments alone do not force a ratio. In the unit assignment the six closes occur in alternating order $B_2,A_1,B_3,A_2,B_8,A_6$. For any $R>0$ choose $0<d<\min(1,R)$. Assign the B dates $0,1,1+R$ and the corresponding A dates $d,1+d,1+R+d$. Increasing interpolation between the six dates, extended with positive slopes outside them, preserves the entire order. It also preserves equal delays on the three selected comparisons. Other directed delays can change. This gives arbitrary common ratios with the same ordered observations and leaves the need for an independent clock test explicit.

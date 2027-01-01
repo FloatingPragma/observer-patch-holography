@@ -74,14 +74,14 @@ def stops(w, r):
     return out
 
 
-def existence(w, r, edges, mode):
+def existence(w, r, edges, mode, area=PANEL["PANEL"]):
     # A calendar of the closes for checking consistency only. Propagate
     # dates along every signed dependency, even outside the selected books.
     from collections import defaultdict, deque
 
     dates = {}
     high = T["CHAIN"]["count"](w, r["sink"], True)[0]
-    for u in PANEL["PANEL"]:
+    for u in area:
         n = r["start"][str(u)][0]
         for i, (inc, _) in enumerate(w[u]):
             n += inc
@@ -119,6 +119,7 @@ def existence(w, r, edges, mode):
             positions[u] += 1
     assert all(positions[u] == len(w[u]) for u in w)
     assert not any(mail.values())
+    return dates
 
 
 # These four purchases already force the two choices of eleven books.
