@@ -163,7 +163,7 @@ def menu(bits, c):
     return facing, k, (x, y, z, x * y, x * z, y * z, x * y * z)
 
 
-def catalogue(words, peers, returned, net):
+def catalogue(words, peers, returned, net, on_cut=None):
     """Read the reports just before the next entrance. Keep the physical return mark."""
     at = dict.fromkeys(CORE, 0)
     last = dict.fromkeys(CORE)
@@ -177,6 +177,8 @@ def catalogue(words, peers, returned, net):
             assert all(D[v][last[v]] != u for u in CORE if (v := D[u][last[u]]) in last)
             key = bytes(last.values())
             readings[key] = net[j]
+            if on_cut is not None:
+                on_cut(i, at, last)
         previous, u = 45, 56
         while u in last:
             k = at[u]

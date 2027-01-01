@@ -43,6 +43,11 @@ def test_identical_sender_history_and_receiver_wait_bound():
     run_path(str(ARRIVAL / "fifth.py"))["check"]()
 
 
+def test_gateway_clocks_on_the_same_paths():
+    for name in ("gateways.py", "tariffs.py", "transfer_clock.py", "full_clock.py"):
+        run_path(str(RACE / name), run_name="__main__")
+
+
 def test_two_clocks_with_five_comparisons_and_two_followups():
     run_path(str(RACE / "third.py"))["check"]()
 
@@ -50,3 +55,7 @@ def test_two_clocks_with_five_comparisons_and_two_followups():
 def test_repeatable_turns_and_variable_handling_on_one_train():
     path = Path(__file__).parent / "openwave/ordinary/turns/thirty.py"
     run_path(str(path))["check"]()
+
+
+def test_direct_turnaround_and_two_complete_timing_controls():
+    run_path(str(ARRIVAL / "turnaround.py"))["check"]()

@@ -49,3 +49,17 @@ def test_work_and_door_entropy(monkeypatch):
 def test_local_inference_and_path_forecasts():
     for name in ("cut.py", "rival.py", "sharp.py", "recover.py"):
         run_path(str(FORKS / "source" / name), run_name="__main__")
+
+
+def test_information_at_the_leaf():
+    run_path(str(FORKS / "comparison" / "read.py"))["check"]()
+
+
+def test_work_from_clocks():
+    run_path(str(FORKS / "comparison" / "clock.py"))["check"]()
+
+
+def test_neighbour_reports(monkeypatch):
+    path = FORKS / "comparison" / "masks.py"
+    monkeypatch.setattr(sys, "argv", [str(path)])
+    run_path(str(path), run_name="__main__")
