@@ -253,6 +253,27 @@ inside contacts 57 to 104. Thus all functions for one phase are
 orthogonal to all those for the other. The six spaces require at
 least \(6\cdot136=816\) distinct energies in total.
 
+**A bound without a grid.** Place the 102 distinct numbers
+\(p+kD\) modulo one on the circle, where \(D=d/T\). Two have
+circular separation \(0<g\le1/102\). Align them to that gap by
+a whole contact shift of at most nine. Different phases give
+different answers somewhere in the next eight contacts. For
+equal phases and a shift of one to seven contacts, use the slow
+answer at whichever phase detects the shift. Moving both queries
+to that phase leaves their separation unchanged.
+
+Two cases remain for equal phases. For zero shift, \(D\le g\).
+Compare zero grants with one at the same contact. The fast
+sequence detects that change. For a shift of eight the grant
+difference must be 16 since \(D<1/2\). Then \(1-2D=g/8\).
+Compare two grants with none one contact later. The slow sequence
+detects the shift. Thus in every case an overlap vanishes at a
+positive lag at most \(T/102\). The two-state case of the
+[moment bound](../../../../../../../../../../collective_current/phase_transport/paired_clock/return_phase/ENERGY.md) gives **\(ET/h>51/2\)** for mean
+energy above ground. Equality would require only two occupied
+energies, contradicting the rank bound. This estimate need not
+be sharp.
+
 **Attainment.** Measure phase positions in units of \(T/102\).
 
 | Positions | Flight / T | Source offset at 7 in source slots | Source delivery in source slots |
@@ -267,6 +288,16 @@ The same Fourier construction attains the bound. The checker
 verifies every lag from 1 to 815, so both clocks also attain
 the same **within-row** minimum \(ET/h=815/16\). We have no
 lower bound of that size on mean energy for arbitrary phases.
+
+On either grid, even before minimizing mean energy, exactly
+816 occupied levels force equal weights and the same spacing
+modulo \(102h/T\), up to a common shift. Indeed the powers zero
+through 815 of \(y=\exp(2\pi i X/102)\) form an orthonormal basis.
+Multiplication by y is unitary, so its last image \(y^{816}\)
+is a constant of modulus one. All 816 roots occur with equal
+weight by Fourier inversion. The absolute energies may still
+differ by full multiples of \(102h/T\). At the least mean energy
+the moment bound fixes the same ladder on both grids.
 
 [The payment check](flight.py) verifies both dates through
 settlement. On the [diagnostic copies](../../../../../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals/read.py) use 102
@@ -296,6 +327,15 @@ fits every measured directed contact with positive recurring delays
 on all three larger copies, preserving those two deliveries. The
 first clock in the table and the 61-position clock also pass.
 
+On the [opening copy](../../../../../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals/turns/opening/README.md) before the purchase,
+both ends use their third issue and first receipt. If a complete
+word takes one turn and the same proportions apply, the two nested
+spans require twice the gap from code 2 to code 3 to exceed one
+period. The 61-position assignment fails since twice 30 is 60.
+Both surviving 102-position assignments give twice 52, or 104.
+The [transfer test](../../../../../../../../../../..//test_source_intervals.py) checks both
+against the opening records, allowing free gaps at the other sites.
+
 Thus even this additional comparison allows two flights at the
 least predictor size. At H compare the interval between receipt
 codes 3 and 4 when both are present. The two surviving 102-position
@@ -303,5 +343,5 @@ clocks assign one and seven slots respectively. This test needs a
 calibrated interval reading on the same book. The continuous range
 argument above concerns the smaller copies only.
 
-Run `python -IBS flight.py` in this directory and the two linked
-source readers for the transfer checks.
+Run `python -IBS flight.py` here and `python -m pytest -q test_source_intervals.py`
+in the law directory for the transfer checks.

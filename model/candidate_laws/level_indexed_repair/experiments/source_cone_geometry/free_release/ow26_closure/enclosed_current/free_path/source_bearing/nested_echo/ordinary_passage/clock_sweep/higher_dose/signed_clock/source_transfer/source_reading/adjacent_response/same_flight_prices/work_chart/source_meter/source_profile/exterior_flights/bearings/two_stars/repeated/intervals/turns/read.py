@@ -39,10 +39,11 @@ def phases(row, sites):
             ports[u, v] = ((ROSTER[u][0].index(v)-hand) % 3, 3+ROSTER[u][1].index(v))
     assert all(ports[e] == (2, 4) for e in [(55, 74), (74, 55)])
     assert ports[7, 16] == (1, 4) and ports[16, 7] == (2, 3)
+    assert {ports[1, 2], ports[2, 1]} == {(0, 3), (2, 3)}
     return ports
 
 
-def fit(sites, ports, edges, phase, period, pair_delay=None):
+def fit(sites, ports, edges, phase, period, direct=None):
     """Adjust each reader's origin so every measured delivery is strictly positive."""
     # Work in fine integer units. A returned assignment is checked edge by edge.
     scale = 2*len(sites)
@@ -51,13 +52,10 @@ def fit(sites, ports, edges, phase, period, pair_delay=None):
     for u, v in sorted(edges):
         issue, receipt = ports[u, v][0], ports[v, u][1]
         costs[u, v] = scale*(phase[issue]-phase[receipt]+period//2)+1
-    if period == T:
-        pair_delay = 2
-    if pair_delay is not None:
-        # Fix both 7/16 deliveries to their common value on the smaller copy.
-        for u, v in ((16, 7), (7, 16)):
-            costs[u, v] += scale*pair_delay-1
-        assert costs[16, 7]+costs[7, 16] == 0
+    if direct is not None:
+        # Keep the 7/16 delays the same as on the smaller paid copy.
+        offset = phase[3]-period//2-phase[1]-direct
+        costs[16, 7], costs[7, 16] = offset*scale, -offset*scale
     for _ in range(len(sites)):
         changed = False
         for (u, v), cost in costs.items():
@@ -70,30 +68,10 @@ def fit(sites, ports, edges, phase, period, pair_delay=None):
     return scale, {u: z-(0 if u % 2 else period//2*scale) for u, z in zero.items()}
 
 
-def grant_clocks(sites, ports):
-    """Test the additional phase assignments from the grant experiment at P."""
-    # The 51-slot fourth phase fails on the 1/2 link alone.
-    assert {ports[1, 2], ports[2, 1]} == {(0, 3), (2, 3)}
-    assert 2*51-5-102 < 0
-    for period, phase, delay in (
-        (122, (0, 4, 30, 90, 92, 118), 13),
-        (204, (0, 4, 10, 114, 116, 122), 6),
-        (204, (0, 4, 10, 114, 128, 134), 12),
-    ):
-        scale, origin = fit(sites, ports, ports, phase, period, delay)
-        for u, v in ports:
-            start = phase[ports[u, v][0]] + period*(u % 2 == 0)
-            end = phase[ports[v, u][1]]
-            elapsed = origin[v]-origin[u]+scale*(end-start)
-            assert elapsed > 0
-            if {u, v} == {7, 16}:
-                assert elapsed == scale*delay
-
-
-def paid_delays(sites, ports):
-    scale, origin = fit(sites, ports, ports, PHASE, T)
-    period = scale*T
-    p = [scale*x for x in PHASE]
+def paid_delays(sites, ports, size, phase, direct):
+    scale, origin = fit(sites, ports, ports, phase, size, direct)
+    period = scale*size
+    p = [scale*x for x in phase]
     # Local positions 0..11, keeping each reader's own first event.
     def date(u, i):
         n, code = divmod(i+(0 if u % 2 else 3), 6)
@@ -111,7 +89,7 @@ def paid_delays(sites, ports):
         d = date(v, j)-date(u, i)
         assert date(v, j+6)-date(u, i+6) == d > 0
         if {u, v} == {7, 16}:
-            assert d == 2*scale
+            assert d == direct*scale
         delay[u, v] = d
         # Stretch 45 about its first mark by 1/100000. Positivity remains,
         # but only edges with a second observation can detect the drift.
@@ -148,7 +126,7 @@ def excursion(walk, ports, clock, skip):
     return n//2-1
 
 
-def panel(key, row):
+def panel(key, row, period, phase, direct):
     routes = list(FREE["paths"](key))
     sites = {u for *_, path in routes for u in path}
     selected = {(u, v) for *_, path in routes for u, v in zip(path, path[1:])}
@@ -160,8 +138,7 @@ def panel(key, row):
     old = (0, 2, 6, 18, 20, 24)
     fit(sites, ports, selected, old, 28)
     assert 2*(old[4]-old[2]) == 28
-    grant_clocks(sites, ports)
-    clock = paid_delays(sites, ports)
+    clock = paid_delays(sites, ports, period, phase, direct)
     assert Counter(w[0] for *_, w in routes) == {7: 38, 16: 19}
     answers = []
     for pair, emitter, _, walk in routes:
@@ -172,9 +149,9 @@ def panel(key, row):
     return len(sites), len(selected), len(ports), max((len(w)-3)//2 for *_, w in routes), answers
 
 
-def check():
-    assert SOURCE["original"](T, PHASE, 6) == 115971
-    assert SOURCE["check"](T, PHASE, -14, 2) == {
+def check(period=T, phase=PHASE, flight=6, direct=2):
+    assert SOURCE["original"](period, phase, flight) == 115971
+    assert SOURCE["check"](period, phase, phase[2]+direct-phase[4], direct) == {
         "3,3,0,0,0": 1200, "4,1,1,0,0": 1088, "4,0,1,0,1": 1200}
     archive = decompress((HERE / "books.json.gz").read_bytes())
     assert sha256(archive).hexdigest() == PAID_HASH
@@ -186,7 +163,7 @@ def check():
     shot = FREE["RAW"]["pairs"]["3,3,0,0,0"]["train"]["shots"][0]["books"]
     assert list(bytes.fromhex(shot["7"])[:8]) == [1, 4, 2, 5, 0, 3, 1, 4]
     assert list(bytes.fromhex(shot["16"])[:8]) == [3, 2, 3, 0, 4, 1, 5, 2]
-    return {k: panel(k, row) for k, row in rows.items()}
+    return {k: panel(k, row, period, phase, direct) for k, row in rows.items()}
 
 
 if __name__ == "__main__":
