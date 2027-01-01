@@ -267,3 +267,8 @@ def test_clock_ratios_in_one_purchase():
 def test_timing_at_110():
     path = HERE.parent / "openRSI/switch/transit/intake/dial/split/check.py"
     run_path(str(path))["check"]()
+
+
+def test_clock_phase_bounds():
+    path = HERE.parent / "openRSI/switch/transit/intake/dial/split/phase.py"
+    run_path(str(path))["phase_limits"]()
