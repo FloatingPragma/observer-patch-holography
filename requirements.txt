@@ -9,7 +9,7 @@ jsonschema==4.26.0       # receipt schemas checked by the calculations behind th
 camb==1.6.6              # version used for the stored CMB polarization and held scores
 PyYAML==6.0.3
 pytest==9.0.2
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
 # Reading the timestamps of the frozen predictions (evidence/custody). The client does not start on Windows.
 opentimestamps-client==0.8.0; sys_platform != "win32"
 opentimestamps==0.5.0; sys_platform != "win32"
