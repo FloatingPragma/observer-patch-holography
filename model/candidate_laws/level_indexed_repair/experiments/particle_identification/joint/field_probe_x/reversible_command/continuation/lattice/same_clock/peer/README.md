@@ -10,6 +10,8 @@ The experiment also resolves the communication ambiguity in the [two consecutive
 
 The [repeated drive](periods/README.md) tests a different prediction using those jobs, the spacing between successive payments. [Facing sources](choice/README.md) show when exterior observers can recover only one of two answers.
 
+In a [separate free release](two_returns/README.md) with two repeating branches, local contacts predict the second frequency, the travel of an observer’s mark and the work paid over a matched interval. A single grant changes the phase after both branches have started.
+
 ## What travels
 
 The original preparation designated registers 0 and 7. Here we designate N and W before the flight. The [registration](acquire.py) preserves physical addresses, lanes, installed doors, receipt priorities and funding. In [each native receipt](../../../../../../../../../SPEC.md#observer-notebooks-and-agreement), a designated reader records the latest credit it has learned from its peer. In this laboratory all W arrivals after commissioning are from N. Thus W knows how many payments N had received when it paid W. Neither observer needs to know the time of the other's first entry.

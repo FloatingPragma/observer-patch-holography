@@ -134,3 +134,12 @@ def test_quiet_gate_and_outlet_jobs():
     assert peak == F(33, 40)
     assert tuple(rates) == (1, F(3, 4), 1, F(5, 8), F(3, 4))
     assert run_path(str(quarter / "work" / "read.py"))["check"]() == (3072, 96)
+
+
+def test_two_returns_after_release():
+    rows = run_path(str(PEER / "two_returns" / "read.py"))["check"]()
+    assert len(rows) == 6
+    for (p, arm), (bills, counts, reports, _) in rows.items():
+        assert bills == ((56, 64, 80) if p == 662994 else (56, 63, 81))
+        assert counts.index(24) == {"F": 0, "free": 1, "Y": 2}[arm]
+        assert [n.total() for _, n in reports] == [8, 16]
