@@ -26,7 +26,7 @@ The preparations differ. Only the three single-release comparisons at R, V and J
 ## Which signs can observers predict?
 
 * [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size. [Earlier feedback](equatorial/EDGE.md) wins in a band with a sharp low noise edge for Shen’s family.
-* [PC-91359](PLANES.md) admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
+* [PC-91359](PLANES.md) has a [construction across arbitrarily many scales](SCALES.md) on both lists provided each nonaxial direction clears a gap proportional to the weak coefficient. It also admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
 * [PC-11629](BILOCAL.md) has an exact independent-source test for a relay with failures and a proposed experiment with a success threshold of 39/41. A physical trial closing the three loopholes remains open.
 
 These theorems concern the stated experimental probability tables. The reference law has yet to supply those apparatuses and probabilities.
@@ -46,6 +46,7 @@ python3 -IBS identify.py
 python3 -IBS injections/check.py
 python3 -IBS equatorial/geo.py
 python3 -IBS equatorial/edge.py
+python3 -IBS planes_scales.py
 python3 -IBS planes_sectors.py
 python3 -IBS planes_chords.py
 python3 -IBS planes_pair.py

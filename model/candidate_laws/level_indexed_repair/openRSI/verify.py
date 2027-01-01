@@ -58,6 +58,7 @@ def main():
     run("community/injections/check.py")
     run("community/equatorial/geo.py")
     run("community/equatorial/edge.py")
+    run("community/planes_scales.py")
     run("community/planes_sectors.py")
     run("community/planes_chords.py")
     run("community/planes_pair.py")
