@@ -1,5 +1,7 @@
 # One observer measures a shift. Another dates a reply.
 
+[P's three-payment operation](turn/README.md) · [One delayed payment at H](threshold/README.md) · [When the calibrated detector fits](support/README.md) · [A test of elapsed-time sampling](hold/README.md)
+
 **2a and 2b · Only the observers have clocks.** P marks a turn after paying its three neighbours. H counts receipts from P. In 32 releases on two bounded Level 202 placements, P can measure which of two streams moved relative to the other. **The counts in each stream stay fixed.** With one earlier X report on H's clock, the shift predicts both later report dates in every release. The same comparison predicts the change in the price of a job.
 
 [Predictions for the slow branch](SLOW.md) · [32 releases](slow.json.gz) · [What the earlier 256 releases got wrong](#the-first-attempt) · [Phase detector and controls](DETECTOR.md)
