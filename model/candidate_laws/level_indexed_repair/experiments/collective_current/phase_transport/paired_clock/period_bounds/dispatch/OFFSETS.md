@@ -132,8 +132,9 @@ order and the uniform and repeating rates are retained. These witnesses
 use no prescribed pointer offsets or flight floor.
 
 Run `python -IB priority.py`. This [control](priority.py) follows the
-same signed payments on matched A–B and C–B registrations through both
+same signed payments on matched A–B, C–B and U–B registrations through both
 orders of independent service to settlement. The witnesses check all
-85 retained books and both sets of positive reports on the changed
-preparation. The original inequality follows the matched return.
+85 retained books and all three sets of positive reports on the changed
+preparation. U’s latest B marks on its receipts 24 to 26 change from (24,27,27) to
+(24,24,27). The original inequality follows the matched return.
 A credit number alone would attach it to the wrong event.

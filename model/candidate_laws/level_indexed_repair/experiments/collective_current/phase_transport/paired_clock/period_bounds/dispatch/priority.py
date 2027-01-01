@@ -18,8 +18,9 @@ def measure(desc):
     from model.candidate_laws.level_indexed_repair.experiments.paired_ticks.acquire import registration
     mirror = run_path(str(LAB["LAB"]["LAB"]["legacy"] / "mirror_run.py"))
     design = (202, 1, desc, 4, 28)
-    pairs, words = LAB["capture"](mirror, registration, design, False)
-    again, repeat = LAB["capture"](mirror, registration, design, True)
+    refs = (A, C, U)
+    pairs, words = LAB["capture"](mirror, registration, design, False, refs)
+    again, repeat = LAB["capture"](mirror, registration, design, True, refs)
     assert repeat == words and [m[1] for m in pairs] == [m[1] for m in again]
     _, sites, keep, _, offsets = LAB["panel"](202, 1, False)
     decode = CIRCUIT["BOOK"]["READ"]["READ"]["decode"]
@@ -29,7 +30,7 @@ def measure(desc):
         ops = bytes(op & 7 for op in bytes.fromhex(raw))
         books[x] = tuple(decode(h, offsets[h], desc, ops.hex()))
     marks = [((x, None, pair[1][0]), (B, None, pair[1][1]))
-             for x, pair in zip((A, C), pairs, strict=True)]
+             for x, pair in zip(refs, pairs, strict=True)]
     assert len(books) == 85
     return books, marks
 
@@ -37,6 +38,8 @@ def measure(desc):
 def check():
     for desc in (True, False):
         books, marks = measure(desc)
+        assert marks[2][0][2][23:26] == ([24, 27, 27] if desc else [24, 24, 27])
+        assert marks[2][1][2][25] == 24
         contacts = BASE["PATTERN"]["contacts"](books)
         assert (24, 26) in contacts[U, B]
         assert (24, 24) in contacts[A, Y]
