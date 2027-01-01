@@ -134,6 +134,7 @@ def main():
     run("switch/transit/intake/dial/returns/peer/relay/contact/counting.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/reserve/check.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/reserve/passive.py")
+    run("switch/transit/intake/dial/returns/peer/relay/contact/reserve/visits.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/paths.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/check.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/memory.py")
