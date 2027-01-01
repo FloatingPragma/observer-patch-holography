@@ -40,6 +40,8 @@ N actually knows the endpoint answer by receipt seven. Keeping that forecast unt
 
 A **classical discrete chain** with correlated funded commands still explains all the results. The independent control also has a [continuous reversible diffusion](../../MODES.md). The two protocols expose different transfers despite identical individual decays. These data cannot establish that logarithms of those decays are physical excitation energies. No global timestamp, equal elapsed time per receipt or source of autonomous frequencies has been established.
 
+[Three variable clocks](PAIRED_GENERATOR.md) reproduce every triple with the same proposed quantum generator. If an intermediate sharp measurement can be suppressed, a comparison after three commands can challenge the entire family.
+
 ## Replay
 
 Run `python3 -IBS read.py` here to check the [observer books](books.json.gz), exact square root, independent control and both complete payment histories with Python 3.11 or later. The [acquisition](acquire.py) uses the reference dependencies and C compiler. Run `python3 -IB acquire.py` to repeat both native runs and compare the archive after decompression.
