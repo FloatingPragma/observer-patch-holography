@@ -10,6 +10,7 @@ from runpy import run_path
 HERE = Path(__file__).resolve().parent
 S = run_path(str(HERE / "spans.py"))
 G = run_path(str(HERE / "gaps.py"))
+F = run_path(str(HERE / "spread.py"))
 B = S["B"]
 CROSS, BACK = S["CROSS"], S["BACK"]
 BOTH40 = (0, -1, 0, -1)
@@ -135,6 +136,9 @@ def score(row, stats, pasts):
             assert p[4][s][0] == p[4][s - 1][0] + 1
             past = ancestors(books, p, k, s, r)
             assert past == pasts.setdefault(n, past)
+        z = F["brackets"](p, books[7])
+        assert F["limit"](z, n, early, True, True) == 2.5
+        F["periods"](z, books[7], n, early, True, True, full=False)
         stats[actual] += 1
     elif a + b == 3 and a == 0:
         assert (
@@ -175,6 +179,7 @@ def check():
     for r, job in zip(panel, bills, strict=True):
         entry = [*r, job]
         assert trials.setdefault(tuple(r[:3]), entry) == entry
+    print("Six orders", F["panel"]())
     pasts = {}
     outcomes = {}
     stats = Counter()
