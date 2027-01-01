@@ -1,5 +1,11 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Which payments must the phase model explain (OW-03)?** On 256 marked releases [one gap](../openRSI/measurement/clock/EXPOSURE.md) predicts eight readings on the other payee’s clock. [Two binary selections](../openRSI/measurement/clock/DIAGONAL.md) constrain the transverse axes. Adding [one payment to each report](../openRSI/measurement/clock/PENDING.md) excludes a matrix calibration identifying all equal mixtures. The laboratory selects the comparison. The origin of the frequencies in free evolution remains open.
+
+**How far does the count persist (OW-03)?** [P and H](clock_response/paired/COUNTER.md) distinguish 25 grants by contact 62. A [closed 24-dimensional predictor](clock_response/paired/DIMENSION.md) exact on 0 through 23 has a wrong answer on 24. No clock period per grant has been established.
+
+**How can 18 check the echo calibration (OW-27)?** Transferring the turn prices to one earlier return requires [one of 18’s credit intervals to outlast the next two](../openRSI/switch/TURN.md) on all three openings. Equal echo durations and stable turn prices are assumptions.
+
 **How much does a clock calibration require (OW-27)?** On [three matched echoes](../openRSI/switch/RACE.md) at 7 and 9 a fixed duration per flight and per turn forces a wait at 18 of at least 80 minimum flight durations if all three echoes keep their durations across purchases. A comparison at 52 recovers two different sender readings under the same first report. A physical flight scale and an independently timed return remain open.
 
 **Which phase records can be combined (OW-03)?** [One measured cycle at F](../openRSI/measurement/clock/RECIPROCITY.md) gives five sharp transition frequencies conditional on reciprocal date selection. [One private bit](../openRSI/measurement/clock/JOINT.md) breaks a joint qubit prediction even when two independently prepared buyers keep only the final answer. These controls constrain the detector. They do not supply a self-sustaining rest frequency.

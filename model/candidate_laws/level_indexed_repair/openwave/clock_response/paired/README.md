@@ -4,6 +4,8 @@
 
 [An inserted idle interval](INTERVAL.md) reveals which memory the reversal needs. [The repeated instrument theorem](RETURN.md) gives a separate bound without requiring a projective first reading. A [related control at other contacts](https://github.com/FloatingPragma/observer-patch-holography/blob/5ebf579ee6/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/mark_bill/transfer/fixed/README.md) uses a label at F. It has a different preparation.
 
+**A different experiment with repeated grants.** [Two stopping positions](COUNTER.md) recover the full count. [The dimension test](DIMENSION.md) compares the cost of remembering that count with the cost of remembering one answer. Both use fixed first openings with external funding.
+
 ## The same observer at both ends
 
 Start P, H, D with 321 units each, S, X, F and Y with one, hands and masks zero, all other holdings zero. Give F another $q=0,\ldots,23$ at opening, counted equally. Use both [placements](https://github.com/FloatingPragma/observer-patch-holography/blob/90193cd7470845585c9bcffb6c9b52ab46d0909f/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/PLAN.md). Keep H registered with Y throughout. P groups its receipts by its triples of issues. Every group here contains one receipt from H. H dates its record by its own receipts from P. Use ordinals on these links for matching.
