@@ -1,0 +1,7 @@
+# Can the fast prediction transfer to the other mode?
+
+**2a and 2b · Before applying the recurrence to X.** Use both original registrations of the same 32 releases. The measured frequency and yields are known. The proposed comparison asks for all individual reports, return intervals, payments to P and absolute job prices including the driven transients from the same earlier comparison. This is a retrospective choice of test.
+
+At ordinary cut 32 keep H's last X report date and number on the X copy, alongside the earlier Y information on the Y copy. Retain P's own total credits through that cut and D's reference exterior income. Continue the same calculation as for F, changing only the known doors and number of incomes. S receives one ordinary input to F's two. Both receive one more on each extra issue from P. At the last recorded X date minus two, predict S paid just X. Begin with its next door, as for the fast calculation. X returns after that receipt and then after every third. Propagate the actual receipt number through S and P. H can learn it only on a payment from P, including an extra. Count the intervening P contacts in H's book using the outgoing mark at X.
+
+Require every later report number and duration, both streams of deposits at P and every recorded price for P and D through ordinary cut 128. Keep any failures. Test removing the extra income at S alone. A common rule here would predict two frequencies, a return comparison and two purchases in counts. The proper duration and physical cost per unit would still need independent evidence.
