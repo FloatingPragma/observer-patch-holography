@@ -15,6 +15,7 @@ HAND = LAB["HAND"]
 add, reduce = HAND["add"], HAND["reduce"]
 ROUND = LAB["ROUND"]
 UNIT = 10000
+ROUND_SUM = {(149, 186): 1, (186, 149): 1, (186, 233): 1, (233, 186): 1}
 
 
 def contrast():
@@ -95,6 +96,20 @@ def score():
     print("88 tests.", dict(scores))
 
 
+def base_comparison(word):
+    # Re-establish the circuit-panel identity on moved A and B at both priorities.
+    panels = list(EDGE["TEST"]["R"]["H"]["panels"]())
+    for i in (2, 3, 6, 7):
+        w, row = panels[i]
+        assert w[233] == word
+        _, _, rc, edges, _ = EDGE["expanded"]((w, row))
+        p, root, basis = HAND["forest"](w, edges, handling=False)
+        a, b, c = [rc[233, j] for j in (3, 4, 5)]
+        assert root[a] == root[b] == root[c]
+        assert not reduce(add(add(p[c], p[a], -1), ROUND, -10), basis)
+        assert not reduce(add(add(add(p[b], p[a], -1), ROUND_SUM), ROUND, -8), basis)
+
+
 def check():
     source, cases, _ = LAB["archive"]()
     pooled = {}
@@ -127,12 +142,15 @@ def check():
                 for f in basis.values():
                     reduce(f, pooled, True)
             else:
+                bypass = ROUND_SUM if i else add(ROUND_SUM, link)
+                assert not reduce(add(add(k, bypass), ROUND, -8), basis)
                 assert not reduce(add(g, ROUND, -8), basis)
                 assert not reduce(add(add(k, contrast()), ROUND, -6-i), basis)
                 assert witness(pred, succ, rc, edges, path, root, 0) == (F(5+i, 8), 1)
                 witnesses.append(witness(pred, succ, rc, edges, path, root, 1800*(-1)**i))
 
     assert words[0] == words[1] and len(words[0][0]) == 11
+    base_comparison(words[0][0])
     for _, g in widths:
         assert not reduce(add(g, ROUND, -8), pooled)
     assert not reduce(add(add(widths[1][0], widths[0][0], -1), ROUND, -1), pooled)

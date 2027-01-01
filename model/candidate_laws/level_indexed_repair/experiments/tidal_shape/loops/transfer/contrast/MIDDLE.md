@@ -39,6 +39,18 @@ For directed prices let $U=(r(233,186)+r(186,149))/R$ and $V=r(149,112)/R$. Summ
 
 With signed handling, each path also pays $h_{149}(2)$ once. Only the longer path visits a double close at 112, where the equations force $h_{112}(2)=0$. These claims follow by checking the two lists of arrows and eliminating the corresponding price equations. The second book alone then leaves $G/R$ free. The pooled result above accounts for that additional ambiguity.
 
+## A test of the two rounds in the 207-observer comparison
+
+The [circuit list](../../../../../openRSI/switch/transit/intake/dial/cycles/README.md) suggests a smaller transfer test. Use either moved A or moved B as purchase zero. The same eleven entries appear at 233, including at the other priority of 27. The directed equations give $G_0/R_0=10$ and $K_0/R_0=8-U_0$. On purchase two, with extra grants at 29, 46 and 50, $G_2/R_2=8$ and $K_2/R_2=8-U_2$. Hence
+
+$
+8 f_2-10 f_0=U_0-U_2.
+$
+
+**If just this normalized sum transfers, $f_2=5 f_0/4$.** The identical signed book cannot set an exact fraction in both purchases because $f_0>0$. Conversely, if the fraction stays unchanged then the normalized sum must increase by $2f_0$. This comparison does not require the detour price to transfer.
+
+For instance the three proposed fractions $3/5$, $5/7$ and $8/13$ would give $3/4$, $25/28$ and $10/13$ respectively on purchase two under transfer. At any of these starting values no common answer reaches absolute error 0.04 in both purchases. With uncertain transfer the same exclusion holds when $|U_2-U_0|<2f_0-16/25$. Which sum the observers would measure is open.
+
 ## Can one more report distinguish the answers?
 
 The mark of 50 at 233's second receipt gives 101 on the first purchase and 96 on the second. The mark of 186 at the fourth gives 9 and 10 respectively. Thus one additional report distinguishes the two examples. A prescribed value of $Q$ would still be needed to read the absolute fractions from those equations alone.
