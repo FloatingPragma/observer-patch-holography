@@ -132,3 +132,7 @@ meters and compact probes. No service tick is read as elapsed time.
 [Two returns at 46](LOOPS.md) carry the price on 51 further
 releases even though the entire path stays unchanged. The measured
 loops constrain a duration comparison at observer 69.
+
+[A second purchase](survey/README.md) lets three observers close
+a different buyer comparison on actual receipts. It also tests
+which distinctions survive delayed replacement.

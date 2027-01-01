@@ -31,7 +31,7 @@ def run(bank, buyer, reverse, roster):
     return trial, dict(purchase=ticket, books=books, readings=rows)
 
 
-def collect():
+def collect(callers):
     data, roster = {}, {}
     plain = C["load"]("census.json.gz")["trials"]
 
@@ -42,7 +42,7 @@ def collect():
         for buyer in (0, 3, 5, 25):
             probe, old = run(bank, buyer, reverse, roster)
             assert old == C["plain"](plain[arm][str(buyer)])
-            cases[str(buyer)] = {str(u): run(probe, u, reverse, roster)[1] for u in (7, 52)}
+            cases[str(buyer)] = {str(u): run(probe, u, reverse, roster)[1] for u in callers}
         assert data.setdefault(arm, cases) == cases
 
     assert N["collect"](reporter=25, follow=follow) == C["load"]("../books.json.gz")
@@ -53,10 +53,11 @@ def collect():
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. --record creates the evidence once.")
-    raw = collect()
-    target = HERE/"closings.json.gz"
-    if sys.argv[1:]:
-        with target.open("xb") as f:
-            f.write(gzip.compress(raw, mtime=0))
-    assert gzip.decompress(target.read_bytes()) == raw
-    print("Both ordinary service orders agree on all 24 closures and all earlier payments.")
+    for name, callers in (("closings", (7, 52)), ("held", (0, 16, 18, 33, 35, 79))):
+        target = HERE/(name+".json.gz")
+        raw = collect(callers)
+        if sys.argv[1:] and name == "held":
+            with target.open("xb") as f:
+                f.write(gzip.compress(raw, mtime=0))
+        assert gzip.decompress(target.read_bytes()) == raw
+        print(name, 12*len(callers), "closures agree on both service orders and every earlier payment.")

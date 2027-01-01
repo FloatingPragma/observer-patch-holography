@@ -30,3 +30,8 @@ def test_unchanged_path_and_held_ratio():
 def test_independent_speeds_and_clock_ratio():
     source = HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/two_speeds.py"
     run_path(str(source))["check"]()
+
+
+def test_first_report_geometry_and_delayed_replacement():
+    run_path(str(READERS/"survey/ruler.py"))["check"]()
+    run_path(str(READERS/"survey/volume.py"))["check"]()
