@@ -119,3 +119,12 @@ def test_inferred_empty_intake():
 def test_single_neighbour():
     run_path(str(LEVEL202 / 'leaf_clock/check.py'))['check']()
     run_path(str(LEVEL202 / 'leaf_clock/marked.py'))['check']()
+
+
+def test_native_peer_acknowledgements():
+    check = run_path(str(LEVEL202 / 'paired_tours/peers.py'))['check']
+    assert check() == (55308, 24)
+
+
+def test_two_replies_before_next_issue():
+    assert run_path(str(LEVEL202 / 'paired_tours/double.py'))['check']() == 64

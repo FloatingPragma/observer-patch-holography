@@ -78,3 +78,7 @@ on [AB](AB.json.gz) and [BA](BA.json.gz). With the native dependencies,
 uncompressed bytes. The [walk generator](design.py) reserves two
 circuits with 264 deliveries each to P and to Z and completes the
 remaining balanced walk.
+
+[Registering P to hear N directly](ACK.md) supplies the missing distinction.
+When two replies reach N together, the same experiment gives a sharp
+two-receipt bound and an example where only N knows their order.
