@@ -56,3 +56,26 @@ def test_later_continuations_constrain_the_original_reply():
 def test_first_shot_in_a_fully_occupied_word():
     lab = run_path(str(HERE / "turns/relay/occupied/read.py"))
     assert lab["check"]() == (110812, 73)
+
+
+def test_paid_clocks_against_later_enclosures():
+    from fractions import Fraction as F
+
+    lab = run_path(str(HERE / "turns/relay/occupied/counts/read.py"))
+    assert lab["check"]() == (2, 36954, 12, (F(1, 3), F(1, 6)))
+
+
+def test_equal_flight_on_occupied_replies():
+    lab = run_path(str(HERE / "turns/relay/occupied/flight/read.py"))
+    assert lab["check"]() == {"payments": 73908, "vertices_per_source": 5,
+                              "flight_threshold": "1/148"}
+
+
+def test_credit_lag_on_reserved_budgets():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/read.py"))
+    assert lab["check"]() == (224678, 1756336, 26)
+
+
+def test_equal_flight_with_the_receipt_moved():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/timing.py"))
+    assert lab["check"]() == (2, 37678)

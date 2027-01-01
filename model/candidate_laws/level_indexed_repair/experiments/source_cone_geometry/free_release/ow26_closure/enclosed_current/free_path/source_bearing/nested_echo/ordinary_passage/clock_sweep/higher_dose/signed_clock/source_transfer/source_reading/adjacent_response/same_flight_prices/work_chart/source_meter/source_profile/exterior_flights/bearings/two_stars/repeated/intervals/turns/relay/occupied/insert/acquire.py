@@ -55,16 +55,16 @@ def same_books(a, b, idx):
     assert not a.mask.any()
 
 
-def run(src, idx, reverse, early):
+def run(src, idx, reverse, early, k=48):
     def remap(grants):
         return Counter({int(idx[u]): n for u, n in grants.items()})
     launch = {7: 2, 33: 2 if early else 1}
     extra = {} if early else {16: 1}
-    second = Counter(P["LATE"]) + (Counter() if early else Counter({33: 1}))
+    second = dict(P["LATE"])
+    second[33] = k + int(not early)
     balance = {16: 1} if early else {}
     batches = list(map(remap, (P["PILOT"], launch, extra, second, balance)))
     b = A["reserve"](src, sum(batches, Counter()))
-    cut = src.credit+src.debit
     readings = []
     for grant, count in zip(batches, [2, 1, 1, 1, 1], strict=True):
         step(b, grant, limit=count, reverse=reverse)

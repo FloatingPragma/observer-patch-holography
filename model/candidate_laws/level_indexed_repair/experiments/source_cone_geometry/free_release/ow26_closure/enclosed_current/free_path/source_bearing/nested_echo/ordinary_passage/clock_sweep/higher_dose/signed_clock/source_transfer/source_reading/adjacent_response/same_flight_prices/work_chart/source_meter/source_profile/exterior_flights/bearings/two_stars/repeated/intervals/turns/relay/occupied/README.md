@@ -167,3 +167,12 @@ controls. Run `python3 -IB acquire.py` in the simulator environment
 to repeat both sender orders and compare the ordinary records.
 
 [law]: ../../../../../../../../../../../../../../../../../../../../../../../../../../../SPEC.md#opening-and-service
+
+## Further tests
+
+* [A later enclosure](counts/README.md) rules out fixed positive costs
+  per code at both observers through settlement.
+* [Equal travel times](flight/README.md) still permit two different
+  durations for the first reply.
+* [Moving one receipt](insert/README.md) changes the marks 7 sees.
+  The earlier budget at 33 predicts how many replies differ.
