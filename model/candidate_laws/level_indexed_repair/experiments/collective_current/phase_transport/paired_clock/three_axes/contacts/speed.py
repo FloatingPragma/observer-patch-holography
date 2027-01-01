@@ -79,9 +79,35 @@ def middle_gap():
                 assert value > margin
 
 
+def imperfect_five():
+    """Check the five-date error allowance in SPEED.md."""
+    from flint import arb
+
+    pi = arb.pi()
+    lengths = (326, 158, 89, 41)
+    for n, bounds in ((2, (300,)), (5, lengths)):
+        for k, limit in enumerate(bounds, 1):
+            a = arb(k-n)/n**2
+            angle = pi*k/n
+            b = a*angle.cos()/angle.sin() - 1/(pi*n)
+            assert a*a + b*b < (arb(limit)/1000)**2
+
+    rho = (arb(4)/160000).sqrt()
+    target = arb(7)/5
+    single = arb(1)/4 - 3*rho/10
+    assert 6*single > target
+    assert 1 - rho*(arb(7)/4 + 50/pi) + 2*single > target
+
+    # If T <= target, insert this upper limit on the right as well.
+    assert sum(lengths) == 614
+    weighted = sum(k*w for k, w in zip(lengths, (1, 2, 3, 0), strict=True))
+    assert arb(2)/5 - (614*rho + pi*target*weighted/96)/1000 > target/4
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions")
     unequal_three()
     middle_gap()
-    print("Both interval certificates verified.")
+    imperfect_five()
+    print("Interval certificates and five-answer error allowance verified.")

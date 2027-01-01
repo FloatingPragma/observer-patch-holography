@@ -15,6 +15,7 @@ def test_arbitrary_spacing_certificate():
     proof = run_path(str(HERE / "speed.py"))
     proof["unequal_three"]()
     proof["middle_gap"]()
+    proof["imperfect_five"]()
 
 
 def test_four_payments_and_timing_alternatives():

@@ -133,6 +133,15 @@ sampled positions by the answers in B's book. The two
 **minima** are separated because \(11/2<32/5\). The upper
 bounds need not themselves be optimal.
 
+The distinction survives [occasional wrong answers](SPEED.md#five-different-answers-with-occasional-errors).
+Allow failure probability at most 1/160000 at each of the
+five dates. The short gap still costs more than 7/5 in units
+of h/E. Over L/4 this requires EL/h above 5.6. Even if the
+gap lasts up to 14L/55, the cost exceeds 5.5. The equal-gap
+construction at 5.5 remains exact. These are tolerances for
+testing a proposed clock. We have no measured failure rate
+or independent duration for that gap.
+
 The [date check](timing.py) fits both choices separately
 to every retained local order, matched payment and positive
 report in the 85 books on each preparation. It supplies
