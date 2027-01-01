@@ -585,7 +585,58 @@ def ratios():
     )
 
 
+def same_view():
+    """Identical local histories at 131 versus transferable prices of 135's entries."""
+    from gzip import decompress
+    from hashlib import sha256
+    import json
+
+    path = HERE.parent / "returns/peer/drift/pulses"
+    module = run_path(str(path / "payer.py"))
+    raw = decompress((path / "payer.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == module["DIGEST"]
+    data = json.loads(raw)
+    rows = D["archive"]("compared", D["SUMMARY"])
+    for group, key, i, j, n, end, earlier in (
+        ("final", "A/long6-71", 28, 33, 194, 196, True),
+        ("final", "B/long6-71", 28, 33, 194, 196, True),
+        ("0", "A/14", 30, 36, 214, 214, False),
+        ("0", "B/14", 31, 37, 220, 220, False),
+    ):
+        a, b = data[group][key]
+        assert (a[i - 1], b[j - 1]) == (n, end)
+        low, high = module["constraints"](rows[group][key], (a, b))
+        assert (i - 1, j, end - n) in (high if earlier else low)
+    views = {}
+    controls = {}
+    for key, w, r, m in D["panels"]("four_reports"):
+        u = int(key.split("-")[-1])
+        if u not in (27, 31, 50):
+            continue
+        a, b, s = D["trace"](w, r["sink"], (135,))
+        if u == 50:
+            assert s[12] == 17 and a[12] == b[16] == (98,)
+            controls[50] = True
+            continue
+        assert [a[i - 1][0] for i in (10, 17, 28)] == [74, 123, 194 if u == 27 else 196]
+        assert [i for i, v in enumerate(w[131], 1) if v == (1, 170)][27] == 195
+        prefix = w[131][:195]
+        assert r["start"]["131"][0] == 23 and sum(x for x, _ in prefix) == 98
+        views[u] = (r["start"]["131"], r["roster"]["131"], prefix, m["131"]["131"][:98])
+        controls[u] = [m[str(v)]["131"][:98] for v in (100, 174)]
+    assert controls[50] and views[27] == views[31]
+    for left, right, at, x, y in zip(
+        controls[27], controls[31], (107, 121), (160, 81), (161, 84), strict=True
+    ):
+        i = at - 24
+        assert left[:i] == right[:i] and (left[i], right[i]) == (x, y)
+    print(
+        "Same 195 signed entries and 98 marks from 170. Reports from 100 and 174 separate the trials."
+    )
+
+
 def check():
+    same_view()
     ratios()
     archived_orders()
     count = Counter()
