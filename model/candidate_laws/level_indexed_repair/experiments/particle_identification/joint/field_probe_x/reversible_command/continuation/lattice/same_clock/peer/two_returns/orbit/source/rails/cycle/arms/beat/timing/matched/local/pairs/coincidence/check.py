@@ -234,6 +234,9 @@ def check(lab, probes, split):
         )
         if s != t
     ] == [4]
+    for setting, complete, partial in (("Y", 15, 10), ("N", 10, 15)):
+        assert len({probes[xy + setting]["words"][complete][:6] for xy in XY}) == 4
+        assert len({probes[xy + setting]["words"][partial] for xy in XY}) == 2
     for xy in XY:
         x, y = map(int, xy)
         assert probes[xy + "Y"]["13"][0][3:5] == [x * y, x]
