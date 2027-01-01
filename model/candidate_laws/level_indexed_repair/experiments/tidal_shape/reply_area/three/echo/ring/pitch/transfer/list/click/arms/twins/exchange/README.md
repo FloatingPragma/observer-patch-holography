@@ -6,6 +6,8 @@
 
 **Collider replays** · [Outside observers](https://ldc.floatingpragma.ai/?view=openwave&experiment=outside-books) · [Relative timing](https://ldc.floatingpragma.ai/?view=openwave&experiment=split-lead) · [Clock alignment](https://ldc.floatingpragma.ai/?view=openwave&experiment=start-offset)
 
+[One pulse and twelve payments](visits/README.md) and [a single deposit](NINE.md) remove the need to weight grant splits when counting local visits. [Which correlations survive?](WAVE.md) · [How much can the clocks fix?](INTERVENTION.md)
+
 ## Which records are shared?
 
 Use the [same eight workers](../../README.md). A sponsor counts a turn for each three payments it issues. A relay counts an intake each time it receives from its sponsor, grouping incoming payments between runs of issues. All readings below use those local counts.

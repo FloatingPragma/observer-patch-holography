@@ -17,7 +17,7 @@ OUT = HERE / "split.json.gz"
 SPLIT = ((2, 1), (1, 2))
 
 
-def trial(key, single, amount):
+def trial(key, single, amount, threshold=48):
     pr, pair, hand, first = key
     _, _, relay, other, *_ = D["outside"](pair)
     due = dict(zip((pair[1], other), amount, strict=True))
@@ -46,7 +46,7 @@ def trial(key, single, amount):
             i = IDS.index(v)
             stock[i] += len(g)
             books[i].extend(sorted(3 + slots[v].index(u) for u in g))
-            if v in due and credit[v] < 48 <= credit[v] + len(g):
+            if v in due and credit[v] < threshold <= credit[v] + len(g):
                 stock[i] += due[v]
                 triggers[step + 1].append((v, due[v], len(books[i])))
             credit[v] += len(g)
