@@ -8,6 +8,8 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**What if the books stay open (OW-26 and OW-27)?** [One buyer at a time](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/RATES.md) gives twelve distinct limiting ratios of receipts at 170 and 131. [A short failure](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/FURTHER.md) excludes a fixed offset even with an exact arrival mark. The elapsed interpretation is open.
+
 **Does the timing formula transfer (OW-26 and OW-27)?** [Twelve new purchases](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/DELIVERED.md) preserve the predicted order. The new dates can be computed locally at 170. Independent elapsed times remain open.
 
 **Can 170 distinguish two clocks (OW-26 and OW-27)?** On twelve trials a [timer at 170](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/PAYER.md) could distinguish interval ratios of 1.500 and 1.295. Both formulas fit the recorded orders. Their flight predictions differ.

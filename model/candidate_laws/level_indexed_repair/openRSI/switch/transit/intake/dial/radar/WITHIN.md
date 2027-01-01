@@ -1,6 +1,8 @@
 # Two flights in a single run
 
-**2a and 2b · bounded Level 202 · seed 1477 · q97.** In 12 of 18 fresh trials the same purchase supplies the rate comparison and the later flight test. The observers may choose different clock rates on every trial. In the other six, the same twelve credit readings permit either flight ordering even at fixed pulse dates.
+**2a and 2b · bounded Level 202 · seed 1477 · q97.** With the four outside readers fixed, in 12 of 18 fresh trials the same purchase supplies the rate comparison and the later flight test. The observers may choose different clock rates on every trial. In the other six, the same twelve credit readings permit either flight ordering even at fixed pulse dates.
+
+[Exact limits with all 317 other journals](BOUNDS.md) · [Testing a third observer’s dates](BALANCE.md)
 
 [Clock family and earlier controls](DISPATCH.md) · [Signed records and direct marks](within.json.gz) · [Replay](within.py)
 

@@ -2,6 +2,8 @@
 
 **2a and 2b · Level-indexed repair v0.1 · bounded Level 202, seed 1486.** Observer 8 sees one click in forty pairs of intakes. Its position gives a phase. A single payment at 23 advances it by one place. The same shift predicts how two harmonics fade when the payments vary. Using those decay rates as frequencies fails even if the observer misses whole turns.
 
+A [purchase at 19](work/README.md) distinguishes opposite readings. [Three observers](../passive/README.md) forecast a shared payment without a scan.
+
 [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=phase-scan) · [All seven books](books.json.gz) · [Acquisition](acquire.py) · [Independent reader](check.py)
 
 ## How 8 reads the dial

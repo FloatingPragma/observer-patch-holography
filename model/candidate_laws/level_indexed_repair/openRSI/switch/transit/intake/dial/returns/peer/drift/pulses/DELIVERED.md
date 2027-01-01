@@ -4,6 +4,8 @@
 
 [Timing proposal](PAYER.md) · [Signed books and two registrations](../../../../radar/payer_marks.json.gz) · [Replay and native runs](delivered.py)
 
+[Continuing grants](FURTHER.md) prove the mark identity structurally and test where the timing proposal fails.
+
 ## Test on a different allocation
 
 Use opening B after 18's receipt 57, ordinary priorities and the same transfer of one unit from 46 to 14. Give all twelve buyers seven more units each. Now give **both** extra units to one buyer. Do this once for each buyer. The forecasts were fixed before inspecting these books. The additional mark registration and its interpretation are follow-up work.

@@ -2,6 +2,8 @@
 
 **2a · Observer 8, bounded Level 202, seed 1486.** On the [same seven-worker releases](../README.md), 8 can read a second signal without touching the drive. Count a click when **3 paid 8 in this intake and 8’s first issue after the intake goes back to 3**. Each intake contains one payment from 19. No grant list, remote clock or opening door is needed to count.
 
+The [three-observer comparison](passive/README.md) predicts two receipt intervals without a scan. [8 and 3](pair/README.md) show which past readings remain ambiguous.
+
 [Replay the withheld clicks](https://ldc.floatingpragma.ai/?view=openwave&experiment=return-click)
 
 At a half chance of a grant to 23, sampling every 80 intakes gives this binary record a stationary, reversible, positive transfer under the preparation below. It predicts every word, including runs of misses. At 40 intakes the same test fails. Changing the chance to one quarter makes it fail at 80. An ordinary discrete random walk explains the successful reading. Even there a continuous reversible equilibrium process with an instantaneous detector and finite independent sampling intervals cannot reproduce all the correlations.
