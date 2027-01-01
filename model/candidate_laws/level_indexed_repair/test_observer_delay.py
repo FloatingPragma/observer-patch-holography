@@ -63,3 +63,8 @@ def test_direct_turnaround_and_two_complete_timing_controls():
 
 def test_direct_delivery_and_order_reversals_on_each_book():
     run_path(str(ARRIVAL / "ratio.py"))["check"]()
+
+
+def test_transferable_clock_on_the_three_continuing_preparations():
+    run_path(str(RACE / "separate.py"))["main"]()
+    run_path(str(RACE / "transfer_order.py"))["check"]()
