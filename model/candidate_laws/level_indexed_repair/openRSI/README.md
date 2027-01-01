@@ -88,6 +88,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**Can another reader see the feedback?** [B’s fourth reading](community/spacing/adaptive/returns/README.md) separates the longer waits from any phase-independent schedule. All 20 source workers have two return paths in time. [Changing one question](community/spacing/adaptive/returns/CHALLENGE.md) predicts a different last issue at 0 and a different mask at D. The detector operates separately.
+
 **What if the readers choose when to look?** With the earlier Z signs alone, [eight readings](community/spacing/adaptive/README.md) have every independent probability on four longer releases. A ninth has a sharp minimum error. The choice of waits belongs to the laboratory.
 
 **Can fixed gaps give the independent sign probabilities?** [Three reports can](community/spacing/README.md) on the continuing positive-L experiment. Four cannot for any fixed gaps. Requiring a fresh Z probability at every hidden phase costs four supplied bits per independent identically distributed increment.

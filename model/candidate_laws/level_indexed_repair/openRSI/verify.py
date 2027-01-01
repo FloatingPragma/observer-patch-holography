@@ -98,6 +98,8 @@ def main():
     run("community/buyer.py")
     run("community/paired/weights.py")
     run("community/paired/exterior.py")
+    run("community/spacing/adaptive/returns/check.py")
+    run("community/spacing/adaptive/returns/challenge.py")
     run("community/spacing/adaptive/check.py")
     run("community/spacing/check.py")
     run("community/loop/read.py")
@@ -133,6 +135,8 @@ def main():
     run("community/path/tally/check.py")
     if not args.offline:
         run("community/sphere/two_native.py")
+        run("community/spacing/adaptive/returns/design.py")
+        run("community/spacing/adaptive/returns/acquire.py")
         run("community/spacing/adaptive/design.py")
         run("community/spacing/adaptive/acquire.py")
         run("community/loop/acquire.py")
