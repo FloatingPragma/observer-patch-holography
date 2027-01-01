@@ -288,6 +288,7 @@ def check():
         run_path(str(HERE / "inquiry" / script))["check"]()
     run_path(str(HERE / "inquiry/arrival/read.py"))["check"]()
     run_path(str(HERE / "inquiry/gateway/check.py"))["check"]()
+    run_path(str(HERE / "inquiry/gateway/visits.py"))["check"]()
 
 
 if __name__ == "__main__":
