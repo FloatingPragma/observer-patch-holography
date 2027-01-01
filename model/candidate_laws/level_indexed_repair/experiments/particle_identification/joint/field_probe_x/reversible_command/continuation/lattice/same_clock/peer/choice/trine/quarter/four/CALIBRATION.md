@@ -23,3 +23,5 @@ For example $a=(-1)^{v_0}P$ and $e=SP$. The old means of $(-1)^{v_0}$ are −1/2
 Drop each contrast in turn. Keeping the four triples with the omitted sign product positive passes the other six and breaks the omitted one. For example choosing $r=p+q$ modulo two preserves all individual and pair frequencies and breaks $abd$. The seven contrasts can be obtained from two experimental choices.
 
 **Where the implication stops.** If the source can consult the original ticket, set $r=v_0$ and keep $p,q$ fair and independent. All seven differences vanish, yet D’s U reader sees a minus on 3/4 of balanced Z against 5/8 of balanced M. The present preparation explicitly crosses the original tickets with all eight triples. This gives a calibration test for another source. Preparation independence and the old enrollment remain supplied.
+
+**Allowing correlations.** With [seven complete distributions](PANELS.md) the observers can check every instruction weight on each sharp preparation even if the source can consult the old ticket. The additional T preparation takes 22 settings to check all accessible predictions.
