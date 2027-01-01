@@ -35,14 +35,27 @@ P looks up the first two counts. The eight ordered pairs are different. P can th
 
 For example, on the two-unit openings P first sees four agreements in either case. Both its ordinary word and its carried credits match through contact 64. With no intervention they match through settlement, as they do on the one- and three-unit swaps. Give one near unit to C. At receipt 65 P reads 114 when C started ahead and 115 when D started ahead. P now counts six or two agreements. After one outside payment on D, **H sees eight or zero**. H could already distinguish the swapped branches in its own records. The new information is relative to P.
 
+## Predict D's individual replies from P and C
+
+The frequency comparison allows different sample starts. A particular reply needs a matched event. P, C and D can number their receipts from H. Each full triple at H pays each of them once. Use the three payments of the same triple to match ordinals. On each branch, count returns to H between two consecutive receipts from H. Keep the enrollment and this matching rule fixed.
+
+The [follow-up](predict_d.py) uses only P's two counts and C's earlier return pattern, together with the destination of the second grant. P has finished by H contact 119 and C by H contact 88. Combine these reports retrospectively. The experiment does not transmit a prediction to D.
+
+* P's counts identify the initial lead $d$. C's eight indicators in groups 80–87 now lead D by $d+1$.
+* Starting at group 144, predict D by repeating those eight indicators shifted ahead by $2-d$ positions if the second grant goes outside D, or $-1-d$ if it goes near C. The first case advances D by three. The second leaves D unchanged. The 64 intervening purchases span eight periods.
+* Only then compare with D's issues and H's receipts in groups 144–189. All **2,944 indicators** match in both books, over 64 previously recorded runs with 46 checks each. They include absences. Each issue and its receipt witness the same transfer. This is a new calculation on the existing archive.
+
+Two controls distinguish the information sources. At initial leads 0, −1, −2 and −3, C's entire local payment word through its 128th receipt from H is identical, but the four predicted D words differ. And if the reader matches D one contact late, each sign still occurs four times in eight while **six individual signs disagree** for every tested start. A common sampling origin can be dropped for the counts. The event correspondence still matters for a shared trial.
+
 ## Limits and replay
 
 This is a paid phase measurement with an independently checked second reader. The laboratory supplies the branches, preparation, access to the stations, timing of the interventions and counting rule. No conversion to proper time or particle energy is assumed. The data still admit a classical explanation. The [dimension test](SIZE.md) concerns only the specified frequency reports.
 
-Run with assertions enabled in this directory. The first command uses only Python. The second needs NumPy and a C compiler.
+Run with assertions enabled in this directory. The first two commands use only Python. The last needs NumPy and a C compiler.
 
 ~~~sh
 python3 -IBS check_single.py
+python3 -IBS predict_d.py
 python3 -IBu single.py
 ~~~
 
