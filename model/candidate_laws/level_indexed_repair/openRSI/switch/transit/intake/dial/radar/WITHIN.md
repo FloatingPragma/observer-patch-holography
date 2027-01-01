@@ -67,4 +67,41 @@ Keep the [four-reader formula](DISPATCH.md#how-the-dates-were-chosen-and-tested)
 
 On 0–46, the change in flight exceeds $26-c$. At $c=30$ the sign is free. On **all six** trials with 46, the replay holds every pulse date fixed and places issue 17 half a unit before arrival. Issue 28 can lie a quarter, a half or three quarters of a unit before arrival. The replay checks every predecessor relation through the full signed books. The three choices give shorter, equal and longer flights.
 
+## Four stops rule out mixed counters
+
+Could each observer build a clock by giving different weights to receipts, issues and longest payment paths? **All 18 trials exclude every fixed nonnegative combination** as a way to realize the constant pulse increments and shared contribution above. The weights may differ between observers and change on every trial.
+
+We selected these stops after examining the books. Pair $(A_{17},B_{21})$, $(A_{29},B_{34})$, $(A_{31},B_{36})$ and $(A_{32},B_{37})$. Within each pair, the causal past reaches exactly the same signed prefix at **every other observer**. The replay follows matching issues backwards to check this. Any common function of those prefixes cancels, even one that counts delays at every other observer separately. Equal prefixes do not mean simultaneous stops.
+
+Let $\Delta$ be elapsed time at 131 minus elapsed time at 170 over each of the three intervals, expressed in comparable units. Each row gives three successive increments.
+
+| What advances | 131 | 170 |
+|---|---|---|
+| Selected pulses | 12, 2, 1 | 13, 2, 1 |
+| All receipts | 39, 6, 3 | 35, 6, 3 |
+| All issues | 39, 6, 3 | 36, 6, 3 |
+| Longest payment paths | $L_1,L_2,L_3$ | $L_1,L_2,L_3$ |
+
+The paths vary across purchases, with $L_2\ne 2L_3$ in every case. The first row requires
+
+$$
+\Delta_2=2\Delta_3,\qquad 12\Delta_3-\Delta_1=Q>0.
+$$
+
+The first equality forces both path weights to be equal, since the receipt and issue counts already obey it. The paths now cancel from every difference. Call the receipt and issue weights at 131 $r,s$ and those at 170 $u,v$. The second comparison gives
+
+$$
+12\Delta_3-\Delta_1=-3(r+s)-u\le 0.
+$$
+
+This sign conflict holds with free unit conversions. An independent clock reading could test both comparisons without reconstructing the common function. The exclusion concerns this family of elapsed times. It leaves the observed order, the native receipt clocks and the possibility of varying pulse increments intact.
+
+## Does one more issue explain the conflict?
+
+Use [opening A with seven extra each and another unit at 44 and 71](paired.json.gz). At $A_{20},B_{24}$ the four lengths agree except for entry 269 at 71, an issue to 100 reached only at $B_{24}$. Let $C$ be the resulting increase in the common contribution. The two preceding pairs $(A_{14},B_{17})$ and $(A_{17},B_{21})$ match. For these three pairs, $\Delta_2-\Delta_1=Q-C$. Receipts advance by 11 then 11 at 131 and 10 then 10 at 170. Issues advance by 11 then 10 and 10 then 10. Paths advance by 18 then 16 and 18 then 18. A nonnegative mixture would therefore require $C\ge Q$.
+
+**That local bound cannot calibrate the issue.** Leave the disputed pair out. Take $(A_{13},B_{16})$, $(A_{14},B_{17})$, $(A_{17},B_{21})$ and $(A_{22},B_{26})$. Apply $-7\Delta_1-2\Delta_2+3\Delta_3$. The pulse counts give $2P>0$. Applying the same coefficients to receipts, issues and paths gives $(-2,-2,0)$ at 131 and $(5,8,0)$ at 170. Their weighted difference cannot be positive.
+
+This last test also holds for a common contribution nondecreasing under extension of all other signed histories. The first three pairs match all those histories. At the fourth, $B_{26}\prec A_{22}$ and 43 other histories extend. The pulse result only increases by three times the extra contribution. No choice of price for entry 269 resolves the contradiction.
+
 Run `python3 -IBS within.py` in this directory. To repeat five paired registrations and both service traversals use `python3 -IB within.py --acquire`. The 18 trials all admit the previously chosen pulse formula. The experiment has no independent calibration in seconds or matched gravitational source.

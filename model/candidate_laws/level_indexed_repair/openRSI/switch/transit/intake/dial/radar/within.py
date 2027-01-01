@@ -138,6 +138,72 @@ def check_ratios(w, row, readings, spans):
         assert y * s < t * x and 3 * t < 7 * s
 
 
+def intervals(w, spans, home, payer, stops):
+    """Count receipts, issues and longest payment paths between actual pulses."""
+    points = []
+    receipts = pulse = 0
+    for pos, (incoming, sender) in enumerate(w[home], 1):
+        if incoming:
+            receipts += 1
+            if sender == payer:
+                pulse += 1
+                if pulse in stops:
+                    points.append((receipts, pos - receipts))
+    assert len(points) == len(stops) == 4
+    counts = tuple(
+        tuple(t - s for s, t in zip(values, values[1:]))
+        for values in zip(*points, strict=True)
+    )
+    left = spans(w, home, payer, stops[:3])
+    right = spans(w, home, payer, stops[1:])
+    assert left[1] == right[0]
+    return (*counts, (left[0], left[1], right[1]))
+
+
+def all_histories(w, spans):
+    """No fixed nonnegative clock weights at either home, even within one trial."""
+    a, b = (17, 29, 31, 32), (21, 34, 36, 37)
+    for i, j in zip(a, b, strict=True):
+        assert not D["differences"](w, i, j)
+    ar, ai, ap = intervals(w, spans, 131, 170, a)
+    br, bi, bp = intervals(w, spans, 170, 135, b)
+    assert ar == ai == (39, 6, 3)
+    assert br == (35, 6, 3) and bi == (36, 6, 3)
+    # Delta_2 = 2 Delta_3 forces identical weights on the two paths.
+    assert ap == bp and ap[1] != 2 * ap[2]
+    # Then 12 Delta_3 - Delta_1 = Q has only nonpositive coefficients.
+    assert [12 * v[2] - v[0] for v in (ar, ai, br, bi)] == [-3, -3, 1, 0]
+
+
+def issue_control(spans, expected):
+    """Opening A. Test the single issue and then omit its price entirely."""
+    key = "A/paired7-44-71"
+    w, r, marks = next((w, r, m) for k, w, r, m in D["panels"]("paired") if k == key)
+    row = D["projection"](w, r, marks)
+    assert json.loads(json.dumps(row)) == expected
+    a, b, low, high = row
+    assert w[71][268] == (0, 100) and high[19] == 24
+    assert a[19] == (204, 136, 260, 268) and b[23] == (204, 136, 260, 269)
+    assert D["differences"](w, 20, 24) == {71, 100, 135}
+    for i, j in ((13, 16), (14, 17), (17, 21), (22, 26)):
+        assert a[i - 1] == b[j - 1] and low[i - 1] == j
+        assert len(D["differences"](w, i, j)) == (43 if i == 22 else 0)
+    for u, v, stops, counts in (
+        (131, 170, (13, 14, 17, 20), ((11, 11), (11, 10), (18, 16))),
+        (170, 135, (16, 17, 21, 24), ((10, 10), (10, 10), (18, 18))),
+    ):
+        assert tuple(x[1:] for x in intervals(w, spans, u, v, stops)) == counts
+
+    def contrast(triple):
+        x, y, z = triple
+        return -7 * x - 2 * y + 3 * z
+
+    left = intervals(w, spans, 131, 170, (13, 14, 17, 22))
+    right = intervals(w, spans, 170, 135, (16, 17, 21, 26))
+    assert [contrast(x) for x in left] == [-2, -2, 0]
+    assert [contrast(x) for x in right] == [5, 8, 0]
+
+
 def check():
     spans = run_path(str(HERE.parent / "returns/peer/relay/contact/paths.py"))["spans"]
     earlier = D["archive"]("compared", D["SUMMARY"])
@@ -145,7 +211,7 @@ def check():
         for row in group.values():
             limit(row)
     test = earlier["paired"]["A/paired7-44-71"]
-    assert test[3][19] == 24
+    issue_control(spans, test)
     for c in (21, 22):
         x, y = dates(test, c)
         assert y[23] - x[19] == c - 21
@@ -164,6 +230,7 @@ def check():
         row = D["projection"](w, r, marks)
         a, b, low, high = row
         limit(row)
+        all_histories(w, spans)
         assert observe(w, marks) == EXPECTED
         assert (high[9], low[16], low[27]) == (13, 21, 32)
         assert a[9] == b[12] and a[16] == b[20]
