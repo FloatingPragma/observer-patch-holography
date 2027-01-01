@@ -125,6 +125,10 @@ trials both bounds agree on all four reports from each of the two
 partners at 18. The same ordinary dependencies force all **48
 individual marks** on the separate copies.
 
+When [another station issues the signal](SUBSTITUTE.md), both
+doors and 52's entire ordinary history can agree while 18's
+answer differs. A report from 7 at 52 separates these cases.
+
 ## What a false identification looks like
 
 Without the extra payment, 7's release misses 18. Withholding
