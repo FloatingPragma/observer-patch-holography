@@ -1,5 +1,7 @@
 # Two rhythms, one return time and two independent job bills
 
+[Which interval contains the other after swapping the funding?](enclosure/README.md) · [Two clocks that still fit](enclosure/TIMING.md)
+
 **2a and 2b · Ordinary release on two boundary placements of one Level 202 patch.** P sees two repeating streams. H times their returns with a separate notebook. Given the slower period, the number of inputs and the local door order, the payment rule predicts the faster period, the arrival of the next message and the work delivered over 64 contacts.
 
 A short pilot at the first placement had already shown both periods. The tests here are whether the same predictions hold on longer releases, after changing the phase and at a second placement. We also check them against independent message records and job bills.
