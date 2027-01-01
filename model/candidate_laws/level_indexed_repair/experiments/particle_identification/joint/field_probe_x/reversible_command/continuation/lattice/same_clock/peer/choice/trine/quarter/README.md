@@ -1,5 +1,7 @@
 # Can one observer distinguish a quarter turn from a mixture?
 
+[A single receipt at the final outlet distinguishes a change at one gate](terminal/README.md)
+
 **2a and 2b · Yes, on a controlled source.** Observer 1028 on a complete Level 4 sphere and observer 32674306 on each of two bounded Level 202 collars can tell the difference on their **third receipt**. The two endpoint preparations L and R and the intermediate preparation M have exactly the same positive Z fraction. The earlier measurements give identical statistics for M and an equal mixture of L and R. The new measurement separates them.
 
 | Fraction of positive readings | L | M | R | Equal mixture of L and R |

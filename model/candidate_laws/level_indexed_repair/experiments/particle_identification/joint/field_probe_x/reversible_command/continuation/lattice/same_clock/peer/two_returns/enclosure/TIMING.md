@@ -1,5 +1,7 @@
 # The short reply that distinguishes two clocks
 
+[How X could cancel a phase change caused by each local operation](kicks/README.md)
+
 **2a and 2b · Equal flight as a testable assumption.** Compare two responses on the first [reserved release](pilot.json.gz). S 662829 receives a payment and pays X. Y 662980 receives a payment and pays F. **Does Y take as long as S, or twice as long?** Two assignments give these different answers while respecting every delivered mark and local payment order on 16 releases. The entire comparison uses observer records. No date is read off the settlement scheduler.
 
 [Preparation and clocks](README.md) · [Predictions before this release](PLAN.md#a-timing-control-with-one-order-reserved) · [Exact check](dates.py)
