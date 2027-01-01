@@ -114,6 +114,20 @@ def check(source, tag, record, reports):
         assert not reduce(add(gap, scale, -expected), basis)
         counts[u, bool(walk)] += 1
         stops[u, i] = observed
+    if tag in ("0-12-50", "0-12-71"):
+        # The path still works outside the calibrated train, but its source skips ticks.
+        j, credit, elapsed, observed = ((42, 140, 39, 35) if tag.endswith("-50")
+                                        else (34, 129, 26, 25))
+        at = rc[143, j]
+        assert mark(143, j, 50, reports["143"]) == (credit, at)
+        for t in (106, 77, 50):
+            (at,) = [x for x, y in edges if y == at and x[0] == t]
+        assert at == rc[50, credit]
+        all_ticks = sorted(x for (u, _), x in rc.items() if u == 50)
+        assert all_ticks.index(at)-all_ticks.index(rc[50, 79]) == observed
+        assert mark(143, 16, 50, reports["143"])[0] == 79
+        interval = LAB["gap"](w, rc, path, root, 143, 16, j)
+        assert not reduce(add(interval, scale, -elapsed), basis)
     assert (stops[106, 27], stops[143, 18]) == (2, 3)
     return counts, (stops[106, 46], stops[143, 24])
 

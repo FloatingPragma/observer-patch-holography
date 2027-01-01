@@ -50,6 +50,17 @@ $$
 
 This conclusion uses the tested paths for delivery, while their arrows have been excluded from both calibrations. The full comparison additionally gives $D=R$, with $R$ the positive round through 0 and 5, and checks strict feasibility. The argument does not assume equal handling at different widths or across purchases. It still assumes the delay equations on the test paths. It does not show that an independent freely running instrument obeys them.
 
+## Where a complete path also fails
+
+At 143[16] the mark of 50 is 79 on both purchases below. Continue the same comparison beyond the twenty calibrated groups. In each case the later credit still arrives by the full chain through 77 and 106.
+
+| Extra grants | End at 143 | Later mark of 50 | Group difference | Conditional rounds |
+|---|---:|---:|---:|---:|
+| 0, 12, 50 | 42 | 140 | 35 | 39 |
+| 0, 12, 71 | 34 | 129 | 25 | 26 |
+
+Thus path continuity alone does not calibrate the sender. Once 50 has spent its available units it can wait without recording a receipt. A gap in service can leave consecutive receipt groups in its book. The two late controls use all the matched arrows to test the interval and the native registration to read the mark.
+
 ## Replay
 
 Run **python -IBS ticks.py** for the [additional records](ticks.json.gz) together with the [earlier books](clocks.json.gz). For both traversal orders run **python -IB ticks_native.py** with the native dependencies. The [acquisition](ticks_native.py) checks every order before retaining the new traces.
