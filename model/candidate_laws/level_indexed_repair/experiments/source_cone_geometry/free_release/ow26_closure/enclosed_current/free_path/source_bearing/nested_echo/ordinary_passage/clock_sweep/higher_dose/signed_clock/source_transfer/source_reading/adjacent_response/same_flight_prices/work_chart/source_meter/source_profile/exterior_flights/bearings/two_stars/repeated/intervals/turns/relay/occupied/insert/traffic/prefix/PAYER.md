@@ -114,3 +114,7 @@ the second experiment and check every saved prefix after clearance.
 
 [The third payee](THIRD.md) uses the count actually received at 79
 to tell whether one or two runs at 52 separated the payments.
+
+[Two sends at 16](issue_pair/README.md) test whether 16 can assign
+their spacing from its own journal. Applying the correction only
+to payments from 52 also lets 16 predict a date at 29.
