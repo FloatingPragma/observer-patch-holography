@@ -1,5 +1,7 @@
 # What 29 can test on its own clock
 
+[The six returns](reverse/README.md) test the comparison in the other direction and show which arrival intervals can still vary.
+
 **2b · Follow-up on the [62 histories](README.md).** A missing receipt gives two ways of reading the same clock. Does a later payment move forward to fill the gap?
 
 At 29 count a new intake when a receipt follows a send. Use the first 72 complete intakes after the opening one. The [comparison at 29](receiver.py) was chosen after inspecting the two original lists. It matches each third send at 16 by door and ordinal. On all 62 lists the first three matched payments occupy **second, first and second place** in consecutive intakes at 29.
