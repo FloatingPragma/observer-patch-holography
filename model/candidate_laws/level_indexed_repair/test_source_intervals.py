@@ -135,3 +135,17 @@ def test_clock_comparison_after_adding_the_last_receipt():
             assert not lab["solve"](net, 0, 0, True)
             net = lab["graph"](row, old[name]["roster"], early, False)
             assert lab["solve"](net, 0, 2, True)
+
+
+def test_second_reply_identity_and_fourth_clock():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/fourth_clock.py"))
+    data = lab["capture"]()
+    assert lab["reports"](data) == 32
+    reader = lab["R"]
+    old = reader["load"](lab["HERE"].parent / "books.json.gz", reader["T"]["DIGEST"])
+    name = next(iter(old))
+    roster = old[name]["roster"]
+    for sign in (0, -1):
+        lab["verify"](old[name]["arms"]["early-full"], roster, 1, sign)
+    for early in (0, 1):
+        lab["verify"](data[name][f"{early}/0/1/1"], roster, early)

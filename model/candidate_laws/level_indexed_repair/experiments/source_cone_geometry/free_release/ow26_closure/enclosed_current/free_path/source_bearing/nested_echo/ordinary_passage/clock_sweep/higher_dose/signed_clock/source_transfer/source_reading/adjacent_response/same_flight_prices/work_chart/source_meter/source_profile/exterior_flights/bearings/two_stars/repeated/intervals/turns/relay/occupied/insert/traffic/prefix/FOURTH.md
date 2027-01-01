@@ -78,3 +78,6 @@ This is a necessary constraint on a more detailed calibration.
 A price depending only on the total number of arrivals loses
 precisely the distinction tested here. The identity alone does
 not establish per-code prices. Run `python3 -IBS reversal.py`.
+
+[Keeping 52's count at both receivers](PAYER.md) restores a
+four-reader comparison on the tested windows.
