@@ -27,6 +27,8 @@ $$
 
 where $p=(3-h)D_{n-1}-(1-e)D_{n-2}+p_{\rm tail}$. This lies in the required range since $h=1$ forces $e=0$, $h=3$ forces $e=1$ and either order works at $h=2$. Inverting the reply dates proves the formula. One entrance advances the phase by $D_{n-1}$ modulo $D_n$.
 
+[At four stations under continuous funding](FOUR.md) a reply can miss the next purchase. The cumulative count then uses a shifted phase on the specified drive. The final count after clearing follows the formula above even when trips overlap.
+
 ## The shortest prefix
 
 Write $u=D_{n-1}$ and $v=D_n$. Consecutive widths are coprime by the recurrence. For $t=1,\ldots,v-1$, subtract $\lfloor tu/v\rfloor$ from the cumulative reply count. This leaves the indicator of $p\ge v-(tu\bmod v)$. Every threshold from 1 through $v-1$ is tested once. The prefix therefore determines $p$. With any shorter prefix, two adjacent phases straddling an untested threshold still agree. Every phase occurs because advancing by $u$ visits every residue. This proves minimal length when only consecutive reply bits and the fixed door order are available.
