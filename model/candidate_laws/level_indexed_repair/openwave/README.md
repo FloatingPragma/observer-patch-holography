@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
+
 **Can B and W use fixed tick durations (OW-26 and OW-27)?** [Two nested intervals](../openRSI/switch/transit/README.md) exclude every constant conversion even on one train. Across both buyers a factor greater than 23/8 is necessary on one clock. [Comparing the replies](../openRSI/switch/transit/ECHO.md) still leaves a range of propagation times. A physical clock and a separate handling measurement remain open.
 
 **How could B choose an entropy (OW-26)?** [Three absolute readings and an exit check](../openRSI/switch/control_path/DISCRIMINATION.md) distinguish a candidate pure quantum memory from finite classical registers under the stated calibrations. The detector readings are open. The [choice of comparison](../openRSI/switch/returns_clock/MEMORY.md) matters even on identical records. A counts different waits under schedules giving B identical two-step frequencies.
