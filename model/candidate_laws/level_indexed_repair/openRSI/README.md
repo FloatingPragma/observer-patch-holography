@@ -108,6 +108,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**What can 0 learn by comparing two readings?** [A mark at receipt three and the direction at entry 22](community/late/MARKS.md) distinguish two fair mixtures at ten units. The separate distributions agree. On a larger panel three selected bits with the signed words suffice to recover 58 class weights.
+
 **Can 0 read a late choice from a fixed funding record?** [All 15 schedules](community/late/README.md) through three units leave two that guarantee an answer even if a grant can move between otherwise silent steps. Funding the last unit immediately gives two further tests.
 
 **How soon can C distinguish two starts?** [Four paired tests](community/spacing/twins/README.md) are sharp for a hidden phase separated by a quarter turn on this counter. [Two equal purchases](community/spacing/twins/PULSES.md) give the same displacement after their grants reach observer 0’s past.

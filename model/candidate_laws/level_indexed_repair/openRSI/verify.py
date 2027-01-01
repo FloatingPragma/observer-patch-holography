@@ -127,6 +127,10 @@ def main():
     run("community/buyer.py")
     run("community/paired/weights.py")
     run("community/paired/exterior.py")
+    run("community/late/weights.py")
+    if not args.offline:
+        run("community/late/panel.py")
+        run("community/late/census.py")
     run("community/late/check.py")
     run("community/spacing/twins/check.py")
     run("community/spacing/twins/pulses.py")
