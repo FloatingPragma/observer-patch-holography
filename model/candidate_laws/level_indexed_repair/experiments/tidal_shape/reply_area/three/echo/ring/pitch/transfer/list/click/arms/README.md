@@ -4,6 +4,8 @@
 
 [Opening books](books.json.gz) · [Switch control](clear.json.gz) · [Registered follow-up](registered.json.gz) · [Phase reader](check.py) · [Clock and price reader](echo.py)
 
+[Three early receipts](twins/README.md) predict the effect of changing how two jobs are funded. [A paired pulse](switch/README.md) reveals an otherwise hidden timing difference. [Two clocks](lattice/README.md) test a common transfer law. [A relay at 23](relay/README.md) tests how much of a journey can be spent waiting.
+
 ## What does 8 measure?
 
 Use the ring 8–21–38–23–10–3–8. Relative to the [earlier experiment](../README.md), activate 40 opposite 19. They each start with 1,500 extra units. Each turns through its own three doors repeatedly. Only one door feeds the ring, from 19 to 8 or 40 to 23. The apparatus supplies the initial stock and the later grants. The run ends while both sources still pay.

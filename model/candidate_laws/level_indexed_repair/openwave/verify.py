@@ -251,6 +251,7 @@ def run():
         "../openRSI/measurement/clock/exposure.py",
         "../openRSI/measurement/clock/diagonal.py",
         "ordinary/check.py",
+        "ordinary/turns/check.py",
         "ordinary/two_echoes/check.py",
         "ordinary/all_three.py",
         "clock_response/paired/counter.py",

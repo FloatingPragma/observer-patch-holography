@@ -2,6 +2,8 @@
 
 **2b · level-indexed repair v0.1.** Knowing which dispatches carried a signal can still leave the ordering of two elapsed times open. Two comparisons on the [eight-register experiment](../../../../../../../experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/README.md#which-dispatch-carried-the-report) show exactly where that happens. The final example tests a different preparation on the [bounded Level 202 run](README.md).
 
+[The relay test](RELAYS.md) isolates the clock comparison at 23 and 40 and traces each trip through the intermediate observers.
+
 ## Eight registers, two trips
 
 On the [signed records](../../../../../../../experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/registered.json.gz) call the first report to 40 of a particular credit at 19 receipt $j$, and the first report back to 19 of $j$ receipt $n$. At each end, count turns by working issues through its one live door. Use [directed matches](../../../../../../../experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/dispatch.py) to identify which working issues could have carried those reports.
