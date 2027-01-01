@@ -203,6 +203,10 @@ supply that profile. The clock still needs repeatable intervals
 within each preparation. This test loses a common scaling of all
 travel times and cannot recover an absolute gravitational delay.
 
+The [turn of a transported direction](RINGS.md) gives an independent
+spatial comparison for the same contrast. It requires its own local
+transport calibration.
+
 ## Replay and limits
 
 Run **python3 -IBS chords.py** here. It checks the five cuts on

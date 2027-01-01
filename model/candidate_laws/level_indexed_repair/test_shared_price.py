@@ -16,3 +16,7 @@ def test_shared_price_and_matched_issues():
 
 def test_radial_contrast_and_return():
     run_path(str(HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/chords.py"))["check"]()
+
+
+def test_spatial_turn_and_fixed_volume():
+    run_path(str(HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/rings.py"))["check"]()
