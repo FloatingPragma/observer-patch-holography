@@ -12,3 +12,5 @@ Both work distributions have the same total and first moment along the three sou
 **A reference can disappear.** When 20 was the first emitter, 18 saw no signal from it. Starting with 7 and buying a second signal from 52 also left the second signal undetected. With 52 first and 7 second, 18 saw them through 35 and 7 under both work distributions. Replacing the first funding by its routed equivalent reproduced every signed flight book. All 24 forecasts were recovered under both service orders. Each pair used a single bank throughout. These are first appearances at a three-contact detector under specified illumination. Persistence, physical angular size and the law relating the measured source to gravitational light bending require separate evidence.
 
 Run `python3 -IBS forecast.py` and `python3 -IBS read.py` for the replay. The native model environment repeats the complete acquisition with `python -IB acquire.py`.
+
+On [pair 21](race/README.md), observer 18 checks the order of the return directly and through 33. The two translations agree after matching the start of the signal on each clock.
