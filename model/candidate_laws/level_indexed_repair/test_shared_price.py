@@ -67,6 +67,11 @@ def test_reversed_returns_and_fixed_source_collar():
         run_path(str(HERE/"tidal_shape/loops"/file))["check"]()
 
 
+def test_relay_durations_and_changed_funding_at_12():
+    for file in ("ring.py", "network.py", "reach.py"):
+        run_path(str(HERE / "tidal_shape/loops" / file))["check"]()
+
+
 def test_three_observer_optics_and_five_frame_rank():
     run_path(str(HERE/"tidal_shape/optics.py"))["check"]()
 

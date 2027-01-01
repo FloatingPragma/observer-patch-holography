@@ -88,6 +88,13 @@ ambiguity on two occupied turns, with the two source settings
 kept distinct. It gives a sharper conditional prediction than
 the return counts alone.
 
+On the sparse release, [a relay between two receipts](RING.md)
+bounds how much time the observers could accumulate. With the
+twelve buyers, [three neighbours of 12](NETWORK.md) could predict
+its later intervals after a change of funding if the differences
+between response times repeat. Both tests need independent clocks
+for a measurement of proper time.
+
 Run **python3 -IBS read.py** for the [words](books.json.gz)
 and original q97 check. Run **python -IB acquire.py** in the
 native environment to recheck the addresses and both orders.
