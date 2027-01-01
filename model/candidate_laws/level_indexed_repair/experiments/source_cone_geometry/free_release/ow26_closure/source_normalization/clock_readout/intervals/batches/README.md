@@ -8,6 +8,8 @@
 
 [Three clocks together](triangle/README.md) can exclude constant tick lengths even when every pair admits them. Two reports at 8 distinguish three matching preparations and predict 19, 17 or 7 payments after a new unit at 25.
 
+[Two matching ordinary books](reversal/README.md) force different interval fractions even with a free rate and starting date for each observer on each copy. A single bit from one peer suffices to assign compatible dates on this menu.
+
 ## Two readings at W
 
 Keep the 15 preparations of A (7), B (25) and C (…788037). Clear a pulse of three units at 2. Grant 33 more units to W (…788144) in any positive batches, with ordinary settlement after each batch. W and C are the registered pair. Supply the start and end of the series. W excludes the closing marker. Keep the grant boundaries hidden.

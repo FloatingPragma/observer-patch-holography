@@ -264,6 +264,48 @@ def test_w_three_clocks_and_simultaneous_grants():
         verify["check_registration"](panel, case, "0")
 
 
+def test_two_clock_minimal_obstruction():
+    from itertools import combinations, combinations_with_replacement
+
+    lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
+           / "source_normalization/clock_readout/intervals/batches/reversal")
+    forced = run_path(str(lab / "verify.py"))["forced"]
+    # Each nondecreasing report list specifies all cross-predecessors.
+    # A cycle would make some pair precede each other.
+    series = list(combinations_with_replacement(range(4), 3))
+    orders = [(b, s) for b in series for s in series
+              if all(j > t or i > v for i, t in enumerate(b, 1)
+                     for j, v in enumerate(s, 1))]
+    assert len(orders) == 175
+    excluded = []
+    for left, right in combinations(orders, 2):
+        signs = [e[2] for e in forced(left, right)]
+        if sum(x != y for x, y in zip(signs, signs[1:])) > 1:
+            excluded.append((left, right))
+    assert excluded == [(((0, 2, 2), (1, 1, 3)), ((1, 1, 3), (0, 2, 2)))]
+
+
+def test_registered_receipt_reversals():
+    import pytest
+
+    lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
+           / "source_normalization/clock_readout/intervals/batches/reversal")
+    audit = run_path(str(lab / "verify.py"))
+    assert audit["check"]() == 36
+    # A two-way cycle at the first receipt has no possible slot.
+    with pytest.raises(AssertionError):
+        list(audit["slots"](([1], [1])))
+
+    data = audit["LAB"]["load"](lab / "books.json.gz")["cases"]
+    a, c = [data[k]["forward"]["reports"] for k in ("0", "2")]
+    # Erase only the final two advances in reports at B. The last change
+    # of sign disappears and the explicit two-rate control now fits.
+    c[0][-2:] = [8, 8]
+    audit["compare"](a, c, False)
+    with pytest.raises(AssertionError):
+        audit["compare"](a, c, True)
+
+
 def test_w_and_c_clock_comparison():
     from fractions import Fraction
 

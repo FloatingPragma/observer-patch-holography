@@ -103,16 +103,22 @@ This limit is sharp for the entire menu. It already follows from **two** opening
 | Direct ABC | $U_3<W_{13},\quad W_{21}<V_2,\quad V_4<U_6$ |
 | Blank | $W_{17}<V_1<U_3,\quad W_{22}<V_3,\quad U_6<W_{23}$ |
 
-Translate the origins however needed on each copy. The span $X=U_6-U_3$ stays the same, as do the three successive V ticks $a,b,c$. Write $P,Q,R,S$ for the W gaps between successive members of the list $13,17,21,22,23$. Use the shortest W tick as unit. Then $P,Q\ge4$ and $R,S\le r$.
+Translate the origins however needed on each copy. The span $X=U_6-U_3$ stays the same, as do the three successive V ticks $a,b,c$. Write $P,Q,R,S$ for the W gaps between successive members of the list $13,17,21,22,23$. Use the shortest W tick as unit. Write $r_V,r_W$ for the two individual ratios. Then $P,Q\ge4$ and $R,S\le r_W$.
 
 Direct ABC gives $X>P+Q+b+c$. On blank, $X<Q+R+S$ and $X<a+b+S$. Comparing the first bound with each of the other two gives
 
 $$
-4+2a/r\le P+b+c<R+S\le 2r,\qquad
-8\le P+Q<a-c+S\le (1-1/r)a+r .
+4+2a/r_V\le P+b+c<R+S\le 2r_W,\qquad
+8\le P+Q<a-c+S\le (1-1/r_V)a+r_W .
 $$
 
-Thus $a<r(r-2)$ and $8<r^2-2r+2$, as claimed. This argument needs only the indicated common spans. It never compares an absolute date on one copy with a date on the other.
+Thus $a<r_V(r_W-2)$ and $8<r_V(r_W-2)+2$. In particular
+
+$$
+r_V(r_W-2)>6 .
+$$
+
+No bound on U's tick ratio enters. W's longest tick exceeds twice its shortest however V varies. If V is regular the factor must exceed eight. Taking $r$ at least both ratios gives $r^2-2r-6>0$, as claimed. This argument needs the same U span on the two copies. Counting from the grant instead of from formation changes that assumption. It never compares an absolute date on one copy with a date on the other.
 
 ### Attaining the limit with weak comparisons
 
@@ -134,4 +140,6 @@ A **single** strict fit across all openings is needed for sharpness. Use the sam
 | V | $242,338,362,386$ |
 | W | $0,15,30,\ldots,300,360,420,435$ |
 
-Now every cycle present on each copy has negative total. Mix any small positive fraction of this example into the weak fit, including the corresponding translations. Strict comparisons hold on all openings and the largest ratio tends to $q$. The example is a control. A clock rule independent of the source can explain the entire set of orders. Different lower bounds on different preparations alone therefore do not establish that the source changed the rate of a physical clock.
+Now every cycle present on each copy has negative total. Mix any small positive fraction of this example into the weak fit, including the corresponding translations. Strict comparisons hold on all openings and the largest ratio tends to $q$. The example is a control. A clock rule independent of the source can explain all the tested orders **among U, V and W**. Different lower bounds on different preparations alone therefore do not establish that the source changed the rate of a physical clock.
+
+Adding a fourth home can overturn that conclusion. Let H be W's neighbour ending 788049. Direct ABC gives $H_6<W_3<W_7<H_{10}$. Blank gives $W_3<H_6<H_{10}<W_7$. No preparation-independent lists at W and H with free translations admit both. The [check](clocks.py) uses the matched books. The [two registered readers](../reversal/README.md) test a larger class that allows a new rate as well as a new origin for each reader on every copy.

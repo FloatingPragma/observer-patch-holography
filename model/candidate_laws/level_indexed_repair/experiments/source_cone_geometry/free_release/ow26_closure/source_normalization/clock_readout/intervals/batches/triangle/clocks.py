@@ -182,9 +182,31 @@ def transferable(panel):
                         assert total < 0 if strict else total <= 0
 
 
+def neighbour(panel):
+    """Fixed ordinal lists cannot include W and its neighbour under both openings."""
+    h, = [u for u in panel.names if str(u).endswith("788049")]
+    w = LAB["W"]
+    assert h in panel.roster[str(w)]["doors"]
+    for key, expected in (("012", (6, 9, 2, 7)), ("blank", (3, 10, 3, 6))):
+        events = panel.opening(key) + [
+            LAB["join"](panel.batch(key, i, j), panel.ports)
+            for i, j in ((0, 1), (1, 2), (2, 27))]
+        readings = []
+        for source, reader, indices, prefix in ((h, w, (3, 7), 0), (w, h, (6, 10), 1)):
+            state = bytes(len(panel.names))
+            front = []
+            for part in events:
+                state, obs = LAB["carry"](part, state, panel.index[source], panel.index[reader])
+                front.extend(obs)
+            assert len(front) - len(obs) == prefix
+            readings.extend(front[i-1] for i in indices)
+        assert tuple(readings) == expected
+
+
 def check():
     panel = LAB["Panel"]()
     transferable(panel)
+    neighbour(panel)
     matched(panel)
     assert CASES.keys() == panel.runs.keys()
     for key, (x, *witness) in CASES.items():
