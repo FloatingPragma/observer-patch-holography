@@ -74,3 +74,7 @@ Use Python 3.11 or later with NumPy and a C11 compiler. Run the following here. 
     python -IB supplement.py
 
 The [full replay](read.py) checks the retained JSON, including every alternative rank against Ada’s actual word. Three extra reported columns and one subsequent acknowledgement recover every position on the three openings. The 27 forecasts use only unmarked words.
+
+[Reversing receiving priority](REORDER.md) moves 22,501 of the 26,608
+indirect return positions. Every first returning intake is unchanged,
+and the original signed books predict every new position.
