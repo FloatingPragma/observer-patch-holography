@@ -81,6 +81,7 @@ Each clock is an observer’s own count of receipts. Which comparisons between c
 
 | Experiment | Reading to reproduce |
 | --- | --- |
+| [Two local signs and a second rhythm](experiments/collective_current/phase_transport/paired_clock/return_phase/README.md) | Predict the next two intakes and a clock report. Compare [two surrounding loops](experiments/collective_current/phase_transport/paired_clock/loop_test/README.md) and test the [energy cost of a sharp predictor](experiments/collective_current/phase_transport/paired_clock/return_phase/ENERGY.md). |
 | [Stationary and travelling pairs](experiments/collective_current/phase_transport/paired_clock/README.md) | A later observer predicts the next three-payer intake on the same opening. [Three clock reports](experiments/collective_current/phase_transport/paired_clock/ECHO.md) distinguish a single branch by a delay that disappears with both branches. |
 | [When a count travels](experiments/collective_current/phase_transport/paired_clock/TRANSFER.md) | A stationary reader can distinguish two preparations that send the same number of payments to a moving gate. Only five local payment records distinguish the two inputs. |
 | [A pair returns](experiments/collective_current/phase_transport/paired_clock/CIRCUIT.md) | Two changes meet elsewhere and return together. The first observer detects the other meeting from a clock report. A second pair can hide it. |
