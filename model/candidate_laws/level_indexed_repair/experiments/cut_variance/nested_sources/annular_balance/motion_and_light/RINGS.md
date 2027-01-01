@@ -31,6 +31,9 @@ Transport computed using the fitted gravity model cannot test that
 model independently. A mere relabelling of intermediate frames cancels
 on closing the loop. A measured rotation need not cancel.
 
+[Two local speeds](TWO_SPEEDS.md) give a second way of reading the spatial turn
+without carrying an orientation standard.
+
 ## From a turn to a fixed-volume variation
 
 Compare matched preparations to first order around a flat reference.

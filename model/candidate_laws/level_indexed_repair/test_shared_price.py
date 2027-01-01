@@ -20,3 +20,13 @@ def test_radial_contrast_and_return():
 
 def test_spatial_turn_and_fixed_volume():
     run_path(str(HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/rings.py"))["check"]()
+
+
+def test_unchanged_path_and_held_ratio():
+    reader = run_path(str(READERS/"loops.py"))
+    reader["proof"](reader["paths"]())
+
+
+def test_independent_speeds_and_clock_ratio():
+    source = HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/two_speeds.py"
+    run_path(str(source))["check"]()

@@ -128,3 +128,7 @@ first three bits, and with all five. Removing the detector labels
 recovers every ordinary payment and both counter readings. Changing
 the passive registration also preserves the original purchases,
 meters and compact probes. No service tick is read as elapsed time.
+
+[Two returns at 46](LOOPS.md) carry the price on 51 further
+releases even though the entire path stays unchanged. The measured
+loops constrain a duration comparison at observer 69.
