@@ -46,6 +46,8 @@
 
 **Could retaining part of D restore an entropy maximum?** [Two closer changes of shape](switch/control_path/partitions/README.md) finish a finite exclusion covering every deterministic register of the last four doors that preserves B given both neighbours. Applying it to gravity requires the proposed ruler and allowed variations.
 
+**Which earlier comparison matters ([PC-010417](https://openrsi.foundation/openrsi-physics/commons/p/PC-010417/), PC-001069)?** [Two marks at 110](switch/transit/intake/CLOCK.md) identify five purchases before the next long reply. All four neighbouring signed books agree, and every latest mark after the reply is 93. The readings fix the cost of forgetting the earlier comparison. With repeatable directed delays inside each purchase the five interval predictions are disjoint. Incompatible measurements and the derivation of quantum probabilities remain open.
+
 **Which records have to survive?** [Earlier replies at P](switch/control_path/prior/README.md) identify B's door. B can reproduce the decision and [balance the entropy of its report](switch/control_path/tick/README.md) using its own receipt count. The clock grouping is supplied. One common B-only report cannot preserve the selected P words without at least one error in three at the specified neighbour comparison.
 
 **What do the payments time?** [Reordered replies](switch/transit/launch/README.md) test the spacing of W's issues. On the separate powered path [one comparison at 110](switch/transit/intake/README.md) would settle all the remaining B and W gaps in units of their joint round, assuming repeatable directed delays between intake closes.
@@ -59,6 +61,10 @@
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
+
+**How can the readers obtain uniform frequencies?** [Ten sites](community/sphere/TEN.md) suffice for a tour through every last-door pattern on complete Level 0. Nine cannot. The original five preserve a bit that 19 observers can compare.
+
+**Do the response predictions survive an ordinary opening?** [On a complete Level 0 sphere](community/sphere/README.md) nine of 15 pairs have positive covariance where the count prediction is negative. [Four neighbours](community/sphere/ORDER.md) can predict the original reports from two ordered purchases under arbitrary weights.
 
 **Which reports force the uniform table?** [Two covariance comparisons](community/mixtures/SELECTION.md) and a shift test on 41 report pairs suffice. A counterexample passes both comparisons and the shift test at 40. [W’s seventh entry after a reply](community/mixtures/SEVEN.md) identifies the opening after any cleared history on these paths.
 
@@ -91,6 +97,8 @@
 **Which records enter the entropy rule?** Given the complete exterior experiment, [the joint entropy optimum](community/EXTERIOR.md) misses V's measured agreement rate by 1/13. [One additional clock](community/EXTERIOR.md#one-extra-exterior-setting-predicts-the-private-count) predicts all 40 agreements in aggregate. [One comparison at J](community/OPTIMUM.md) selects a 96-ticket census on a specified cover. [The third V and R](community/ENTROPY.md) can measure opposing entropy responses on the same experiment. [R's late page](community/RECEIVER.md) tests two nonorthogonal probes without pooling records.
 
 **Can feedback beat a fixed quantum measurement?** For [PC-91658](community/equatorial/EDGE.md), the answer is yes at sufficiently large even sizes. A sharp asymptotic threshold near purity applies to one family of policies. The quantum apparatus is given.
+
+**Can two optimal sign models share the same assignment?** For PC-91359 the answer can be [no even when the joint data are local](community/COUPLING.md). For [six Bob settings](community/SIX.md) we find the exact minimum sum of two reversal probabilities on a continuous family, allowing Alice to add any finite list. A reversal refers to signs assigned to alternative choices. Alice and Bob observe a single product per trial.
 
 **Which Bell data admit classical records?** A [construction spanning many scales](community/SCALES.md) works when both lists avoid a narrow interval next to the strong axis. The axis itself is allowed. [An inner pair of directions](community/EXTENDED.md) forces a change to that model. [Two sectors](community/SECTORS.md) allow arbitrarily large clusters separated by a gap. [No fixed number of monotone classes](community/PARTITIONS.md) suffices in general. [PC-91359](community/PLANES.md) has an explicit local construction near a principal axis for every fixed finite list on one side. For [PC-11629](community/BILOCAL.md) an exact test with a failure label gives a sharp relay threshold in a proposed experiment. The general conjecture and the laboratory test remain open.
 

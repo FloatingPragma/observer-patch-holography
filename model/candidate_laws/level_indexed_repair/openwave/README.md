@@ -4,6 +4,8 @@
 
 **Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
 
+**Which comparison must 110 remember (OW-26 and OW-27)?** [Five purchases](../openRSI/switch/transit/intake/CLOCK.md) give identical signed books at 110 and its three neighbours. Two delivered marks from 75 identify the purchase before the long reply. By the reply every latest mark has become 93. The interval ratios separate under a repeatability assumption still to be tested physically.
+
 **Can B render P's decision at constant entropy (OW-26)?** [Yes for a chosen clock report](../openRSI/switch/control_path/tick/README.md) counting every entrance. [P's specific records](../openRSI/switch/control_path/prior/README.md) still matter in later comparisons. The weighting [disagrees with the paid response](../experiments/tidal_shape/reply_area/four/turns/README.md), so the balance cannot establish stationarity at fixed physical volume.
 
 **Can observers agree on an interval (OW-26 and OW-27)?** [Swapping replies](../openRSI/switch/transit/launch/README.md) limits which prices transfer. In the [separate powered trials](../openRSI/switch/transit/intake/README.md) repeatable directed intake delays fix 818 of 826 B and W intervals in rounds. A comparison at 110 would decide the rest. This treats handling and flight together.
@@ -15,6 +17,10 @@
 **What if B's area stays fixed too (OW-26)?** B records strictly more last-door entropy, even given both neighbours, on [a changed exterior](../openRSI/switch/aperture/README.md) and separately on [a controlled drive](../openRSI/switch/control_path/CALIBRATION.md). No common area correction can restore saturation at the lower setting if the change is allowed. In the four-reader chart [opposite sides](../openRSI/switch/sections/README.md) also disagree on the sign of the entropy change. These are finite tests of candidate premises. The detector, proper volume and physical variation still need calibration.
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
+
+**Which controlled sampling gives the product prediction (OW-26)?** On Level 0 [a schedule at ten sites](../openRSI/community/sphere/TEN.md) gives the full table. Every fixed set of nine misses at least half the patterns from a single start. The sampling rule for an unprepared history is still open.
+
+**Does the product of the measured responses predict both reports (OW-26)?** On the [whole Level 0 sphere](../openRSI/community/sphere/README.md) nine of 15 signs disagree on the ordinary panel. [The two payment orders](../openRSI/community/sphere/ORDER.md) recover the missing reading on every tested bank. This tests a sampling premise of the work calculation.
 
 **Which sampling gives the work section (OW-26)?** [Two exit comparisons](../openRSI/community/mixtures/SELECTION.md) and stationarity checked with 41 report pairs force uniform weights. The shorter tours reproduce the same mean count responses and fail the joint test. [W’s 27-unit purchase](../openRSI/community/mixtures/SEVEN.md) identifies the opening on either tour. The physical area calibration is still open.
 

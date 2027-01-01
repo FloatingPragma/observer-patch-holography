@@ -2,6 +2,8 @@
 
 **2b · Bounded Level 202, q97, seed 1477.** On the powered path 3–0–5–12 take B at 0 and W at 5. Assume repeatable directed delays between the [intake closes](../../INTAKES.md) specified below. In units of one B–W round, the signed books fix **818 of 826** intervals between successive closes at these two readers. The other eight all depend on **one contrast on observer 110's own clock**. The measured order alone already rules out equal increments per intake at both readers together.
 
+**[What if the prices can change between purchases?](CLOCK.md)** Then 814 intervals are fixed. Two earlier marks from 75 distinguish five cases at 110 with identical local signed books, including a changed grant with a different implied duration. Both marks reach 110 before the interval starts.
+
 [Eight purchases][panels] · [Replay](read.py) · [Two-clock criterion](../TWO.md) · [Separate five-reader apparatus](../launch/README.md)
 
 ## Which comparisons are available?
