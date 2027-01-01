@@ -1,5 +1,9 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**What information survives the receipt cut (OW-03)?** [N can forecast outstanding payments](../openRSI/switch/MEMORY.md) at all nine addresses. [The quantum dimension](../openRSI/switch/TRINE.md) depends on which subsequent commands the description must preserve. This test uses supplied funding and establishes no free oscillation.
+
+**Can the receivers price the missing issue interval (OW-27)?** [Six sends](../openRSI/switch/ISSUES.md) bound it using two calibrated clocks under repeatable delivery. Two enclosures exclude fixed prices per issue and receipt. The calibration and travel times remain open.
+
 **Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) give bounds on six durations from the other clocks and the order at 12. Three issue dates would determine the durations if the net travel asymmetry vanished. The first link rules out constant travel with fixed positive entry prices.
 
 **Can one terminal rate reveal coherence (OW-03)?** [The first payer and a return](../openRSI/switch/PATHS.md) identify the path on each of the 32 returns in 384 selected windows. When the bit stays available a common two-path instrument gives 1/12 at every phase. No free oscillation or phase preparation is established.
