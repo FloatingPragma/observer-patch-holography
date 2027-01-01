@@ -24,6 +24,10 @@
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
 
+**Which inlet gives the work survey in one free release (OW-26)?** [Five of twelve](../openRSI/community/paired/INLETS.md) force the full joint table for eight readers. New releases at 6 and 10 reproduce every frequency. The conversion from work surface to physical response remains open.
+
+**Can observers date a free release without a grant counter (OW-27)?** On the moved feeder, [285 reply bits and two last doors](../openRSI/community/paired/REGISTRATION.md) reconstruct 865 consecutive reports at each of twelve observers after settlement. This gives order. A duration calibration remains open.
+
 **Can a selected sample imitate the work calibration (OW-26)?** [On each short cycle](../openRSI/community/paired/LOCAL_RULE.md) weights on X’s receipts can reproduce all fourteen counts. Two consecutive returns expose a change from equal sampling. The rule is supplied.
 
 **How can four outside observers check the entropy comparison (OW-26)?** [Three joint tables](../openRSI/community/paired/EXTERIOR.md) predict both surveys without either centre or its neighbours. [Ordered comparisons](../experiments/tidal_shape/reply_area/three/closure/HISTORY.md) predict the next readings without pooling full cycles. The entrance dates are supplied. Proper area and gravitational response remain open.

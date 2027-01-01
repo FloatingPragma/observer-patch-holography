@@ -6,6 +6,8 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [Which inlets sample the whole survey?](paired/INLETS.md) | Five of twelve positions. Two new free releases recover all 2,448 or 16,398 joint cells under both priorities. | Physical selection of inlet and survey. |
+| [One feeder book and two reports](paired/REGISTRATION.md) | All twelve reports on 865 consecutive dates follow from two final doors and 285 reply bits. | Live delivery before settlement. |
 | [X tests the sampling rule](paired/LOCAL_RULE.md) | On one cycle the work calibration changes the frequency of two consecutive passive returns. | Selection of the sampled entrances. |
 | [Four exterior readers](paired/EXTERIOR.md) | Three triples recover both hidden surveys. Every exterior pair and fourteen contact counts together can miss an entropy reversal. | Sampling on a free release. |
 | [X forecasts the next payment and 216 pairs at Y](paired/README.md) | A binary payer word of length 156 is sufficient. With a previous neighbour histogram 123 suffice. | Two placements, continued separated admissions. The signed prediction transfers to 60 four-worker feeder records. |
@@ -62,6 +64,12 @@ python3 -IBS buyer.py
 python3 -IBS paired/weights.py
 python3 -IBS paired/exterior.py
 python3 -IB paired/date_exterior.py
+python3 -IBS paired/feeder.py
+python3 -IBS paired/inlets.py
+python3 -IBS paired/free.py
+python3 -IBS paired/registration.py
+python3 -IB paired/inlet_books.py
+python3 -IB paired/native_cuts.py
 python3 -IBS paired/local_rule.py
 python3 -IBS paired/entry.py
 python3 -IBS paired/predict.py

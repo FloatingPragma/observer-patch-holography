@@ -72,6 +72,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**Can the process itself supply the sampling frequencies?** [Five inlets](community/paired/INLETS.md) recover the complete joint survey on eight readers in a single unweighted period. At another inlet [two final reports and a feeder word](community/paired/REGISTRATION.md) reconstruct 865 consecutive comparisons.
+
 **Can X reconstruct the work counts from one cycle?** A [rule on 156 bits](community/paired/LOCAL_RULE.md) can do so by changing the weights of the entrances. X can detect the required change using the frequency of two consecutive returns.
 
 **Can four exterior readers predict both surveys?** [Three simultaneous tables](community/paired/EXTERIOR.md) recover the hidden probabilities for every common mixture of complete cycles. With every pair alone the entropy ordering can reverse.
