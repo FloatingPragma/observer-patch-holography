@@ -1,6 +1,6 @@
 # One payment lets P read a change that passive listening misses
 
-**2a and 2b · Level-indexed repair v0.1.** P can distinguish an earlier change at Y by paying F once from its own balance. On the selected two openings at each placement, the proportion of yes answers is **one half** both before the test and at the second reading, for either choice at Y. P learns the choice by comparing its own two answers. A shift of a classical payment cycle predicts the result. This gives a second measurement on this apparatus. The [earlier reading at 45](ALTERNATIVES.md) shows which two-path interpretations are still possible. Coherent quantum interference remains open.
+**2a and 2b · Level-indexed repair v0.1.** P can distinguish an earlier change at Y by paying F once from its own balance. On the selected two openings at each placement, the proportion of yes answers is **one half** both before the test and at the second reading, for either choice at Y. P learns the choice by comparing its own two answers. A shift of a classical payment cycle predicts the result. This gives a second measurement on this apparatus. The [earlier reading at 45](ALTERNATIVES.md) shows which two-path interpretations are still possible. The [two-unit test](repeat/README.md) now excludes a repeatable two-path phase as the entire effect of Y’s grant. Coherent interference remains open.
 
 [Predictions frozen before collection](PLAN.md) · [Journals](books.json.gz) · [Native releases](acquire.py) · [Payment replay](verify.py) · [Detector and forecasts](check.py)
 

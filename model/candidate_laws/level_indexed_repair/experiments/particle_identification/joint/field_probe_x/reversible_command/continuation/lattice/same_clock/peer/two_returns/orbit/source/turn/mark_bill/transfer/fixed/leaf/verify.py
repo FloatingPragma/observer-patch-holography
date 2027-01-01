@@ -10,9 +10,14 @@ PURCHASE = run_path(str(HERE.parents[3] / "verify.py"))["PURCHASE"]
 
 def replay(lab, chart, key):
     p, h, d, s, x, f, y = sites = lab["sites"]
-    g, early, n = map(int, key)
+    if "/" in key:
+        g, early = map(int, key.split("/"))
+        budget, n, stops = 24, 1, {68}
+    else:
+        g, early, n = map(int, key)
+        budget, stops = 1, {49, 54, 55, 68}
+    assert 0 <= early <= budget
     size = (0, 1, 4)[n]
-    stops = {49, 54, 55, 68}
     run = lab["runs"][key]
     assert set(run["bills"]) == set(map(str, stops))
     stock = Counter({u: 321 if u in (p, h, d) else 1 for u in sites})
@@ -75,8 +80,10 @@ def replay(lab, chart, key):
             b.append(int(chart[p][1].index(f) in pending[p]))
             if t == 8:
                 stock[f] += g
-            if t == (48 if early else 80):
-                stock[y] += 1
+            if t == 48:
+                stock[y] += early
+            if t == 80:
+                stock[y] += budget - early
             if t in stops:
                 PURCHASE(chart, stock, hand, (p, d), run["bills"][str(t)])
                 stops.remove(t)
@@ -93,6 +100,11 @@ def replay(lab, chart, key):
                     receive(v, chart[v][1].index(p))
             if t == 80:
                 facts[t] = bytes(logs[p])
+                facts["prefix"] = (
+                    {u: bytes(w) for u, w in logs.items()},
+                    tuple(reports[y, h]),
+                    tuple(reports[h, y]),
+                )
         idle = 0 if paid else idle + 1
         lane = 1 - lane
 
