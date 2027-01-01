@@ -294,6 +294,13 @@ def check():
     run_path(str(HERE / "inquiry/gateway/groups.py"))["check"]()
     run_path(str(HERE / "inquiry/gateway/four.py"))["check"]()
     run_path(str(HERE / "inquiry/gateway/ring.py"))["check"]()
+    run_path(str(HERE / "inquiry/gateway/nested.py"))["check"]()
+    run_path(str(HERE / "inquiry/arrival/return_path.py"))["check"]()
+    run_path(str(HERE / "inquiry/arrival/orders.py"))["check"]()
+    run_path(str(HERE / "inquiry/arrival/ledger.py"))["check"]()
+    run_path(str(HERE / "inquiry/arrival/flip.py"))["check"]()
+    for name in ("contrast", "side", "spans", "threshold"):
+        run_path(str(HERE / f"inquiry/arrival/{name}.py"))["check"]()
 
 
 if __name__ == "__main__":

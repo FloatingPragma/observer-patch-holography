@@ -8,6 +8,7 @@ read the answer agreed. They used different clock numbers.
 [Plan committed before acquisition](https://github.com/FloatingPragma/observer-patch-holography/commit/df78b76540b773b3ba3c3c904c312fb558928cf6)
 · [Signed payments and observer journals](books.json.gz)
 · [Replay](read.py)
+· [Two echoes at 33 constrain the change at 7](DURATIONS.md)
 
 ## What the observers can compare
 
