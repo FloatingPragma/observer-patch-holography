@@ -262,3 +262,8 @@ def test_return_calibration_at_233():
 def test_clock_ratios_in_one_purchase():
     path = HERE.parent / "openRSI/switch/transit/intake/dial/rates/check.py"
     run_path(str(path))["check"]()
+
+
+def test_timing_at_110():
+    path = HERE.parent / "openRSI/switch/transit/intake/dial/split/check.py"
+    run_path(str(path))["check"]()
