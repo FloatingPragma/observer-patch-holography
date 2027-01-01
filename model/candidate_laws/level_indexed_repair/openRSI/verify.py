@@ -125,6 +125,7 @@ def main():
     run("switch/transit/intake/dial/returns/peer/relay/contact/limits.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/paid.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/eigen.py")
+    run("switch/transit/intake/dial/returns/peer/drift/pulses/remote.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/fifty.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/route.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/increments.py")

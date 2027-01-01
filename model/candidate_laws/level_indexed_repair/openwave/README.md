@@ -8,6 +8,8 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**Can 131 predict another observer’s later reading (OW-26 and OW-27)?** [At credit 110](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/REMOTE.md) two partners suffice on 90 purchases and three on 113. The records establish the order of the two readings. Their elapsed time remains open.
+
 **Can one partner time both spans at 69 (OW-26 and OW-27)?** [The report from 50](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/FIFTY.md) matches all 120 forced short ratios and misses all 113 forced long ratios. The timing assumption still needs an independent check.
 
 **Can 131 implement the timer (OW-26 and OW-27)?** [All 121 counters](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/GAINS.md) together with fixed nonnegative prices fail to give one duration scale. Even matching the ratios alone excludes the proposed prices 46 and 26.
