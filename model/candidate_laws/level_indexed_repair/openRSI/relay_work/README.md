@@ -6,6 +6,8 @@ The [finite proof](WINDOWS.md) covers thresholds **5 through 100** with the same
 
 [Timing and sharp limits](WINDOWS.md) · [Earlier preparations](../../experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/twins/exchange/README.md) · [Earlier measurements](../../experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/twins/exchange/visits/README.md) · [Source records](source.json.gz) · [Three issues](customers.json.gz) · [Nine issues](long.json.gz)
 
+**Can the readers dispense with the starting order?** [Eight receipts from three observers](THREE.md) suffice without it. A lookup built on one arm predicted the distant returns on both arms in 648 further releases with a later grant. [Reader](three.py) · [Acquire](mixed.py) · [Records](mixed.json.gz)
+
 ## What the observers do
 
 The source pair is 21 and 38, or 10 and 3. Both initially face the collector. Give one unit to the first or the second of the pair. The six others start with one each. Use the [ten settings](../../experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/twins/exchange/README.md#which-records-are-shared) in which the two choices previously gave the same signed entries at all six other workers and the same carried marks at both sponsors. Test each setting under both receipt priorities. Fund the first sponsor with 600, let it issue three payments, then fund the other with 600. Follow each for 160 turns.
