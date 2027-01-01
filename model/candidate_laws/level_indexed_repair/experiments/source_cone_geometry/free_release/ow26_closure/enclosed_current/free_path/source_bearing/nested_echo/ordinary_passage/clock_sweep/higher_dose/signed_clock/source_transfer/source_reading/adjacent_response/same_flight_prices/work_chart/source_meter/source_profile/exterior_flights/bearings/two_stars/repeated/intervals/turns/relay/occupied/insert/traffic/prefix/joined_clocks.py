@@ -11,7 +11,7 @@ END = UNIT // 312
 READERS = (*FIVE["READERS"], 18, 29)
 
 
-def dates(u, word, h, shift, groups=115):
+def dates(u, word, h, shift, groups=115, *, last=0):
     """Use only the current and earlier codes. The slot at 29 follows its first send."""
     early = (u == 16 and word[1] == 5) or (u == 33 and word[1] == 1)
     start, group = {16: (3 + early, 0), 7: (4, -1), 33: (5 + early, 0),
@@ -46,7 +46,9 @@ def dates(u, word, h, shift, groups=115):
             if u in doors:
                 phase = doors[u][code-3]
             elif u == 52:
-                phase = (-3*UNIT//2-h//2, -UNIT+shift, 0)[place]
+                if place == 2:
+                    assert code == 5
+                phase = (-3*UNIT//2-h//2, -UNIT+shift, last)[place]
             else:
                 phase = (11+2*place)*UNIT//2
                 if code == 4:
@@ -94,7 +96,7 @@ def contrast(local, watch):
     return (elapsed[16], elapsed[52], intake[52]-intake[16], answer[16]-answer[52])
 
 
-def gap_test(words, local, h, shift):
+def gap_test(words, local, h, shift, last=0):
     """Compare two complete intakes in group one and the wait that moves both."""
     for u, i in ((18, 17), (52, 10), (35, 18)):
         assert words[u][i:i+3] == bytes((3, 4, 5))
@@ -103,7 +105,9 @@ def gap_test(words, local, h, shift):
     y = local[52][11] - local[52][10]
     z = local[52][12] - local[52][11]
     assert (a, x) == (UNIT, UNIT//2-3*h+shift)
-    assert (y, z) == (UNIT//2+h//2+shift, UNIT-shift)
+    assert (y, z) == (UNIT//2+h//2+shift, UNIT-shift+last)
+    if last:
+        assert a == x and y == z
     assert words[35][21] == 1
     assert local[35][21] - local[35][20] == 3*UNIT//2-2*h+shift
     return a, x, y, z
@@ -117,13 +121,18 @@ def compare(row, roster, h, strict):
         flight_excess={(18, 35): offset, (35, 18): offset},
     )
     words = {u: bytes.fromhex(row["words"][str(u)]) for u in READERS}
-    shifts = (0, UNIT//2 + 3*h) if strict else (-UNIT//2 + 3*h, UNIT)
-    for shift in shifts:
+    if strict:
+        equal_at_18 = UNIT//2 + 3*h
+        # A separate control moves only the third slot at 52.
+        cases = ((0, 0), (equal_at_18, 0), (equal_at_18, UNIT//2+13*h//2))
+    else:
+        cases = ((-UNIT//2 + 3*h, 0), (UNIT, 0))
+    for shift, last in cases:
         fixed, local = {}, {}
         marks = gaps = 0
         for u, word in words.items():
             previous = None
-            local[u] = dict(dates(u, word, h, shift))
+            local[u] = dict(dates(u, word, h, shift, last=last))
             for i, t in local[u].items():
                 if previous is not None:
                     assert t - previous >= int(strict)
@@ -140,7 +149,7 @@ def compare(row, roster, h, strict):
         assert C["solve"]((edges, order, fixed), extra, extra, strict)
         early = words[16][1] == 5
         a, b, d, turn = contrast(local, watch)
-        gap_test(words, local, h, shift)
+        gap_test(words, local, h, shift, last)
         assert turn == (3*early-2)*h
         assert (b, d) == (6*UNIT-7*h//2, UNIT+3*h)
         assert a-b-d == turn + 3*UNIT + 2*h

@@ -61,7 +61,9 @@ $$
 
 To see this, set $x_*=(\sqrt{7}-1)/2$, so $x_*^2=3/2-x_*$. For $x<x_*$ use $1/x$. For $x\ge x_*$ use $y/z>x/(3/2-x)\ge 1/x_*$. The bound is sharp as $\tau$ tends to zero from above with $x=x_*$. If an independent clock reports equal gaps at both sites and each true gap differs by at most 9% of its reported duration, even $1.09/0.91$ falls below the bound. Credit counts alone cannot supply such a calibration.
 
-**Control on the same records.** The [other return rule](issue_pair/reverse/ADJUST.md) at $\tau=1/1536$ gives equal gaps at both sites. It keeps $s=1/2+3\tau$ at 35. Compared with that endpoint here, 33 pays $3\tau/2$ later and 52 puts the receipt from 79 later by $1/2+5\tau$. On this triple at 52 the gaps become $1+2\tau$ each. At 18 both are one. The two tables make different predictions even with the same issue spacing and flights. This test concerns the timing choices. The payment records alone admit both on their shared window.
+**Control on the same records.** The [other return rule](issue_pair/reverse/ADJUST.md) at $\tau=1/1536$ gives equal gaps at both sites. It keeps $s=1/2+3\tau$ at 35. Compared with that setting here, 33 pays $3\tau/2$ later and 52 puts the receipt from 79 later by $1/2+5\tau$. On this triple at 52 the gaps become $1+2\tau$ each. At 18 both are one. The two tables make different predictions even with the same issue spacing and flights. This test concerns the timing choices. The payment records alone admit both on their shared window.
+
+**One change suffices.** At the same $\tau$ and $s$ keep all seven readers' other slots, including the dates at 33 and 16. Move only 52's third receipt in each complete intake from phase zero to $1/2+13\tau/2$. This gives $z=y=1+7\tau/2$ and $x=1$. The order check passes on all 70 histories. Each moved receipt comes from 79. Its matching issue moves too because travel stays fixed. The proposed clocks leave those issues at 79 free. An independent date for that dispatch against a known return, or a measurement of the full intake span at 52 relative to its period, could test this freedom.
 
 ## Exact window and failure
 
