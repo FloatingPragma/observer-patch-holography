@@ -8,6 +8,8 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**Can 131 implement the timer (OW-26 and OW-27)?** [All 121 counters](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/GAINS.md) together with fixed nonnegative prices fail to give one duration scale. Even matching the ratios alone excludes the proposed prices 46 and 26.
+
 **Can 131 tell the clocks apart (OW-26 and OW-27)?** [A mark ten receipts before timing starts](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/SPLIT.md) identifies the trial. Where one clock predicts a midpoint and the other places it past 61.9%, all payment orders still agree. The interval needs independent timing.
 
 **What if the books stay open (OW-26 and OW-27)?** [One buyer at a time](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/RATES.md) gives twelve distinct limiting ratios of receipts at 170 and 131. [A short failure](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/FURTHER.md) excludes a fixed offset even with an exact arrival mark. The elapsed interpretation is open.

@@ -89,6 +89,7 @@ def main():
     run("switch/transit/intake/dial/returns/chain/check.py")
     run("switch/transit/intake/dial/returns/chain/extras.py")
     run("switch/transit/intake/dial/returns/peer/drift/pulses/rates.py")
+    run("switch/transit/intake/dial/returns/peer/drift/pulses/gains.py")
     run("switch/transit/intake/dial/returns/peer/drift/pulses/arrival.py")
     run("switch/transit/intake/dial/returns/peer/drift/pulses/arrival_native.py")
     run("switch/transit/intake/dial/returns/peer/drift/pulses/further.py")

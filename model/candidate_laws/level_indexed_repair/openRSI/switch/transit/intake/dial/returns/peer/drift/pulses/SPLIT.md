@@ -4,6 +4,8 @@
 
 [Original purchases](FURTHER.md) · [Pulse order and rates](further.py) · [Direct registration](arrival_native.py) · [What can be read on arrival](ARRIVAL.md)
 
+[A test with all available partners](GAINS.md) asks which interval ratios 131 can reproduce from credit gains and door counts.
+
 ## Same histories for both observers
 
 Use opening B at 18's credit 57 with ordinary priorities. On the collar move one unit from 46 to 14 and add seven at each buyer, two at 135 and one at either 27 or 31. Announce these two options without telling the observer which was used. Let $A_i$ be 131's $i$th receipt from 170 after the cut. Let $B_j$ be 170's $j$th receipt from 135. Write $N$ for the length of 135's signed book after the cut in the causal past of a pulse.
