@@ -15,7 +15,7 @@ def forward(device, grants):
     """Continue a calibrated opening. No target words, active list or ending."""
     roster, start, sink = device
     opening = {v: x[2:] for v, x in start.items()}
-    books, _ = S["continue_opening"](roster, sink, opening, grants)
+    books, _, _ = S["continue_opening"](roster, sink, opening, grants)
     return {u: S["answer"](u, b, roster) for u, b in books.items()}
 
 
@@ -149,13 +149,17 @@ def fallback(devices, base, readers):
     return {31: n, 50: value}, prefix, {key: books}
 
 
-def evaluate():
+def evaluate(transfer=False):
     data = T["read"](HERE / "orders.json.gz")
     old = T["read"](HERE.parent / "fresh.json.gz")[S["A"]]
     past_marks = T["read"](HERE / "earlier.json.gz")
     source = T["read"](HERE.parents[4] / "source.json.gz")
     assert set(data) == set(ARMS)
     devices = {arm: calibrate(source[arm], data[arm].pop("high")) for arm in ARMS}
+    assert all(devices[S["A"]][0][v] == devices[S["B"]][0][v] for v in (14, 46, 73, 77))
+    if transfer:
+        data = T["read"](HERE / "transfer.json.gz")
+        assert set(data) == set(ARMS)
     assert {d[1]["5"][0] for d in devices.values()} == {151, 152}
     base = {
         int(v): 7 for v in source[S["A"]]["collar"]["grants"] if int(v) not in (31, 50)
@@ -167,20 +171,24 @@ def evaluate():
     stats = Counter()
     misses = []
     outcomes = {}
-    for arm, series in [(S["A"], older), *data.items()]:
+    for arm, series in data.items() if transfer else [(S["A"], older), *data.items()]:
         fresh = series is not older
         if fresh:
             assert set(series) == {
                 f"{x}-{y}" for x, y in product(range(3, 12), repeat=2)
             }
         supplied = base | ({14: 6, 46: 8} if fresh else {})
+        if transfer:
+            supplied.update({0: 6, 25: 8})
         control = forward(devices[arm], supplied | {31: 7, 50: 7})
         roster, start, _ = devices[arm]
         for label, record in series.items():
             front = {int(v): z for v, z in record["front"].items()}
             readers = {
                 u: (
-                    S["answer"](u, bytes.fromhex(record["words"][str(u)]), roster),
+                    S["answer"](
+                        u, bytes.fromhex(record["words"][str(u)]), devices[S["A"]][0]
+                    ),
                     front[u],
                 )
                 for u in front
@@ -218,6 +226,14 @@ def evaluate():
                 outcomes[label] = actual
                 continue
             assert arm in refined
+            credit = start["5"][0]
+            assert [
+                w for k, w in refined.items() if devices[k][1]["5"][0] == credit
+            ] == [obs]
+            if len(refined) > 1:
+                stats["two at end", len(actual)] += 1
+            if len(valid) > 1:
+                stats["two before", len(actual)] += 1
             stats["refined books"] += len(refined) == 1
             stats["refined tuple"] += len({predictions[k] for k in refined}) == 1
             extra = (arm, label) in misses
@@ -244,7 +260,10 @@ def evaluate():
                     stats[
                         "extension prior", F["prior"]([(14, nxt)], logs, past, when)
                     ] += 1
-            if len(set(predictions.values())) > 1:
+            if not extra:
+                stats["original tuple"] += len(set(predictions.values())) == 1
+                stats["original books"] += len(valid) == 1
+            if not transfer and len(set(predictions.values())) > 1:
                 assert label == "4-11" and predictions == {
                     S["A"]: (204, 206, 37, 190),
                     S["B"]: (204, 206, 37, 189),
@@ -255,7 +274,41 @@ def evaluate():
     return stats, outcomes, misses
 
 
+def check():
+    for transfer in (False, True):
+        stats, old, missing = evaluate(transfer)
+        assert old == (
+            {}
+            if transfer
+            else {"10-6": (202, 203, 38, 189), "10-7": (202, 204, 38, 189)}
+        )
+        assert stats["certified"] == 157 and len(missing) == 5
+        assert stats["original tuple"] == (157 if transfer else 155)
+        assert stats["original books"] == (103 if transfer else 91)
+        assert stats["refined tuple"] == 162
+        assert stats["refined books"] == (150 if transfer else 160)
+        assert (
+            stats["control"] == (4 if transfer else 5) and stats["control books"] == 2
+        )
+        assert (stats["books"], stats["entries"]) == (
+            (39014, 1599164) if transfer else (39010, 1598820)
+        )
+        assert tuple(stats["length", i] for i in (0, 1, 4)) == (
+            (54, 13, 95) if transfer else (54, 14, 94)
+        )
+        assert tuple(stats["wait", i] for i in range(4)) == (
+            (20, 29, 45, 1) if transfer else (12, 31, 50, 1)
+        )
+        assert (stats["prior", False, True], stats["prior", True, True]) == (103, 5)
+        assert stats["extension prior", False] == 0
+        assert stats["extension prior", True] == (8 if transfer else 16)
+        assert tuple(stats["two before", i] for i in (0, 1, 4)) == (
+            (46, 4, 4) if transfer else (50, 8, 8)
+        )
+        assert stats["two at end", 0] == (12 if transfer else 2)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    evaluate()
+    check()

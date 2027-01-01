@@ -91,7 +91,8 @@ def record(
         for which, changes in purchases.items():
             funds = {int(h): q for h, q in row["collar"]["grants"].items()}
             for payer, recipient, amount in changes:
-                funds[payer] -= amount
+                if payer is not None:
+                    funds[payer] -= amount
                 funds[recipient] += amount
             assert min(funds.values()) >= 0
             result = clear(cut, funds)
