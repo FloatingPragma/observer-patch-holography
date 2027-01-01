@@ -167,3 +167,8 @@ def test_third_recipient_reads_the_missing_group():
 def test_passive_reports_available_at_16():
     lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/via_read.py"))
     assert lab["check"]() == 48
+
+
+def test_second_issue_reaches_seven_with_a_distinguishing_stamp():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/seven_read.py"))
+    assert lab["check"](solve=False) == (12, 0)

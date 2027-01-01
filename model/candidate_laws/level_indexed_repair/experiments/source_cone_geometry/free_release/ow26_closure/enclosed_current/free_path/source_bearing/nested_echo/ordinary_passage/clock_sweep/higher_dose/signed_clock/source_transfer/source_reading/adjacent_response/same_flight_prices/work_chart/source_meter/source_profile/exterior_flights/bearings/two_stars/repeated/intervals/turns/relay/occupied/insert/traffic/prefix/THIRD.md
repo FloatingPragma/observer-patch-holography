@@ -123,3 +123,43 @@ Run `python3 -IBS third.py` and `python3 -IBS via_read.py`
 here. To reproduce the native archives use `python3 -IB third_capture.py`,
 `python3 -IB via.py 75` and `python3 -IB via.py 79` in the
 settlement environment.
+
+### What if 7 reads the report instead?
+
+Register 7 with 52 on separate copies of those same trials.
+At the receipt of 16's second issue the record at 7 changes in
+one field only, the count from 52. The preceding journal agrees
+in each pair. Both sources, arms and sender orders reproduce the
+[readings](seven.json.gz). The predicted counts came from tracing
+the earlier books before this registration.
+
+| Purchase after | Tick at 7 | Pay 52 | Pay 54 |
+|---|---:|---:|---:|
+| U8 | 127 | 59 | 57 |
+| U14 | 145 | 74 | 72 |
+| U60 | 283 | 194 | 192 |
+
+The [native replay](seven.py) checks all operation words through
+clearance. The [comparison](seven_read.py) matches the two issues
+from 16 by door and ordinal. A receiver can distinguish all twelve
+pairs at arrival. This leaves a useful distinction between two
+intervals on 16's book.
+
+* **From the first issue to the second.** At the listed tick only,
+  add ε to 7's proposed date for the higher report and zero for the
+  lower one. This is a supplied test using the three pairs of
+  numbers above. Both the first receipt at 33 and the second at 7
+  now shift by ε. Their difference stays fixed. With constant
+  flights the two issues at 16 can therefore keep the same gap.
+  The full order test passes across 452,716 matched deliveries,
+  with both travel prices.
+* **From the preceding receipt to the first issue.** The proposed
+  date of 16's closing receipt stays fixed. Its first issue must
+  move by ε to explain the shift at 33 with fixed flight. For the
+  last two pairs 16 still has no distinguishing passive count.
+  Correcting 7 alone cannot give 16 a rule for dating every
+  dispatch as it happens.
+
+Run `python3 -IBS seven_read.py` and, in the native environment,
+`python3 -IB seven.py`. The reconstruction uses the marks on
+separate registrations. No joint access to all pairs is assumed.
