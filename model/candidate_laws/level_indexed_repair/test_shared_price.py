@@ -55,3 +55,4 @@ def test_reciprocal_launch_calibration():
 
 def test_tidal_shape_and_two_opposed_pilots():
     run_path(str(HERE/"tidal_shape/replay.py"))["check"]()
+    run_path(str(HERE/"tidal_shape/oblique.py"))["check"]()
