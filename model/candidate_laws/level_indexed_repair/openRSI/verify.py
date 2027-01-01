@@ -66,6 +66,7 @@ def main():
     run("switch/branch.py")
     run("switch/volume.py")
     run("switch/loops.py")
+    run("switch/gaps.py")
     if not args.offline:
         run("measurement/clock/mark/acquire.py")
         run("measurement/clock/mark/opening.py")

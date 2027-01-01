@@ -45,6 +45,7 @@ def run():
         "../openRSI/measurement/clock/mark/access.py",
         "../openRSI/measurement/clock/compression.py",
         "../openRSI/switch/loops.py",
+        "../openRSI/switch/gaps.py",
         "../openRSI/measurement/clock/agreement.py",
         "../openRSI/measurement/clock/choice.py",
         "../openRSI/switch/ring.py",
