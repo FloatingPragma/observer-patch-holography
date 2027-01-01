@@ -14,6 +14,12 @@
 
 **When does one book suffice?** With [three paid reports](measurement/clock/PREFIX.md), J already has the six-cell result on its first new receipt. At 18 [three local purchases](switch/CENTRED.md) test a different reading of the work directions. They constrain the ratio of two incident energies if the same pair of products emerges in each collision.
 
+**Can exterior observers recover the preparation without a prior?** On two L+ and one Z+ enrollment [two added settings](community/IDENTIFY.md) predict J's comparison at receipt six. Three determine all 64 frequencies. Both bounds are tight for fixed direct settings with one registered writer.
+
+**Which records enter the entropy rule?** Given the complete exterior experiment, [the joint entropy optimum](community/EXTERIOR.md) misses V's measured agreement rate by 1/13. [One additional clock](community/EXTERIOR.md#one-extra-exterior-setting-predicts-the-private-count) predicts all 40 agreements in aggregate. [One comparison at J](community/OPTIMUM.md) selects a 96-ticket census on a specified cover. [The third V and R](community/ENTROPY.md) can measure opposing entropy responses on the same experiment. [R's late page](community/RECEIVER.md) tests two nonorthogonal probes without pooling records.
+
+**Which Bell data admit classical records?** [PC-91359](community/PLANES.md) has an explicit local construction near a principal axis for every fixed finite list on one side. For [PC-11629](community/BILOCAL.md) an exact test with a failure label gives a sharp relay threshold in a proposed experiment. The general conjecture and the laboratory test remain open.
+
 **Which observers can tell the preparations apart?** [Two private comparisons](measurement/clock/SEPARATE.md) separate the balanced Z and M pools. Across six preparations [a five-dimensional fit](measurement/clock/SIX.md) reproduces all the census weights but would allow a detector to beat even the full instructions. Keeping the three guessing limits forces a classical description of this menu.
 
 **Which clocks and bearings survive a comparison?** [P’s receipt dates](switch/BEATS.md) rule out uniform clocks for both observers on one placement and admit them on another. [Observer 18’s work ruler](switch/RECOIL.md) fails the momentum test for a collision that could [calibrate the remote clock](switch/COLLISION.md).
