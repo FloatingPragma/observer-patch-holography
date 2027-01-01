@@ -4,6 +4,8 @@
 
 [Native records](two.json.gz) · [Acquisition](two.py) · [Check](check_two.py) · [What changes with the observer set](REGISTRATION.md)
 
+The next reader can make this comparison alone. Its first receipt already carries a copy of the outlet sign. [A change of preparation](ENTROPY.md) distinguishes its information from what the controller learns.
+
 ## How the readers do it
 
 Give each V two units as in direct N. In one series register the other V writer on B and in another the other V writer on C. These are the writers in the third column of the [writer table](REGISTRATION.md#what-a-single-registration-adds). Each series uses the outlet Y of that branch and its next reader on the way to J.
