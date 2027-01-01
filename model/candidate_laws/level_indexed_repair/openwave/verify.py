@@ -168,6 +168,7 @@ def run():
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/route.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/increments.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/counting.py",
+        "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/reserve/check.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/paths.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/check.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/memory.py",
