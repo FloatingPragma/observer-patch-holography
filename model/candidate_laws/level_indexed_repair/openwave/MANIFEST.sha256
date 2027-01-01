@@ -1407,8 +1407,16 @@ cd87f998ee77340f94d1c6f4664be80029ea4719d3220298866f9726e57db723  ../openRSI/com
 30514fa55aef0fb7d18fb79bc8534d0f76a1a067ab91e453f7e049655966aaf9  ../openRSI/community/paired/inlets.py
 a7e6990f1accdced3d57fd17f2822904852efcb43eafef2780d159ce0f3765d5  ../openRSI/community/paired/registration.py
 10f0e136cde9f385a88f5c0d6a567c062442e711a1d59672917a1582538f8342  ../openRSI/community/paired/inlet_books.py
-cdcd98fb6b291f6ccfded44a9e6e7be0d0983850ff5a009cbd266ea7e8f9da76  ../openRSI/community/paired/native_cuts.py
+d8baa4a7087c19d138285e0ec4fd92b3142d844c81641c8d87087a86e0584d45  ../openRSI/community/paired/native_cuts.py
 a81d25a2e6bf958793742a30daf2c629d23d93f325ccd1b8da31a9d310c63d59  ../openRSI/community/paired/inlets.gz
+b20b2a98109dbe192539cba2e0f33bf62809d3adee94a7baceb723b4f978ba35  ../openRSI/community/loop/README.md
+7dccd94af06e3a6e247142bb4cb94a0ca9d2e55891227034e6c85de725e94e1a  ../openRSI/community/loop/PATHS.md
+c329b572623c4975689eff527419d32b3eae0af881bab36f586f332e86a9f7bb  ../openRSI/community/loop/SPHERE.md
+9ff57665f71d555c3e573e80903b73a09d1467df966f16b582934ac1a1fcec8d  ../openRSI/community/loop/read.py
+8963a704d5989e125c7eb28b4aedf7aa3d2306fddeadfd5d14603aaaa691b449  ../openRSI/community/loop/sphere.py
+41a62d8b2ac653dedc4fcaacfb86093da13648606b47af74b3a605c8a6a259a1  ../openRSI/community/loop/acquire.py
+8de7e3c042607f423379c412a4ae099a5b8edeb41add80557cf1884c20add4e1  ../openRSI/community/loop/orders.json
+a09fe8b570ef7f5bb6139a6367756b4474edea4ca71824c6252f8d3ce946ae67  ../openRSI/community/loop/reports.gz
 54761b4a9156d673e68d6bdb1c6b699bdde2672438ffbddb7e7209f37d673d14  ../openRSI/community/paired/forecast.py
 495a20df30b88cf23a0b914eef9cb20db6ee9543c61e4d21f4aa8e12ba2b9c34  ../openRSI/community/paired/ENTRY.md
 ef700b4791ae9bb9dbeef3daf4cb83e1ebb724bf20af4e773e3db471c67a882f  ../openRSI/community/paired/entry.py
@@ -1786,7 +1794,7 @@ f80616b35f9ed6128039057516c4e781aa6a8477aee8a6c54ae91b6a40016d83  ../openRSI/swi
 7d586438cbe1045ea5a2626dd11f5eda0218c6317765de6b4eb17c53739430c6  ../openRSI/switch/transit/intake/dial/launch.csv
 e397c3b9d4fd0407d02b2e3443633fc365bc1b23b3020fa426176f19ee2a79ee  ../openRSI/switch/transit/intake/dial/STOP.md
 ca1f3cb14902f66673cb74be3961228f9bb1449402007ddc3233608fbcab9bbc  ../openRSI/switch/transit/intake/dial/stop.py
-2a54a2056c9cf3ddf939613625afd8fa8577def9c4034abc6c879833886b6f4d  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/README.md
+eb5402c0b126c9443b4ab9ffeb617749c7e51837ef324890cb762bd0487c9a52  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/README.md
 08760003a27e3a1192dcf2b72bf02ff748eb999ba2973db939a52693b4b771c0  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/PLAN.md
 94234d9ec92ec47b4fec3b97805698bae942652254740712a5a2c4b6433122b7  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/check.py
 490c6ca7c831c8cbabb5d8e461454c5e74c0b4c39583dd950e5ec4328f318e68  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/real_time/probe/README.md
@@ -1799,3 +1807,6 @@ a5db6b1bbbcd116d2e5b70709ddc2cf45c99b2ce19700e2bfdcd0e3cebdfef2e  ../experiments
 fdbb4e61b2411342a940727847b68610b473ec065f8204dbe2a60289b6994317  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/WINDOW.md
 021324cc539a571abff0ec0143385775ee822f25b0b953a54c364883a71c53c1  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/WINDOW_PLAN.md
 f4c4b709229fb794ceee34c6c056f84ec915eaf2d4344c72eefb492de9d28c64  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/window.py
+3702e810d230ab9ac7edd49758b51de9d21b3d3b3be29ba5dae0fb201d35157b  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/CHOICES.md
+4122047dd0947fed7e49fb84c1691b6d7705729ab45cff8798832d2ef105fc9d  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/CHOICES_PLAN.md
+77e5d4a177efadb89169f8469fc7d8d84faff23be53b3fba1fd85107e236272d  ../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/forecast/choices.py

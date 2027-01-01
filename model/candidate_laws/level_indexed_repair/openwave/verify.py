@@ -137,6 +137,8 @@ def run():
         "../openRSI/community/buyer.py",
         "../openRSI/community/paired/weights.py",
         "../openRSI/community/paired/exterior.py",
+        "../openRSI/community/loop/read.py",
+        "../openRSI/community/loop/sphere.py",
         "../openRSI/community/paired/feeder.py",
         "../openRSI/community/paired/free.py",
         "../openRSI/community/paired/inlets.py",
