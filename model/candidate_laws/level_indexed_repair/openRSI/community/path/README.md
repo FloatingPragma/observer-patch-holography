@@ -70,6 +70,8 @@ Stationarity on the first cut requires $5/21$, forcing $u=v=w=0$. Counting all A
 
 This closes the frequency premise for these two finite cuts on this aperture. A universal ensemble, a correspondence with physical area at fixed proper volume and a prediction of motion or light from the same measured source remain open. The periodic reading has a finite fuel supply. Neither a particle rest energy nor a conversion to proper time has been measured.
 
+[A test of any repeating detector](MEMORY.md) uses ten early lags or two later ones to exclude a stationary reversible model of the measured correlations.
+
 ## Acquisition and controls
 
 The initial predictions were the uniform tour, the three receipt totals and the return gaps. The seven-bit test and clock comparison are deductions checked on the same books. Seeds 1477 and 2026, two inlet orders and three placements give 12 records per funding condition. Traversing each service in reverse gives identical books. Copies related by these checks are dependent.

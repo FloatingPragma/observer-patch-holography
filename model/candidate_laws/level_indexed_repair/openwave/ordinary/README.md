@@ -4,6 +4,8 @@
 
 Use the [radius-44 openings](../../experiments/collective_current/phase_transport/radiated_phase/ordinary/README.md) with four units per worker and the original seeded doors. The [native acquisition](../../experiments/collective_current/phase_transport/radiated_phase/ordinary/acquire.py) settles the `blank` arm with no early payment, later funding or intervention. The sites come from the [prepared half-rate experiment](../../experiments/collective_current/phase_transport/half_rate/README.md). Here there are no prepared stripes. The interval was found retrospectively.
 
+Can an arbitrary amount of local history suffice? On a different apparatus [two registered returns](two_echoes/README.md) rule out the same delay assumption even given the entire local journal.
+
 ## Which observer calls?
 
 Take X = 65180, D = 65171 and P = 65157. For $j=0,\ldots,7$ use the following directed payment ordinals, starting at one. Match each original at both ends. A mark is a receipt at X from P.
