@@ -49,10 +49,12 @@ def main():
     run("community/path/turn/passive.py", *([] if args.offline else ["--native"]))
     run("community/path/turn/check.py")
     run("community/path/check.py")
+    run("community/path/tally/check.py")
     if not args.offline:
         run("community/path/turn/collect.py")
         run("community/path/turn/collect.py", "--enrolled")
         run("community/path/acquire.py")
+        run("community/path/tally/acquire.py")
         run("../openwave/ordinary/two_echoes/acquire.py")
     run("response/check.py")
     run("arrow/check.py")
