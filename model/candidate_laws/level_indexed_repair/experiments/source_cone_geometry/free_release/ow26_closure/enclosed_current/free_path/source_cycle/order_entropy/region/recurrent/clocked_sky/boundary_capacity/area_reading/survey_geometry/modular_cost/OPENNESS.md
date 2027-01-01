@@ -6,6 +6,8 @@ Two purchases suffice for a different prediction. On a change of funding order t
 
 [Read the experiment](openness.py) · [324 native records through five further purchases](openness.json.gz) · [The initial payments](PULSE.md) · [Inference in the other direction](RECEIVERS.md)
 
+[All order changes and the cost of each inquiry](ORDERS.md) give a stronger test, including a comparison using only the original books.
+
 ## Which records fill the boundary?
 
 Use the [endpoint trials](PULSE.md#what-33-will-hear) on fresh Level 2 openings, seed 2026, reversed priority, one resident unit per home. One leaf has the only label and receives three grants. The one grant at 0 comes first or last. Use each of the three source leaves, all 54 recurrent openings and both orders equally often. Allow each purchase to clear to 640 before the next one. The laboratory supplies these choices, including which trial goes with which inquiry and when payment has cleared.

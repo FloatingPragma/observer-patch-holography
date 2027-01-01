@@ -36,6 +36,14 @@ In the selected intake and the next one each side pays once under every operatio
 
 Observer 23 can use its **own issues**. Across those two intakes it pays four times. For the first placement it issues two then two. For the second it issues one then three under A and three then one under B. Under C it always issues two then two. Once the window has been found, one bit recording whether 23 issued a triple suffices, with no need to retain the side identities. The clock selecting the window remains an input. Keeping the first position can restore information about a single side.
 
+This is an exact **relative phase of two payment trains** over two intakes. Write $X=x_0-x_1$ and $Y=y_0-y_1$ for the differences of the two side counts. These are the alternating Fourier components. Each has squared magnitude one. Calling the issue counts $N_0,N_1$, the sponsor contributes one each time, so
+
+$$
+(N_0-N_1)^2=(X+Y)^2=2+2XY.
+$$
+
+Interchanging the two intakes changes both signs and leaves the reading fixed. The two phases are aligned for a triple and opposite for two equal payouts. This result concerns two recorded trains. A quantum experiment would also have to identify the alternatives and establish the outcome probabilities for those alternatives under the specified preparation.
+
 ## An equal-count test with no weighting assumption
 
 Watch five intakes starting at the decision. In **every active trial** each side pays exactly twice. Record one if the side pays during an intake, zero otherwise.

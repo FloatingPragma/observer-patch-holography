@@ -21,6 +21,11 @@ def grants(pair, rule, m, first_door):
     _, near, _, other, side, _ = D["outside"](pair)
     if rule == "A":
         return {near: (2 * m - 1 + int(first_door[near] == 2), 4), pair[1]: (m, 1)}
+    if rule == "D":
+        normal = grants(pair, "A", m, first_door)
+        t, amount = normal[near]
+        normal[near] = (t - 1 - int(first_door[near] == 1), amount)
+        return normal
     if rule == "B":
         return {pair[0]: (m, 4), other: (m - 2, 1)}
     assert rule == "C"
@@ -110,7 +115,7 @@ def run(A, a, idx, key, src, mask, q, rev):
     return [log, raw, reports, hashes]
 
 
-def acquire():
+def acquire(rules="ABC"):
     A = run_path(str(BASE / "acquire.py"))["A"]
     setups = {
         pr: A["R"]["SWAP"](A["R"]["A"]["apparatus"](pr), 40, 19) for pr in (False, True)
@@ -119,7 +124,7 @@ def acquire():
         a, idx = setups[key[0]]
         assert idx[40] == 0 and idx[19] == a.bea
         for src in key[1]:
-            for mask, q in ((a, t) for a in "ABC" for t in M):
+            for mask, q in ((a, t) for a in rules for t in M):
                 args = (A, a, idx, key, src, mask, q)
                 row = run(*args, False)
                 assert row == run(*args, True)
@@ -139,9 +144,9 @@ def native(record):
 SHA = "530344873aebe36ea1beada10bbd8f7b75b3197a9b3944517157cb404480ae7c"
 
 
-def collect():
-    data = decompress(OUT.read_bytes())
-    assert sha256(data).hexdigest() == SHA
+def collect(path=OUT, digest=SHA):
+    data = decompress(path.read_bytes())
+    assert sha256(data).hexdigest() == digest
     panels = {(key, m): {} for key in D["singles"]() for m in M}
     slots = {pr: D["P"]["slots"](pr) for pr in (False, True)}
     for pr, pair, h, first, src, rule, m, log, raw, front, hashes in json.loads(data):
@@ -209,6 +214,12 @@ def inspect(panel, m):
         assert sum(x for x, y, e in pair) == sum(y for x, y, e in pair) == 1
         sizes = tuple(len(e) for x, y, e in pair)
         assert sizes == ((2, 2), (1, 3), (2, 2), (3, 1), (2, 2), (2, 2))[i]
+        # The two-point alternating component changes sign with a common change of origin.
+        dx, dy = (pair[0][d] - pair[1][d] for d in (0, 1))
+        assert dx * dx == dy * dy == 1
+        assert sizes[0] - sizes[1] == dx + dy
+        assert (sizes[0] - sizes[1]) ** 2 == 2 + 2 * dx * dy
+        assert (dx * dy == 1) == (i in (1, 3))
     # Five intakes starting with the first difference, including the control.
     windows = [
         ("".join(map(str, a[n - 1 : n + 4])), "".join(map(str, b[n - 1 : n + 4])))

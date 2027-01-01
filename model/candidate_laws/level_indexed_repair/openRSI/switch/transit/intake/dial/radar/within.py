@@ -228,7 +228,7 @@ def issue_control(spans, expected):
     assert [contrast(x) for x in right] == [5, 8, 0]
 
 
-def check():
+def check_purchase():
     spans = run_path(str(HERE.parent / "returns/peer/relay/contact/paths.py"))["spans"]
     earlier = D["archive"]("compared", D["SUMMARY"])
     for group in earlier.values():
@@ -286,21 +286,50 @@ def check():
     run_path(str(HERE / "balance.py"))["check"]()
     for script in ("check.py", "control.py", "phases.py", "relay.py", "spacing.py"):
         run_path(str(HERE / "inquiry" / script))["check"]()
-    run_path(str(HERE / "inquiry/arrival/read.py"))["check"]()
-    run_path(str(HERE / "inquiry/gateway/check.py"))["check"]()
-    run_path(str(HERE / "inquiry/gateway/visits.py"))["check"]()
-    run_path(str(HERE / "inquiry/gateway/watches.py"))["check"]()
-    run_path(str(HERE / "inquiry/gateway/service_times.py"))["check"]()
+
+
+def check_gateway_clocks():
+    for name in ("gateway/check", "gateway/visits", "gateway/watches"):
+        run_path(str(HERE / f"inquiry/{name}.py"))["check"]()
+
+
+def check_gateway_groups():
     run_path(str(HERE / "inquiry/gateway/groups.py"))["check"]()
-    run_path(str(HERE / "inquiry/gateway/four.py"))["check"]()
-    run_path(str(HERE / "inquiry/gateway/ring.py"))["check"]()
-    run_path(str(HERE / "inquiry/gateway/nested.py"))["check"]()
-    run_path(str(HERE / "inquiry/arrival/return_path.py"))["check"]()
-    run_path(str(HERE / "inquiry/arrival/orders.py"))["check"]()
-    run_path(str(HERE / "inquiry/arrival/ledger.py"))["check"]()
-    run_path(str(HERE / "inquiry/arrival/flip.py"))["check"]()
-    for name in ("contrast", "side", "spans", "threshold"):
-        run_path(str(HERE / f"inquiry/arrival/{name}.py"))["check"]()
+
+
+def check_gateway_services():
+    for name in ("gateway/service_times", "gateway/four"):
+        run_path(str(HERE / f"inquiry/{name}.py"))["check"]()
+
+
+def check_gateway_returns():
+    for name in ("gateway/ring", "gateway/nested"):
+        run_path(str(HERE / f"inquiry/{name}.py"))["check"]()
+
+
+def check_clock_arrivals():
+    for name in (
+        "arrival/read",
+        "arrival/return_path",
+        "arrival/orders",
+        "arrival/ledger",
+        "arrival/flip",
+        "arrival/contrast",
+        "arrival/side",
+        "arrival/spans",
+        "arrival/threshold",
+    ):
+        run_path(str(HERE / f"inquiry/{name}.py"))["check"]()
+
+
+def check():
+    check_purchase()
+    check_gateway_clocks()
+    check_gateway_groups()
+    check_gateway_services()
+    check_gateway_returns()
+    check_clock_arrivals()
+    run_path(str(HERE / "inquiry/arrival/waits.py"))["check"]()
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""Check that four additional turns postpone all three operations equally."""
+"""Check that four additional turns postpone each tested operation equally."""
 
 from gzip import decompress
 from hashlib import sha256
@@ -12,9 +12,9 @@ Q = run_path(str(HERE.parent / "repeat.py"))
 D, IDS = R["D"], R["IDS"]
 
 
-def check():
-    data = decompress(R["OUT"].read_bytes())
-    assert sha256(data).hexdigest() == R["SHA"]
+def check(path=R["OUT"], digest=R["SHA"], rules="ABC"):
+    data = decompress(path.read_bytes())
+    assert sha256(data).hexdigest() == digest
     cases = {}
     seen = set()
     for priority, pair, hand, first, src, rule, m, _, raw, marks, _ in json.loads(data):
@@ -41,7 +41,7 @@ def check():
         }
         seen.add((key, src, rule))
     assert seen == {
-        (key, src, rule) for key in D["singles"]() for src in key[1] for rule in "ABC"
+        (key, src, rule) for key in D["singles"]() for src in key[1] for rule in rules
     }
     print(
         f"All {len(seen)} prefixes repeat the preparation before grants. Raising m by three inserts four turns."
