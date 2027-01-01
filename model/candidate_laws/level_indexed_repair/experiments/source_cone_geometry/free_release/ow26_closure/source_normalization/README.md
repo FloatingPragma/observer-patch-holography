@@ -2,6 +2,8 @@
 
 How much work can observers buy with the three-site source used in the gravity experiment? **One saved grant per occupied source site**, in a single joint purchase outside the source. The same procedure works for all eight source profiles and for seven additional donor-paid formations. The cashiers’ books reveal how to count the saving even when one cashier funds part of another’s work.
 
+[A further experiment](closing/README.md) matches every next job price and payee. [A second comparison](closing/phase/README.md) also matches every receipt count modulo three. At its third receipt one observer still detects which earlier report its payer has learned.
+
 ## What the observers buy (2a, 2b)
 
 Use the [three-site source and independently measured blanket of working stations](../retained_source/shell_balance/README.md). Give the central donor the same three grants in every trial. Its three source neighbours finish able to pay a job for one grant each. At a depth of six contacts, three other stations now hold all the excess payable units over the blank. Every other working holding agrees, as reconstructed by counting receipts less issues from the known starting preparations. The readers also see which payees the guide offers. Filling the three exterior stores of the blank restores all holdings; on the full source **31** stations still pay a different next neighbour. Their successful directed bids distinguish the working guides on matched stocks.

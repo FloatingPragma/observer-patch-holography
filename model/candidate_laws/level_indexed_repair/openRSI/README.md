@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can a detector assign a later mark to an earlier receipt?** [Two early zeros at 9 and 12](sorkin/README.md) exclude both later inputs of a common positive three-receipt response. [PC-012616](sorkin/PULSES.md) distinguishes a change caused by Gaussian sampling from a negative probability caused by removing the sampling.
+
 **Which changes of drive are invisible at the endpoints?** [One bit from N](switch/PAIRING.md) with the leaf address detects both hidden changes. Through three receipts the complete local word and the address together recover the command. [PC-000416](response/README.md) gives a separate precision theorem for calibrated quantum detectors.
 
 **Does counting intakes change the spread?** [Merging consecutive receipts](switch/INTAKES.md) leaves the sharp three-clock bound unchanged. [Relative drift](switch/BANDS.md) reduces it only to 1 + 2√6/3. [Fixed two-way travel](switch/FIXED_LEGS.md) still permits two independent reversals of local wait comparisons.
@@ -49,6 +51,12 @@
 **Which short circuits suffice for 207 observers?** [One list](switch/transit/intake/dial/cycles/README.md) gives every earlier intake interval on A and B up to scale. The first 99 prices suffice on B. A needs three more. Even every two-way price can miss changes at 313 or 20.
 
 **Can 233 choose between its clocks with separate measurements?** [Seven two-level probes](switch/transit/intake/dial/seven/README.md) suffice for a uniform advantage if they share one winding. At 1/242 turn of uncertainty the phase sets meet. The probe and the calibration are supplied.
+
+**How many extra readings does V need?** [One bit from 61](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/MENU.md) suffices on all 453 single grants. The two preparations defeat any forecast from the common offers, the three receipt counts, V and 61’s signed entries and V’s earlier reports alone.
+
+**What must a receiver remember?** [V’s third receipt](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/README.md#a-third-receipt-that-separates-the-trials) carries 103 or 102 after identical local entries and earlier reports of 94 and 97. One earlier comparison at 8 predicts which. A shorter release gives 100 in both trials. The peer makes no new receipts.
+
+**What do the cuts between purchases reveal?** [One payment question](community/paired/EXPOSURE.md) fixes two entropy slopes even when the signed histories of seven observers agree in distribution. On a separate four-home experiment [three area readings](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/BUDGETS.md) suffice to identify a modular price. The separate histograms can miss it.
 
 **Which reports let 131 forecast a reading at 170?** [A third partner](switch/transit/intake/dial/returns/peer/drift/pulses/REMOTE.md) resolves an ambiguity on two additional purchases. The unchanged table passes eight comparisons and leaves fifteen new inputs unanswered.
 
@@ -256,6 +264,7 @@ On the four U57 grant choices, [a change of registered clock](switch/CONTACT.md)
 
 | Public problem | What was established | Scope and outstanding check |
 |---|---|---|
+| [PC-012616 · Three-region causality](https://openrsi.foundation/openrsi-physics/commons/p/PC-012616/) | [Two separated middle contacts](sorkin/README.md) test the receiver cutoff. An inclusive scalar calculation gives a strict contrast under Gaussian sampling even after conditioning on a click in two channels. | Partial. The sampling reaches causal arrivals. A compact control cancels the effect. General macroscopic QTP errors and the corresponding OPH detector remain open. |
 | [PC-000416 · Response precision](https://openrsi.foundation/openrsi-physics/commons/p/PC-000416/) | [A detector variance calibration](response/README.md) gives a sharp bound between the signed and activity limits. Even an initially blank counter with adaptive signed gains approaches it. | Fixed input, paired jumps and passive monitoring. The extremal examples allow parallel channels and arbitrarily high rates. [The N experiment](switch/PAIRING.md) tests information loss on a supplied drive. Physical rates and entropy remain open. |
 | [PC-000313 · Decoherence and low entropy](https://openrsi.foundation/openrsi-physics/commons/p/PC-000313/) | [Three identically coupled pointers](arrow/README.md) in one typical draw separate dephasing, persistent records and coherent fringes. [Withholding time](arrow/UNTIMED.md) costs an extra logarithmic number of label cells. Reading an internal clock removes that growing cost. | A counterexample to sufficiency in a supplied spin family. The physical macrospace, probabilities and autonomous clock of the repair law remain to derive. |
 | [PC-91725 · Guessing without replacement](https://github.com/OpenRSI-Foundation/physics-commons/issues/17990) | [Proposed proof for all parameters](community/injections/README.md). Even the best separable detector falls strictly below the joint success probability, with [explicit bounds](community/injections/GAP.md). | Covers limits of local protocols. Quantum preparations and measurements are given. Independent external review pending. |
