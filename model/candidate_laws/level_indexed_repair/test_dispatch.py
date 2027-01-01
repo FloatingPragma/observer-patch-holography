@@ -223,3 +223,7 @@ def test_opposite_span_orders_with_the_same_whole_books():
     assert run_path(str(LEVEL202 / 'rate_error/crossed/read.py'))['check']() == {
         662994: 20460, 1728332: 19486,
     }
+
+
+def test_same_energy_grids_on_neighbour_times():
+    assert run_path(str(LEVEL202 / 'rate_error/crossed/home.py'))['check']() == (1248, 256)

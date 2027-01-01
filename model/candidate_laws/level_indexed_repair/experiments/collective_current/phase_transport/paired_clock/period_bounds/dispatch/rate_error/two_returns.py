@@ -53,15 +53,15 @@ def project(books, sent, readers):
     return latest, incoming, todo
 
 
-def clocks(books, latest, incoming, pair):
-    """Through turn 88, direct payments alone generate the entire cross order."""
+def turns(books, latest, incoming, pair, stop):
+    """Check that direct payments generate the entire cross order up to stop."""
     p, h = pair
     count, anchor, cycles = {}, {}, {}
     direct = []
     for index, u in enumerate(pair):
         v = pair[1-index]
         i = r = last = 0
-        for turn in range(1, 89):
+        for turn in range(1, stop+1):
             for issue in (False, True) if u == h else (True, False):
                 if issue:
                     assert books[u][i:i+3] == bytes(range(3))
@@ -85,8 +85,14 @@ def clocks(books, latest, incoming, pair):
                     anchor[x] = 62*b + (1+k if issue else k-partner) - 35*index
                     cycles[x] = b - int(not issue)
                 i += n
-    assert len(direct) == 176
-    assert Counter((x[0], y[0]) for x, y in direct) == {(p, h): 88, (h, p): 88}
+    assert len(direct) == 2*stop
+    assert Counter((x[0], y[0]) for x, y in direct) == {(p, h): stop, (h, p): stop}
+    return direct, cycles, count, anchor
+
+
+def clocks(books, latest, incoming, pair):
+    p, h = pair
+    direct, cycles, count, anchor = turns(books, latest, incoming, pair, 88)
 
     def check(times):
         assert all(times[u, i-1] < times[u, i] for u, i in times if i > 1)

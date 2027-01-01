@@ -39,12 +39,14 @@ def release(a, ids, sites, plan, reverse, chart):
     return {"words": words, "loss": loss}, marks
 
 
-def capture():
+def capture(home=False):
     base, ids, _ = F["OPT"]["DRIVE"]["mount"](5, 1, "flight", "V-first")
     data = []
     for sites in APP["SITES"]:
         lab = {"sites": sites, "chart": {}, "runs": {}}
-        for label, readers in [("xf", (sites[4], sites[5])), ("ys", (sites[6], sites[3]))]:
+        registrations = ([("xh", (sites[4], sites[1])), ("yh", (sites[6], sites[1]))]
+                         if home else [("xf", (sites[4], sites[5])), ("ys", (sites[6], sites[3]))])
+        for label, readers in registrations:
             lab[label] = {}
             a, lookup = F["REG"]["register"](base, ids, readers=readers)
             for tag, plan in PLANS.items():
@@ -57,16 +59,23 @@ def capture():
                     assert lab["runs"].setdefault(tag, run) == run
             print(sites[0], readers, flush=True)
         data.append(lab)
+    if home:
+        old = json.loads(decompress((HERE / "books.json.gz").read_bytes()))
+        for u, v in zip(old, data, strict=True):
+            assert u["sites"] == list(v["sites"])
+            assert u["chart"] == v["chart"] and u["runs"] == v["runs"]
+        data = [{k: lab[k] for k in ("xh", "yh")} for lab in data]
     return json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
 
 
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. --record creates the archive.")
-    raw = capture()
-    path = HERE / "books.json.gz"
-    if sys.argv[1:] and not path.exists():
-        with path.open("xb") as out:
-            out.write(compress(raw, mtime=0))
-    assert decompress(path.read_bytes()) == raw
-    print(sha256(raw).hexdigest())
+    for home, name in [(False, "books"), (True, "home")]:
+        raw = capture(home)
+        path = HERE / (name + ".json.gz")
+        if sys.argv[1:] and not path.exists():
+            with path.open("xb") as out:
+                out.write(compress(raw, mtime=0))
+        assert decompress(path.read_bytes()) == raw
+        print(sha256(raw).hexdigest())
