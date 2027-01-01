@@ -48,6 +48,19 @@ def width(first, counts):
     return Fraction(max(residuals), length)
 
 
+def source(sites, chart, books, double):
+    p, h, d, _, _, f, _ = sites
+    visits = indices(books[p], 3 + chart[p][1].index(h))
+    arrivals = indices(books[f], 3 + chart[f][1].index(d))
+    door = chart[p][0].index(f)
+    for i in range(1, 128):
+        a, b = visits[i-1:i+1]
+        assert books[p][a:b-1].count(door) == 1 + (i + 1 in double)
+        a, b = arrivals[i-1:i+1]
+        w = books[f]
+        assert sum(w[j-1] >= 3 and w[j] < 3 for j in range(a, b-1)) == 1
+
+
 def predict(sites, chart, books, counts, ordinary):
     p, _, d, s, x, f, y = sites
     # A double group adds one to the H close used from the NEXT group on.
@@ -135,6 +148,7 @@ def check(timing=True):
                 expected, calls = predict(sites, chart, books, counts, ordinary)
                 active = key.endswith("1")
                 assert double == (list(range(33, 128, 12)) if active else [])
+                source(sites, chart, books, double)
                 spread = width(first, counts)
                 assert spread == ({1: Fraction(62, 29), 2: Fraction(48, 23)}[first] if active else 0)
                 actual = PACE["scale"](books[h])

@@ -27,7 +27,7 @@ def phases(words, early, uniform):
             i += 3
 
 
-def graph(row, roster, early, uniform=True, *, fixed=None, scale=1):
+def graph(row, roster, early, uniform=True, *, fixed=None, scale=1, watch=None):
     words = row["words"]
     marks = dict(phases(words, early, uniform)) if fixed is None else fixed
     keys, targets, edges, special = {}, {}, [], []
@@ -42,6 +42,9 @@ def graph(row, roster, early, uniform=True, *, fixed=None, scale=1):
             v = roster[s][1-issue][c % 3]
             t = (u, v) if issue else (v, u)
             x = keys.setdefault((*t, count[c]), len(keys))
+            if watch is not None and u in watch:
+                # Both ends get the same variable, dated at receipt.
+                watch[u].append((x, v if issue else None))
             if x == len(edges):
                 edges.append([])
                 seen.append(0)

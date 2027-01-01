@@ -38,6 +38,8 @@ Even granting each its own rate, the active answer is no. Let l be 1 where P arr
 
 For the residual $ai+c-k_i$ put $b=a-1$. Its value at 32 exceeds its values at l and 117 by $(32-l)b$ and $8-85b$ respectively. The maximum of these two differences is least at $b=8/(117-l)$. The reader checks all the brackets at this slope. The minimum spread is exactly $62/29$ and $48/23$ on the two placements respectively. Both exceed one. Even widening each side by e requires $e>33/58$ and $e>25/46$ respectively. These are sharp infima for the brackets alone. The passive brackets allow a unit slope. The test does not determine which source or journey changed.
 
+**A check at the source.** Between each consecutive pair of D arrivals through 128, F makes one uninterrupted burst of issues. Over the corresponding intervals between H receipts at P, P pays F twice in the eight affected intervals on each active copy and once otherwise. This accounts for all 8,128 intervals, including 256 doubles. The extra launches are present in P's own record. Counting P instead as the steady clock would put the change on D, F and H together. These counts do not measure durations.
+
 ## What if only the ordinary launches are steady?
 
 Give P's ordinary launches to F period one from 1 through 128. Between launches q−1 and q put each extra launch at phase B after q−1. Use period one also for D's launches to F, H's closes 28 through 127 and the decoded groups at both receivers over the tested interval. Each observer has a separate origin. Require strict local order and one positive flight d for every payment.
