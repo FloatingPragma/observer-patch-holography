@@ -20,7 +20,7 @@ def peer_sources(peer=7, *, anchor=16):
     """Register the even anchor and peer by swapping whole homes, preserving lanes and doors."""
     a = A["prepare"](202, seed=1477)
     idx = np.arange(a.sink+1, dtype=np.int32)
-    assert anchor in (16, 52, 54) and peer not in (0, 1, anchor, anchor+1)
+    assert anchor in (16, 52, 54, 104, 176) and peer not in (0, 1, anchor, anchor+1)
     idx[[0, 1, anchor, anchor+1]] = [anchor, anchor+1, 0, 1]
     stock = np.zeros_like(a.stock)
     stock[list(A["layers"](a))] = 1
