@@ -2,6 +2,10 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**What can N predict before the next comparison?** [One incoming payment](switch/FORECAST.md) already beats the stationary reversible forecast on both drives. [Choosing the wait in advance](switch/PREDICTABLE.md) and waiting for a selected outcome have different consequences.
+
+**Can 27 predict the lengths of intervals at 12?** [Six returns](switch/RETURNS.md) give four conditional predictions from two references. A control moves all six lengths without changing a single date at 27.
+
 **Can waits that depend on the current signal rescue a reversible model?** [N's receipt test](switch/TICKS.md) predicts a contrast above 494 for a stationary reversible kernel per receipt, including sampling at visits selected by the current signal. N records 486. The driven command process remains possible.
 
 **Which clock calibrations can explain the same deliveries?** [37 payments from 27 to 12](switch/GAPS.md) give sharp bounds on tick variation without synchronization. [Two alternating sums](switch/ALTERNATING.md) test whether a scale change and local delays explain the six-observer comparison. Equal travel times still explain every ordinal when tick lengths can vary freely.

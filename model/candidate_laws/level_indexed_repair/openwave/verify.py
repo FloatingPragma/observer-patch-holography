@@ -47,6 +47,8 @@ def run():
         "../openRSI/switch/loops.py",
         "../openRSI/switch/gaps.py",
         "../experiments/tidal_shape/loops/exchange.py",
+        "../openRSI/switch/forecast.py",
+        "../openRSI/switch/returns.py",
         "../openRSI/switch/ticks.py",
         "../openRSI/measurement/clock/agreement.py",
         "../openRSI/measurement/clock/choice.py",
