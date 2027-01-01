@@ -6,7 +6,7 @@ and the tests of calculations that no current paper cites stay in the tree and r
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
   - `law` runs the tests of level-indexed repair, its evaluation checks, the scorecard tools and the law-independent model tests
-    on one runner with four pytest workers. The job allows 40 minutes.
+    on one runner with four pytest workers. The job allows 60 minutes.
   - `calculations` runs the tests of the calculations that a current paper cites with `\coderef`, as
     `tools/paper_calculation_tests.py` lists them, with the pinned Python dependencies. The job allows 45 minutes.
     Each worker runs complete test files so calculations can reuse their module fixtures.
