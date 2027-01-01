@@ -76,6 +76,8 @@
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
 
+**Can 69 predict its next report from 96?** [At the sixteenth intake](switch/transit/intake/dial/returns/peer/relay/contact/COUNTING.md), 69 predicts an increase of four on the next close. All 126 eligible F trials and ten further comparisons agree. Two local counting rules reproduce one feasible timing assignment on 390 trials over short intervals.
+
 **Could the gains from every peer supply a clock?** [Two local sums](switch/transit/intake/dial/returns/peer/relay/contact/INCREMENTS.md) require a 20% error on at least one interval at 69 and one at 96 under the retained delays. The result covers any fixed receipt price nondecreasing in each gain. The same proof works at both observers on 80 purchases.
 
 **How much of the timing prediction survives a new purchase?** [An extra unit at 54](switch/transit/intake/dial/returns/peer/relay/contact/ROUTE.md) confirms all 148 predictions from 170’s returns. The timing equations force both ratios on 112 of 126 eligible trials. On all 126, six clock readings at 69 would predict both intervals at 96. One report from 48 distinguishes purchases where the entire exchange of reports with 96 agrees.

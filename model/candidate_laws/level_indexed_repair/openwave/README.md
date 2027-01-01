@@ -34,6 +34,8 @@
 
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.
 
+**How much memory is enough to recover a timing assignment (OW-26 and OW-27)?** [Counting intakes at 69](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/COUNTING.md) and keeping one bit across intakes at 96 recover all tested dates through credits 85 and 79 respectively on 390 eligible trials. Most admit other assignments.
+
 **How large an error can the choice of clock impose (OW-26 and OW-27)?** [Timing all peer gains](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/INCREMENTS.md) gives a sharp 20% discrepancy on the selected intervals at 69 and 96 under the retained delays. One extra bit can fit those intervals and miss a further check.
 
 **Which readings would let 69 test 96’s clock (OW-26 and OW-27)?** [Six readings](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/ROUTE.md) suffice under the remaining delay assumptions on 126 trials. The corrected fractions disagree by at least 1/51 on local mixtures of entry and receipt counts. Even a repeated sequence of issues, receipts and peer gains can require two different durations.

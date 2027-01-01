@@ -57,6 +57,8 @@ These fitted rules give exactly 2, 2, 2 and 2 at 69, and 2, 2 and 4 at 96. At 69
 
 **Four registered partners.** Use the [independent four-interval control](FIFTY.md). At 69 price the gains from 100, 12, 178 and 182 by 20, 87, 10 and 17 respectively. For 59–62, 62–84, 73–75 and 82–84 this gives 576, 3744, 576 and 288, exactly 144 times the required durations. On 84–85 all four gains vanish. Thus a successful prediction on those four intervals still fails the new comparison.
 
+[Counting closes](COUNTING.md) gives a different timer with memory. It fits both sets at 69 through credit 85 and predicts a new report from 96. The assignment it reproduces is one possible choice of durations.
+
 ## Where the same proof transfers
 
 Apply the same stops and fixed receipt matching to the [126 eligible purchases](ROUTE.md#second-forecast-without-timing-the-forward-payments), including F base. Here the additional gain vectors are reconstructed. The mutual 69 and 96 registrations independently check that component through the last stop.
