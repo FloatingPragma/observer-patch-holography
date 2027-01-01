@@ -1,11 +1,14 @@
 # What stays the same when the observer changes clocks?
 
+**[PC-090294](https://openrsi.foundation/openrsi-physics/commons/p/PC-090294/)** · [Independent arm memories](control_path/parity/README.md) satisfy the conjectured high-entropy bound for the specified qubit family, including mixed components of different entropies. [Two readings of one arm](control_path/TWICE.md) give a separate guessing test. Both results assume a detector.
+
 **[PC-006464](https://openrsi.foundation/openrsi-physics/commons/p/PC-006464/)** · The [volume switch](VOLUME.md) gives a sector-by-sector answer for coherent scalar signals with specified exposure. [An independent branch record](BRANCH.md) would lose a predicted contrast. [Two channels](SPECTRUM.md) are necessary on generic sectors. This is a supplied quantum cosmology.
 
 **[PC-001069](https://openrsi.foundation/openrsi-physics/commons/p/PC-001069/) · 2a and 2b · 1 January 2027.** A clock change should preserve the probabilities for the same physical question. The following comparisons use separate domains. A substitute clock may discard information required for a particular reading.
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [How much of D to remember](control_path/partitions/README.md) | On five changes of drive, every deterministic summary retaining B given its neighbours gains entropy somewhere. | The summary uses the four last doors. The fixed work section and the admissible variations need physical calibration. |
 | [Two clock bands](transit/TWO.md) | [B and W](transit/README.md) force a sharp spread above 23/8 on at least one clock across the two buyers. | Even all receipt dates can leave the [flight time](transit/ECHO.md) free. The handling time is undated. |
 | [Q's two digits](returns_clock/README.md) | At fixed exterior the first two answers at B have exactly the independent frequencies. [A first wait](returns_clock/MEMORY.md) identifies a change of rule even without B. | Third returns range from 108 to 1,980. Selecting the clocks is part of the experiment. |
 | [Exit and arm](control_path/DISCRIMINATION.md) | A sharp exit and equal conditional entropy across three drives give different minimum entropies for a classical register and a pure memory. | A noisy classical exit can reproduce the pure memory's guessing score. Calibration of absolute entropy is open. |

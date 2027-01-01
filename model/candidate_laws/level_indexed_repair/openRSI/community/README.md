@@ -6,6 +6,7 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [A first receipt at W](mixtures/HIDDEN.md) | W can predict two or three receipts at U and a work section with the source split and total hidden. The two minimum prices are 20 and 10. | Fixed local trigger on two placements. Without the purchase even the combined B and W books can agree. |
 | [Two grants together](mixtures/README.md) | At 18 receipts for B, W gets 27 or 30. The relative rate conversion fitted on each source separately fails on every positive mixture with restored hands. | Grant counts must agree independently. Rescaling one source can hide the difference in the ratio. |
 | [One payment, two receipt counts](FLOW.md) | From P's count 59 any matched pair of dates identifies the attachment. All 6,880 comparisons fit the bounds. | A unique asymptotic rate requires all independently funded sources to have the same ratio. |
 | [W on the controlled drive](SWITCH_MARKS.md) | C can recover D's last door locally. A may need one bit from B. | Direct grants to D break the ordinary two-receipt test. |
@@ -49,6 +50,8 @@ python3 -IBS receipts.py
 python3 -IBS phase_cuts.py
 python3 -IBS forecast.py
 python3 -IBS buyer.py
+python3 -IBS mixtures/hidden.py
+python3 -IB mixtures/observe.py
 python3 -IBS mixtures/check.py
 python3 -IB mixtures/acquire.py
 python3 -IBS flow.py

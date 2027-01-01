@@ -4,6 +4,8 @@
 
 Give U 18 units and D 54 units together. In both openings B records **18** receipts. W records **27** with E at U and **30** with E at D. A single conversion of W's receipt rate relative to B's fits both sources separately. It fails for this joint purchase. The source counts must be independently agreed. Allowing an extra conversion of D's funding can hide the difference again.
 
+**If the split is hidden**, even complete ordinary books at B and W can agree. [A purchase on W’s first receipt](HIDDEN.md) separates those openings and predicts a reading at U.
+
 ## What did the readers compare?
 
 Take the five-reader extensions of U–B–W–D on six Level 2 and bounded Level 202 placements. E is an extra worker attached either to U or to D. In each opening use one resident and one extra unit at each worker. Let those purchases clear. Give the new grants to U and D on the same copy of the primed bank before another service. Count receipts at B and W from the primed books until clearance. Both receive only ordinary payments. Keep each outlet's number and test both inlet priorities. Using both traversal orders is a check on execution.
