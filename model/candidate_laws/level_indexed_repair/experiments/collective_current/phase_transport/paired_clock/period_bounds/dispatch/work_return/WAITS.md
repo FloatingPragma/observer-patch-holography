@@ -22,7 +22,7 @@ index is a way to construct compatible dates. **Only the readings
 are measured.** Neither a duration for a service opportunity nor a
 clock shared by all observers is assumed to be a fact.
 
-For a transfer u to v let δ be v’s receipt number at arrival minus
+For a transfer u to v let δ be v’s credit at recording minus
 u’s receipt count at issue. Try one positive common flight d and a
 nonnegative wait w before recording, allowed to vary per payment.
 
@@ -106,3 +106,19 @@ An independent duration standard or a bound on recording waits could
 test that difference. Counting these same issues again would select a
 clock by convention. The present comparison establishes neither a
 physical speed nor a gravitational delay.
+
+## Could Y time the gap with a second reply?
+
+Find X’s third and sixth issues since its last receipt. Both reach
+the same reader by cyclic service. If Y had replied after the first
+of these and before receiving the second, that payment would have
+reached X before the sixth issue. It would split the burst. The two
+requests therefore carry the same X credit and share their first
+possible direct reply. Independent funding can split the burst but
+cannot insert a reply into an unbroken one.
+
+The [two-book reader](burst.py) finds this case once in each of the
+1,584 releases, at X issues 9 and 12 or 6 and 9. All have the same
+mark and the same first direct reply within the pair. Of 8,232 other
+successive requests to Y with a new X credit, 5,446 have separate
+replies. This distinguishes visits without fixing their duration.

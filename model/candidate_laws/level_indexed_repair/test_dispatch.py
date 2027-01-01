@@ -166,3 +166,31 @@ def test_paid_jobs_predict_free_returns():
     path = LEVEL202 / 'work_return'
     assert run_path(str(path / 'waits.py'))['check']() == ((1296, 348, 92, 24), 360986)
     assert run_path(str(path / 'prices.py'))['check']() == (1876, 77, [0, 0, 1, 0]*2)
+
+
+def test_burst_acknowledgements():
+    counts = run_path(str(LEVEL202 / 'work_return/burst.py'))['check']()
+    assert counts['same'] == 1584 and counts['separate'] == 5446
+
+
+def test_inlet_rate_control():
+    data = run_path(str(LEVEL202 / 'inlet_clock/check.py'))['check']()
+    assert (data['receipts'], data['departures'], data['swaps']) == (14440, 138, 1260)
+
+
+def test_clock_rate_transfer():
+    data = run_path(str(LEVEL202 / 'rate_error/check.py'))['check']()
+    assert len(data) == 16
+    assert data[19, False, 84] == (Fraction(1, 2), Fraction(139, 286))
+    assert data[25, False, 84] == (Fraction(1, 3), Fraction(1, 3))
+
+
+def test_clock_and_predictor_bounds():
+    data = run_path(str(LEVEL202 / 'rate_error/mario.py'))['check']()
+    assert data[15, 12][:2] == (Fraction(1, 2), Fraction(3, 4))
+    assert data[31, 16][:2] == (Fraction(5, 8), Fraction(13, 16))
+
+
+def test_two_frozen_clock_predictions():
+    result = run_path(str(LEVEL202 / 'rate_error/extension.py'))['check']()
+    assert result == {19: 101, 25: 99}
