@@ -1,5 +1,7 @@
 # One observer measures a shift. Another dates a reply.
 
+[How H and P predict D's price](turn/mark_bill/README.md) · [Reports and prices through eight interventions](turn/mark_bill/transfer/README.md)
+
 [P's three-payment operation](turn/README.md) · [One delayed payment at H](threshold/README.md) · [When the calibrated detector fits](support/README.md) · [A test of elapsed-time sampling](hold/README.md)
 
 [A direction visible in intake sizes](area/README.md) · [Two answers on one release](../../../choice/trine/quarter/joint_answers/README.md) · [Jobs funded per report](turn/yield_per_report/README.md)

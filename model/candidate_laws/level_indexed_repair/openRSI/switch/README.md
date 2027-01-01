@@ -1,0 +1,19 @@
+# What stays the same when the observer changes clocks?
+
+**[PC-001069](https://openrsi.foundation/openrsi-physics/commons/p/PC-001069/) · 2a and 2b · 1 January 2027.** A clock change should preserve the probabilities for the same physical question. We can give the correspondence in two settings. Each has a specific failure if part of the reading is dropped.
+
+| Preparation | What the observers can predict | What fails |
+|---|---|---|
+| [Level 202, U57](CONTACT.md) | At observer 16 two later reports from 75 recover a missing count on 29’s clock. The distributions of two separate registrations determine all four probabilities of the pair of dates at 29. | Even the complete journal of 16 with 29 registered cannot distinguish the two single grants. No proper duration follows. |
+| [Linearized gravity, circle measurement](GRAPHS.md) | On a flat spatial torus a loop length and its rate give canonical data for an invariant polarization. Transporting the measurement across clock surfaces preserves its distribution. | A single fixed inertial frequency convention cannot implement the change by a unitary on that Fock space for a nonconstant tilt in this class. |
+| [Both radiative polarizations](TIDAL.md) | A nonlocal comparison of relative accelerations and their rates gives the overlap maps for all wavevectors, with a finite bound on mode mixing. | Directly projecting a Fourier coefficient after changing the clock surface can introduce a spurious second polarization. |
+
+[Chen’s accepted result](https://github.com/TianyuCodings/physics-commons-solutions/blob/6143590f3f7816efda165ad572c45d7f146867cf/PC-001069/submission/SOLUTION.md) identifies an obstacle to extending the known scalar result to gravitational waves. The two calculations above treat that obstacle for specified gauge-invariant readings and specified frequency conventions. Retaining the original recovered amplitudes instead gives identity transport.
+
+An [active control at 16](ACTIVE.md) raises the number of payments but leaves the two histories indistinguishable with 29 registered. All further nonnegative grants to 16 from the tested start share that limit.
+
+The gravitational calculations start from a supplied geometry, inertial frame, free field and turning test clocks. The first row starts from repair payments. There is no measured map between them yet. A useful next comparison would predict a smeared tidal reading using independently calibrated ranges to nearby free bodies, then recover that same reading on a second clock. This needs paired measurements of distances and their changes on the same histories. The full problem of representing the nonlinear constraints and constructing internal quantum clocks with consistent probabilities through their turns remains open.
+
+## Replay
+
+Run `python3 -IBS contact.py`, `python3 -IBS graphs.py` and `python3 -IBS tidal.py` here. Add the [native comparison](CONTACT.md#replay) to change which observer is registered and check both service orders. The [combined replay](../verify.py) also runs the active control by default.

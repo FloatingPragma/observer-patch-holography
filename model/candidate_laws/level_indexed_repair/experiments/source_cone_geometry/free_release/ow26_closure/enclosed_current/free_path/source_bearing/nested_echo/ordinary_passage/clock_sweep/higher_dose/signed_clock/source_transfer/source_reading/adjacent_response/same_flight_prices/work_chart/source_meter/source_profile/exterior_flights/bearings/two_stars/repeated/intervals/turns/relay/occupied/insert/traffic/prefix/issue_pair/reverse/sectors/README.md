@@ -4,6 +4,8 @@
 
 [The two calendar choices](../INTERVAL.md) · [Local schedules](../ADJUST.md) · [Receipt comparison and exact bounds](read.py) · [Clock weights and overlap test](../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/modular/JOINT.md)
 
+[Can the reports from 54 supply a second phase at 7?](MARKS.md)
+
 ## Keep the same events
 
 Use the [62 earlier histories](../../RECEIVER.md) on the two short sources and the [eight U57 interventions](../../../loop_work/README.md). After funding 52 at U51 and 54 at U52, give 14 and 48 one unit each at U57 or independently postpone either grant until after U58. U counts closing receipts from 33 at 16. Keep 72 intakes per observer per list, groups $-1$ to 70 at 7 and 0 to 71 at 29. These histories share prefixes. No probabilities are inferred from their multiplicities.
