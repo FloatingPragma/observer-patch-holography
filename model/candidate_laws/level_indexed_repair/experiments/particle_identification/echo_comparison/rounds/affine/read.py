@@ -83,6 +83,21 @@ def verify_order(table, triple, pair):
     assert q[-1][1] < first[3]
 
 
+def switches(arrows, a, b, c):
+    """Keep only returns carrying the very close at which the outward mark rose."""
+    def replies(reader):
+        back = dict(zip(*arrows[reader, a]))
+        return {k: back[j] for k, j in zip(*arrows[a, reader]) if j in back}
+
+    left, right = replies(b), replies(c)
+    common = sorted(left.keys() & right.keys())
+    counts = []
+    for margin in range(1, 6):
+        first = [left[k] < right[k] for k in common if abs(left[k]-right[k]) >= margin]
+        counts.append(sum(p != q for p, q in zip(first, first[1:])))
+    return len(common), counts
+
+
 def audit(seed):
     digest, transfers, total, orientations, count = CASES[seed]
     path = (HERE if seed == 613427 else HERE.parent) / f"{seed}.json.gz"
@@ -101,6 +116,9 @@ def audit(seed):
     opposite = [(a, b, c) for a, b, c in hits if b < c and (a, c, b) in hits]
     assert (sum(map(len, hits.values())), len(hits), len(opposite)) == (total, orientations, count)
     if seed == 613427:
+        assert switches(arrows, 50, 8, 32) == (630, [16, 16, 6, 4, 0])
+        assert switches(arrows, 50, 7, 194) == (524, [30, 28, 21, 4, 0])
+        assert switches(arrows, 32, 0, 781) == (216, [19, 19, 19, 2, 2])
         assert hits[0, 50, 151][0] == (
             ((2523, 2388), (2385, 2551), (2549, 1256), (1255, 2645)),
             ((2529, 1249), (1249, 2611), (2611, 2447), (2449, 2642)))

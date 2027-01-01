@@ -157,6 +157,7 @@ def audit():
               "first missed intake", example)
     races = a.overtakes()
     assert races == b.overtakes() and len(races) == 35 >= 18
+    assert all(late == early+1 for *_, late, early in races)
     print("alternations", len(races), races[:5])
 
 

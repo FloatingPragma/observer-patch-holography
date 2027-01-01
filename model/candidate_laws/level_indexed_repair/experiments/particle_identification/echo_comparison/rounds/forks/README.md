@@ -12,9 +12,11 @@ The same doors mark both ends. Two accounts of duration disagree.
   of a particular round trip. Even an unknown fixed difference between
   the two receiving doors cancels.
 
-A clock at 215 with an independently stable rate could decide this.
-No such phase reading enters the calculation. Proper time and the
-final repair law remain open.
+A [second signal at 215](pilot/README.md) now distinguishes the
+two launches. Its use for the unassisted experiment depends on
+which durations transfer when the signal is added. No phase
+reading enters the calculation below. Proper time and the final
+repair law remain open.
 
 ## Why this pair?
 
@@ -147,7 +149,7 @@ a tie wins 16 and 12. **Counting payments gets all 198 right**, including
 the abstentions. In fact the equal turn assignment solves every short
 comparison since its two branches have equal counts. Every forced sign
 must agree with that assignment. This order test cannot select a
-physical clock. The interval comparison at 215 needs a different reader.
+physical clock. The interval comparison at 215 uses a separate reader.
 
 ## Replay
 

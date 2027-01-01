@@ -9,6 +9,7 @@ HERE = Path(__file__).resolve().parent
 BASE = run_path(str(HERE.parent / "acquire.py"))
 N, LAB = BASE["N"], BASE["LAB"]
 BUYERS = (143, 174, 178, 225, 219, 264, 319)
+EXTRA = (102, 104, 106, 137, 139, 73, 50, 77)
 
 
 def trial(bank, buyer, active, reverse):
@@ -32,7 +33,7 @@ def trial(bank, buyer, active, reverse):
     return dict(tickets=tickets, before=before, books=N["words"](t, start), readings=seen)
 
 
-def collect():
+def collect(reporter, buyers):
     past = json.loads(decompress((LAB / "past.json.gz").read_bytes()))
     arms = {}
     roster = {}
@@ -40,25 +41,25 @@ def collect():
     def follow(bank, label, arm, reverse):
         if label != "at25":
             return
-        assert bank.a.bea == 71 and bank.settled
+        assert bank.a.bea == reporter and bank.settled
         assert past["at25/"+arm] == {
             str(int(u)): [bank.near[u].tolist(), bank.priority[u].tolist(),
                           bank.words(u).tobytes().hex()]
             for u in N["np"].flatnonzero(bank.credit + bank.debit)
         }
         cases = {}
-        for buyer in BUYERS:
-            row = [trial(bank, buyer, active, reverse) for active in (False, True)]
+        for buyer in buyers:
+            row = [trial(bank, buyer, active, reverse) for active in ((False, True) if reporter == 71 else (False,))]
             cases[str(buyer)] = row
             for sample in row:
                 for key in sample["books"]:
                     h = int(key)
                     roster[key] = [bank.near[h].tolist(), bank.priority[h].tolist()]
-            if not reverse:
+            if not reverse and arm == "original":
                 print(arm, buyer, [s["readings"] for s in row], flush=True)
         assert arms.setdefault(arm, cases) == cases
 
-    meter = N["collect"](reporter=71, follow=follow)
+    meter = N["collect"](reporter=reporter, follow=follow)
     assert meter == json.loads(decompress((LAB.parent / "books.json.gz").read_bytes()))
     return json.dumps(dict(arms=arms, roster=roster), sort_keys=True, separators=(",", ":")).encode()
 
@@ -66,4 +67,6 @@ def collect():
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Require assertions. Use --record only for a new file.")
-    BASE["compare"](HERE / "readings.json.gz", collect(), bool(sys.argv[1:]))
+    for name, reporter, buyers in (("readings", 71, BUYERS), ("extra", 71, EXTRA),
+                                   ("passive", 143, BUYERS + EXTRA)):
+        BASE["compare"](HERE / f"{name}.json.gz", collect(reporter, buyers), bool(sys.argv[1:]))

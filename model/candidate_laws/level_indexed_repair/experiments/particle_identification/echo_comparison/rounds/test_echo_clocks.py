@@ -11,6 +11,10 @@ def test_fork_clock():
     run_path(str(HERE / "forks" / "read.py"))["main"]()
 
 
+def test_pilot_return():
+    run_path(str(HERE / "forks" / "pilot" / "read.py"))["audit"]()
+
+
 def test_joint_intake_requires_two_issues():
     """An empty reader can record two receipts in a row from different intakes."""
     meetings = run_path(str(HERE / "forks" / "records.py"))["meetings"]

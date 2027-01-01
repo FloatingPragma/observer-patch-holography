@@ -96,3 +96,34 @@ laws remain possible. An uncertainty that could reverse the recorded
 ordering would need its own bound. No acceleration or curvature is
 inferred. The [separate counters](README.md) require prompt answers
 and deliberately leave many intervals uncovered.
+
+## What survives timing uncertainty?
+
+Every winning return in the 35 pairs wins by just **one intake**.
+Allowing one intake of error can remove the strict inequality.
+The exclusion above concerns exact first replies.
+
+For a separate check, on complete Level 4 opening 613427 take a
+reported mark and an answer bearing the very credit at which that
+mark first appears at a partner's intake close. Require both partners
+to answer the same launch mark. Compare the closes of those replies
+at the caller. The [reader](../affine/read.py) counts changes of
+winner in launch order, discarding differences below the stated
+margin in **receipt credits**. These triples were selected after
+inspection. They use a common launch date per mark.
+
+| Caller | Partners | Shared launches | Margin 1 | 2 | 3 | 4 | 5 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 50 | 8 and 32 | 630 | 16 | 16 | 6 | 4 | 0 |
+| 50 | 7 and 194 | 524 | 30 | 28 | 21 | 4 | 0 |
+| 32 | 0 and 781 | 216 | 19 | 19 | 19 | 2 | 2 |
+
+With at most one credit of error in each return and strictly
+increasing dates, a gap of three credits preserves the order.
+The last two triples still exceed 16 changes. The first exceeds
+four, the bound for prompt reflection with fixed launch and output
+delays. In adjusted dates the prompt relation is
+$c^2(y-s)^2=4|r+v(s+y)/2|^2$, a conic even after fixed shifts.
+At two credits of error per reply, none of these three tests exceeds
+four. A varying launch delay or a change of relay path can also
+invalidate the proposed single echo map.
