@@ -4,6 +4,8 @@
 
 [Original clock family](../../../../radar/DISPATCH.md) · [Replay](issue.py) · [Different test at 106](PRICE.md)
 
+**Scope of the lower bound.** It assumes exactly the four outside readers below. Including [135 alone](PAYER.md) instead permits zero price at 71 and changes the flight prediction.
+
 [A separate clock comparison](STOPS.md) tests how accurately prices from the signed books can reproduce these dates.
 
 ## The two purchases
