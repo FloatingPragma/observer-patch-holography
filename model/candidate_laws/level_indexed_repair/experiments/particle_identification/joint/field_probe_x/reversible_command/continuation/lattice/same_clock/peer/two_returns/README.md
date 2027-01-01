@@ -14,6 +14,8 @@ A short pilot at the first placement had already shown both periods. The tests h
 
 These numbers held on both placements in all three releases. In the first release nobody intervenes after the opening. In the others a single two-unit grant changes the phase partway through the run. Two copies per release register different returning marks. [Predictions and addresses](PLAN.md) · [Payment and mark records](books.json.gz) · [How to reproduce the result](#replay)
 
+In a follow-up [P measures the price of a phase change](susceptibility/README.md). On [one live pair](orbit/README.md) the two payees can read that phase together. A local decision about a missed payment prepares a turning signal. It also exposes a distinction between two proposed quantum mixtures.
+
 ## What the observers do
 
 At the first placement P is 662994, H is 662999. At the second they are 1728332 and 1728345. Each starts with 321 units, as does an auxiliary station D. Each of S, X, F and Y starts with one. Every hand starts at door zero. All other stocks, messages, labels and notebooks start empty. The local connections relevant to the two readings are
