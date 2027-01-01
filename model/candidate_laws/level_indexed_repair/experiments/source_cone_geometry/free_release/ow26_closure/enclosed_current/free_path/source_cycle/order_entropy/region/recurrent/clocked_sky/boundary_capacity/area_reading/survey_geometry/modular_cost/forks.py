@@ -29,7 +29,7 @@ SITES = tuple(DOORS)
 TREE = SITES[3:]
 
 
-def acquire():
+def acquire(amount=DEPOSIT, seeds=SEEDS):
     import numpy as np
 
     folder = next(p for p in HERE.parents if (p / "service.c").exists())
@@ -39,7 +39,7 @@ def acquire():
 
     ids = list(SITES)
     rows = []
-    for seed, reverse in product(SEEDS, (False, True)):
+    for seed, reverse in product(seeds, (False, True)):
         a = prepare(2, seed=seed, reverse_priority=reverse)
         assert a.active[ids].all() and a.sink == X
         active = np.zeros_like(a.active)
@@ -52,7 +52,7 @@ def acquire():
             peers = [v for v in a.priority[u] if v in DOORS]
             priority[u, : len(peers)] = peers
         stock = active.astype(np.int32)
-        stock[12] += DEPOSIT
+        stock[12] += amount
         mask = np.zeros_like(a.mask)
         mask[12] = 1
         opening = replace(
@@ -64,7 +64,7 @@ def acquire():
             bank.settled
             and other.settled
             and np.array_equal(other.tape, bank.tape)
-            and bank.stock[X] == DEPOSIT
+            and bank.stock[X] == amount
             and np.all(bank.stock[ids] == 1)
         )
         rows.append(
@@ -117,7 +117,7 @@ def cycles(root, number, period):
     return orbits
 
 
-def replay(row, seed, reverse):
+def replay(row, seed, reverse, amount=DEPOSIT):
     assert row[:2] == [seed, reverse]
     peers, hands, archive = (dict(zip(SITES, col, strict=True)) for col in row[2:])
     words = {u: bytes.fromhex(w) for u, w in archive.items()}
@@ -127,9 +127,9 @@ def replay(row, seed, reverse):
         )
         assert hands[u] in range(3)
     made = {u: bytearray() for u in SITES}
-    extra = Counter({12: DEPOSIT})
+    extra = Counter({12: amount})
     lane = 0
-    while extra[X] < DEPOSIT:
+    while extra[X] < amount:
         received = defaultdict(list)
         for u in SITES:
             if u % 2 != lane:
@@ -148,7 +148,7 @@ def replay(row, seed, reverse):
         for v, ranks in received.items():
             made[v].extend(11 + k for k in sorted(ranks))
         lane = 1 - lane
-    assert extra == Counter({X: DEPOSIT}) and made == words
+    assert extra == Counter({X: amount}) and made == words
     return peers, words
 
 

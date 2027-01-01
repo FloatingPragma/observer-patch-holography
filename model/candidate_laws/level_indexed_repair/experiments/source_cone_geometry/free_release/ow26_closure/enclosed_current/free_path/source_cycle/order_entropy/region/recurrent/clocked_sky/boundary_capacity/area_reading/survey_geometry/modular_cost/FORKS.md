@@ -4,6 +4,8 @@
 
 [Signed books](forks.json.gz) · [Replay](forks.py) · [Branch counting](../../../../../../../../../../../../../../../openRSI/community/TREES.md)
 
+[Two late replies](LATE.md) let 2 recover the mixture weights without hearing either lower leaf directly.
+
 ## What the two observers count
 
 Keep the Level 2 preparation of ENTRIES, including 10,800 extra units and the only plus mark at 12. At 33 the doors now read **96, 38, 0**. At 96 they read **X, X, 33**, with the same numbered collector X at 640. All other doors are unchanged. Each worker starts with one resident unit.
