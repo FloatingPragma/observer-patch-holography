@@ -80,3 +80,5 @@ Thus the two readings agree with probability **1/2 versus 1/4**. One trial alone
 Run `python3 -IBS check.py` here. A physical phase calibration still needs a source and detector for which the relevant operational equivalences survive all the histories their users can retain.
 
 [Changing the decoding alone](WINDOW.md) extends exact agreement to six consecutive product trials or three four-sign trials on the standard questions. An additional public choice breaks it in two.
+
+[All 81 settings](CHOICES.md) give a sharper public test. When all four readers can share their signs, two consecutive trials are the exact limit for any common word rule under the stated preparation choices. One decoder reaches this limit and also preserves six standard products.
