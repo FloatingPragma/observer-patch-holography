@@ -8,7 +8,17 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**Which timing measurement is missing (OW-26 and OW-27)?** The [sharp flight thresholds](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/PRICE.md) specify how much the rate ratio can vary at a given bound on the value of each outside entry. Order alone cannot set this bound.
+
+**Can handling alone explain the change in delay (OW-26 and OW-27)?** With regular pulses [one release](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/FLIGHT.md) forces a change in flight time exceeding 2/7 of a period at 170. The signed order alone leaves physical duration open.
+
+**Can two regular clocks keep the same delivery times (OW-26 and OW-27)?** [A sharp comparison at 131 and 170](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/README.md) forces a change exceeding 8/15 of a period at 131 across the tested menu if the rate ratio transfers. The clocks and the change in handling require independent checks.
+
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.
+
+**Which timing conclusion needs more than the three payments (OW-26 and OW-27)?** [Eleven signed books](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/ELEVEN.md) give a conditional ratio of 13/2 when 96 gets an extra unit. Preserving causal order and just the three selected delays allows any common positive ratio. On six 168 loads two assignments respect the order and give 4268/808 versus 13/2 at 170. The phase comparison needs an independent rate standard.
+
+**Which clocks disagree when one grant changes (OW-26 and OW-27)?** [Four early entries](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/README.md) predict a shared count on 2,904 comparisons. With an extra unit at 77, repeatable delivery delays predict an interval ratio of 4 at 170. Regular pulses predict 5 and a constant duration per exchange of 77 with 106 predicts 6 or 13/2. An independent duration reading is still needed.
 
 **Can both local clocks tick regularly with a repeatable delay (OW-26 and OW-27)?** [Three payments from 170 to 131](../openRSI/switch/transit/intake/dial/returns/peer/relay/PULSES.md) rule out the conjunction. A ratio test on each local clock needs no shared time zero. The two rules for the measured marks passed all 24 new seven-buyer purchases. Independent readings of duration and a separation of handling from flight remain open.
 
@@ -21,6 +31,10 @@
 **Can the clock comparison isolate travel time (OW-26 and OW-27)?** On B the [two returns at 227](../openRSI/switch/transit/intake/dial/relay/README.md) predict a directional difference around a relay under the uninterrupted three-level clock hypothesis. [Equal flight on every leg](../openRSI/switch/transit/intake/dial/flight/README.md) still fits both clock minima. Six local reports would separate flight from handling. [Delivered counts](../openRSI/switch/transit/intake/dial/marks/README.md) distinguish the trials and leave the elapsed reading open. The [phase comparison](../openRSI/switch/transit/intake/dial/phase/README.md) requires an independent probe. No gravitational response follows from the delay alone.
 
 **What do the observers’ clocks fix (OW-26 and OW-27)?** [Three pulse trains](../openRSI/switch/transit/intake/dial/radar/README.md) bound the change in delay under an affine two-clock calibration. Equal flight times and equal handling waits remain separate possibilities on the same records.
+
+[The later flight comparison](../openRSI/switch/transit/intake/dial/radar/DISPATCH.md) admits arbitrary handling times compatible with order. The flight ordering in 64 settings requires a transferable rate ratio and a common contribution from four journals. Physical calibration and a source comparison remain open.
+
+[Two flights within one run](../openRSI/switch/transit/intake/dial/radar/WITHIN.md) remove transfer between purchases on 12 new settings. The interpretation still needs a common contribution from matched records and a bound on relative rate changes during the comparison.
 
 **Can reported clock marks settle a delay (OW-26 and OW-27)?** [An extra return through 108](../openRSI/switch/transit/intake/dial/split/README.md) is visible to 79. Under repeated directed delays, two reports reaching 147 agree on the outer interval while their changes in delivery age differ by one round. An independent fraction at 147 would distinguish the competing early ratios at 110. [Two local phase tests](../openRSI/switch/transit/intake/dial/split/PHASE.md) separate one, two and three rounds conditionally.
 
@@ -199,6 +213,8 @@
 **Two readings of one prepared response (OW-02, OW-03).** P can [read and restore the response](clock_response/pause/repeat/README.md) with at most six grants to S or X. A fixed probe needs eight. The second reading changes in every seven-grant control. H funds the markers separately. This is a price of interrogation on the mounted apparatus.
 
 **A powered reader during a pause (OW-02, OW-03).** On [32 bounded Level 202 histories](clock_response/pause/README.md) the branch at its last identified reply has no work left for P's purchase. P distinguishes eight prepared responses with an independent probe. Their answers stay fixed over zero to eight receipts from H. This measures retained distinctions. The reading gives neither an undriven frequency nor rest energy.
+
+**What is a complete reading at 0 (OW-03 control)?** [Two mixtures agree on the separate readings](../openRSI/community/late/MARKS.md) but a mark and direction together distinguish them. The measurement constrains possible quantum descriptions. It leaves a free phase clock open.
 
 **Which settings survive hidden waits (OW-03 control)?** [One grant of three](../openRSI/community/late/README.md) separates the late sites at entry five on B and C. With two then one an earlier distinction can disappear even with the same recorded grant positions. The question is supplied and the replies are deterministic.
 

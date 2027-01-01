@@ -6,6 +6,8 @@
 
 **Which clock can test the assumption?** [Three earlier payments](PULSES.md) allow 131 and 170 to compare ratios on their own clocks. Equal pulse periods on both trains and a repeated delay on their shared direction are incompatible.
 
+**What can 170 predict before the last pulse?** [Four signed entries](contact/README.md) determine the maximum number of payments along a path between two pulses. Observer 131 independently finds the same number. [Counting exchanges between 77 and 106](pendulum/README.md) agrees up to a factor of two until one buyer receives an extra unit.
+
 ## Three events
 
 Use the [two-extra-buyer menu](../MENU.md) and the extensions below. Start at observer 18’s lifetime receipt 57 as in the [preparation](../../../../CLOCK.md#what-was-measured). Hereafter count lifetime receipts separately at each observer. An intake closes at the last of a consecutive run of receipts. An observer can recognize this retrospectively at its next issue or at settlement. Match the launches and arrivals by contact and payment ordinal.

@@ -1,6 +1,6 @@
 # OpenRSI results on level-indexed repair
 
-**1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
+**2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
 **Which changes of drive are invisible at the endpoints?** [One bit from N](switch/PAIRING.md) with the leaf address detects both hidden changes. Through three receipts the complete local word and the address together recover the command. [PC-000416](response/README.md) gives a separate precision theorem for calibrated quantum detectors.
 
@@ -50,7 +50,17 @@
 
 **Can 233 choose between its clocks with separate measurements?** [Seven two-level probes](switch/transit/intake/dial/seven/README.md) suffice for a uniform advantage if they share one winding. At 1/242 turn of uncertainty the phase sets meet. The probe and the calibration are supplied.
 
+**How much can one more entry change the prediction?** On [55 of the 64 settings](switch/transit/intake/dial/returns/peer/drift/pulses/PRICE.md) just one extra entry at 106 can decide whether the later flight must take longer. The threshold trades off against the allowed variation in rates.
+
+**Can handling alone explain the delay?** [Two purchases](switch/transit/intake/dial/returns/peer/drift/pulses/FLIGHT.md) fix the sharp joint bounds on actual flight times and clock offsets. Even irregular pulse dates cannot transfer unchanged with a common relative origin.
+
+**What would two regular clocks predict?** On [two five-buyer releases](switch/transit/intake/dial/returns/peer/drift/pulses/README.md) at least one of the signed changes in delivery time must exceed 8/15 of a period at 131 if the relative rate transfers. [Only 407 interval comparisons](switch/transit/intake/dial/returns/peer/drift/pulses/WEAK.md) give a different limit on six books.
+
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
+
+**How many observers can exhibit the four longest paths?** [Two sets of eleven](switch/transit/intake/dial/returns/peer/relay/contact/ELEVEN.md) work across 3,018 matched trials. Four purchases already rule out every smaller fixed set. The revised forecast identified the 57 matches in a new set of 120 and predicted all four counts in each. Those local records repeated under the new funding. The assumed conversion to elapsed time remains independently testable.
+
+**Can an observer predict a shared count before the final pulse?** [Four entries at 170](switch/transit/intake/dial/returns/peer/relay/contact/README.md) predict a longest chain of 24 or 26 payments. Both 170 and 131 verify it on 2,904 purchases and controls. The forecast passed all 96 trials on the new nine-buyer menu. A change of one grant separates the count from another proposed clock. The [memory comparison](switch/transit/intake/dial/returns/peer/relay/contact/SHARED.md) gives distinct bounds for a supplied bit and a supplied qubit.
 
 **Can both pulse clocks tick regularly if the link delay repeats?** [Three matched payments](switch/transit/intake/dial/returns/peer/relay/PULSES.md) require equal interval ratios at 131 and 170 under a repeatable delay. Regular pulses instead predict 4 and 5. The wider timing equations give a common ratio of 4 or 13/3 and passed 48 further purchases. Which intervals an independent clock measures remains open.
 
@@ -63,6 +73,10 @@
 **Can 233 tell the trials apart or date receipt 4?** On the same eleven signed payments a [delivered report from 2](switch/transit/intake/dial/marks/README.md) distinguishes A and B at the first receipt. No single remote count gives either minimum clock fraction to within 0.04. [Two returns at 227](switch/transit/intake/dial/relay/README.md) would test the two minimum clocks on B. With an unknown whole number of turns a [calibrated phase probe](switch/transit/intake/dial/phase/README.md) needs exactly 91 parallel uses for a certain choice between the two fractions. This tests which readings a clock must preserve for PC-001069. The independent probe and duration calibration are supplied.
 
 **Can all three pulse trains be regular?** [Two clocks transfer across 2,343 purchases](switch/transit/intake/dial/radar/README.md). A third puts a sharp lower bound on how far pulse dates must shift.
+
+**Can waiting explain the later delay?** [Direct dispatch comparisons](switch/transit/intake/dial/radar/DISPATCH.md) force a longer flight in 64 settings if the local pulse ratio transfers and both readers use a common function of four signed histories.
+
+[Within a single purchase](switch/transit/intake/dial/radar/WITHIN.md), twelve fresh trials give a flight ordering even with separate rates for each trial. Six controls show why the signed histories matter.
 
 **Why can more time bring fewer updates?** [Two returns at 110](switch/transit/intake/dial/split/README.md) separate the extra reply inside one trip from the number of learned marks. Under repeated directed delays, the early ratios 2 and 23 survive and give disjoint predictions at 147. At 131 and 170, [one extra bit](switch/transit/intake/dial/split/PHASE.md) resolves an ambiguity that survives both completed records.
 
@@ -99,6 +113,8 @@
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
+
+**What can 0 learn by comparing two readings?** [A mark at receipt three and the direction at entry 22](community/late/MARKS.md) distinguish two fair mixtures at ten units. The separate distributions agree. On a larger panel three selected bits with the signed words suffice to recover 58 class weights.
 
 **Can 0 read a late choice from a fixed funding record?** [All 15 schedules](community/late/README.md) through three units leave two that guarantee an answer even if a grant can move between otherwise silent steps. Funding the last unit immediately gives two further tests.
 

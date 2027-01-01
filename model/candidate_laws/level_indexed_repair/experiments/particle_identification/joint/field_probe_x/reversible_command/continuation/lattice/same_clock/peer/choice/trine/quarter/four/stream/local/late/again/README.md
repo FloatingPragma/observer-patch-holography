@@ -17,6 +17,8 @@ On B and C take the seven entries of the reference question, two units then one.
 
 Both priorities and both traversals agree. This lets 0 reconstruct the alternative direction from a single experiment. On C, one extra unit gives just one issue. Supplying two together or the second right after that issue gives the same complete reply and peer reports across sites. Those are all policies for two extra units started immediately and triggered only by subsequent entries at 0. Three suffice on both preparations. On A, four extra at entry twenty similarly predict the opposite of entry sixteen of the five-then-three question. There is no signal of clearance between these grants.
 
+The same entry-twelve test works if the original last unit follows entry two. [Silent delays](../WAITS.md#a-late-choice-that-survives-the-same-challenge) can make different histories agree at seven on this earlier cut. The later reading survives every tested wait.
+
 ## The full alternative reply
 
 To read **all** the alternative entries, use a laboratory supplying grants at other stations and waiting for clearance between them. Ask the first question, pay 22 more units, ask the second, pay 22 more and repeat the first. Also start with the second. Keep all original records. On both orders the new signed payment words at all 22 workers agree exactly with their separate trials. Every intervening block advances the receipt clocks as follows.

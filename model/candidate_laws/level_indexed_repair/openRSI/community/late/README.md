@@ -4,6 +4,8 @@
 
 [Earlier late choice](../../../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/four/stream/local/late/README.md) · [Complete native replay](check.py) · [Service](../../../service.c) · [Funding](../../../continuation.py)
 
+On a separate opening, [one received mark and a direction](MARKS.md) distinguish two fair mixtures at 0.
+
 ## Observable question and answer
 
 Keep the earlier bounded Level 202 preparation with seed 1478. Use B with four extra units at 0 or C with ten. After clearance give one unit to 8 or 10 and let it clear. The two choices leave 0's entire prior record identical within each preparation. The laboratory knows which preparation it used. Observer 0 can also tell B from C by the length of the book.

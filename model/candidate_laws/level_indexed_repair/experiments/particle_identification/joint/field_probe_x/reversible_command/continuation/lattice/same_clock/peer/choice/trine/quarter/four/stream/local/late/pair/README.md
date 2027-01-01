@@ -1,8 +1,10 @@
-# Two readings cost two units each, or three together
+# Two readings for three units with immediate grants, four with uncertain timing
 
 **2a · [Collider replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=two-bits-local) · [First trials](books.json.gz) · [Joint test and controls](follow.json.gz) · [Audit](check.py)**
 
 Observer 0 can ask either of two questions about four preparations. Each question gives one bit and hides the other, even when 0 keeps every payment entry and the reports from 5. **A third schedule reads both in one run.** The direction of two payments is enough. A single qubit cannot represent this full comparison.
+
+**Timing matters.** The split grants below follow the named entries immediately. A delay invisible in 0’s book can change both answers. [Four units together](../WAITS.md) restore the two readings without a timing signal and are optimal if two silent half-visits are possible.
 
 ## What 0 can do
 
