@@ -10,7 +10,7 @@ The [reader](passive.py) tries both grants at each step. Its 92 cases keep six d
 
 * At the last matched mark the answers span at most four steps on the cycle. At every earlier mark they span at most **three steps**. Thus four consecutive values always suffice once a later matched intake is available.
 * After 64 marks the possible prefix sets are unchanged as a family from one length to the next. Each of the 40 values is the **only** answer for some record ending within 15 more marks. Fourteen more give just 39 possible singleton answers across the records. This is an existence bound. It does not guarantee success in every record.
-* The [original books](../records.json.gz), reconstructed at 3 and matched to the seven-book digests, give 41,515 unique readings across all forty values in the 64 long quarter-chance lists. At half chance there are 49,832 across 34 values. Use marks 65 through just before the last matched mark, ordinary priority. The laboratory can check every set against the list after decoding.
+* The [original books](../../records.json.gz), reconstructed at 3 and matched to the seven-book digests, give 41,515 unique readings across all forty values in the 64 long quarter-chance lists. At half chance there are 49,832 across 34 values. Use marks 65 through just before the last matched mark, ordinary priority. The laboratory can check every set against the list after decoding.
 
 ## What more records cannot resolve
 
