@@ -168,3 +168,7 @@ The checker follows all paths to test that property.
 Run `python3 -IBS two_returns.py` here. This replays the original
 settlements, marks and bills first. No clock in the comparison
 converts grants to energy or establishes a physical duration.
+
+A [stronger test](EQUAL.md) requires **every** payment through
+settlement to take exactly d. This preserves the whole open interval
+for d/T, but forces the second issue gap to exceed the first.
