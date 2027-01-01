@@ -61,4 +61,32 @@ The clock adds the phase difference, crossing a period boundary at the first rec
 
 The same local rule for crossing the boundary applies. Interpolate the normalized gaps and the dates of all other operations with positive weight on the strict assignment. Positivity and the memory limit are preserved. The reply inside a single sender period still requires twice the flight to be less than one period. Thus **every common flight time strictly between zero and half a sender period still fits**, even with the three-code restriction at F.
 
+## If a local operation takes at least m, how long can a flight take?
+
+Use the same sender and H rates, Y dates and common flight d as above. Measure durations in sender periods. Put a lower bound m on the gaps between consecutive operations at F, from receipt 4 number 29 through number 157. For the 40 releases taken together the exact region is
+
+$$
+0\le m\le 1/8,\qquad d>0,\qquad 2d+6m<1.
+$$
+
+Two observations on the first placement with the earlier grant at 95 suffice for necessity. Let L be the time from the kth P arrival at F to the issue that Y dates k. This time is constant across the observed k because the two clocks have the same rate in k and both flights have fixed duration. We never set their origins equal.
+
+| P arrival at F | F from this arrival through the next | Y receipt | Consequence |
+|---:|---|---:|---|
+| 99 | 451204 | 76 | The issue 0 to Y follows four gaps, so $L\ge4m$. |
+| 95 | 4501234 | 72 | Four gaps remain after issue 0, so $1-L\ge4m$. |
+
+At 95 the issue 2 back to P follows the Y issue by two more gaps. P takes that payment before launching 96. Two flights, L and those two gaps must fit strictly inside one period. Combining the inequalities gives the stated region. The proof of necessity does not restrict F's memory.
+
+**Sufficiency.** The two limiting rows above give the endpoints at zero floor, allowing ties. For the top edge use two more assignments. Let s be +1 if P arrives before D at F and −1 otherwise. Write $e=\min(0,s)$. In each row set P's offset to zero. These numbers use the row's period T before division by T.
+
+| T | Flight | D offset | H offset | Y offset | Phase of 3 at F | Local order |
+|---:|---:|---:|---:|---:|---:|---|
+| 16 | 0 | $2s$ | 1 | $8+2e$ | $2e-2$ | strict |
+| 8 | 1 | $s$ | 1 | $6+e$ | $e$ | ties allowed |
+
+At F the phases of 4 and 5 are the two sender offsets in increasing order plus the flight. The phase assigned to the Y issue is Y's offset minus the flight. Use the same rule for all issues as before, with spacing $T/8$ around that phase. A negative phase for 3 dates it just before the period origin. The [checker](read.py) verifies the floor on each gap and the assignments on every delivery. Both rows give $m=1/8$ after normalization. The first is strict locally with zero flight. The second realizes the boundary $2d+6m=1$ with ties.
+
+For any allowed positive m, interpolate the four normalized rows with positive weight on the strict top row. This is possible even along the top edge because the sloping edge is excluded. It preserves the floor, gives positive flight and makes every local gap positive. The earlier construction already covers zero floor. At the largest floor a flight must take **less than one eighth of a period**. The records do not supply that floor. A lower bound from an independent instrument would now give a quantitative bound on travel.
+
 Run `python3 -IBS gap.py` for the 16 releases and `python3 -IBS read.py` for the other 24. Across both banks the date checks cover **640,203 matched payments**. The FS calibration also dates all 1,536 Y receipts in the new windows correctly. These are counts on overlapping records. The phase choices are feasibility witnesses. Neither a particular value of the flight nor a unique clock follows from the count.

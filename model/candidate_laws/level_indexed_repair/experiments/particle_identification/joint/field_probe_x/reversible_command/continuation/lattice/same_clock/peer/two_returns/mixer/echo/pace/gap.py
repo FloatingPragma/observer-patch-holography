@@ -58,6 +58,22 @@ def bound(w):
     return {tuple(k): n for k, n in excess.items() if n}
 
 
+def travel_limit(sites, chart, books, sent, receipts, sample):
+    """Two placements of the Y issue give both upper bounds on the clock gap."""
+    p, _, d, _, _, f, y = sites
+    assert chart[f] == [[y, d, p], [y, p, d]]
+    launches = [i for i, x in enumerate(books[p], 1) if x == 0]
+    for k, j, span in ((95, 72, "4501234"), (99, 76, "451204")):
+        start = sent[p, launches[k - 1]][1]
+        stop = sent[p, launches[k]][1]
+        assert books[f][start - 1 : stop] == bytes(map(int, span))
+        assert sample[j][1] == k
+        assert sent[f, start + span.index("0")] == (y, receipts[y][j - 1])
+        if k == 95:
+            buyer, reply = sent[f, start + span.index("2")]
+            assert buyer == p and launches[k - 1] < reply < launches[k]
+
+
 def check():
     controls = PACE["archive"]("books")
     deliveries = dated = 0
@@ -73,7 +89,9 @@ def check():
             for key in runs:
                 _, records = PACE["score"](dict(lab, runs=runs), key, table, q, double=False)
                 sites, chart, books, _, _, sample = records
-                deliveries += PACE["flights"](*records)
+                if key == "FSearly" and q == 95 and sites[-1] == 662980:
+                    travel_limit(*records)
+                deliveries += PACE["flights"](*records, floor=True)
                 dated += len(sample)
                 p, _, d, _, _, f, y = sites
                 if key == "FSearly":

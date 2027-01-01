@@ -183,41 +183,38 @@ def changed(lab, pair):
     ]
 
 
-def relay(word, station, y_door, sign, period, flight, strict):
+def relay(word, station, y_door, period, arrivals, centre):
     """Local gaps from the previous three codes and the newly observed code."""
-    spacing = 3 if strict else 0
-    pair = sorted((flight, flight + sign * spacing))
+    spacing = arrivals[2] - arrivals[1]
 
     def phase(history):
         x = history[-1]
-        if x == 3:
-            return 10 if strict else flight
-        if x >= 4:
-            return pair[x - 4]
+        if x >= 3:
+            return arrivals[x - 3]
         # A burst contains at most three consecutive issues in cyclic order.
         n = 1
         while n < len(history) and history[-n - 1] < 3:
             n += 1
         ahead = (y_door - history[-n]) % 3
-        return period // 2 + spacing * (n - 1 - ahead)
+        return centre + spacing * (n - 1 - ahead)
 
     dates = {}
     start = [i for i, x in enumerate(word) if x == 4]
     first, last = start[28], start[156]
-    t = 29 * period + pair[0]
+    t = 29 * period + arrivals[1]
     dates[station, first + 1] = t
     for i in range(first + 1, last + 1):
         before, after = word[i - 3 : i], word[i - 2 : i + 1]
         wraps = word[i] in (3, 4) and word[i - 1] < 3
         gap = phase(after) - phase(before) + period * wraps
-        assert gap >= int(strict)
+        assert gap >= spacing
         t += gap
         dates[station, i + 1] = t
-    assert t == 157 * period + pair[0]
+    assert t == 157 * period + arrivals[1]
     return dates
 
 
-def flights(sites, chart, books, sent, receipts, sample, *, reader=None):
+def flights(sites, chart, books, sent, receipts, sample, *, reader=None, floor=False):
     """Exhibit dates on every contact. These dates are possible explanations."""
     p, h, d, _, _, f, y = sites
     if reader is None:
@@ -246,14 +243,25 @@ def flights(sites, chart, books, sent, receipts, sample, *, reader=None):
     )
 
     sign = 1 if chart[f][1].index(p) < chart[f][1].index(d) else -1
-    for period, flight, offsets, strict in (
-        (2, 0, (0, 0, 0, 1), False),
-        (2, 1, (0, 0, 1, 2), False),
-        (100, 25, (0, 3 * sign, 26, 75), True),
-    ):
+    # Period, flight, offsets at P, D, H and the leaf, phase of receipt 3, strict.
+    cases = [
+        (2, 0, (0, 0, 0, 1), 0, False),
+        (2, 1, (0, 0, 1, 2), 1, False),
+        (100, 25, (0, 3 * sign, 26, 75), 10, True),
+    ]
+    if floor:
+        # The two further vertices for the minimum gap at F.
+        e = min(0, sign)
+        cases.extend((
+            (16, 0, (0, 2 * sign, 1, 8 + 2 * e), 2 * e - 2, True),
+            (8, 1, (0, sign, 1, 6 + e), e, False),
+        ))
+    for period, flight, offsets, third, strict in cases:
         phase = dict(zip((p, d, h, reader), offsets, strict=True))
         dates = {x: period * k + phase[x[0]] for x, k in turns.items()}
-        dates.update(relay(books[f], f, chart[f][0].index(y), sign, period, flight, strict))
+        arrivals = [third, *sorted((flight, flight + phase[d]))]
+        centre = phase[reader] - flight
+        dates.update(relay(books[f], f, chart[f][0].index(y), period, arrivals, centre))
         assert EQUAL["exact"](events, dates, sent, incoming, flight, strict)
     return len(sent)
 
@@ -287,7 +295,7 @@ def check(full=True):
                 if echo == 98:
                     waits.update(waiting(*records[:3], records[-1], key.endswith("early")))
                 if full:
-                    contacts += flights(*records)
+                    contacts += flights(*records, floor=True)
     assert errors == {None: 254, 66: 64, 98: 64}
     assert waits == {0: 100, 1: 100, 2: 24, 3: 24}
     if full:
