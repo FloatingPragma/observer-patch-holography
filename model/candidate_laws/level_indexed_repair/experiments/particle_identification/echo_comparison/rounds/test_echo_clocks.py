@@ -15,6 +15,20 @@ def test_pilot_return():
     run_path(str(HERE / "forks" / "pilot" / "read.py"))["audit"]()
 
 
+def test_shifted_contact_breaks_signed_paths():
+    """Rotating the receiving ordinals by one preserves counts but breaks closure."""
+    import pytest
+
+    api = run_path(str(HERE / "prompt" / "read.py"))
+    drift = run_path(str(HERE / "prompt" / "drift.py"))
+    runs = json.loads(decompress((HERE / "prompt" / "962053.json.gz").read_bytes()))
+    books = api["Books"](runs[0]["words"])
+    row = books.received[146, 151]
+    books.received[146, 151] = row[1:] + row[:1]
+    with pytest.raises(AssertionError):
+        drift["pieces"](books)
+
+
 def test_joint_intake_requires_two_issues():
     """An empty reader can record two receipts in a row from different intakes."""
     meetings = run_path(str(HERE / "forks" / "records.py"))["meetings"]

@@ -94,8 +94,11 @@ intake 108 at W. W reads 107.
 
 The controls cover more calls. **Inside the selected stretches**
 counting intakes gives the same answer. The prompt rule identifies
-stretches on which the law guarantees success. A missed tick gives
-no estimate of the length of an unobserved gap.
+stretches on which the law guarantees success. The 732 matches
+check this implication. Comparing [all nine books](DRIFT.md) also
+fixes 631 of the 860 gaps at 146. Across each of the nine books
+the early window earns over four times as many receipts per
+prompt round as the late window.
 [Why first replies can change order](OVERTAKES.md)
 
 ## Which rate is fixed?

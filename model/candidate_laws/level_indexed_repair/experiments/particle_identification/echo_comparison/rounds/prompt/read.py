@@ -6,6 +6,7 @@ from hashlib import sha256
 from itertools import groupby
 import json
 from pathlib import Path
+from runpy import run_path
 
 HERE = Path(__file__).resolve().parent
 W = 146
@@ -132,6 +133,9 @@ def audit():
     a, b = [Books(case["words"]) for case in (primary, reverse)]
     assert a.order == b.order and a.end == b.end
     assert a.received == b.received and a.sent == b.sent
+    drift = run_path(str(HERE / "drift.py"))
+    drift["audit"](a)
+    drift["audit"](b)
     # Launches, covered launches, comparisons, returns, covered returns, max remote ticks.
     expected = {151: (409, 88, 287, 509, 99, 16), 157: (408, 90, 368, 432, 93, 24),
                 781: (408, 62, 77, 284, 49, 2)}
