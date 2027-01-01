@@ -205,3 +205,8 @@ def test_future_after_the_next_crossing():
 def test_arbitrary_opening_and_local_balance():
     path = HERE / "tidal_shape/reply_area/three/balance.py"
     run_path(str(path))["check"]()
+
+
+def test_three_nested_returns():
+    path = HERE / "tidal_shape/reply_area/three/echo/read.py"
+    run_path(str(path))["check"]()
