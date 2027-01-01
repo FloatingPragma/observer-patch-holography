@@ -30,6 +30,26 @@ def test_transfer_to_other_source_and_slow_branch():
     }
 
 
+def test_extra_turns_transfer_and_separate_equal_marks():
+    cadence = run_path(str(HERE / "cadence.py"))
+    assert cadence["check"](timing=False) == {
+        "runs": 64, "X": 2480, "Y": 4896, "active": 3784, "miss": 3592, "witness": 1,
+    }
+
+
+def test_extra_arrivals_are_detected_from_order_alone():
+    cadence = run_path(str(HERE / "cadence.py"))
+    for pair, first in [(bytes([4, 5]), 1), (bytes([5, 4]), 2)]:
+        ordinary = pair * 129
+        start, extra, counts = cadence["bursts"](ordinary, [0, 1, 2], 1, 2)
+        assert start == first and not extra and cadence["width"](first, counts) == 0
+        wrong = pair * 32 + bytes([4]) + pair * 97
+        _, extra, counts = cadence["bursts"](wrong, [0, 1, 2], 1, 2)
+        assert extra == [33]
+        with pytest.raises(AssertionError):
+            cadence["width"](first, counts)
+
+
 def test_a_clock_charging_for_each_issue_cannot_hide_a_third_issue():
     gap = run_path(str(HERE / "gap.py"))
     # Independent example. No receipt 3 in these repeated synthetic intervals.

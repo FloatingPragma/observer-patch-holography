@@ -50,6 +50,8 @@ After P deposit 99 the first schedule gives the longer wait. After 115 the secon
 
 ## Comparing the waits without synchronizing clocks
 
+There is a short test within F's book. On the first placement the last stretch of both waits, from the final P deposit to the issue to Y, reads 450. On the second it reads 51. If the two matching stretches take equal times within a run, the difference of the waits is exactly the P arrival interval from 99 to 100 on the first schedule and minus the interval from 115 to 116 on the second. This needs no clock at Y. The equal durations remain an assumption. In particular the 63 intervals from P receipt 93 to 156 at F span four, five and six local operations 24, 36 and three times respectively on each schedule.
+
 At F start a wait with P deposit k and stop at the next issue to Y. On the first schedule the wait after 99 crosses deposit 100. The wait after 115 ends before 116. On the second schedule these comparisons reverse. This order test uses only F's book. With strictly positive local gaps, each long wait exceeds the local interval to the next P receipt and each short wait is smaller than its corresponding interval.
 
 A stronger inference needs a rate premise. Suppose the P launches are steady, and that equal increments of Y's decoded scale correspond to equal durations. Allow the two rates and origins to differ. Suppose each of the two links has stable travel time in this run. Use the P period as unit. Then the dates **at F** are
@@ -129,6 +131,10 @@ These are comparisons on existing releases. They share the code, the calibration
 During full funding P pays each branch once in a triple. It has already received H's previous close. The leaf can return earlier information to its relay. The check would fail if such a return displaced the predicted mark, if a relay fell behind P or if H's sequence changed. The rule concerns these preparations and this interval.
 
 The three timing assignments above, including the [local clock at F](MEMORY.md), also fit all **5,615,711** matched deliveries across these 288 releases. On the slow branch X takes the leaf's timing assignment. This tests the same arrival comparison across two different paths. The actual elapsed time between arrivals remains undetermined.
+
+## What if P pays extra turns?
+
+The [extra-turn comparison](CADENCE.md) predicts all 7,376 marks across X and Y from the ordinary calibration after correcting for surplus payments. The two leaves can receive the same mark at different times. Four local gaps fix the order under a stated flight comparison. Even two independently chosen steady rates cannot account for the arrivals at F on the active releases.
 
 ## Replay
 
