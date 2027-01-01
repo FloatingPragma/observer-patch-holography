@@ -18,12 +18,13 @@ EXPECTED = {0: (3754, 3838, 4194), 3: (3742, 3987, 4039)}
 SKIP, N = 512, 12110
 
 
-def contacts(row):
+def contacts(row, inlet=7):
     ids = row["sites"]
     n = len(ids)
     assert n == dict(work=12, short=15, long=16)[row["kind"]]
     assert len(set(ids)) == n and row["sink"] not in ids
-    edges = {(i, u) for i, u in enumerate(PARENTS[: n - 1], 1)}
+    parents = PARENTS[:11] + (inlet,) + PARENTS[12:]
+    edges = {(i, u) for i, u in enumerate(parents[: n - 1], 1)}
     doors = [[(ids + [row["sink"]]).index(u) for u in ds] for ds in row["doors"]]
     slots = [
         {ids.index(u): 3 + j for j, u in enumerate(ds) if u >= 0}
@@ -37,8 +38,8 @@ def contacts(row):
     return doors, slots
 
 
-def settle(row, chart, stock, hands, lane, tapes):
-    """Compare every local word. Check for overlap before each entry into 7."""
+def settle(row, chart, stock, hands, lane, tapes, inlet=7):
+    """Compare every local word. Check for overlap before each entry."""
     ids = row["sites"]
     n = len(ids)
     doors, slots = chart
@@ -63,8 +64,10 @@ def settle(row, chart, stock, hands, lane, tapes):
                 stock[j] += 1
                 if j != n:
                     paid[j].append(slots[j][i])
-                if i == 12 and j == 7:
+                if i == 12 and j == inlet:
                     arrivals += 1
+                    if "phase" in row and arrivals > SKIP:
+                        assert not old
                     overlap += old > 0
         for j, order in paid.items():
             logs[j].extend(sorted(order))
@@ -165,15 +168,48 @@ def measure(tour, doors, b):
     return (singles, pairs, triple), sum(n * log(k) for k, n in sizes.items()) / N
 
 
-def survey(row, grids):
-    chart = contacts(row)
+def cleared_prefix(logs, chart, inlet, extra):
+    """Recover the first cut even if the opening grant overlaps early trips."""
+    doors, slots = chart
+    remaining = [0] * 12
+    remaining[7] = extra
+    remaining[inlet] += SKIP
+    # Count the prefix of issues spent at clearance. The next entrance
+    # has not arrived. Every departure consumes one grant or one receipt.
+    sends = [iter(v for v in tape if v < 3) for tape in logs[:12]]
+    incomes = [Counter() for _ in range(12)]
+    incomes[inlet][slots[inlet][12]] = SKIP
+    issued = [[] for _ in range(12)]
+    while any(remaining):
+        i = next(u for u, n in enumerate(remaining) if n)
+        k = next(sends[i])
+        issued[i].append(k)
+        remaining[i] -= 1
+        j = doors[i][k]
+        if j < 12:
+            remaining[j] += 1
+            incomes[j][slots[j][i]] += 1
+    it, last = [], []
+    for tape, out, inc in zip(logs[:12], issued, incomes, strict=True):
+        k = len(out) + inc.total()
+        assert [v for v in tape[:k] if v < 3] == out
+        assert Counter(v for v in tape[:k] if v >= 3) == inc
+        last.append(out[-1])
+        it.append(iter(tape[k:]))
+    return it, last
+
+
+def paths(row, inlet, length):
+    chart = contacts(row, inlet)
     doors, slots = chart
     logs = [bytes.fromhex(b) for b in row["words"]]
     m = 900000 if row["kind"] == "long" else 60000
     budget = [0] * (len(doors) - 1) + [m]
+    if "phase" in row:
+        budget[-1], budget[7] = 100000, row["phase"]
     assert row["stock"] == [x + 1 for x in budget]
-    _, _, entries, bad = settle(row, chart, budget, row["first"], 0, logs)
-    assert entries == logs[7].count(slots[7][12])
+    _, _, entries, bad = settle(row, chart, budget, row["first"], 0, logs, inlet)
+    assert entries == logs[inlet].count(slots[inlet][12])
     print(
         row["level"],
         row["priority"],
@@ -185,23 +221,27 @@ def survey(row, grids):
         flush=True,
     )
     if row["kind"] == "short":
-        return entries, bad
-    assert not bad and entries > SKIP + N
+        return entries, bad, doors, [], []
+    assert (not bad or "phase" in row) and entries > SKIP + length
     # This decoder receives no service numbers, no grant times and no
     # previous last-door state. Read all twelve journals sequentially.
     it = [iter(tape) for tape in logs[:12]]
     last = [None] * 12
     tour = []
     visits = []
-    for j in range(entries):
-        if SKIP <= j < SKIP + N:
+    start = 0
+    if "phase" in row:
+        it, last = cleared_prefix(logs, chart, inlet, row["phase"])
+        start = SKIP
+    for j in range(start, entries):
+        if SKIP <= j < SKIP + length:
             assert None not in last
             tour.append(tuple(last))
-        elif j == SKIP + N:
-            assert tuple(last) == tour[0] and len(set(tour)) == N
+        elif j == SKIP + length:
+            assert tuple(last) == tour[0] and len(set(tour)) == length
         visited = set()
         sent = heard = 0
-        i, v = 12, 7
+        i, v = 12, inlet
         while v < 12:
             visited.add(v)
             receipt = next(it[v])
@@ -213,9 +253,16 @@ def survey(row, grids):
             i, v = v, doors[v][last[v]]
             if i == 3 and v == 0:
                 sent += 1
-        if SKIP <= j < SKIP + N:
+        if SKIP <= j < SKIP + length:
             visits.append((visited, sent, heard))
     assert all(next(x, None) is None for x in it)
+    return entries, bad, doors, tour, visits
+
+
+def survey(row, grids):
+    entries, bad, doors, tour, visits = paths(row, 7, N)
+    if row["kind"] == "short":
+        return entries, bad
     CLOCK["shifted"](doors, tour, visits)
     ent = {}
     for b in CENTRES:

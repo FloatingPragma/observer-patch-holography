@@ -34,10 +34,10 @@ def openings(doors):
     return set(prefixes)
 
 
-def advance(doors, state):
+def advance(doors, state, inlet=7):
     """Follow one separated payment, starting just after the last issues."""
     hand = list(state)
-    v = 7
+    v = inlet
     while v != -1:
         hand[v] = (hand[v] + 1) % 3
         v = doors[v][hand[v]]

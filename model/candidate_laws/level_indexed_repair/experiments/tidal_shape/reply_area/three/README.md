@@ -2,6 +2,8 @@
 
 **2a and 2b · OPH-15 and OW-26.** How much can two neighbours deduce before anyone pays to measure distances? X and Y compare their own receipt patterns. Given the contacts at the inlet, they recover the response to separate purchases at six stations. Their local work surveys give equal volumes. At Y the next comparison leaves more uncertainty about the last issue and gives a smaller [enclosing surface](SURFACE.md). All three neighbours of each centre are working observers.
 
+**[Follow-up with the input on the other side](TRANSFER.md)** · The local journals now calibrate the inlet. The entropy comparison depends on which entrances the observers sample.
+
 [Plan before acquisition](PLAN.md) · [Local test proposed after acquisition](LOCAL.md) · [Books](books.json.gz) · [Native comparison](acquire.py) · [Reader](read.py)
 
 ## Who saw what?

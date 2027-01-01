@@ -96,6 +96,7 @@ def joint(x, y):
 def response(r):
     # Eliminate the passive branches. A unit at an outer station sends
     # r[j] to the centre, plus a local response on its own diagonal.
+    r = {i: r[i] for i in (1, 2, 6, 8)}
     a, b = 3 - r[1] - r[2], 3 - r[6] - r[8]
     den = a * b - 1
     central = {(0, 0): b, (3, 3): a, (0, 3): 1, (3, 0): 1}
