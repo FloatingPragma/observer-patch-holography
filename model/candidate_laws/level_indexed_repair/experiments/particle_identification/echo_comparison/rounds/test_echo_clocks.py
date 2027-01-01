@@ -15,6 +15,10 @@ def test_pilot_return():
     run_path(str(HERE / "forks" / "pilot" / "read.py"))["audit"]()
 
 
+def test_uninterrupted_reference():
+    run_path(str(HERE / "forks" / "pilot" / "check_free.py"))["audit"]()
+
+
 def test_shifted_contact_breaks_signed_paths():
     """Rotating the receiving ordinals by one preserves counts but breaks closure."""
     import pytest

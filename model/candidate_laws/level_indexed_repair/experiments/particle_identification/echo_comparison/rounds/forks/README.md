@@ -151,6 +151,16 @@ comparison since its two branches have equal counts. Every forced sign
 must agree with that assignment. This order test cannot select a
 physical clock. The interval comparison at 215 uses a separate reader.
 
+In fact branch equality in payment counts is guaranteed here. The
+two issues leave together, and each single receipt followed by a
+single issue advances one opportunity. Reunion with two issues
+requires the same intake. Thus both arms occupy the very same
+opportunities. The rank restricts the proposed transferable costs.
+It gives no independent evidence for their transfer. Give each
+opportunity any positive duration. This preserves every reunion
+and lets disjoint stretches such as $X$ and $Y$ have any positive
+ratio unless one also imposes a transfer rule.
+
 ## Replay
 
 Run **python -IBS read.py** here for the archived records and integer

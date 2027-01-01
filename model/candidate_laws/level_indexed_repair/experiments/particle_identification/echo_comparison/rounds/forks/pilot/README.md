@@ -7,6 +7,10 @@ buyer 174. Both use the same local doors. The result requires an
 extra unit bought at 260. Removing that purchase leaves the report
 at 57 in both cases. Proper time and the final law remain open.
 
+The [uninterrupted release](FREE.md) now produces the second
+signal with only opening purchases. A reference-only control
+shows why the first payer matters too.
+
 ## What was measured?
 
 Use [the same single purchases](../README.md) on separate copies.
