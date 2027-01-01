@@ -6,6 +6,8 @@
 
 Both sides of one remain possible, even if the stationary comparison C also keeps its settings. Two nearby readers U and V cannot both keep theirs. These are bounds on possible dates. Proper time and the final law remain open.
 
+[The dispatch comparison](dispatch/README.md) measures the waits in local credits. It tests what an additional reading within B’s gap or a common flight duration could decide.
+
 ## Which readings are compared?
 
 Use the [train archive](../circuit_train.json.gz) on bounded Level 202, rotation one, decreasing priority. Keep C on. The four words place two pairs in consecutive phases around the circuit. They were chosen for this analysis after acquisition. A is 65180, B is 65155, C is 65266, U is 65158 and V is 65157. Each subscript counts receipts in that reader’s own book.

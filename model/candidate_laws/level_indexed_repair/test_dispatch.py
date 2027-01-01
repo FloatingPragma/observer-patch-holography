@@ -1,0 +1,67 @@
+"""The dispatch experiment keeps issue order separate from elapsed time."""
+from fractions import Fraction
+import json
+from pathlib import Path
+from runpy import run_path
+import subprocess
+import sys
+
+
+HERE = Path(__file__).parent / 'experiments'
+LEVEL4 = HERE / 'common_readings/dispatch'
+LEVEL202 = HERE / 'collective_current/phase_transport/paired_clock/period_bounds/dispatch'
+
+
+def test_held_reply():
+    # Only the prefix of three other readers, physically cut before Ada pays.
+    code = """
+import json, sys
+sys.path.insert(0, '.')
+from prefix import acquire, earlier
+bank = acquire(1477)
+spec = json.load(open('prefix.json'))[0]
+words = {int(u): iter(bank.words(int(u))[:n]) for u, n in spec['cut'].items()}
+p = earlier(bank.a, words, int(bank.words(0)[0] & 7))
+assert p['predictions'] == [2439] and p['launch'] == 2437
+assert bank.front[1, 2434] < 2437 <= bank.front[1, 2435]
+assert bank.front[0, 2437] < 2436 <= bank.front[0, 2438]
+"""
+    subprocess.run([sys.executable, '-IB', '-c', code], cwd=LEVEL4, check=True)
+
+
+def test_recorded_controls():
+    rows = json.loads((LEVEL4 / 'results.json').read_text())
+    assert len(rows) == 3
+    for r in rows:
+        assert len(r['cases']) == 9
+        for p in r['cases'].values():
+            assert p['possible'] == p['completed'] == [p['receipt']]
+            assert p['full_group'] != p['receipt']
+        total, _, immediate, complete = r['rank_counts']['three']
+        assert immediate == complete == total
+    extra = [v for p, v in rows[0]['window'].items() if p != '7']
+    assert sum(v['calls'] for v in extra) == 26608
+    assert sum(v['beyond_window'] for v in extra) == 104
+    assert sum(sum(v['intervening'].values()) for v in extra) == 909886
+    assert all(v['final_credit'] == 0 for v in extra)
+    assert len(rows[0]['indirect']) == 42
+    assert len(rows[0]['direct_misses']) == 6
+    held = json.loads((LEVEL4 / 'prefix.json').read_text())[3:]
+    assert [sum(len(p['predictions']) == n for p in held) for n in range(3)] == [6, 8, 2]
+
+
+def test_period_ratios():
+    check = run_path(str(LEVEL202 / 'dispatch.py'))['check']
+    ratios = check()
+    assert ratios['books'] == (Fraction(5, 6), Fraction(11, 9))
+    assert ratios['both late'] == (Fraction(7, 8), Fraction(15, 13))
+
+
+def test_flight_bounds():
+    assert run_path(str(LEVEL202 / 'flight.py'))['check']() == 226
+    run_path(str(LEVEL202 / 'all_periods.py'))['check']()
+    count, bounds = run_path(str(LEVEL202 / 'all_contacts.py'))['check']()
+    assert count == 8436
+    assert bounds[2, 2, 2] == bounds[1, 1, 4] == Fraction(1, 72)
+    assert bounds[4, 1, 1] == bounds[1, 4, 1] == Fraction(1, 96)
+    run_path(str(LEVEL202 / 'waiting.py'))['check']()
