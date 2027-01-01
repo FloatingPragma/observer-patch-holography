@@ -51,3 +51,8 @@ def test_later_continuations_constrain_the_original_reply():
         (F(1024, 4353), F(1024, 4351)),
         (F(8192, 38921), F(8192, 38903)),
         (F(20449280, 20480009), F(20449280, 20479991))])
+
+
+def test_first_shot_in_a_fully_occupied_word():
+    lab = run_path(str(HERE / "turns/relay/occupied/read.py"))
+    assert lab["check"]() == (110812, 73)

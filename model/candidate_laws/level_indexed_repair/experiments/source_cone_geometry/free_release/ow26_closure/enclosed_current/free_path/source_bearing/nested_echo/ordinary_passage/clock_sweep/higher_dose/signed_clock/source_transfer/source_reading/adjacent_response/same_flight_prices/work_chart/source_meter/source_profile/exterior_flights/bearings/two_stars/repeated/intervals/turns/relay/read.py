@@ -15,7 +15,7 @@ N = 64
 GRIDS = [(17, (0, 1, 3, 12, 13, 15)), (19, (0, 1, 3, 13, 14, 16))]
 
 
-def replay(panel, arm):
+def replay(panel, arm, amount=1):
     """Independently clear each prefix from the recorded stock, hands and local cuts."""
     row = panel[arm]
     roster = {int(k): v for k, v in panel["roster"].items()}
@@ -62,7 +62,7 @@ def replay(panel, arm):
             assert advance()
         assert list(words[7]) == [5] and not words[16]
     if arm != "control":
-        grant({7: 1})
+        grant({7: amount})
     assert advance() and list(words[16]) == [3]
     assert advance() and len(words[16]) == 2
     if arm != "free":

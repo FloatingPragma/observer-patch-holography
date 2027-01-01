@@ -179,3 +179,7 @@ A [longer continuation](continuation/README.md) now excludes
 the uneven clock's extra turn even with refitted rates. It gives
 a separate argument independent of the choice of grid for clocks
 that work on all finite extensions.
+
+A [second unit at 7](occupied/README.md) puts both launch and
+return inside a complete turn at 7. The comparison with 16 can
+now use local ratios of durations even when turn costs vary.
