@@ -4,6 +4,8 @@
 
 This restriction concerns observers outside the two source stations. U and V each have an [opening record](../../../../../../../../../../engine.py) containing their own labels. Pooling those two records reveals both answers immediately. The distinction matters when specifying who can perform a measurement.
 
+**A second measurement.** Two such pairs give a [relative sign at fixed counts](trine/README.md). In that experiment every setting starts from the same opening, and the choice is written by paid contacts.
+
 ## Choosing the question
 
 Start U and V with one unit each, facing each other. Give U label mask 3 or 7 for bit x=0 or 1. Give V mask 5 or 7 for bit y=0 or 1. These masks and the absence of earlier pages are supplied opening choices. The rest of the system is empty. The two stations make no payment on their own.

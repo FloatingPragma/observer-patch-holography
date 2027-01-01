@@ -93,3 +93,8 @@ def test_repeated_drive():
     assert readings["WWP"][1:] == ((20, 12, 4), (9, 3, 9))
     assert readings["WPW"][1:] == ((20, 12, 4), (9, 9, 9))
     assert readings["ZZP"][1:] == ((4, 12, 20), (9, 3, 9))
+
+
+def test_exterior_sign_switch():
+    result = run_path(str(PEER / "choice" / "trine" / "read.py"))["check"]()
+    assert result == (15, 12, F(3, 4))
