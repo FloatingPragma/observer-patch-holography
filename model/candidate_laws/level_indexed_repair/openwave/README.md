@@ -8,6 +8,8 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**Does one work area balance the entropy (OW-26)?** [Every positive budget](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/BUDGETS.md) fails on at least one of two changes at fixed work volume. [A registered payment](../openRSI/community/paired/EXPOSURE.md) determines an independent slope on two other placements. The proper-area response remains open.
+
 **Can 131 predict another observer’s later reading (OW-26 and OW-27)?** [At credit 110](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/REMOTE.md) two partners suffice on 90 purchases and three on 113. The records establish the order of the two readings. Their elapsed time remains open.
 
 **Can one partner time both spans at 69 (OW-26 and OW-27)?** [The report from 50](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/FIFTY.md) matches all 120 forced short ratios and misses all 113 forced long ratios. The timing assumption still needs an independent check.

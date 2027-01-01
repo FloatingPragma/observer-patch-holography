@@ -156,6 +156,8 @@ def main():
     run("community/phase_cuts.py")
     run("community/forecast.py")
     run("community/buyer.py")
+    run("community/paired/exposure.py")
+    run("../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/budgets.py")
     run("community/paired/weights.py")
     run("community/paired/exterior.py")
     run("community/late/weights.py")
