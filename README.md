@@ -74,6 +74,31 @@ expansion rate of 66.79 km/s/Mpc and an age of 13.92 billion years.
 [The comparisons](docs/EMPIRICAL_STATUS.md#the-cosmos-from-the-size-of-the-screen)
 show why we study level 202 and where it conflicts with other measurements.
 
+## Spacetime is not a container that observers inhabit
+
+This is one of the main facts OPH demonstrates. Physics usually starts with a
+spacetime and puts observers in it, like tenants in a house that would stand
+there empty. In OPH you can read the whole program and find no house. It loads a
+list of who neighbours whom, and each cell works with what it holds and what it
+has written down. The [rule](model/candidate_laws/level_indexed_repair/SPEC.md)
+contains no coordinates, no distances and no clock that all cells share.
+
+Observers have only their records. Whenever they compare them, they find the
+same order of cause and effect. That order holds no duration, no distance, no
+dimension and no curvature. Spacetime is how observers describe it, each from
+its own point of view and on its own clock. A family tree works the same way: it
+says who descends from whom, and nobody lives inside it.
+
+The description can be as rich as the one in the textbooks. Under their stated
+conditions, the theorems below take observers from their records to light cones,
+three directions of space and Einstein’s equation. General relativity stays
+right, as an account of what observers measure and agree on. On the repair law a
+curved spacetime fits the shared order, and so do other geometries. Finding the
+ruler and the clock that single out ours is work in progress.
+[The shared order](#one-history-from-many-observers) ·
+[Space and time](#space-and-time) · [Gravity](#gravity) ·
+[In everyday words](https://floatingpragma.ai/faq/is-spacetime-a-container/)
+
 ## What OPH claims
 
 **One local rule must account for everything the observers can measure.**

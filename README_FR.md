@@ -78,6 +78,35 @@ reconstruction ΛCDM attribue alors un taux d’expansion de 66,79 km/s/Mpc et u
 montrent pourquoi nous étudions le niveau 202 et où il entre en conflit avec
 d’autres mesures.
 
+## L’espace-temps n’est pas un contenant que les observateurs habitent
+
+C’est l’un des principaux faits que démontre OPH. La physique part d’ordinaire
+d’un espace-temps et y place des observateurs, comme les locataires d’une maison
+qui resterait debout sans eux. Dans OPH, on peut lire tout le programme sans y
+trouver de maison. Il charge une liste qui dit quelle cellule est voisine de
+quelle autre, et chaque cellule travaille avec ce qu’elle détient et ce qu’elle a
+noté. La [règle](model/candidate_laws/level_indexed_repair/SPEC.md) ne contient
+ni coordonnées, ni distances, ni horloge commune à toutes les cellules.
+
+Ce que les observateurs possèdent, ce sont des registres. Chaque fois qu’ils les
+comparent, ils trouvent le même ordre de causes et d’effets. Cet ordre ne contient
+ni durée, ni distance, ni dimension, ni courbure. L’espace-temps est la façon dont
+les observateurs le décrivent, chacun de son point de vue et sur sa propre
+horloge. Un arbre généalogique fonctionne de la même façon : il dit qui descend de
+qui, et personne n’habite dedans.
+
+Cette description peut être aussi riche que celle des manuels. Sous leurs
+conditions énoncées, les théorèmes ci-dessous mènent les observateurs de leurs
+registres aux cônes de lumière, aux trois directions d’espace et à l’équation
+d’Einstein. La relativité générale reste juste, comme compte rendu de ce que les
+observateurs mesurent et de ce sur quoi ils s’accordent. Sur la loi de réparation,
+un espace-temps courbe s’ajuste à l’ordre partagé, et d’autres géométries aussi.
+Trouver la règle graduée et l’horloge qui désignent la nôtre est un travail en
+cours.
+[L’ordre partagé](#une-seule-histoire-pour-de-nombreux-observateurs) ·
+[Espace et temps](#espace-et-temps) · [Gravitation](#gravitation) ·
+[En mots de tous les jours (en anglais)](https://floatingpragma.ai/faq/is-spacetime-a-container/)
+
 ## Ce que revendique OPH
 
 **Une seule règle locale doit rendre compte de tout ce que les observateurs
