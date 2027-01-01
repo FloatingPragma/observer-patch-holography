@@ -1,5 +1,6 @@
 """Verify the frozen level-indexed pulse, motion and interval comparisons."""
 
+from collections import defaultdict
 from fractions import Fraction
 from itertools import product
 from pathlib import Path
@@ -219,3 +220,214 @@ def test_first_route_payments(key, late):
 def test_routes_on_the_ordinary_front():
     ordinary = runpy.run_path(str(HERE / "ordinary.py"))
     assert ordinary["check"]() == ([6, 18, 42, 90, 186, 378], (41, 755, 754))
+
+
+def test_opposite_beacon_orders_and_flat_reporting_delay():
+    flash = runpy.run_path(str(HERE / "triangle.py"))
+    for key, homes, spans in [
+        ("3", (1502, 1470, 1854, 2462, 1886, 2526), ((23, 24), (24, 23), (23, 24))),
+        ("reverse", (1502, 1470, 1854, 2462, 1886, 2526), ((24, 23), (23, 24), (24, 23))),
+        ("202", (570, 748, 1326, 1604, 2414, 2426), ((24, 24), (24, 23), (23, 22))),
+    ]:
+        assert flash["check"](key) == (homes, spans, (Fraction(299, 49900), 61773))
+        # Verify the bound using exact squares, with a different scale
+        # and a positive but much tighter margin than in the main witness.
+        data = flash["panel"](key)
+        dates = flash["arrivals"](data)
+        assert flash["construction"](data, dates, scale=Fraction(86602, 100000),
+                                     delay=Fraction(72, 1000), radius=200000)[0] > 0
+        # Even with no finite-radius penalty, 0.0717 cannot reach the limit.
+        assert (7-Fraction(717, 10000))**2 > 48
+        assert (7-Fraction(718, 10000))**2 < 48
+        with pytest.raises(AssertionError):
+            flash["construction"](data, dates, scale=Fraction(866025, 1000000),
+                                  delay=Fraction(717, 10000), radius=2000000)
+    assert flash["check"]("thin") is None
+
+
+@pytest.mark.parametrize("key", ("4", "3", "reverse", "202"))
+def test_static_clock_forecast_and_date_constraints(key):
+    dates = runpy.run_path(str(HERE / "ring_dates.py"))
+    ring = dates["R"]
+    assert ring["check"](key) == dict(
+        calibration=2144, outside=135126, band=9188, implied=197940,
+        paths=44494, absences=50308, violations=0, hex_errors=0, enrolled_dates=759, third=61)
+    assert dates["audit"](ring["labels"](ring["source"](key))) == (775, 787)
+    if key == "4":
+        assert ring["check"]("thin") is None
+        # The two sums in the bound must have the same endpoints,
+        # regardless of how the local clocks vary between readings.
+        for mark in range(15):
+            assert sum((i+8 == mark)-(i == mark) for i in range(7)) == sum(
+                (i+7 == mark)-(i == mark) for i in range(8))
+        assert Fraction(101, 100)**2 < Fraction(49, 48) < Fraction(1011, 1000)**2
+
+
+def test_level_four_forward_paths():
+    """Independently carry each individual mark forward through the saved books."""
+    ring = runpy.run_path(str(HERE / "ring.py"))
+    data = ring["source"]("4")
+    points = ring["labels"](data)
+    sends, receipts, out = defaultdict(list), defaultdict(list), defaultdict(list)
+    marks = {}
+    for address, (neighbours, order, words) in data["books"].items():
+        u = int(address)
+        arrivals = [0]
+        for i, byte in enumerate(bytes.fromhex(words), 1):
+            slot = byte % 8
+            if slot < 3:
+                sends[u, neighbours[slot]].append((i, byte >> 3))
+            else:
+                receipts[order[slot-3], u].append((i, byte >> 3))
+                arrivals.append(i)
+        if u in points:
+            marks[u] = arrivals[::3][:15]
+            assert len(marks[u]) == 15
+    for (u, v), calls in sends.items():
+        for (i, first), (j, second) in zip(calls, receipts[u, v]):
+            assert first == second
+            out[u].append((i, v, j))
+    for calls in out.values():
+        calls.sort(reverse=True)
+
+    for u, (x, y) in points.items():
+        for mark, start in enumerate(marks[u]):
+            pending = [u]
+            seen = {u: start}
+            for a in pending:
+                for i, b, j in out[a]:
+                    if i <= seen[a]:
+                        break
+                    if j < seen.get(b, 121):
+                        seen[b] = j
+                        pending.append(b)
+            for v, (r, s) in points.items():
+                delay = (abs(x-r)+abs(y-s)+abs(x+y-r-s))//2
+                for n in range(mark, 15):
+                    assert (seen.get(v, 121) <= marks[v][n]) == (n-mark >= delay)
+
+
+def test_comoving_premises_and_positive_curvature_bound():
+    optical = runpy.run_path(str(HERE / "optical.py"))
+    for key, centre, corners in [
+        ("4", 612, (52, 4, 1548, 1620, 900, 972)),
+        ("3", 2302, (1502, 1470, 2462, 2526, 1886, 1854)),
+        ("reverse", 2302, (1502, 1470, 2462, 2526, 1886, 1854)),
+        ("202", 1338, (570, 748, 1604, 2426, 2414, 1326)),
+    ]:
+        assert optical["check"](key) == (centre, corners, {4: 264, 7: 96})
+    assert optical["check"]("thin") is None
+    # Even the weaker twice-iterated adjacent ratio suffices at q=1.
+    b = Fraction(7, 8)
+    t = (b/(2-b))**2
+    assert b*b*(1+t)**2 > 1+t+t*t
+    # Check the sharper bound, including the displayed decimal, exactly.
+    for q in (1, Fraction(10011, 10000)):
+        ell = (b/q)**2
+        assert ell**2-6*ell+4 < 0
+    assert b**4-6*b*b+4 == Fraction(-31, 4096)
+
+
+def test_equal_first_span_and_different_second_spans():
+    from math import log
+    # Numerically integrate the three proposed comoving clocks, independently
+    # of the closed-form integral. All three are strictly positive.
+    def span(a, begin, n=4096):
+        return 7*sum(a(begin+7*(i+0.5)/n) for i in range(n))/n
+    for scale, second in [(lambda t: 1, 7), (lambda t: log(2)*2**(t/7), 14),
+                          (lambda t: log(3)*3**(t/7)/2, 21)]:
+        assert abs(span(scale, 0)-7) < 1e-7
+        assert abs(span(scale, 7)-second) < 1e-7
+
+
+def test_all_expansion_count_bounds():
+    counter = runpy.run_path(str(HERE / "optical_counts.py"))
+    totals = []
+    for key in ("4", "3", "reverse", "202"):
+        result = counter["check"](key)
+        assert len(result) == 6
+        totals.extend(counter["bounds"](rows) for rows in result.values())
+        if key == "4":
+            assert result[52] == ((1053, 1045, 1038, 990, 1066, 1103),
+                                  *((156, 156, 159, 142, 163, 173),)*3)
+            assert counter["bounds"](result[52]) == (3159, 478, Fraction(495, 71),
+                                                     Fraction(1621, 7939))
+    assert max(r[2] for r in totals) == Fraction(1026, 127) < 10
+    assert min(r[3] for r in totals) > Fraction(14, 100)
+    assert counter["check"]("thin") is None
+    assert Fraction(3159, 478) < (1+Fraction(877, 1000))**3
+    assert Fraction(3159, 4780) < 1-Fraction(36, 5)/Fraction(461, 100)**2
+
+
+def test_overlapping_diamond_weights():
+    def height(t, a, b):
+        return max(0, min(t-a, b-t))
+    # All four functions are affine between successive knots. Check the
+    # decomposition there and on a finer grid with a varying density.
+    volumes = [0]*4
+    for i in range(12*17+1):
+        t = Fraction(i, 17)
+        h = [height(t, a, b) for a, b in ((0, 12), (0, 6), (3, 9), (6, 12))]
+        assert h[0] == h[1]+2*h[2]+h[3]
+        for j, r in enumerate(h):
+            volumes[j] += (1+(i % 7)**4)*r**3
+    assert volumes[0] >= volumes[1]+8*volumes[2]+volumes[3]
+
+
+def test_round_sphere_at_both_diameter_ranges():
+    census = runpy.run_path(str(HERE / "optical_counts.py"))
+    errors = census["round_errors"]
+    table = census["check"]("4", census["ROUND"])
+    assert set(table) == {52, 4, 1548, 1620, 900, 972}
+    for u, vectors in table.items():
+        counts = tuple(sum(v[3:]) for v in vectors)
+        assert min(errors(counts)) > 0
+        if u == 52:
+            assert counts == (168, 35, 35, 35, 3959, 1897, 1897, 718)
+            assert errors(counts) == (Fraction(883, 8471), Fraction(1, 9))
+            assert min(errors(counts)) > Fraction(104, 1000)
+            assert all(min(errors(slot)) > 0 for slot in zip(*vectors, strict=True))
+
+
+def test_receiver_52_count_from_two_independent_cuts():
+    # Build lower and upper book positions by passing thresholds along
+    # complete matched payments. No masks or recursive ancestry calls.
+    from bisect import bisect_left, bisect_right
+    data = runpy.run_path(str(HERE / "ring.py"))["source"]("4")
+    sends, receives = defaultdict(list), defaultdict(list)
+    arrivals = defaultdict(list)
+    for address, (near, order, words) in data["books"].items():
+        u = int(address)
+        for k, byte in enumerate(bytes.fromhex(words), 1):
+            slot = byte % 8
+            if slot < 3:
+                sends[u, near[slot]].append(k)
+            else:
+                receives[order[slot-3], u].append(k)
+                arrivals[u].append(k)
+    out, back = defaultdict(list), defaultdict(list)
+    for (u, v), calls in sends.items():
+        for i, j in zip(calls, receives[u, v]):
+            out[u].append((i, v, j))
+            back[v].append((-j, u, -i))
+
+    def thresholds(edges, pos):
+        todo = [52]
+        start = {52: pos}
+        for u in todo:
+            for i, v, j in edges[u]:
+                if i >= start[u] and j < start.get(v, 121):
+                    start[v] = j
+                    todo.append(v)
+        return start
+
+    for a, b, count in [
+        (1, 13, 3159), (1, 7, 478), (4, 10, 478), (7, 13, 478),
+        (1, 5, 168), (1, 3, 35), (2, 4, 35), (3, 5, 35),
+        (1, 14, 3959), (1, 11, 1897), (4, 14, 1897), (4, 11, 718),
+    ]:
+        lo = thresholds(out, arrivals[52][3*a-1])
+        hi = thresholds(back, -arrivals[52][3*b-1])
+        total = sum(bisect_right(arrivals[u], -hi[u])-bisect_left(arrivals[u], lo[u])
+                    for u in lo.keys() & hi.keys() if lo[u] <= -hi[u])
+        assert total-2 == count
