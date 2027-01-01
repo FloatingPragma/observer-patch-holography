@@ -51,3 +51,7 @@ def test_local_work_sky_and_reference_transfer():
 def test_reciprocal_launch_calibration():
     source = HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/reciprocal.py"
     run_path(str(source))["check"]()
+
+
+def test_tidal_shape_and_two_opposed_pilots():
+    run_path(str(HERE/"tidal_shape/replay.py"))["check"]()
