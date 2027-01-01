@@ -13,6 +13,8 @@ the modular flow on an interval retains its hypotheses.
 [Original books](books.json.gz) · [New receipts](third.json.gz)
 · [Replay](third.py) · [Native acquisition](third_native.py)
 
+[Separate weights by gateway](TARIFFS.md) pass on receipts in these runs. [One extra relay](GATEWAYS.md) rules out a common conversion at every issue. [Pair 80](TRANSFER_CLOCK.md) tests the receipt comparison on a longer train.
+
 ## What the observers signed
 
 Start with the [twenty pairs](README.md), pay 33 once (A), then

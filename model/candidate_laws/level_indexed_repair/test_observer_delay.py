@@ -43,6 +43,11 @@ def test_identical_sender_history_and_receiver_wait_bound():
     run_path(str(ARRIVAL / "fifth.py"))["check"]()
 
 
+def test_gateway_clocks_on_the_same_paths():
+    for name in ("gateways.py", "tariffs.py", "transfer_clock.py", "full_clock.py"):
+        run_path(str(RACE / name), run_name="__main__")
+
+
 def test_two_clocks_with_five_comparisons_and_two_followups():
     run_path(str(RACE / "third.py"))["check"]()
 
