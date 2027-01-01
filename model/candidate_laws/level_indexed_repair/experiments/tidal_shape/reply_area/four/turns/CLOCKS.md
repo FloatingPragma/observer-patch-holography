@@ -1,0 +1,7 @@
+# Can B and D reconstruct the drive from incoming payments alone?
+
+**2a and 2b · After the turn test, before reading the two intake totals.** The turn comparison passed. A schedule with one ordinary tour and one with many can share all entrance frequencies. Repeats have one local supplementary grant at B and two at D. These add to stock without appearing in either reader’s incoming journal.
+
+Hide the orientation, A's entire record and the commands. Supply only the matched experiment boundaries at clearance, the aperture family and calibration from an ordinary circuit. Write $s$ for the number of ordinary circuits and $h$ for all supplementary repeats. I predict that B receipts minus twice D receipts give $18s$ at A = U and $-21s$ at A = W. Use the sign to recover the orientation, then recover $h$ from D. Predict the number $55s+h$ of P entrances at A, A’s total receipts and all receipts at C. Check against the full signed journals on the three native schedules and on the independent control with nine sweeps and the volume changed. Test the two closer settings by composition. Check that mistaking a grant for a receipt changes the forecast.
+
+Check also the total response of the terminal matrix to **all** inputs, including supplementary grants. For total turns $t$, form $J=3t_D+t_W+2t_U-6t_B$. On the measured drives it must vanish. With the weighted terminal matrix I expect $J=2h(1/K-1)$ for its D conversion $K$, regardless of the position of A. The coefficients sum to zero. A common affine conversion cannot repair a discrepancy.
