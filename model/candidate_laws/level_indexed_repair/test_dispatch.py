@@ -94,3 +94,18 @@ def test_projected_intake_clock():
 
 def test_memory_needed_on_driven_and_free_clocks():
     assert run_path(str(LEVEL202 / 'memory.py'))['check']() == 8090
+
+
+def test_neighbours_predict_n():
+    base = LEVEL202 / 'exterior_clock'
+    assert run_path(str(base / 'check.py'))['check']() == 8090
+    run_path(str(base / 'pair.py'))['check']()
+
+
+def test_swapped_tours():
+    check = run_path(str(LEVEL202 / 'paired_tours/check.py'))['check']
+    total, changes, ab, ba = check()
+    assert (total, changes) == (9218, (41, 33, 41, 30))
+    assert ab[0][33363969][1] == (292, 339, 340)
+    assert ba[0][33363969][1] == (292, 311, 312)
+    assert ab[1] == ba[1]

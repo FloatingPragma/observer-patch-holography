@@ -94,3 +94,12 @@ rule out extending that clock to every reader.
 [Seven earlier codes](MEMORY.md) are necessary and sufficient for a
 positive clock of the stated kind on N’s driven intervals. Y and Z
 constrain its next reading when two receipts arrive consecutively.
+
+## Which comparisons transfer to the driven laboratory?
+
+On two [balanced walks](paired_tours/README.md), three neighbours predict
+N’s next reply and both measured correlations together. Exchanging two
+circuits preserves P and Z’s whole operation books while reversing the
+duration comparison forced by equal fourteen-receipt windows at N.
+[Two finished books](exterior_clock/PAIR.md) including W can recover
+their paid positions at each cut.
