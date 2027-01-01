@@ -64,9 +64,12 @@ def alternatives(dates, paid, reciprocal):
         assert delays[3, 8] == 400 + (change if reciprocal else 0)
 
 
-def witness(books, paid, delay, gap, anchor=None):
+def witness(books, paid, delay, gap, anchor=None, *, lead=None):
     # Each issue has one variable. A linked receipt uses the same variable
     # plus delay. Relax the adjacent inequalities within each local book.
+    # Optional stricter test in spacing.py. All sponsor issues get dates.
+    # The translation by 6000 keeps the lower-bound search nonnegative.
+    period = 1000 if lead is None else 3000
     offsets = [0]
     for b in books:
         offsets.append(offsets[-1] + len(b))
@@ -80,9 +83,13 @@ def witness(books, paid, delay, gap, anchor=None):
         for i, x in enumerate(b):
             if x < 3:
                 p = offsets[u] + i
-                if x == 2 and u in (0, 7):
+                if u in (0, 7) and (x == 2 or lead is not None):
                     turn += 1
-                    fixed[p] = times[p] = turn * 1000 - (500 if u else 0)
+                    if lead is None:
+                        value = turn * 1000 - (500 if u else 0)
+                    else:
+                        value = 6000 + turn * 1000 - (lead - 1000 if u else 0)
+                    fixed[p] = times[p] = value
                 line.append((p, 0))
             else:
                 r, v, s = next(receipts)
@@ -116,7 +123,7 @@ def witness(books, paid, delay, gap, anchor=None):
         assert all(line[r] - dates[v][s] == delay for r, v, s in paid[u])
     assert all(times[k] == value for k, value in fixed.items())
     if anchor:
-        assert dates[4][c + 1] == bt + 1000 + delay
+        assert dates[4][c + 1] == bt + period + delay
     return dates
 
 
