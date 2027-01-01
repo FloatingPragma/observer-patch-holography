@@ -17,7 +17,7 @@ R = run_path(str(HERE.parent / "protocol.py"))
 F, C = APP["F"], APP["C"]
 
 
-def release(a, ids, sites, key, reverse):
+def release(a, ids, sites, key, reverse, *, second_y=False):
     p, h, d, s, x, f, y = sites
     stock = np.zeros_like(a.stock)
     for u in sites:
@@ -31,6 +31,9 @@ def release(a, ids, sites, key, reverse):
     )
     size = int(key[-1])
     plan = R["grants"](sites, key[:-1])
+    if second_y:
+        assert key[:-1] == "E30" and plan[32] == {y: 1}
+        plan[32][y] = 2
     reserve = Counter()
     for amounts in plan.values():
         reserve.update({ids[u]: v for u, v in amounts.items()})
@@ -71,14 +74,14 @@ def release(a, ids, sites, key, reverse):
     return chart, dict(words=words, loss=loss, marks=marks, bills=bills)
 
 
-def acquire(keys):
+def acquire(keys, *, second_y=False):
     base, ids, _ = F["OPT"]["DRIVE"]["mount"](5, 1, "flight", "V-first")
     for sites in APP["SITES"]:
         a, lookup = F["REG"]["register"](base, ids, readers=(sites[4], sites[1]))
         lab = dict(sites=sites, chart={}, runs={})
         for key in keys:
             for reverse in (False, True):
-                chart, run = release(a, lookup, sites, key, reverse)
+                chart, run = release(a, lookup, sites, key, reverse, second_y=second_y)
                 for u, v in chart.items():
                     assert lab["chart"].setdefault(u, v) == v
                 assert lab["runs"].setdefault(key, run) == run

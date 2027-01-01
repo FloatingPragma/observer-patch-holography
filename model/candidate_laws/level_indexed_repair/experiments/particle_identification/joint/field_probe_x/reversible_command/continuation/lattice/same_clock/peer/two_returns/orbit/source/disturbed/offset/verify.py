@@ -9,7 +9,7 @@ R = run_path(str(HERE.parent / "protocol.py"))
 PURCHASE = run_path(str(HERE.parents[3] / "read.py"))["purchase"]
 
 
-def replay(lab, chart, key):
+def replay(lab, chart, key, *, second_y=False):
     """Use F's own P receipts to trigger funding. Return non-sink payments."""
     p, h, d, s, x, f, y = sites = lab["sites"]
     readers = (x, h)
@@ -26,6 +26,9 @@ def replay(lab, chart, key):
     known = {u: Counter() for u in readers}
     marks = {u: [] for u in readers}
     plan = R["grants"](sites, key)
+    if second_y:
+        assert key == "E30"
+        plan[32] = {y: 2}
     funded = Counter()
     extra = 0
     clock = Counter()
@@ -91,7 +94,7 @@ def replay(lab, chart, key):
 
     assert clock[p] >= 104 and not plan and extra == size
     fast = {"E30": (0, 1), "G43": (1, 0), "J33": (1, 1)}[key]
-    assert (funded[f], funded[y]) == fast
+    assert (funded[f], funded[y]) == (fast[0], fast[1] + int(second_y))
     assert (funded[s], funded[x]) == (int(key[2]), int(key[1]) - int(key[2]))
     assert run["marks"] == [marks[u] for u in readers]
     assert run["words"] == {str(u): w.hex() for u, w in logs.items()}
