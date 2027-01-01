@@ -21,6 +21,19 @@ respectively, for command $c_1 c_2$. Each strip distinguishes all eight residues
 * **One bit per strip.** Write 1 for three clicks and 0 for one in the first four comparisons, using the original thresholds. If W retains $a,b,c$, then $a\oplus b=c_1$ and $b\oplus c=c_2$ even with unknown $q$. The bit $c$ returns to $a$ after 11. W can still compare $a$ and $b$ by its 50th receipt from V and read $c$ by its 82nd. This uses retained entries in W's book. No delivery of an extra copy has been assumed.
 * **Full label.** Use the formula to tabulate possible answers at 13, 14, 45 and 78. All 32 tuples are distinct on each placement. Among all $\binom{48}3=17\,296$ triples the best distinguishes 31. With adaptive observation start at 13. In the first four dates of the next strip try each date in order, keeping the first whose every possible answer admits a separating date in the first four of the last strip. Choose that final date after reading the middle answer. The replay constructs the tree from 00 alone given the shift rule and verifies its leaves against all commands. No two chronological choices among the 48 dates suffice, by exhaustive partition on the first answer and all possible second dates. These minima count individual $X_t$ queries in these strips. Each uses two consecutive marks.
 
+## Did W reverse a record?
+
+No. The [reference law](../../../SPEC.md#observer-notebooks-and-agreement) appends payments. A later payment can bring a derived reading back to an earlier value. It cannot remove the intervening entries from W's book. This concerns one continuing history. Restarting a saved preparation gives a separate trial.
+
+For example, W at 663001 with opening $q=0$ can compute the following readings by its 18th, 50th and 82nd receipts from V at 663006. Each tuple gives the four advances used for that click count.
+
+| Command | By 18 | By 50 | By 82 | Click counts |
+|---|---|---|---|---|
+| Neither pulse | (0,5,2,1) | (0,5,2,1) | (0,5,2,1) | 1, 1, 1 |
+| Both pulses | (0,5,2,1) | (2,0,4,2) | (5,3,1,0) | 1, 3, 1 |
+
+Keeping only the last click count loses the distinction. W can still point to the three clicks in the middle. Even the last four raw advances distinguish the two releases at this opening. The experiment makes no claim that a physical operation can erase an original receipt.
+
 ## Does a late choice avoid the phase bound?
 
 [The exact argument](../../../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/live/outside/COUNTS.md) asks for a joint question. Here is the quantitative version with a separate recipient. Suppose a recipient gets a durable bit distinguishing two phase settings **before** a later observer can choose an arm detector or a recombiner. If the bit remains readable on the arm choice, the common data are the recipient's bit and the arm reply on that choice. No joint access to the recombiner and the arm detector is needed.

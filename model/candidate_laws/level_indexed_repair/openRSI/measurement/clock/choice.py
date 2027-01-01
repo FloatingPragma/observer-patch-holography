@@ -117,6 +117,20 @@ def test(w, data):
         assert score in (1, 3)
         return int(score == 3)
 
+    if w == 663001:
+        initial = (0, 5, 2, 1)
+        for cmd, expected in (
+            ("00", (initial,) * 3),
+            ("11", (initial, (2, 0, 4, 2), (5, 3, 1, 0))),
+        ):
+            x = data[0, cmd][1]
+            assert tuple(tuple(x[b + i] for i in range(4)) for b in WINDOWS) == expected
+            assert tuple(1 + 2 * high(x, b) for b in WINDOWS) == (
+                1,
+                3 if cmd == "11" else 1,
+                1,
+            )
+
     fixed = (13, 14, 45, 78)
     lookup = {tuple(x[t] for t in fixed): label for label, x in forecast.items()}
     assert len(lookup) == 32

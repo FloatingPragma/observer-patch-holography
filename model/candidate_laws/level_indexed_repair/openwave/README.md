@@ -1,5 +1,11 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can the two balanced sources be distinguished (OW-03)?** [The first two V readers](../openRSI/measurement/clock/SEPARATE.md) achieve the full instruction limit with a comparison of their local records. [Six preparations](../openRSI/measurement/clock/SIX.md) test whether the detector menu of a quantum calibration predicts extra information. The enrollment and report pooling are supplied.
+
+**What changes when the reply moves within the intake (OW-27)?** [One of two placements](../openRSI/switch/BEATS.md) excludes a uniform duration for each reader’s receipts. On that placement two prefixes and a common period assumption predict 18 of 24 later dates.
+
+**Can observer 18 measure a launch by the three work directions (OW-26/27)?** [The momentum balance](../openRSI/switch/RECOIL.md) fails by over 70% of the sum of the three magnitudes. [Balanced products](../openRSI/switch/COLLISION.md) would give an independent optical test on the stated static branch.
+
 **How does 215 test the wait at 170 (OW-27)?** Under the stated time transfers [the receipt gap at 215](../openRSI/switch/WAIT.md) must change or one wait at 170 must depend on direction. A possible additional reporter distinguishes the groups.
 
 **What can one timed station predict (OW-26/27)?** [One timing ratio and two sets of bearings](../openRSI/switch/OBLIQUE.md) predict a remote clock rate in a static spherical reconstruction. [The curved shell test](../openRSI/switch/SHAPE.md) can eliminate an unknown change of scale in the 1502 area prediction. The paths and physical source conversion remain open.
