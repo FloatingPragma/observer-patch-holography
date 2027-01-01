@@ -8,6 +8,8 @@ One release visits all 141 recurrent lists of last issues. On two selections it 
 
 [Two earlier reply bits](CLEAR.md) already mark all visits to 0. On the last payment a report at 25 can distinguish two opposite predictions of the return order.
 
+[One more branch](FORKS.md) gives a control where the relative costs survive but the release misses two thirds of the legal lists.
+
 ## What the observers compare
 
 Keep these Level 2 doors in their original order, with every other outlet routed to the collector X at 640. X writes no book. Use one resident at each home. Only 12 has a plus label and **10,800 extra units**, all present at opening. Let the [ordinary service rule](../../../../../../../../../../../../../../../SPEC.md) clear the bank once.
