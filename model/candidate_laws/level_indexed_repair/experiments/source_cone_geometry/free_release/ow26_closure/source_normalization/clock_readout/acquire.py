@@ -15,10 +15,9 @@ CHART = LAB["RIG"]["chart"]
 TARGET = HERE / "sealed.json.gz"
 
 
-def capture(width, *, probes=17):
+def instruments(rig):
     from continuation import reserve, advance_reserved
 
-    rig = LAB["prepare"](width)
     mesh, loc = rig["mesh"], rig["loc"]
     rim = rig["groups"][-1]
     region = set(sum(rig["groups"], []))
@@ -84,6 +83,12 @@ def capture(width, *, probes=17):
             words={name(u): notes(u, start) for u in watch},
         )
 
+    return visitor, readers, book, seal, roster
+
+
+def capture(width, *, probes=17):
+    rig = LAB["prepare"](width)
+    visitor, readers, book, seal, roster = instruments(rig)
     panel = json.loads(decompress((HERE.parent / "books.json.gz").read_bytes()))
     out = {}
     for key, original in panel["cases"].items():

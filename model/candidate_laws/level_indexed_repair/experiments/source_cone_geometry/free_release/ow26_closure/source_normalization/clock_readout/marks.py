@@ -18,8 +18,7 @@ DATA = read["load"](HERE / "sealed.json.gz")
 OUT = HERE / "reports.json.gz"
 
 
-def collect(width, peer, data=DATA):
-    W = data["visitor"]
+def registration(width, peer, W):
     base = LAB["RIG"]["opening"]
 
     def instrument(*args):
@@ -37,6 +36,12 @@ def collect(width, peer, data=DATA):
         rig = LAB["prepare"](width)
     finally:
         LAB["RIG"]["opening"] = base
+    return rig
+
+
+def collect(width, peer, data=DATA):
+    W = data["visitor"]
+    rig = registration(width, peer, W)
     loc, mesh, fund = rig["loc"], rig["mesh"], rig["fund"]
 
     def tickets(old, bank):
