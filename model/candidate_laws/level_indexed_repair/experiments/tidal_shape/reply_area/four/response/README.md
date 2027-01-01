@@ -4,6 +4,8 @@
 
 A single cyclic counter explains the shifts. The work distances encode the same arithmetic. This result leaves the final law, proper time, a propagating matter field and gravity open.
 
+In the [live experiment](live/README.md) purchases continue while replies are still in flight. Its [two-contact test](live/ECHO.md) uses complete small spheres to predict when an observer can distinguish two settings in ordinary traffic.
+
 ## What the readers compare
 
 Keep the seven working registers, absorbing exits, numbered doors and 5,400 extra units at T. Use both receiving priorities on Level 2 and the two bounded Level 202 placements of the [reference experiment](../PLAN.md). Use both apertures. Call the path U–B–W–D. With D at C this is A–B–C–D. With D at A it is C–B–A–D.
