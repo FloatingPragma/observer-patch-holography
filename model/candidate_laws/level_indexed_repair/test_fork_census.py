@@ -29,3 +29,18 @@ def test_selected_loop(monkeypatch):
 
 def test_two_clocks():
     run_path(str(ENTROPY / "outer.py"))["check"](False)
+
+
+def test_forecasts_from_local_gaps():
+    run_path(str(FORKS / "pulses.py"), run_name="__main__")
+
+
+def test_source_and_restoring_purchases():
+    run_path(str(FORKS / "source" / "read.py"))["check"]()
+
+
+def test_work_and_door_entropy(monkeypatch):
+    path = FORKS / "price.py"
+    monkeypatch.setattr(sys, "argv", [str(path)])
+    run_path(str(path), run_name="__main__")
+    run_path(str(FORKS / "source_price.py"), run_name="__main__")

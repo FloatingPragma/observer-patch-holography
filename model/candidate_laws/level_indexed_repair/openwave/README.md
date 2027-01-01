@@ -90,6 +90,8 @@
 
 **What would 38 have to record for a static line (OW-27 calibration)?** With the [serial intake model](../openRSI/relay_work/SERIAL.md), arrival for entry 10 must precede issue 9 by more than three fine units. Giving collector payments a separate transmitter defeats the bound.
 
+**How much entropy changes at fixed work volume (OW-26 and OW-27 calibration)?** [Observer 129](../openRSI/community/forks/PRICE.md) records a rise of 0.0000566950 nats, or 0.0000283591 given its neighbours' reports. [The source at 58](../openRSI/community/forks/source/README.md) separately selects the census that matches intact work purchases. [38 and 33](../openRSI/community/forks/PULSES.md) predict the same aligned returns at 64. The work ruler, physical clock and gravitational gain still need independent tests. No grade changes.
+
 **Which records give the same volume comparison (OW-26 and OW-27 calibration)?** [64's last two receipts](../openRSI/community/forks/README.md) select the twelve-reader contact frequencies. On the same release the unselected triple counts at 38 and 33 differ by 72. [The entropy deficit](../openRSI/community/forks/THEOREM.md) is a sum of local mutual informations. [Two incoming clocks at 25](../openRSI/shared_entropy/OUTER.md) constrain stationary delivery. Proper area, durations and gravity remain open.
 
 **Which entropy predicts the exit at 33 (OW-26 calibration)?** [Matching three tables](../openRSI/shared_entropy/README.md) fixes the work volume. Equal weights on distinct histories predict more exits through door 1 on a specified route than equal weights on grant orders. Observers 0 and 33 can test this together. The physical ensemble remains open.
