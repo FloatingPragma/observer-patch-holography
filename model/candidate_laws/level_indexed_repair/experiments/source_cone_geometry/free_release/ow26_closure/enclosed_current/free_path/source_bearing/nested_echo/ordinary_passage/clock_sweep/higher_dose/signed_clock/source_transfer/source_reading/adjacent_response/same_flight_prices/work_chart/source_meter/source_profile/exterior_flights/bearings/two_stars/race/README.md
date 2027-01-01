@@ -9,6 +9,8 @@ read the answer agreed. They used different clock numbers.
 · [Signed payments and observer journals](books.json.gz)
 · [Replay](read.py)
 · [Two echoes at 33 constrain the change at 7](DURATIONS.md)
+· [A work angle and a clock bound on the same releases](SIGHT.md)
+· [Two delivery totals at 18](BRACKET.md)
 
 ## What the observers can compare
 
