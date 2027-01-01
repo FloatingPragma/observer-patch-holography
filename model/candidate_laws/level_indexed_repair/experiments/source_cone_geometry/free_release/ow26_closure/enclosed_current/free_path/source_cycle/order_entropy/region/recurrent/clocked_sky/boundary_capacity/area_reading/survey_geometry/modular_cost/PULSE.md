@@ -6,6 +6,8 @@ This same condition, zero returns at the source, is **necessary and sufficient**
 
 [Exact comparison](pulse.py) · [2,268 native experiments](pulse.json.gz) · [What the three leaves can recover](RECEIVERS.md) · [A separate test of successive payments](HISTORY.md)
 
+[One further clock interval at 0](OPENNESS.md) distinguishes the repeated joint records. [Two leaves with dates](CROSSINGS.md) can reconstruct 0 on longer payment streams.
+
 ## What 33 will hear
 
 Use the [four-home aperture](PATHS.md#which-readings-are-shared) at Level 2, seed 2026, reversed priority, with one resident unit per home. On fresh copies install each of the 54 recurrent next-door settings directly, with empty books. Place one native label at the source $C$ and none elsewhere. This is a supplied preparation. No label is added during a run. Clear each unit before admitting another. Home 640 collects without a book. The marks below count payments received by the named observer since the start of that copy.
