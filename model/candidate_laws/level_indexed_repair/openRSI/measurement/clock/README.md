@@ -2,6 +2,7 @@
 
 **2a and 2b · 1 January 2027.** A buyer at 1028 on complete Level 4 or 32674306 on either bounded Level 202 mount reads three signs on arrival. A three-outcome question that fails on one preparation can be answered exactly on two. A different binary question stays out of reach after arbitrarily many repetitions if the buyer keeps the count with the answer and requires the same qubit description of the whole public record.
 
+* [Who can distinguish the balanced sources?](SEPARATE.md) Two local comparisons recover the full guessing limit. [Adding N](SIX.md) tests a five-dimensional fit against that limit.
 * [Which private sign can predict the other question?](DISCLOSURE.md) With V's first sign [refitting every probability](REFIT.md) still leaves an error on the two-question comparison if both balanced preparations share a density.
 * [When can each reader check the other?](AGREEMENT.md) Both confirmations enter F's past by its 43rd receipt from P. Changing the second command preserves every earlier entry in the tested past.
 * [What does W retain?](CHOICE.md) Three adaptive advances recover all 32 labels on each placement. A durable copy gives a test even if a later observer can choose the detector.

@@ -2,6 +2,10 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Which observers can tell the preparations apart?** [Two private comparisons](measurement/clock/SEPARATE.md) separate the balanced Z and M pools. Across six preparations [a five-dimensional fit](measurement/clock/SIX.md) reproduces all the census weights but would allow a detector to beat even the full instructions. Keeping the three guessing limits forces a classical description of this menu.
+
+**Which clocks and bearings survive a comparison?** [P’s receipt dates](switch/BEATS.md) rule out uniform clocks for both observers on one placement and admit them on another. [Observer 18’s work ruler](switch/RECOIL.md) fails the momentum test for a collision that could [calibrate the remote clock](switch/COLLISION.md).
+
 **Can observers test which order is possible?** [Two calibrations](switch/ROUTES.md) characterize finite permutation routes with arbitrary noise in the final label. On an ideal quantum switch, [three pairs of laboratory settings](switch/ORDER.md) separate it from any classical choice of order by at least 0.1 on one of five probabilities. The bound is attained. This is a conditional quantum process theorem.
 
 **How far can a detector see in modular time?** In a [proposed answer to PC-009566](modular_band/README.md), a charged component in one holographic state needs twice the neutral interval. Access to both components restores the shorter threshold. The calculation keeps the geometry fixed.

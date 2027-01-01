@@ -4,6 +4,8 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [P’s reply dates](BEATS.md) | A common period and known reply order predict 18 of 24 withheld dates. | Changing placement allows two uniform clocks on identical one-way reports. |
+| [Three work directions](RECOIL.md) | The paid comparison gives a sharp lower bound on the missing recoil. | The [two-track prediction](COLLISION.md) requires a physically balanced launch. |
 | [A second clock at 215](WAIT.md) | Three transferred durations and two reversed turns fix a sign. | Identical words can conceal a distinction available to an extra reporter. |
 | [Two oblique paths](OBLIQUE.md) | A single timing ratio and bearings fix relative radii and clock rates. | [A curved reference](SHAPE.md) can retain a scale dependence between preparations. |
 | [Relative reports in a quantum switch](ROUTES.md) | Two tests fix the final channel on calibrated routes. | [Five signed and population readings](ORDER.md) distinguish an ideal switch from every ordered mixture. |
