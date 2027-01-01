@@ -1,9 +1,12 @@
 # What stays the same when the observer changes clocks?
 
+**[PC-006464](https://openrsi.foundation/openrsi-physics/commons/p/PC-006464/)** · The [volume switch](VOLUME.md) gives a sector-by-sector answer for coherent scalar signals with specified exposure. [An independent branch record](BRANCH.md) would lose a predicted contrast. [Two channels](SPECTRUM.md) are necessary on generic sectors. This is a supplied quantum cosmology.
+
 **[PC-001069](https://openrsi.foundation/openrsi-physics/commons/p/PC-001069/) · 2a and 2b · 1 January 2027.** A clock change should preserve the probabilities for the same physical question. The following comparisons use separate domains. A substitute clock may discard information required for a particular reading.
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [Opposite light loops](LOOPS.md) | Three radial echoes and three opposite pairs remove spin from a tidal comparison on a single pilot. | Unknown asymmetric relay delays can mimic spin. |
 | [Centred directions](CENTRED.md) | Three local books at 18 bound a kinetic energy ratio if the species transfer. | The same positive incident energy cannot work for both arrivals under those assumptions. |
 | [P’s reply dates](BEATS.md) | A common period and known reply order predict 18 of 24 withheld dates. | Changing placement allows two uniform clocks on identical one-way reports. |
 | [Three work directions](RECOIL.md) | The paid comparison gives a sharp lower bound on the missing recoil. | The [two-track prediction](COLLISION.md) requires a physically balanced launch. |

@@ -2,6 +2,12 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**[PC-006464](https://openrsi.foundation/openrsi-physics/commons/p/PC-006464/)** · [Changing from scalar to volume readings](switch/VOLUME.md) preserves joint probabilities with a common exposure and coherent data. [A separate branch label](switch/BRANCH.md) cannot keep every sharp probability. This result assumes the solvable loop cosmology.
+
+**Can one clock distinguish a rotating array from a tide?** [Opposite light loops](switch/LOOPS.md) give the spin correction from nine returns at release if the relays and propagation are calibrated.
+
+**Can a later comparison change the calibration?** [X's second receipt](measurement/clock/mark/README.md) exposes the parity of three splits. The original payment words remain intact. [Changing who pays first](measurement/clock/mark/ACCESS.md) breaks one mixture equality. A different registration preserves its equality against all exterior feedback. [J's ten reports](measurement/clock/COMPRESSION.md) give a sharp test of which measurements a nine-dimensional description could allow.
+
 **When does one book suffice?** With [three paid reports](measurement/clock/PREFIX.md), J already has the six-cell result on its first new receipt. At 18 [three local purchases](switch/CENTRED.md) test a different reading of the work directions. They constrain the ratio of two incident energies if the same pair of products emerges in each collision.
 
 **Which observers can tell the preparations apart?** [Two private comparisons](measurement/clock/SEPARATE.md) separate the balanced Z and M pools. Across six preparations [a five-dimensional fit](measurement/clock/SIX.md) reproduces all the census weights but would allow a detector to beat even the full instructions. Keeping the three guessing limits forces a classical description of this menu.
