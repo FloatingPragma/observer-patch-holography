@@ -48,6 +48,8 @@
 
 **Can 233 choose between its clocks with separate measurements?** [Seven two-level probes](switch/transit/intake/dial/seven/README.md) suffice for a uniform advantage if they share one winding. At 1/242 turn of uncertainty the phase sets meet. The probe and the calibration are supplied.
 
+**Can 233 tell the trials apart or date receipt 4?** On the same eleven signed payments a [delivered report from 2](switch/transit/intake/dial/marks/README.md) distinguishes A and B at the first receipt. No single remote count gives either minimum clock fraction to within 0.04. [Two returns at 227](switch/transit/intake/dial/relay/README.md) would test the two minimum clocks on B. With an unknown whole number of turns a [calibrated phase probe](switch/transit/intake/dial/phase/README.md) needs exactly 91 parallel uses for a certain choice between the two fractions. This tests which readings a clock must preserve for PC-001069. The independent probe and duration calibration are supplied.
+
 **Can 233 keep the same clock on two identical payment words?** A [freely running three-level clock](switch/transit/intake/dial/LAUNCH.md) needs a frequency span of at least 7/15 turns per reference round if all five normalized dates agree. Keeping the narrow-band answer at 5 raises the minimum to 13/15 and predicts a return ratio above 50/13 at 110 on B.
 
 **What could one newly occupied observer settle?** [Four dates at 233](switch/transit/intake/dial/RECTANGLE.md) give the exact range of two return ratios at 110 under repeatable directed delays. Some alternatives agree even on all 321 dated entries of the 79 new readers. Two proposed readings at 233 separate the narrow and fast clocks.
