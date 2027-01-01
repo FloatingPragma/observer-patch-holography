@@ -36,6 +36,9 @@ def main():
     run("community/path/check.py")
     if not args.offline:
         run("community/path/acquire.py")
+    run("community/equatorial/geo.py")
+    run("community/planes_chords.py")
+    run("community/planes_pair.py")
     run("community/planes.py")
     run("community/bilocal.py")
     run("community/triples.py")

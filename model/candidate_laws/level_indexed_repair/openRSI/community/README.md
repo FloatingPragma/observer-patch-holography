@@ -16,12 +16,13 @@
 
 The preparations differ. Only the three single-release comparisons at R, V and J use a common apparatus, and the pole and entropy tests use different weights. The sequence and filter tests draw on Qingyun Qian's results. The sampling test checks an assumption in Bo Chen's reconstruction.
 
-## Two open questions about Bell experiments
+## Which signs can observers predict?
 
-* [PC-91359](PLANES.md) has a finite local construction up to the CHSH boundary near either principal axis, for a fixed finite list on one side and every direction on the other. The neighborhood depends on that list.
+* [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size.
+* [PC-91359](PLANES.md) has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
 * [PC-11629](BILOCAL.md) has an exact independent-source test for a relay with failures and a proposed experiment with a success threshold of 39/41. A physical trial closing the three loopholes remains open.
 
-These two theorems concern the stated experimental probability tables. The reference law has yet to supply those apparatuses and probabilities.
+These theorems concern the stated experimental probability tables. The reference law has yet to supply those apparatuses and probabilities.
 
 ## Replays
 
@@ -35,6 +36,9 @@ python3 -IBS exterior.py
 python3 -IBS path/check.py
 python3 -IB path/acquire.py
 python3 -IBS identify.py
+python3 -IBS equatorial/geo.py
+python3 -IBS planes_chords.py
+python3 -IBS planes_pair.py
 python3 -IBS planes.py
 python3 -IBS bilocal.py
 python3 -IB order.py

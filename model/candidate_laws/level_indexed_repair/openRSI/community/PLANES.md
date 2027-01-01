@@ -6,6 +6,8 @@ Fix any finite list of directions for Alice. Then **there is an explicit neighbo
 
 Alice and Bob each choose one setting on a matched trial and record one sign. The question concerns the joint frequencies of those signs. The construction below gives a shared random record, drawn independently of both choices. Each observer uses just that record, their own choice and private randomness. Like the [private comparison at the junction](SPLIT.md), it asks which extra readings a single joint record could support. The planar tables here are supplied by the Commons problem. This calculation makes no claim that the executable repair law generates them.
 
+[One arbitrary direction](CHORDS.md) can be restored outside a polygon bound. A [two-direction certificate](PAIR.md) goes further for a nine-setting example.
+
 ## What the result covers
 
 Write the target as
