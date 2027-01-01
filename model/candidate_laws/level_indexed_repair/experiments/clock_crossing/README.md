@@ -9,6 +9,12 @@ station change its unit between runs fails. The
 proper durations and a prediction for a motion detector.
 The final law remains open.
 
+On the [complete Level 0 sphere](common_source/README.md), the last
+two receipt slots suffice to count turns while a neighbour pays on
+every turn. Observer 3 also predicts net spending at two other stations
+and distinguishes two distant buyers with identical receipt totals.
+The comparison loses its guarantee when the supply thins.
+
 ## 1 · What the payments establish
 
 Use the complete Level 1 sphere with one resident per working register
