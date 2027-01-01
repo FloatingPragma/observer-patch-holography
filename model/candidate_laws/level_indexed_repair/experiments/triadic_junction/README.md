@@ -29,6 +29,8 @@ There are two ways to succeed in eight payments without later funding. Give 3 bo
 
 ## 2a · The price of a correct report
 
+**[Follow-up at the same work capacity](return_work/README.md).** The one-grant difference below disappears when the two laboratories also have to agree on all future payment directions. Both spend two grants. On the very same opening two grants at 16 buy 54 payments and different reports at 19 depending on when the second unit arrives.
+
 After each release, test the two readers separately. At clearance neither can pay. One fresh grant at either reader buys a payment to its fixed working neighbour, whether or not the reader got the bit. For the early and late trials even the complete subsequent local door sequences match when the marks are hidden. Thus the price of an ordinary issue misses a difference in information that a receiver can demonstrate.
 
 **Ask 19 for the bit at credit two instead.** Start again with the failed six-payment release from 3 and 5. Leave every unused hand at its first working door, except for the stated setting at 27. The complete payment books of the first release match entry for entry across these settings. Observer 27 had no entry in them. Release a grant at each possible working station on separate copies, with no further interventions through clearance.

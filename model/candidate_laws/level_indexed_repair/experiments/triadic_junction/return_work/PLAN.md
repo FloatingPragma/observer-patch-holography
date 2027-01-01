@@ -1,0 +1,16 @@
+# Which part of the extra grant pays for the report?
+
+**1, 2a and 2b · Follow-up to the [first repair](../README.md#2a--the-price-of-a-correct-report).** Reuse its whole Level 0 records after 3 and 5 each start with an extra unit. At 19's first credit the report is blank. Keep 3's mark as the only private input. Use both its absence and its presence. Let A denote the opening with 27 aimed at 16, B at 36. Price the bit at 19's second credit. After the initial miss admit one unit at 16 on A and two in succession at 16 on B. Clear after each. The archived payments are the starting evidence.
+
+These are finite predictions from the contact survey, the earlier books and exploratory walks. The following native replays check them. The tests are on chosen examples, with no fit to physical energies.
+
+* Match all future payment directions while keeping 19's paid success. Expect a further admission at 27 on A to suffice, with one collection debit each at 33 and 35 across the corrected continuation. Test every next grant. Attempt an exact return to the old doors separately.
+* On the same purchases require future paid marks too. Expect 31 and 36 to retain different marks on a marked trial. Test a grant at 31 and predict 36's next receipt. Predict one grant at 18 on each bank removes the distinction in future payments. Compare with reversing the order of A's grants. Prove lower bounds without restricting the addresses of extra grants.
+* Give each setup exactly two units at 16. Compare one release with two successive releases. Expect the same per-door counts and the same named collection debits, yet opposite results on A at 19's second receipt. A new grant at 19 should let 30 read that contrast. Resolve the threshold by releasing after every committed cut on a single-grant flight. The laboratory supplies this access. Use a blank preparation on separate trials to expose the door at 27 before the test without changing its eventual direction.
+* After matching the working apparatus, try a complete turn at every site using one unit at each of 32 through 37. Charge every admission. Record every collection debit separately. Test the next turn again. Do not return spent units to the account just because a collector received them. Compare all findings under both intake priorities and the reversal of independent visits.
+
+Only the future issue and receipt words are candidates for agreement. Past histories, dated peer reports and absolute clock labels remain accessible distinctions. No identification of grants with physical energy, inter-station distance, colour or a bound particle is assumed.
+
+## Timing and calibration controls
+
+From the surveyed routes, also predict the third door of 27, towards 24. When 27 points to 16 or 24, the second admission at 16 must wait until 5 receives from 8 at its third credit. This occurs after 13 or 15 payments on the first release. Towards 36, 5 receives from 8 at credit two and any split works. A local funding control gives the second unit to 5 itself at that receipt. Expect a miss on the setting towards 36. The nine-payment disclosure of the first door at 27 uses a separate calibration preparation and should return the starting service lane as well as all working doors and balances. Check its forecast on the same continuing bank.
