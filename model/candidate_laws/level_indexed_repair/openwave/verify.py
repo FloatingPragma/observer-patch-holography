@@ -114,6 +114,8 @@ def run():
         "../openRSI/community/phase_cuts.py",
         "../openRSI/community/forecast.py",
         "../openRSI/community/buyer.py",
+        "../openRSI/community/paired/weights.py",
+        "../openRSI/community/paired/predict.py",
         "../openRSI/community/sphere/buyers.py",
         "../openRSI/community/sphere/sharp.py",
         "../openRSI/community/sphere/two.py",
