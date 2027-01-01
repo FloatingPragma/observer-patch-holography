@@ -235,3 +235,8 @@ def test_pilot_receipt_rates():
 def test_hidden_price_prediction():
     path = HERE / "tidal_shape/reply_area/three/echo/hidden/read.py"
     run_path(str(path))["check"]()
+
+
+def test_two_terminal_delay():
+    path = HERE / "tidal_shape/reply_area/three/echo/ranges/read.py"
+    run_path(str(path))["check"]()
