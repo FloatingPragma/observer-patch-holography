@@ -163,3 +163,8 @@ intervals on 16's book.
 Run `python3 -IBS seven_read.py` and, in the native environment,
 `python3 -IB seven.py`. The reconstruction uses the marks on
 separate registrations. No joint access to all pairs is assumed.
+
+[At 29](loop_work/README.md) two trials give 16 the same reply
+while 29 counts zero or one intervening receipt. A separate
+[six-payment comparison](loop_work/BOUND.md) tests the work
+ruler without aligning the observers’ clock origins.
