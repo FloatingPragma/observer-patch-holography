@@ -65,6 +65,8 @@ The faster pattern delivers twice the work in the same interval. **Both deliver 
 
 ## Does shifting one stream amount to waiting?
 
+The [clock and flight test](CLOCK.md) uses the timing team's matched payments on these same placements. Two exact clocks can predict even the missing receipts at the same minimum energy and still disagree by a factor of two about the flight time. An independent reading of two local intervals would distinguish them.
+
 An [eighth grant](pause/README.md) distinguishes a particular common delay from a relative change. The pair returns to its initial pattern in 72 of 72 comparisons at each placement. The delay predicts a shift and misses 63. A smaller delay with extra memory still fits. On the same opening [P's joint reading](reflection/README.md) fails the reflection inequality both on direct H contacts and on all local receipts. These are distinct calibration tests.
 
 ## Replay
