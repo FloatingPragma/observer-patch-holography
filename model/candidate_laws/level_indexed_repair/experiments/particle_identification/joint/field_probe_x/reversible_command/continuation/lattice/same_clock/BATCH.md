@@ -4,6 +4,8 @@
 
 **The proposed clock fails this comparison if W can read a ratio of durations from its own book.** This permits W to use its entire history, with a fresh origin and scale in each trial. A clock that uses additional messages, or a variable wait missing from that book, can evade the test.
 
+**Registration matters.** These runs designate readers 0 and 7. W sees its payment codes. In a [new registration](peer/README.md) N and W also receive one another’s clock marks. W then distinguishes the orders and the identical-record premise above no longer applies.
+
 ## What changed in N’s book
 
 Use the [optical preparation](../README.md) and its ordered grants. Originally each grant cleared before the next. Move one P grant forward within the same WP command. With Z ready to pay N, supply P before that payment. Z and P pay N in recorded priority order. N pays W then P. W and P pay their buyers. This is a controlled batch on the mounted instrument, with the same list of grants, including the recorded resets. The controller replays that list. It no longer needs to detect the clearance of the two separate grants.

@@ -42,7 +42,7 @@ def travel(bank, ids, funds):
     return nxt, words
 
 
-def mounted(width, sense, source, destination):
+def mounted(width, sense, source, destination, *, register=None):
     mesh, ids, starts = OPT["DRIVE"]["mount"](width, sense, source, "V-first")
     stock = mesh.stock.copy()
     hand = mesh.hand.copy()
@@ -57,10 +57,13 @@ def mounted(width, sense, source, destination):
     if destination == N:
         stock[ids[N]] = 0
     mesh = replace(mesh, stock=stock, hand=hand)
+    original_ids = ids
+    if register is not None:
+        mesh, ids = register(mesh, ids)
     initial = LAB["SP"]["Settlement"](mesh).advance()
     funded, bits = travel(initial, ids, starts)
     ref, idsref = OPT["flight"](width, sense, source, destination, assay=False)
-    assert idsref == ids and bits == book(ref)
+    assert idsref == original_ids and bits == book(ref)
     assert funded.hand[ids[X]] == 0
     raw = OPT["DRIVE"]["READ"]["path_of"](bits, starts[0])
     assert raw[-3:] == [OPT["B"], A, destination]

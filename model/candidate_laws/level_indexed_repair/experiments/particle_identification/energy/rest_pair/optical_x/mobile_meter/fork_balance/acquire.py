@@ -18,9 +18,14 @@ W, N, P = CHART["GUIDE"][6:9]
 Z = ASSAY["Z"]
 
 
-def catch(width, sense, exit_site, occupied, stop_numbers=(7, 8)):
+def catch(width, sense, exit_site, occupied, stop_numbers=(7, 8), *, register=None):
     origin = CHART["X"]
-    bank, ids, source = OPTICAL["TRAP"]["mounted"](width, sense, "flight", origin)
+    bank, ids, source = OPTICAL["TRAP"]["mounted"](
+        width, sense, "flight", origin, register=register
+    )
+    if register is not None:
+        # Reserve mark slots for the later guide and commissioning payments.
+        bank.front = np.pad(bank.front, ((0, 0), (0, 128)))
     lab = OPTICAL["Lab"](OPTICAL["clone"](bank, ids), ids)
     bank = lab.b
     preparation = []

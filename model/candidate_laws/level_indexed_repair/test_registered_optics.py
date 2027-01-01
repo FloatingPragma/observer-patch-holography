@@ -1,0 +1,49 @@
+"""Clock messages and predictions by W before a later payment at Z."""
+
+from fractions import Fraction as F
+from pathlib import Path
+from runpy import run_path
+
+PEER = (
+    Path(__file__).parent
+    / "experiments/particle_identification/joint/field_probe_x/reversible_command"
+    "/continuation/lattice/same_clock/peer"
+)
+
+
+def test_identify_changed_receipts():
+    detector = run_path(str(PEER / "detection.py"))
+    assert detector["proof"]()[-2:] == (25, 0)
+    reader = run_path(str(PEER / "read.py"))
+    results = reader["check"]()
+    assert len(results) == 7
+    assert results["records", "changed"] == (1746, 1, 90)
+    for arm, changed in (("base", 0), ("one", 1), ("odd", 8), ("even", 8), ("all", 16)):
+        assert results["later", arm] == (27948, changed, 1440)
+
+
+def test_joint_prediction():
+    answers = run_path(str(PEER / "answers.py"))
+    readings = answers["verify"]()
+    assert set(readings) == {"5/1", "6/-1"}
+    for report in readings.values():
+        assert report == (
+            (1, F(7, 16), F(49, 256)),
+            2304,
+            (1, F(1, 16), F(1, 256)),
+            1440,
+        )
+
+
+def test_restoring_lengths():
+    proof = run_path(str(PEER / "probe.py"))["proof"]()
+    assert [proof[n][2][2] for n in (6, 8, 10)] == [0, 0, 8]
+
+
+def test_w_alone():
+    trials = run_path(str(PEER / "read_probe.py"))["check"]()
+    assert trials["records"][0] == 144
+    n, (waiting, paid) = trials["later"]
+    assert n == 2305
+    assert waiting == {0: 1536, 1: 576, 2: 192}
+    assert paid == {33358336: 1536, 33358340: 768}

@@ -49,8 +49,6 @@ def books(ledger, offsets):
 
 
 def native(label, lab, row, ledger, starts, expected):
-    import numpy as np
-
     fix = run_path(str(HERE / "acquire.py"))
     rig = fix["RIG"]
     width, sense = map(int, label.split("/"))
@@ -58,6 +56,16 @@ def native(label, lab, row, ledger, starts, expected):
     base, setup = rig["commissioned"](cut, N)
     assert json.loads(json.dumps(flight)) == lab["flight"]
     assert json.loads(json.dumps(setup)) == lab["preparation"]
+    bank = drive(rig, base, lab, row, ledger, starts, expected)
+    return sha256(
+        bank.words(base.ids[N])[sum(row["offsets"][str(N)]) :].tobytes()
+    ).hexdigest()
+
+
+def drive(rig, base, lab, row, ledger, starts, expected):
+    """Replay grants and check every local word, retaining both native peer histories."""
+    import numpy as np
+
     scope = list(map(int, lab["chart"]))
     space = max(16000, len(ledger) + 100)
     bank = rig["LAB"]["clone"](base.b, base.ids, space=space, roster=scope)
@@ -86,7 +94,7 @@ def native(label, lab, row, ledger, starts, expected):
     assert rig["snapshot"](app) == row["end"]
     actual = {str(u): bank.words(app.ids[u])[start[u] :].tobytes().hex() for u in scope}
     assert actual == expected
-    return sha256(bytes.fromhex(actual[str(N)])).hexdigest()
+    return bank
 
 
 def costs(word):
