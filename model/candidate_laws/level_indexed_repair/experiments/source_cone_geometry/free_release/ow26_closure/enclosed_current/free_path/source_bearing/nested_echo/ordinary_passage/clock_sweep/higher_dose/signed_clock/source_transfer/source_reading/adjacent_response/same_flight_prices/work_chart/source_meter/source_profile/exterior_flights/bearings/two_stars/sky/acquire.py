@@ -54,7 +54,7 @@ def circuit(flight, cycle, buyer, reverse):
     return dict(fills=empty, runs=rows)
 
 
-def collect():
+def collect(bids=(40,720,2880)):
     prior = P["load"](HERE.parent/"books.json.gz")
     cases, roster = {}, {}
 
@@ -74,7 +74,7 @@ def collect():
         rings = [{str(h):circuit(flight,cycle,h,rev) for h in (58,60)} for cycle in CYCLES]
         print(name, rev, int(flight.credit[18]), "rings", flush=True)
         sales = {str(n):{str(h):survey(flight,h,n,rev) for h in HOMES}
-                 for n in (40,720,2880)}
+                 for n in bids}
         row = dict(prefix=prefix, blank=P["suffix"](blank,cut), sales=sales, rings=rings)
         assert cases.setdefault(name,row) == row
         if not roster:
@@ -89,9 +89,10 @@ def collect():
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. --record creates the archive once.")
-    raw = json.dumps(collect(),sort_keys=True,separators=(",",":")).encode()
-    path = HERE/"sky.json.gz"
-    if sys.argv[1:]:
-        with path.open("xb") as f:
-            f.write(gzip.compress(raw,mtime=0))
-    assert gzip.decompress(path.read_bytes()) == raw
+    for name, bids in (("held", (5760,)), ("sky", (40,720,2880))):
+        raw = json.dumps(collect(bids),sort_keys=True,separators=(",",":")).encode()
+        path = HERE/(name+".json.gz")
+        if sys.argv[1:] and name == "held":
+            with path.open("xb") as f:
+                f.write(gzip.compress(raw,mtime=0))
+        assert gzip.decompress(path.read_bytes()) == raw
