@@ -4,6 +4,8 @@
 
 [Prediction for a second grant to Y](PLAN.md) · [Six releases](books.json.gz) · [Clock calculation](clock.py) · [Receipt and price checks](read.py) · [Longer commands](transfer.py) · [Which of Mostaque's clock formulas transfer?](FLOW.md)
 
+**What if H keeps its whole clock?** Between those same two receipts H counts 52 credits on the one-issue copy and 51 on the three-issue copy. The [full credit comparison](modular/README.md) separates the pair and predicts P’s ordinary count on a wider range of commands. [Three measured answers](modular/JOINT.md) test which joint frequencies could calibrate the modular hand.
+
 ## A record can settle one question and leave another open
 
 **Credit to Emad Mostaque.** We use [Results 2 and 3 of his relational method](https://github.com/emad-ii/tfp/blob/38712be438c93e6f91ec6fb443898ebe425bacd3/proof/Edition/RelationalMethod.lean#L11-L96). For each record, keep all admissible histories with those readings. A specific answer follows exactly when the set is nonempty and every member gives that answer. We apply his criterion separately to the reply date, the ordinary count and the extra payments. The balance equations, choices of measurements and tests here are OPH calculations.

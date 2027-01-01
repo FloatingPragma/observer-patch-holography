@@ -4,10 +4,13 @@ from collections import Counter, defaultdict
 from itertools import groupby
 
 
-def replay(lab, chart, key):
+def replay(lab, chart, key, *, sweep=False):
     p, h, d, s, x, f, y = sites = lab["sites"]
     name, burst = key.split("-")
-    assert burst in ("24", "25", "26", "27")
+    if sweep:
+        assert name == "A30" and int(burst) in range(0, 31, 3)
+    else:
+        assert burst in ("24", "25", "26", "27")
     assert name in ("U30", "W43", "B30", "B43") or (
         len(name) == 3 and name[0] == "A" and name[1] in "34" and name[2] in "0123"
     )
