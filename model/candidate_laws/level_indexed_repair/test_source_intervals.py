@@ -149,3 +149,21 @@ def test_second_reply_identity_and_fourth_clock():
         lab["verify"](old[name]["arms"]["early-full"], roster, 1, sign)
     for early in (0, 1):
         lab["verify"](data[name][f"{early}/0/1/1"], roster, early)
+
+
+def test_third_recipient_reads_the_missing_group():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/third.py"))
+    data = lab["purchases"]()
+    assert lab["forecast"](data) == 16
+    reader = lab["R"]
+    old = reader["load"](lab["HERE"].parent / "books.json.gz", reader["T"]["DIGEST"])
+    name = next(iter(old))
+    counts = lab["Counter"]()
+    for key, row in data[name].items():
+        lab["compare"](row, old[name]["roster"], int(key[0]), counts, solve=key in ("1/0/0", "1/1/0"))
+    assert (counts["marks"], counts["gaps"], counts["miss"]) == (608, 600, 124)
+
+
+def test_passive_reports_available_at_16():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/prefix/via_read.py"))
+    assert lab["check"]() == 48
