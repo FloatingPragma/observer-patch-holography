@@ -16,7 +16,7 @@ S, A = P["S"], P["A"]
 step = A["advance_reserved"]
 
 
-def peer_sources():
+def peer_sources(peer=7):
     """Swap the indices of homes 0 and 8, keeping their physical lanes and doors."""
     a = A["prepare"](202, seed=1477)
     idx = np.arange(a.sink+1, dtype=np.int32)
@@ -26,7 +26,7 @@ def peer_sources():
     names = a.names.copy()
     names[0], names[8] = names[8], names[0]
     priority = a.priority[idx]
-    remap = replace(a, names=names, bea=7, sources=[int(idx[u]) for u in a.sources],
+    remap = replace(a, names=names, bea=peer, sources=[int(idx[u]) for u in a.sources],
                     near=idx[a.near[idx]], priority=np.where(priority < 0, -1, idx[priority]),
                     stock=stock[idx], mask=np.zeros_like(stock, dtype=np.uint8),
                     hand=a.hand[idx], active=a.active[idx])
