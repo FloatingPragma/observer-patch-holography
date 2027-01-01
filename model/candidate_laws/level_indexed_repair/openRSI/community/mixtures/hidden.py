@@ -27,11 +27,13 @@ def unit(ext):
     return [13, 0, 0, 15, 0] if ext == U else [15, 0, 0, 13, 0]
 
 
-def service(row, chart, hands, m, dose):
+def service(row, chart, hands, m, dose, *, allocation=None):
     """Use excess units only. Record each half for the finite induction."""
     doors, peers, ext = chart
     hand = hands[:]
-    store = [x * m for x in unit(ext)] + [0]
+    store = [x * m for x in unit(ext)] if allocation is None else list(allocation)
+    funds = sum(store)
+    store.append(0)
     books = [bytearray() for _ in hand]
     admitted = False
     quiet = 0
@@ -62,8 +64,8 @@ def service(row, chart, hands, m, dose):
                 if (u, v) in sent:
                     books[v].append(3 + j)
         quiet = 0 if sent else quiet + 1
-    assert admitted and store == [0] * 5 + [28 * m + dose]
-    if dose == 0:
+    assert admitted and store == [0] * 5 + [funds + dose]
+    if dose == 0 and allocation is None:
         assert hand == hands
         assert [sum(x < 3 for x in b) for b in books] == [
             3 * m * t for t in (6, 3, 3, 6, 2)

@@ -6,6 +6,8 @@ Count receipts among U’s first twelve ordinary entries after priming. There ar
 
 The control is exact. With the purchase withheld, B and W together can have identical complete ordinary books in the two openings, including their priming. That ambiguity can persist for arbitrarily large batches.
 
+[A wider choice of funding](SEVEN.md#why-change-the-experiment) breaks this result. A separate purchase of 27 after clearance removes the need to know the family of splits.
+
 ## The experiment
 
 Use two of the bounded Level 202 [primed placements](../../../experiments/tidal_shape/reply_area/extension/README.md). W knows its placement, its local ports, the inlet priority and where the experiment begins. The laboratory supplies the preparation and the rule for payment. Both inlet priorities work.

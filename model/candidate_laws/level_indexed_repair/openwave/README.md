@@ -10,6 +10,8 @@
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
 
+**Which sampling gives the work section (OW-26)?** [Two exit comparisons](../openRSI/community/mixtures/SELECTION.md) and stationarity checked with 41 report pairs force uniform weights. The shorter tours reproduce the same mean count responses and fail the joint test. [W’s 27-unit purchase](../openRSI/community/mixtures/SEVEN.md) identifies the opening on either tour. The physical area calibration is still open.
+
 **What if W cannot see either grant (OW-26)?** A [purchase triggered by W’s first receipt](../openRSI/community/mixtures/HIDDEN.md) predicts the receipt count at U and selects one of two work areas at fixed reader volume. The count survives the disturbance on these openings. Its physical interpretation remains open.
 
 **What do B and W predict together (OW-26)?** With independently counted grants, [the smallest mixed purchase returning every hand on both charts](../openRSI/community/mixtures/README.md) defeats a relative receipt calibration that fits either source alone. B records 18 in each opening. W records 27 or 30. Turning these counts into elapsed time and a gravitational prediction remains open.
