@@ -32,6 +32,26 @@ $$
 
 Even constant local increments can be relaxed. After subtracting the common contributions, let $P_1,Q_1$ be the positive mean increments between the first two rows and $P_2,Q_2$ those between the last two. The sign follows whenever $P_2/Q_2\ge(21/22)P_1/Q_1$. Indeed the first ratio exceeds $8/7$, so the second exceeds $12/11$. What remains to test physically is that common contribution and the stability of the residual local rates **within** a trial.
 
+## A test that needs no common unit
+
+There is another matched pair on all twelve trials. $B_3\prec A_2$ with the same four prefix lengths, $(30,11,40,44)$. Together with $A_{10}\prec B_{13}$ it requires $8P<10Q$. This gives a test of the constant-increment family using only ratios on each observer’s own clock.
+
+Call the two elapsed intervals between successive rows $a_1,a_2$ at 131 and $b_1,b_2$ at 170. Write $R_A=a_2/a_1$ and $R_B=b_2/b_1$. In comparable units the matched contributions cancel, giving
+
+$$
+a_1-b_1=7P-8Q>0,\qquad
+3(a_2-b_2)-7(a_1-b_1)=4(5Q-4P)>0.
+$$
+
+So $R_A$ is a weighted mean of $R_B$ and a number strictly above $7/3$. In particular **$R_A>\min(R_B,7/3)$**. Neither reader needs the other's conversion to test that inequality.
+
+| Candidate duration at the three stops | Intervals at 131 | Intervals at 170 | Ratio at 131 | Ratio at 170 |
+|---|---|---|---|---|
+| Own receipt ticks | 25, 36 | 20, 33 | 1.44 | 1.65 |
+| [Longest payment path](../returns/peer/relay/contact/README.md#what-the-path-length-measures) between stops | 42, 74 | 40, 78 | 37/21 | 39/20 |
+
+**Both readings fail the inequality on all twelve trials.** The first counts each observer’s native receipts. The second is reconstructed from matched payments, restarting the count at each interval. No constant rescaling of either reading supplies the elapsed intervals of this family. An independent clock could test which account describes its measurements. The duration interpretation of the flight bound remains conditional.
+
 ## A control with one different issue
 
 Compare 0–12 and 0–46. The table agrees, and four further marks at the last row also agree. In separate native registrations 131 receives credits 227 from 50 and 120 from 106. Observer 170 receives 179 from 77 and 216 from 71. Yet the later comparison of the signed histories finds a difference.

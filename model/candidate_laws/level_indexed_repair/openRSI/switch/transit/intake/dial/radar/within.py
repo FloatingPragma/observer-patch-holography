@@ -120,7 +120,26 @@ def signs(row, w, sink):
             latest[event] = marks.get(event, before)
 
 
+def check_ratios(w, row, readings, spans):
+    """Both candidates give RA < RB < 7/3, contradicting the required ordering."""
+    a, b, low, _ = row
+    assert low[1] == 3 and a[1] == b[2] == (30, 11, 40, 44)
+
+    def intervals(index):
+        x, y, z = (r[index] for r in readings)
+        return y - x, z - y
+
+    left, right = intervals(0), intervals(1)
+    assert (left, right) == ((25, 36), (20, 33))
+    path_a = spans(w, 131, 170, (10, 17, 28))
+    path_b = spans(w, 170, 135, (13, 21, 33))
+    assert path_a == (42, 74, 116) and path_b == (40, 78, 118)
+    for (x, y), (s, t) in ((left, right), (path_a[:2], path_b[:2])):
+        assert y * s < t * x and 3 * t < 7 * s
+
+
 def check():
+    spans = run_path(str(HERE.parent / "returns/peer/relay/contact/paths.py"))["spans"]
     earlier = D["archive"]("compared", D["SUMMARY"])
     for group in earlier.values():
         for row in group.values():
@@ -150,6 +169,8 @@ def check():
         assert a[9] == b[12] and a[16] == b[20]
         tied[a[27] == b[32]] += 1
         assert (a[27] == b[32]) == (46 not in pair)
+        if 46 not in pair:
+            check_ratios(w, row, observe(w, marks), spans)
         if 46 in pair:
             signs(row, w, r["sink"])
         if pair in ((0, 12), (0, 46)):
