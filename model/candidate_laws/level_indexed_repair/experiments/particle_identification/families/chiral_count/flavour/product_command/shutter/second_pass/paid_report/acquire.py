@@ -178,9 +178,15 @@ def acquire(radius):
                 assert max(b.stock[: mesh.sink]) <= 1
                 assert b.funding_log == prepared.funding_log
                 final = prefix(b)
+                free = NATIVE["delta"](b, at_close)
+                # Read both the old order and the new answers from one final book.
+                site = str(TARGET)
+                assert final["words"][site] == (
+                    prior[0]["words"][site] + reports[site] + free[site]
+                )
                 cases[f"{name}/{policy}"] = dict(
                     reports=reports,
-                    free=NATIVE["delta"](b, at_close),
+                    free=free,
                     pages=final["pages"],
                     collected=final["collected"],
                 )

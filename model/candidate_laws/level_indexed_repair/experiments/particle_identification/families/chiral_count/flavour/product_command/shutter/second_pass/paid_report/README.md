@@ -29,3 +29,5 @@ Let $p_h$ and $q_h$ be two populations on these six complete prepared histories.
 The joint signal here is fully predicted from ordinary order populations. On these six fixed preparations two labels assigning the same probabilities to the same complete histories remain indistinguishable after every such adaptive readout. This identifies which data a proposed electric phase detector must add: a change in a paid reading at fixed order populations under a common drive, with independent source and detector controls and no order-dependent reporting instruction revealing the drive. A coherent source or an electric minus sign on this product remains unmeasured. [Phase-sensitive two-copy test](../../../../../../../../../openwave/charge/returned_commands/interference/two_copies/repeated_channel/README.md)
 
 Run `python3 -IBS read.py` to match the bilateral payments and reconstruct both populations. Run `python3 -IB acquire.py` with the native simulator environment to reproduce both collars.
+
+[What the surviving order excludes for any later phase test](order_survival/README.md)

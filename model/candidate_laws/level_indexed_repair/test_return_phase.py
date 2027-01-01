@@ -106,3 +106,16 @@ def test_four_operation_bound():
     assert bound["evidence"]() == [5, 2, 0, 1, 5]
     grid, error, _ = bound["certify"]()
     assert grid - error > Fraction(1017, 1000)
+
+
+def test_unrestricted_energy_floor():
+    bound = run_path(str(HERE / "return_phase/energy_dual.py"))
+    assert bound["verify"]() == 922
+
+
+def test_six_priority_predictions():
+    check = run_path(str(HERE / "three_axes/priority.py"))
+    rows = check["forecast"]()
+    assert len(rows) == 6
+    assert len({row[2] for row in rows.values()}) == 1
+    assert {row[1][24] for row in rows.values()} == {24, 27}
