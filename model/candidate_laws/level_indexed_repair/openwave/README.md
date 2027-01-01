@@ -1,5 +1,9 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Which turns can H distinguish (OW-03)?** [A second window six exchanges later](../openRSI/switch/ARMS.md) detects the difference between two controllers on X+ in H’s own book. The turn protocol is supplied. A frequency of free motion remains open.
+
+**What measurement is missing at 12 (OW-27)?** [Two waits after hearing different payers](../openRSI/switch/IMMEDIATE.md) give all six spans under repeatable travel. Even the other 47 immediate waits can leave the duration after receipt 231 undetermined. The archive supplies the order.
+
 **What information survives the receipt cut (OW-03)?** [N can forecast outstanding payments](../openRSI/switch/MEMORY.md) at all nine addresses. [The quantum dimension](../openRSI/switch/TRINE.md) depends on which subsequent commands the description must preserve. This test uses supplied funding and establishes no free oscillation.
 
 **Can the receivers price the missing issue interval (OW-27)?** [Six sends](../openRSI/switch/ISSUES.md) bound it using two calibrated clocks under repeatable delivery. Two enclosures exclude fixed prices per issue and receipt. The calibration and travel times remain open.
