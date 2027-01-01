@@ -90,12 +90,11 @@ def dimension(words):
     return len(table)
 
 
-def check():
+def series():
     more = LAB["archive"](
         HERE / "sixteen.json.gz",
         "2ea35daa3ac54b23ccd3be648afc5ed896d68da3c0b888cac89f03c1783b0722",
     )
-    out = {}
     for base, first, last, extra in zip(*LAB["archives"](), more, strict=True):
         sites = base["sites"]
         chart = {}
@@ -108,6 +107,12 @@ def check():
         records.append(last["runs"]["8"])
         assert set(map(int, extra["runs"])) == set(range(9, 17))
         records.extend(extra["runs"][str(k)] for k in range(9, 17))
+        yield sites, chart, records
+
+
+def check():
+    out = {}
+    for sites, chart, records in series():
         words = []
         for k, run in enumerate(records):
             grants = {2+3*i: sites[5] for i in range(k)}

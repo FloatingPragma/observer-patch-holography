@@ -34,7 +34,7 @@ Assume a closed quantum predictor that answers the two questions sharply from a 
 | Same restriction, including the eighth grant | > 9/4 | 71/16 |
 | [Through sixteen grants](LEVELS.md), including the longer check | > 17/4 | 135/16 |
 
-The last two examples cover the repeated F grants. The [proof](PROOF.md) gives the assumptions and constructions. In particular, a clock with just eight distinguishable positions cannot freely absorb the extra phase as a timing offset. A controller that independently changes an arm remains possible at a much lower clock budget. A classical controller already does this in the [local calculation](../COUNTS.md).
+The last three examples cover the repeated F grants. The [proof](PROOF.md) gives the assumptions and constructions. In particular, a clock with just eight distinguishable positions cannot freely absorb the extra phase as a timing offset. A controller that independently changes an arm remains possible at a much lower clock budget. A classical controller already does this in the [local calculation](../COUNTS.md).
 
 **No energy was inferred from the cost of the grants.** These are restrictions on competing explanations of P's records. An independent upper bound on the energy of the same closed predictor, together with a duration for δ, could separate them. The actual apparatus receives payments. Its records establish neither a closed quantum source nor proper time, and the joint phase alone has a classical explanation.
 
@@ -44,6 +44,10 @@ The last two examples cover the repeated F grants. The [proof](PROOF.md) gives t
 to 136 distinct occupied energies for a sharp predictor using one
 fixed delay. The new records test contacts 57 through 104 on both
 placements. A separate setting still allows a 32-position model.
+
+Asking for [all operations and omissions](GRID.md) excludes a
+delay of one direct flight on all three proposed grids. A finer
+delay still fits both nine-position accounts of the flight time.
 
 ## Replay
 

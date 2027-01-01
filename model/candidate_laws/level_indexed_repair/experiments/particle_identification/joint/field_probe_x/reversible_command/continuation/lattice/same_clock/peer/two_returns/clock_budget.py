@@ -155,12 +155,12 @@ def wait_bound(sites, books, sent, ticks):
     assert 1 / margins[3] == 10
 
 
-def audit(lab, chart, run, arm=None):
+def audit(lab, chart, run, arm=None, *, contacts=104, start=33):
     p, h, _, _, x, _, y = lab["sites"]
     books = {int(u): bytes.fromhex(w) for u, w in run["words"].items()}
     sent, rec = G["match"](chart, books)
     latest, inc, todo = G["project"](books, sent, (p, h, x, y))
-    n = 88 if arm is not None else 104
+    n = 88 if arm is not None else contacts
     ticks = {}
     for u, v in [(p, h), (h, p)]:
         t, starts = local(books[u], u, v, chart, n)
@@ -198,7 +198,7 @@ def audit(lab, chart, run, arm=None):
         size = period // 2
         assert len({size * r // period for r in phase}) == 6
         assert all((size * r) % period == 0 for r in phase)
-        missing(books[p], size, phase, 25 if arm is not None else 33)
+        missing(books[p], size, phase, 25 if arm is not None else start)
         offset = phase[chart[p][0].index(h)] + d - phase[4]
         times = {
             (u, i): period * b + phase[books[u][i - 1]] + offset * (u == h)
