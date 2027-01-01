@@ -4,6 +4,8 @@
 
 [Signed feeder books and purchases](work.gz) · [Core books](../doors.gz) · [Exact checks](read.py) · [Acquisition](acquire.py) · [Identification and controls](IDENTIFY.md) · [Law](../../../../SPEC.md)
 
+[Recover the tree from two counts](CUT.md) · [A single gap tests an extra home](CUT.md#one-more-comparison-rules-out-the-extra-home) · [Predict all the payments below 33](SHARP.md)
+
 ## The source comparison
 
 Use the [extended release and clearance check](../README.md) on level-indexed repair v0.1. The final law has not been found. Keep the thirteen working homes including 1, the four feeding homes $58\to43\to46\to45\to56$ and collector 136. Use Level 2, seed 1492, one resident per working and feeding home, blank labels and 14,000,000 extra units at 58. All seventeen homes stay connected for the later work test.
