@@ -4,6 +4,8 @@
 
 [Eight native circuits](passive.json.gz) · [Path recovery, classification and controls](passive.py) · [Active comparison](LOCAL.md)
 
+[Registered reports](MONITORS.md) give a sharp bracket on the credit clock of 0. [The signed payment paths](PATHS.md) support a different entropy comparison, measured by matching tickets with 0.
+
 ## The same payment on the same clock
 
 Use the Level 2 aperture at seed 2026 with reversed priority. Clear each single grant before admitting the next. Use the [known warm-up](BLIND.md) followed by 864 science purchases. At balance each recurrent opening and buyer occurs four times. At science positions 6, 12 and 18 there begin five-purchase windows, each with next doors 1210 in order 0, 7, 33, 65. The three windows use the orders below in succession. For each window replace just that order by either of the other two, giving six controls.
