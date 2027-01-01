@@ -26,6 +26,8 @@ An observer reading once can save both differences and select one on closing. Wi
 * **C's reports at W.** Blank and direct A have 18 common sequences. Blank and direct B, and blank and donor B, each have five. These exhaust the pairs with different bills, with or without a known origin. In one [transfer test](forecast.py) blank and direct A give identical C reports throughout. W has already issued 23 and 18 payments respectively by receipt seven. The cashiers pay six and five.
 * **The earlier rule.** Sampling C at 1, 17 and 31 worked on all 15 single-grant series. With batches 13, 9 and 11 it gives three right, four wrong and eight missing from its table. With all 33 together it gives two right, three wrong and ten missing. The new comparison was selected after these tests.
 
+Counting each distinct relative report sequence once gives 5,035 sequences. Exactly 20 occur at two prices. On each, the highest issue count before receipt seven at bill five is 18 and the lowest at bill six is 19. A single missed issue at the threshold can change the answer. The method assumes complete receipts and issues.
+
 ## When W knows three stops
 
 Write $N(t)$ for receipts at W after clearance of $t$ units. The [first prediction](PLAN.md) used the earlier paths and the independent purchase. It holds for every subdivision that clears at 13, 22 and 33. At these stops the four triples are $(6,16,31)$, $(7,16,31)$, $(7,16,32)$ and $(7,17,32)$ for bills six down to three.

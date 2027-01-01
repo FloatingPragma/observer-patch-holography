@@ -47,12 +47,12 @@ def possible(panel, key):
             receipts = [m for m, d in enumerate(tape) if d >= 3]
             assert len(receipts) == counts[j] - counts[i]
             assert len(tape) == 2*len(receipts) + j-1-max(0, i-1)
-            bit = None
+            issue_count = None
             if counts[i] < 7 <= counts[j]:
                 past = counts[i] + max(0, i-1)
                 before = 6 - counts[i]
-                bit = past + receipts[before] - before > 18
-            table[i, j] = events, bit
+                issue_count = past + receipts[before] - before
+            table[i, j] = events, issue_count
 
     @cache
     def suffix(i, state):
@@ -60,19 +60,20 @@ def possible(panel, key):
             return 1, {(b"", None)}
         ways, readings = 0, set()
         for j in range(i+1, 34):
-            events, bit = table[i, j]
+            events, issue_count = table[i, j]
             next_state, now = BOOK["carry"](events, state, c, w)
             count, later = suffix(j, next_state)
             ways += count
-            for tail, flag in later:
-                assert flag is None or bit is None
-                readings.add((now + tail, flag if bit is None else bit))
+            for tail, count_at_seven in later:
+                assert count_at_seven is None or issue_count is None
+                reading = count_at_seven if issue_count is None else issue_count
+                readings.add((now + tail, reading))
         assert ways == 1 << (32-i)
         return ways, readings
 
     ways, root = suffix(0, start)
     suffix.cache_clear()
-    assert all(len(r) == counts[-1] and bit is not None for r, bit in root)
+    assert all(len(r) == counts[-1] and count is not None for r, count in root)
     return ways, root
 
 
@@ -92,17 +93,22 @@ def pairs(rows, n):
 
 def check(panel):
     total = 0
-    full, rows = {}, {}
+    full, rows, issues = {}, {}, {}
     for key in panel.runs:
         ways, records = possible(panel, key)
         total += ways
         full[key] = {r for r, _ in records}
-        for r, bit in records:
+        for r, count in records:
+            bit = count > 18
             n = len(r)
             change = r[7]-r[0] if n == 31 else r[31]-r[28]
             assert read_bill(n, change, bit) == panel.bills[key]
             relative = bytes(x-r[0] for x in r)
+            issues.setdefault(relative, {}).setdefault(panel.bills[key], set()).add(count)
             assert rows.setdefault((relative, bit), panel.bills[key]) == panel.bills[key]
+    shared = [record for record in issues.values() if len(record) > 1]
+    assert len(issues) == 5035 and len(shared) == 20
+    assert all(max(v[5]) == 18 and min(v[6]) == 19 for v in shared)
     assert total == 15 * 2**32
     assert sum(map(len, full.values())) == 6387
     assert Counter(rows.values()) == {3: 2549, 4: 2853, 5: 772, 6: 228}
