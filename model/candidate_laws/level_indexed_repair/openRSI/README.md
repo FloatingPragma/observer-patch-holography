@@ -84,6 +84,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**Can fixed gaps give the independent sign probabilities?** [Three reports can](community/spacing/README.md) on the continuing positive-L experiment. Four cannot for any fixed gaps. Requiring a fresh Z probability at every hidden phase costs four supplied bits per independent identically distributed increment.
+
 **Which information belongs to the entropy?** [One adaptive answer from observer 0](community/loop/README.md) reverses the predictive order at 25 and 8 on the same free circuit. Last-payment paths give the work minors. [The cold control](community/loop/SPHERE.md) excludes the joint identification even with directions erased.
 
 **Can the process itself supply the sampling frequencies?** [Five inlets](community/paired/INLETS.md) recover the complete joint survey on eight readers in a single unweighted period. At another inlet [two final reports and a feeder word](community/paired/REGISTRATION.md) reconstruct 865 consecutive comparisons.
