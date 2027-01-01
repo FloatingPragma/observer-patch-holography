@@ -11,6 +11,8 @@
 
 These are separate choices on copies of the same preparation. The table uses the positive L preparation. A single run exposes only the chosen comparison. Each individual reader sees four of each sign in every column. The distinction appears when the readers compare records.
 
+In a [second delivery experiment](share/README.md), one observer makes this comparison on two local receipts. [Changing just one gate](CALIBRATION.md) tests how much the readers can learn about order agreement and which clock assumptions enter the interpretation.
+
 ## Why call this a sign?
 
 In a common positive matrix description that identifies indistinguishable mixtures, the [full table forces two noncommuting directions](PROOF.md). In the basis picked out by Z the two preparations have amplitudes
