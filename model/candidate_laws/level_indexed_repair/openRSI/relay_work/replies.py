@@ -178,6 +178,7 @@ def verify(books, clock, payer, f_first):
         assert gap(W,3,6)-gap(W,3,5)-gap(L,i,19) == 8000+2*alpha
         assert gap(L,15,j)-gap(F,21,23) == 8000+2*beta
         assert gap(L,18,27) == 4*(centre[L][26]-centre[L][17])
+    return tight
 
 
 CYCLE = (38, 23, 10, 3, 8, 21)
@@ -289,6 +290,9 @@ def narrow_offsets(books, payer, dates, clock):
 
 
 def check():
+    booking = run_path(str(HERE / "booking.py"))
+    booking["signs"]()
+    matched = 0
     raw = decompress((HERE / "spans.json.gz").read_bytes())
     assert sha256(raw).hexdigest() == C["SHA"]
     remaining = set(product(permutations((10,38,40)), (0,2,17,100), range(7)))
@@ -298,9 +302,12 @@ def check():
         remaining.remove((row,n,a))
         books, receipts, payer = parse(row, words)
         early = contacts(row, n, books, receipts, payer)
-        verify(books, receipts[W], payer, early)
+        tight = verify(books, receipts[W], payer, early)
+        for p in (0, booking["U"]//2 - 1):
+            matched += booking["line"](books, payer, tight, p)
         totals[early] += 1
     assert not remaining and totals == {False: 84, True: 84}
+    print(matched, "ticket comparisons on two lines with endpoint delays")
     print("168 histories, two circuits, local brackets, static flight triangle")
 
 

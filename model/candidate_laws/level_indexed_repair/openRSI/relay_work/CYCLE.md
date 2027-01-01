@@ -41,6 +41,8 @@ A single measured interval joining a receipt to an issue at a home determines it
 
 ## A test of the spatial interpretation
 
+[Allowing time at dispatch and intake](BOOKING.md) retains both circuit comparisons. In the example below even small hidden delays can restore a line. The follow-up gives the exact thresholds.
+
 Use 20,000 units per uniform receipt gap at 38. At the strict example all transfers take 4,000 units. Keep receipts fixed and advance every issue on 38→23 by one unit. Then do the same on 23→38. These are separate proposed dates for the same signed records. All strict local orders and repeated delays survive.
 
 | Control | Directional difference | Alternating sum |
