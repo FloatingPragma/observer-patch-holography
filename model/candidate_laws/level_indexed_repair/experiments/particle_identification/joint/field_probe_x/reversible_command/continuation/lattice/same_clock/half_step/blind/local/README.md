@@ -2,6 +2,8 @@
 
 **2a and 2b · Driven level-indexed repair v0.1 · Two bounded Level 202 collars.** Yes. N advances two planned grants when it pays W. The sender of N's next receipt identifies which neighbour had the earlier grant. The two paths spend the same amount and reach the same final reading. **When the neighbours release their grants matters.** A second protocol gives them local triggers of their own.
 
+In a [follow-up after settlement](after/README.md), N sends one batch. W can tell whether the two replies coincide on its third receipt.
+
 [Replay N’s inquiry](https://ldc.floatingpragma.ai/?view=openwave&experiment=local-inquiry)
 
 [Native books and tickets](books.json.gz) · [Acquisition](acquire.py) · [Reader](check.py) · [All serial orders during the inquiry](proof.py)

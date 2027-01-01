@@ -50,6 +50,10 @@
 
 **Can 233 choose between its clocks with separate measurements?** [Seven two-level probes](switch/transit/intake/dial/seven/README.md) suffice for a uniform advantage if they share one winding. At 1/242 turn of uncertainty the phase sets meet. The probe and the calibration are supplied.
 
+**Which reports let 131 forecast a reading at 170?** [A third partner](switch/transit/intake/dial/returns/peer/drift/pulses/REMOTE.md) resolves an ambiguity on two additional purchases. The unchanged table passes eight comparisons and leaves fifteen new inputs unanswered.
+
+**Does the report from 50 give 69 a clock?** [Two tests](switch/transit/intake/dial/returns/peer/relay/contact/FIFTY.md) separate the short and long ratios. Four purchases exclude every fixed nonnegative sum of the available gains and local counts.
+
 **Can the same payment counts time every trial?** [An integer comparison](switch/transit/intake/dial/returns/peer/drift/pulses/GAINS.md) rules out one scale at 131 even using every available partner. Four reports suffice for all twelve ratios at the sharp boundary.
 
 **What can 131 know on arrival?** [Three registrations on matched copies](switch/transit/intake/dial/returns/peer/drift/pulses/ARRIVAL.md) recover the proposed dates on 3,275 settings. On two new purchases [one mark from 100](switch/transit/intake/dial/returns/peer/drift/pulses/SPLIT.md) predicts a difference in timing that is invisible in the mutual reports of 131 and 170.
@@ -71,6 +75,10 @@
 **What would two regular clocks predict?** On [two five-buyer releases](switch/transit/intake/dial/returns/peer/drift/pulses/README.md) at least one of the signed changes in delivery time must exceed 8/15 of a period at 131 if the relative rate transfers. [Only 407 interval comparisons](switch/transit/intake/dial/returns/peer/drift/pulses/WEAK.md) give a different limit on six books.
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
+
+**Can 69 predict its next report from 96?** [At the sixteenth intake](switch/transit/intake/dial/returns/peer/relay/contact/COUNTING.md), 69 predicts an increase of four on the next close. All 126 eligible F trials and ten further comparisons agree. Two local counting rules reproduce one feasible timing assignment on 390 trials over short intervals.
+
+**Could the gains from every peer supply a clock?** [Two local sums](switch/transit/intake/dial/returns/peer/relay/contact/INCREMENTS.md) require a 20% error on at least one interval at 69 and one at 96 under the retained delays. The result covers any fixed receipt price nondecreasing in each gain. The same proof works at both observers on 80 purchases.
 
 **How much of the timing prediction survives a new purchase?** [An extra unit at 54](switch/transit/intake/dial/returns/peer/relay/contact/ROUTE.md) confirms all 148 predictions from 170’s returns. The timing equations force both ratios on 112 of 126 eligible trials. On all 126, six clock readings at 69 would predict both intervals at 96. One report from 48 distinguishes purchases where the entire exchange of reports with 96 agrees.
 
