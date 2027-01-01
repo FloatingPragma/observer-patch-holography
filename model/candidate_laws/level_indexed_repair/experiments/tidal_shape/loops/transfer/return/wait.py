@@ -120,6 +120,8 @@ def tally(rows):
     hits = Counter()
     destinations = Counter()
     changed = 0
+    shifts = Counter()
+    comparisons = Counter()
     all_gaps = Counter()
     late = Counter()
     exact = Counter()
@@ -149,6 +151,7 @@ def tally(rows):
         assert observe(opposite, g)[2] == key
         # Check that the receipt-only bound gives exactly the planned mask.
         assert list(forecasts(bound, first, g)) == list(forecasts(empty, incoming, g))
+        later = [i for i, v in enumerate(second, 87) if v == 27]
         for j, k, p in forecasts(bound, first, g):
             eligible.add((a, label))
             if p > 86 + len(incoming):
@@ -160,6 +163,12 @@ def tally(rows):
             e = tighten(incoming, p)
             assert j <= len(key)
             d = key[j - 1]
+            # Same directed ordinal. The first payer in the ordinary copy
+            # is last in its group in the control. Keep the original mask.
+            k2 = later[j - 1]
+            assert k2 == dates[k] and k2 <= d
+            shifts[k2 - k] += 1
+            comparisons[d - k, d - k2] += 1
             assert p <= d <= p + e <= p + 2
             assert dates[p] == d
             hits[e > 0] += 1
@@ -175,6 +184,19 @@ def tally(rows):
     print("Destinations", destinations)
     assert destinations == {31: 2712, 27: 2665, 71: 2632}
     assert changed == 192
+    assert shifts == {0: 166, 1: 127, 2: 90}
+    assert comparisons == {
+        (2, 2): 117,
+        (2, 0): 90,
+        (1, 0): 88,
+        (1, 1): 49,
+        (2, 1): 34,
+        (3, 2): 5,
+    }
+    print(
+        "Same dispatch, receipt waits before and after priority reversal",
+        dict(comparisons),
+    )
     assert not reverse and hits == {False: 250, True: 133}
     print("Reversed", changed, "different incoming tapes. Exact dispatches", dict(hits))
     assert len(eligible) == 75 and len(seen) == 192

@@ -47,6 +47,12 @@ Use the [paired experiment](REVERSE_PLAN.md). Reverse only 46’s intake priorit
 
 This recovers **all 383 dispatch positions**, including the remaining 133, with the 15 absences unchanged. The same argument gives **8,009** later payments at 46, including the tested 383. Of these 2,712 go to 31, 2,665 to 27 and 2,632 to 71. Applying the rule at 27 to the earlier nine paired preparations recovers 306 positions, 201 after keeping only A and B because C repeats A. Finally, reversing the three relay orders together recovers the five local waits in the table on both selected runs.
 
+## Which part of a wait depends on reading order?
+
+Keep the same 383 directed ordinals selected on ordinary priority. Observer 46 first reads 27’s payment at the start of its group. In the reversed copy it reads that payment last. The dispatch count stays fixed. The wait in individual receipts stays the same 166 times, falls by one 127 times and falls by two 90 times. In **178 cases** a positive wait becomes zero. Selecting positive waits again after reversal would hide this effect.
+
+Counting from the close of the arrival group removes this dependence. For the five waits in each column at the top, every arrival is a singleton. The change from two receipts to one on swapping the buyers therefore survives this control. This check uses the reversed records retrospectively.
+
 **Scope.** The opposite reading order requires a controlled copy. The calculation reconstructs the receipt count at dispatch. The five waits use different observers’ units and cannot simply be summed. A gap with no additional receipt can still contain a physical delay. Measuring the duration of those fractions and comparing a second signal remain necessary for a travel time or gravitational interpretation.
 
 **Replay.** Run **python3 -IBS read.py**, **python3 -IBS wait.py** and **python3 -IBS relay.py** here. The [forecast reader](read.py) checks the [120 openings](returns.json.gz), the [wait reader](wait.py) uses the [192 purchases](wait.json.gz) and their [reversed copies](reverse.json.gz), and the [relay reader](relay.py) checks the [three-reader control](relay.json.gz). With simulation dependencies, run [acquire.py](acquire.py) once with no arguments, once with **--wait** and once with **--turn**, then [relay_native.py](relay_native.py). Each compares new measurements against the saved records.

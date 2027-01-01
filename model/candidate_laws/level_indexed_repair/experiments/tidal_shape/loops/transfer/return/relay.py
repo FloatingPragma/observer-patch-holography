@@ -25,6 +25,9 @@ def predict(u, row, ordinary, reversed_book, g):
         k = [i for i, payer in enumerate(first, start + 1) if payer == src][n - 1]
         p = start + 3 * ((out or n) - 1) + rotation.index(dest) + 1 - g
         assert k > start + bound and k <= p
+        # Each named arrival is a singleton, so its receipt index and
+        # the number of later receipts through dispatch are stable.
+        assert dates[k] == k and dates[k - 1] < k
         return dates[p] - k
 
     return sum(counts.values()), wait
