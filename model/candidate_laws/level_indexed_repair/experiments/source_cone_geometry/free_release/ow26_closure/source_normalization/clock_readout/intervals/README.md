@@ -94,6 +94,18 @@ Through probe 23 the two-contact minimum for one group is zero. Through 24 it is
 
 [Grouping by records](source.py) gives a two-contact minimum of 358/9 by receipt number across preparations, 25 by issue number, zero by the issue's absolute position in the signed book and zero by receipt number together with both doors. For B against C, count occurrences separately within each ordered door pair. There are 93 common occurrences. The minimum spread is 14 at two contacts and zero at three.
 
+### When W issues again after a return
+
+The probe 24 bound prices a new launch by its outgoing door even if W has just received a payment. Let W remember the preceding sender on each such relaunch. Keep the two-contact prices elsewhere. This changes 808 of the 1,425 launches across nine turns at W. With this choice **all durations can tie through probe 47**. The sharp minimum spread in one group becomes $112g/5$ through 48 and $42g$ through 75.
+
+A shorter argument works within any one of six preparations (direct AC, direct C, donor B alone, donor B with A or C added directly, and donor BA alone). Write $T(i,j)$ for W's interval on the $j$th excursion of probe $i$. Then
+
+$$
+T(18,1)+T(48,3)-T(24,2)-T(47,1)\ge 34g.
+$$
+
+The first pair contains 10 and 36 contacts. Their turns, including the relaunch at W, cover all turns of the two six-contact trips. One preparation therefore forces a spread of at least $17g$ even if the other preparations have different price tables. This still assumes recurrent step prices within that preparation. The [check](relaunch.py) reads the [witnesses](relaunch.txt) in order of preceding sender (−1 for a fresh launch), then path.
+
 ### How to check a minimum
 
 The [route](witnesses.txt) and [source](source.txt) tables give both directions of the proof. A row starts with a name and a denominator. Before the vertical bar, index and numerator set the price of a step in units of $g$. Omitted prices are one. Step types are sorted address tuples. After the bar are signed integer weights on paths, zero by default. Indices start at zero. The [reader](compare.py) orders routes by length then address tuple. Single preparations follow sorted archive keys. For source comparisons the [pairing procedure](source.py) fixes the order.

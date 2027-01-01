@@ -132,6 +132,10 @@ def certify(problem, line):
     """Match an attainable spread with a sum of within-group differences."""
     name, routes, memory, depth = problem
     rows, columns, groups = matrix(routes, memory, depth)
+    return certify_rows(name, rows, columns, groups, line)
+
+
+def certify_rows(name, rows, columns, groups, line):
     prices, weights = line.split("|")
     label, unit, *entries = prices.split()
     den = int(unit)

@@ -222,6 +222,7 @@ def test_w_source_contrast_and_clock_reports():
     proof["check"]()
     trips = proof["observed"]()
     assert run_path(str(lab / "source.py"))["check"](trips) == [0, 1, 3, 0]
+    run_path(str(lab / "relaunch.py"))["check"]()
     run_path(str(lab / "readout.py"))["check"]()
 
 
