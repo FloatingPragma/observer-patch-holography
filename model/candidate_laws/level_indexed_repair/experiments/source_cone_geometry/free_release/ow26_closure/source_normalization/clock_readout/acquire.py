@@ -15,7 +15,7 @@ CHART = LAB["RIG"]["chart"]
 TARGET = HERE / "sealed.json.gz"
 
 
-def capture(width):
+def capture(width, *, probes=17):
     from continuation import reserve, advance_reserved
 
     rig = LAB["prepare"](width)
@@ -103,7 +103,7 @@ def capture(width):
                 panelread[str(n)] = seal(start, bank, readers[n])
         bank = pulse
         shots = []
-        for _ in range(17):
+        for _ in range(probes):
             nxt = rig["fund"](bank, [visitor])
             shots.append(dict(books=book(bank, nxt), close=seal(bank, nxt, [visitor])))
             bank = nxt
