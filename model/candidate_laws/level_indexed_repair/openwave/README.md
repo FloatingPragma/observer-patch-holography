@@ -1,5 +1,9 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**When does N learn the next pair (OW-03)?** [The first incoming payment](../openRSI/switch/FORECAST.md) beats a reversible prediction. At seven receipts N predicts all the pairs scored by W, P and Z. [Waiting for a selected visit](../openRSI/switch/PREDICTABLE.md) remains an alternative for those counts. The controller supplies the drive.
+
+**What can the returns at 27 tell 12 (OW-27)?** [Six return intervals](../openRSI/switch/RETURNS.md) predict four readings from two distinct references if handling and travel are repeatable. The records leave a common duration offset free.
+
 **Can a change of clock explain the three marks (OW-03)?** [N's receipts](../openRSI/switch/TICKS.md) exclude equilibrium reversibility per receipt on the paired census even with a class of signal-dependent waits. The driven experiment leaves the autonomous phase law open.
 
 **Which part of the delay can the observers identify (OW-27)?** [27 and 12](../openRSI/switch/GAPS.md) constrain the tick variation needed for a constant rate and delay. [Both directions](../experiments/tidal_shape/loops/EXCHANGE.md) rule out uniform spacing of both receipt counts even with variable waits on nine preparations. [Six readers](../openRSI/switch/ALTERNATING.md) can cancel additive local costs. [Eighteen neighbours](../experiments/tidal_shape/loops/HIDDEN.md) recover 272 of 312 arrival positions and 98 of 113 returning marks exactly after a funding change. The first reading is sensitive to receiver priority. The second survives priority reversal. Both still allow variable propagation times.

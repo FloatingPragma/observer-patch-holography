@@ -6,6 +6,8 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [N’s first incoming payment](FORECAST.md) | The previous B and one door beat the reversible prediction. At seven receipts N gets both next readings. | [Selecting a visit by its answer](PREDICTABLE.md) can reproduce certainty. |
+| [Six returns to 27](RETURNS.md) | Five control rounds isolate six intervals at 12 up to one shift and scale. | The response cost can hide a common shift even with known travel time. |
 | [Signal-dependent waiting](TICKS.md) | On the paired tour three marks at 14 and 28 receipts exclude a stationary reversible kernel per receipt. | The programmed stages need not be stationary in receipt time. |
 | [37 deliveries from 27 to 12](GAPS.md) | Two clock spreads have a sharp product threshold. Two purchases test the transfer of three reference dates at each observer. | No tick calibration follows from ordinal matching. |
 | [Two alternating sums](ALTERNATING.md) | The six-station test can tolerate independent changes of scale per preparation and separate station costs. | Door-specific delays can imitate the contrast. |
