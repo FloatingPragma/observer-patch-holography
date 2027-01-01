@@ -1,12 +1,24 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can the readers dispense with a common starting contact (OW-03)?** [D's one incoming payment](../openRSI/community/path/turn/READERS.md#one-earlier-event-at-d) identifies a position in a repeating word. H can find that position independently. The same readings can occur eight purchases apart.
+
+**How late can H signal a turn (OW-03)?** [One delivered difference at P](../openRSI/community/path/turn/GAP.md) suffices for first payments received through contact 85. The controlled turn costs six or eight units. Its start and funding remain supplied.
+
+**Can two trials share a clock calibration (OW-27)?** [Seven returns at 27](../openRSI/community/flights/README.md) predict an ordering of waits at 12 if their durations tie and the round trip transfers. Allowing travel to change can reverse the prediction. The record alone leaves both choices open.
+
+**How much must the intervals vary (OW-27)?** [Observer 5 with 44 and 46](../openRSI/switch/RATIOS.md) forces a spread above 1 + √3 at one clock with constant conversions. Any greater bound works on the eight orders. A physical measurement must separate varying local periods from varying conversion factors.
+
+**Which turns can H distinguish (OW-03)?** [A second window six exchanges later](../openRSI/switch/ARMS.md) detects the difference between two controllers on X+ in H’s own book. The turn protocol is supplied. A frequency of free motion remains open.
+
+**What measurement is missing at 12 (OW-27)?** [Two waits after hearing different payers](../openRSI/switch/IMMEDIATE.md) give all six spans under repeatable travel. Even the other 47 immediate waits can leave the duration after receipt 231 undetermined. The archive supplies the order.
+
 **What information survives the receipt cut (OW-03)?** [N can forecast outstanding payments](../openRSI/switch/MEMORY.md) at all nine addresses. [The quantum dimension](../openRSI/switch/TRINE.md) depends on which subsequent commands the description must preserve. This test uses supplied funding and establishes no free oscillation.
 
 **Can the receivers price the missing issue interval (OW-27)?** [Six sends](../openRSI/switch/ISSUES.md) bound it using two calibrated clocks under repeatable delivery. Two enclosures exclude fixed prices per issue and receipt. The calibration and travel times remain open.
 
 **Can P and Y predict a return at H?** [With F’s whole book hidden](../experiments/tidal_shape/echo_feed/README.md) the prediction holds for all 290 reports, including 33 delayed by one contact. One placement also gives all 133 extra input counts. The unit is a receipt at H.
 
-**Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) bound six intervals. [Three rotated issue pairs](../experiments/tidal_shape/loops/ROTATION.md) give the sum of the gaps under repeatable travel. Their division and the net travel asymmetry remain open. [Two senders at 5](../experiments/tidal_shape/loops/PRICES.md) exclude fixed nonnegative prices for local entries if the timing contrasts repeat.
+**Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) bound six intervals. [Three rotated issue pairs](../experiments/tidal_shape/loops/ROTATION.md) give the sum of the gaps under repeatable travel. Their division and the net travel asymmetry remain open. [Two senders at 5](../experiments/tidal_shape/loops/PRICES.md) exclude fixed nonnegative prices for local entries if the timing contrasts repeat. [Eleven recent entries](../experiments/tidal_shape/loops/HISTORY.md) suffice for a joint clock fit. [One bit received at 27](../experiments/tidal_shape/loops/ADVANCE.md) lowers the required signed history to nine and gives a comparison on one release at 5. At 27 one interval must exceed two others together, with any ratio above one possible in this class.
 
 **Does a fixed volume select a change of area?** [A’s first replies](../experiments/tidal_shape/reply_area/README.md) give the work ruler on a prepared path. At [fixed work volume](../experiments/tidal_shape/reply_area/four/README.md), two labelled sections move in opposite directions. The unlabelled tetrahedra are congruent. The physical section and source remain open.
 

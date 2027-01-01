@@ -4,6 +4,8 @@
 
 | Comparison | What follows | What remains open |
 |---|---|---|
+| [How long does 12 wait?](flights/README.md) | A round trip shared across two releases transfers one wait contrast to six intervals. | Two complete timing assignments reverse an order when round trips can vary. |
+| [Which return belongs to which arm?](path/turn/README.md) | On eight preparations the first unit of a necessary correction can communicate the missing order. | A swapped pair breaks the enrollment rule. Both buyers can signal at a sharp worst cost of ten. |
 | [A single release on a path](path/README.md) | A predicts B and C's payments from seven reply bits. One tour visits all 21 admissible triples. | The path is prepared. Counting all receipts changes the weights. |
 | [Three answers at H](TRIPLES.md) | The forecast matches 144 triples. Two programs agree on all three pair distributions and disagree on the triple at each placement. | A classical record explains the answers. Comparing P and H is supplied. |
 | [The first pair and the buyer](SPLIT.md) | Giving the buyer's sign together with one private split requires exactly three quantum dimensions on four preparations. | Whether a physical operation preserves the public two-dimensional description on repeated use. |
@@ -18,8 +20,8 @@ The preparations differ. Only the three single-release comparisons at R, V and J
 
 ## Which signs can observers predict?
 
-* [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size.
-* [PC-91359](PLANES.md) has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
+* [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size. [Earlier feedback](equatorial/EDGE.md) wins in a band with a sharp low noise edge for Shen’s family.
+* [PC-91359](PLANES.md) admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
 * [PC-11629](BILOCAL.md) has an exact independent-source test for a relay with failures and a proposed experiment with a success threshold of 39/41. A physical trial closing the three loopholes remains open.
 
 These theorems concern the stated experimental probability tables. The reference law has yet to supply those apparatuses and probabilities.
@@ -37,6 +39,8 @@ python3 -IBS path/check.py
 python3 -IB path/acquire.py
 python3 -IBS identify.py
 python3 -IBS equatorial/geo.py
+python3 -IBS equatorial/edge.py
+python3 -IBS planes_sectors.py
 python3 -IBS planes_chords.py
 python3 -IBS planes_pair.py
 python3 -IBS planes.py

@@ -2,6 +2,12 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How evenly could the clocks run?** [Two chains of deliveries](switch/RATIOS.md) force a spread greater than 1 + √3 at one of 5, 44 and 46 in comparable units. The bound is sharp over eight releases. Nine other clocks can each bound a ratio at 27.
+
+**What can H tell without seeing P’s book?** [Three early reply pairs](switch/ARMS.md) identify the opening. One later sign distinguishes two feedback rules giving the same four-sign statistics.
+
+**Which wait matters at 12?** [The single turn from 25 to 5](switch/IMMEDIATE.md) links the incoming readings. All 240 exterior books and the other 47 waits can leave six receipt intervals undetermined.
+
 **Do nine addresses determine the next reading?** [N’s seventh receipt](switch/MEMORY.md) also predicts the payments still owed. [A 15-dimensional quantum fit](switch/TRINE.md) to a pooled report needs 18 dimensions if it must preserve two command choices.
 
 **Can 25 and 27 price the missing gap at 12?** [Two enclosures](switch/ISSUES.md) exclude fixed prices per issue and receipt under repeatable travel. A price specific to one payer admits a range of durations across all 74 sends.
@@ -30,13 +36,23 @@
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
+**Does choosing the next question help?** [P needs five comparisons](community/path/turn/READERS.md) in place of six at matched starts, and seven either way with the displacement hidden. One earlier receipt lets D predict its next 32 answers without knowing H's start.
+
+**How late can an informative payment arrive?** [One new gap at P](community/path/turn/GAP.md) identifies the minimum correction if the first payments arrive by contact 85. At 86 two preparations can give P identical records.
+
+**Can 12 use another trial to recover the missing wait?** [An echo at 27](community/flights/README.md) replaces the rare comparison if the round trip transfers. Two full assignments fit all 14,519 receipts and reverse the order of two waits at 12 when the travel assumption changes.
+
+**What is the price of identifying a return?** [An early payment or silence](community/path/turn/README.md) lets P and H turn all four signals for six or eight units. With both orders possible on Z− the sharp worst first cost is ten.
+
 **Can a single release supply the frequencies?** [A counts entrances from P](community/path/README.md) and sees all 21 door triples once per tour. Seven attempts, scored for a reply or its absence, let A predict C’s numbered door when reached. Every receipt taken together would give different weights.
 
 **Can exterior observers recover the preparation without a prior?** On two L+ and one Z+ enrollment [two added settings](community/IDENTIFY.md) predict J's comparison at receipt six. Three determine all 64 frequencies. Both bounds are tight for fixed direct settings with one registered writer.
 
 **Which records enter the entropy rule?** Given the complete exterior experiment, [the joint entropy optimum](community/EXTERIOR.md) misses V's measured agreement rate by 1/13. [One additional clock](community/EXTERIOR.md#one-extra-exterior-setting-predicts-the-private-count) predicts all 40 agreements in aggregate. [One comparison at J](community/OPTIMUM.md) selects a 96-ticket census on a specified cover. [The third V and R](community/ENTROPY.md) can measure opposing entropy responses on the same experiment. [R's late page](community/RECEIVER.md) tests two nonorthogonal probes without pooling records.
 
-**Which Bell data admit classical records?** [PC-91359](community/PLANES.md) has an explicit local construction near a principal axis for every fixed finite list on one side. For [PC-11629](community/BILOCAL.md) an exact test with a failure label gives a sharp relay threshold in a proposed experiment. The general conjecture and the laboratory test remain open.
+**Can feedback beat a fixed quantum measurement?** For [PC-91658](community/equatorial/EDGE.md), the answer is yes at sufficiently large even sizes. A sharp asymptotic threshold near purity applies to one family of policies. The quantum apparatus is given.
+
+**Which Bell data admit classical records?** [Two sectors](community/SECTORS.md) allow arbitrarily large clusters separated by a gap. [No fixed number of monotone classes](community/PARTITIONS.md) suffices in general. [PC-91359](community/PLANES.md) has an explicit local construction near a principal axis for every fixed finite list on one side. For [PC-11629](community/BILOCAL.md) an exact test with a failure label gives a sharp relay threshold in a proposed experiment. The general conjecture and the laboratory test remain open.
 
 **Which observers can tell the preparations apart?** [Two private comparisons](measurement/clock/SEPARATE.md) separate the balanced Z and M pools. Across six preparations [a five-dimensional fit](measurement/clock/SIX.md) reproduces all the census weights but would allow a detector to beat even the full instructions. Keeping the three guessing limits forces a classical description of this menu.
 

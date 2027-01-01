@@ -14,10 +14,10 @@ When Y pays F after its receipt k, read the H mark Y had just learned. H counts 
 
 | P, H | Three contacts | Four contacts | Extra inputs recovered exactly |
 |---|---:|---:|---:|
-| 662994, 662999 | 145 | 0 | 112 of 133 within the one-unit estimate |
+| 662994, 662999 | 145 | 0 | 112 of 133 exact, 21 off by one |
 | 1728332, 1728345 | 112 | 33 | 133 of 133 with the endpoint correction |
 
-These are all replies with t from 24 through 82 on [24 reserved openings](reserve.json.gz). The [forecast](reserve.py) reads P's and Y's payments, H's payer sequence and the outward H marks. It receives no F record or returning mark. The check then reveals those records. Always predicting three would miss all 33 late returns. Counting a different channel can change the answer. In the [earlier series](books.json.gz) **six** marks reached H through 1728322 just before P reported them. H had counted three P contacts. The next P receipt made four.
+These are all replies with t from 24 through 82 on [24 reserved openings](reserve.json.gz). The [forecast](reserve.py) reads P's and Y's payments, H's payer sequence and the outward H marks. It receives no F record or returning mark. The check then reveals those records. Always predicting three would miss all 33 late returns. Counting a different channel can change the answer. In the [earlier series](books.json.gz) **six** marks reached H through 1728322 just before P reported them. H had counted three P contacts. The next P receipt made four. The replay checks what P carried before H takes the maximum of its reports. The [independent route audit](../../../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/first_route/README.md) finds five more such cases in the reserved series. Swapping two inlet priorities at H changes which door reports first in all eleven and preserves the first H receipt number.
 
 ## Count an unseen input
 

@@ -6,6 +6,9 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [Three receipt clocks](RATIOS.md) | One of 5, 44 and 46 must have spread above 1 + √3 under fixed conversions. | Any pair alone admits all caps above two. The order supplies no duration unit. |
+| [One later sign at H](ARMS.md) | After one turn H can tell two controllers apart. Three early pairs identify all eight openings. | The four signs at a single start lose the distinction. |
+| [The turn at 231](IMMEDIATE.md) | Two immediate waits fix six receipt spans. Four fix three issue gaps as well. | Exterior dates and 47 other waits can miss the critical comparison. |
 | [What N still owes](MEMORY.md) | N predicts 18 inputs from seven receipts with intervening issues. | [A smaller quantum fit](TRINE.md) loses a bit or a choice of command. |
 | [Dating two issues at 12](ISSUES.md) | Arrival spans at 25 and 27 bound the separation if each outward travel time repeats. | Fixed issue and receipt prices at each receiver fail. |
 | [A path around 12](BYPASS.md) | A six-observer comparison predicts all six intervals without assuming repeatable handling. | The loop can have an unknown directional travel difference. |

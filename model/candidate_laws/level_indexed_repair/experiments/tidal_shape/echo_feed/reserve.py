@@ -74,12 +74,14 @@ def check():
                 run["marks"][0],
             )
             # Score only now. Compare the full P stream and the hidden intake.
-            receipts += R["audit"](sites, chart, funds, r, run, leaf)
+            count, carried = R["audit"](sites, chart, funds, r, run, leaf)
+            receipts += count
             tails, sealed = R["bursts"](sites, chart, run)
             back = run["marks"][1]
             for k, t, age, b in rows:
                 ages[p, age] += 1
                 ix = direct[t + age]
+                assert carried[t + age - 1] < k == carried[t + age]
                 assert back[ix - 1] == k and back[direct[t + age - 1] - 1] < k
                 assert tails[k][0] == t + 1 and (not second or tails[k][1] == b)
 
