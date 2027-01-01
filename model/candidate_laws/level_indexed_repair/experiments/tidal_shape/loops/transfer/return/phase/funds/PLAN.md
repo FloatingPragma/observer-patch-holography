@@ -1,0 +1,12 @@
+# Can recipients weigh two hidden grants before the last echo?
+
+**2a and 2b · Before registering the additional readers.** On the bounded q97 purchase, seed 1477 after 18[57], hide the entire signed books at 31 and 50, their grants and the total of those grants. Each had one unit left before funding. Keep its opening credit and door orientation as declared calibration. Use only what 14 and 46 record about 31 and what 73 and 77 record about 50, on matching copies. No reader needs to be told that the other source changed or by how much.
+
+Test the two original purchases and all 120 additional purchases from the [phase plan](../PLAN.md). Then vary the two amounts independently over 4 through 10 units on A and B, one already moved from 46 to 14. Keep all other grants seven. Run the resulting 98 purchases in both service traversals. Report overlaps with previous purchases. Use no range restriction on the unknown amount in the decoder.
+
+1. An incoming payment on which the source mark increases gives the exact source receipt count at that issue. A delivered mark that stays fixed can mask an earlier issue.
+2. Index every source issue by its recipient and the directed ordinal on that contact. The known three-door order gives its ordinal among all issues. If a marked issue at m and the next at m+1 have different source credits, then m ended a group. When m is not a multiple of three, some group has already spent all available work. Later groups spend everything too. Recover the grant as m minus the number of receipts earned by the sender since the cut.
+3. For the second buyer only the first and third doors are visible. If they give different exact credits within a triple, an earlier incomplete group is certified by the time the third issue leaves. At a later boundary between third and first with increasing marks the same calculation applies.
+4. Report coverage, disagreements across certificates, and whether both amounts can be certified using only the first 35 contacts on each monitored output. Keep cases without a certificate unresolved. Compare the recovered amounts to the hidden inputs and to the phase and return results. Do not infer mass, physical energy, or constant proper durations from paid work.
+
+If a witness occurs before the 37th request in causal order, state which observer can actually learn it by then. A collection of records compared later is a retrospective inference unless their delivery is checked.
