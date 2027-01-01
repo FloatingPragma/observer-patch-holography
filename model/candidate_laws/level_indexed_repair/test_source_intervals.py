@@ -91,3 +91,15 @@ def test_common_flight_and_measured_clock_bounds_together():
 
     lab = run_path(str(HERE / "turns/relay/occupied/insert/joint.py"))
     assert lab["check"]() == (2, F(47, 438))
+
+
+def test_traffic_switch_on_the_same_two_observer_books():
+    from fractions import Fraction as F
+
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/read.py"))
+    assert lab["check"]() == (1559616, 340, F(1329, 328))
+
+
+def test_interchanging_the_two_readers_shortages():
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/traffic/blocks.py"))
+    assert lab["check"]() == (4, 255, 2040)
