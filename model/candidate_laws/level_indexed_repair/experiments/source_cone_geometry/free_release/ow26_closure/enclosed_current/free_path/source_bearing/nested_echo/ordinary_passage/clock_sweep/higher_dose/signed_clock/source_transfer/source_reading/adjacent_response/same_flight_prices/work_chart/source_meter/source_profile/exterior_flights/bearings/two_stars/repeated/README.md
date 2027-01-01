@@ -16,3 +16,5 @@ Observer 18’s payouts teach it the cycle 9→7→35→9. On pair 1 the target 
 The first eleven pairs on each arm matched the prospective contact predictions. The remaining 53 were reserved to test persistence. The routed replacement reproduced every signed probe ticket on all 128 consecutive emissions. Both native service orders agreed. The experiment supplies the order of releases, funding and finishing each exposure before the next. An absent receipt requires a comparison with the issuer. The same-source persistence, physical identification of the signal as light, and calibration in angular units would be needed to transfer this observation to a lensing measurement. [One-pair reference and order controls](../README.md)
 
 Run `python3 -IBS forecast.py` and `python3 -IBS read.py` here. In the reference simulator environment, `python -IB acquire.py` reproduces the three complete trains.
+
+A [paid timing comparison](intervals/README.md) on copies after the first signal checks which clock shapes could transfer to 7 and 16.

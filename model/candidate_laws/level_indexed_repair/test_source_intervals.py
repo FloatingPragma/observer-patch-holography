@@ -1,0 +1,17 @@
+"""Check a clock calibration against both signed arms of the source experiment."""
+from pathlib import Path
+from runpy import run_path
+
+
+HERE = Path(__file__).parent / (
+    "experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/"
+    "free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/"
+    "signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/"
+    "work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/repeated/intervals"
+)
+
+
+def test_clock_transfer_on_both_sources():
+    lab = run_path(str(HERE / "read.py"))
+    assert lab["check"]() == {"3,3,0,0,0": 1200, "4,1,1,0,0": 1088, "4,0,1,0,1": 1200}
+    assert lab["original"]() == 115971
