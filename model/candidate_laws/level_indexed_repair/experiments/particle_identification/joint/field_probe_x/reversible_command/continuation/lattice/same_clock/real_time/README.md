@@ -2,6 +2,8 @@
 
 **2a · Driven Level 202 experiment, two bounded mountings.** After observer N reads $(A,B)=(0,0)$, A changes at the next cut **96 times in 256**. A proposed identification of the Euclidean decay with real-time motion permits **at most one third**, whatever the conversion between their units. A control with exactly the same contrast moments admits such an identification.
 
+[A test with two more observers](probe/README.md) allows random durations. One distribution fits three command weightings and predicts W’s and Z’s readings. The fourth falls below the sharp lower bound for every such fit.
+
 ## One comparison
 
 Use [the independent commands](../../README.md) and [the signed books](../later.json.gz). N is 33358336. After commissioning, mark each 14th new receipt on N’s own clock. At each mark give the joint answer a score $f$.

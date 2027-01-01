@@ -70,7 +70,7 @@ def words(row):
     return books, near, order
 
 
-def marks(row):
+def marks(row, extra=3):
     books, near, order = words(row)
     # Neither the feeder nor its causal past enters the passive observer set.
     charges = [(H[i] - H[a], H[c] - H[i], 0) for i, (a, _, c) in enumerate(near)]
@@ -117,7 +117,7 @@ def marks(row):
     bad = 0
     prev = None
     stream = []
-    for n in range(1, FIRST + N + 3):
+    for n in range(1, FIRST + N + extra):
         while not advance(0):
             pass
         if len(seen) == 21 and complete is None:
