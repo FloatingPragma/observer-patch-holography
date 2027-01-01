@@ -6,6 +6,8 @@ The signed area swept between successive working leaves prices every allowed cha
 
 [Path calculation](paths.py) · [Two-book prediction](pairs.py) · [Lean implication](SweptFirstLaw.lean) · [Fixed work](paths.json.gz) · [Other matched orders](pairs.json.gz) · [Variable work](returns.json.gz)
 
+[Omitting the middle purchase](OMISSION.md) changes the measured area comparison even when the retained work counts have the same joint distribution. Six grants suffice to restore the later paths at equal clock cost across choices.
+
 ## Which readings are shared?
 
 Use the Level 2 aperture, seed 2026, reversed priority, with one resident unit per home. Clear each grant before admitting the next. After warm-up at 7, 7, 33, 33, 65, 65 the next doors are all zero. The doors cycle in the following order.
