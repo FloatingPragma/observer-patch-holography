@@ -4,6 +4,8 @@
 
 **Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
 
+**What does the fifth date add (OW-26 and OW-27)?** [One clock at 233](../openRSI/switch/transit/intake/dial/LAUNCH.md) with the same normalized gaps on A and B predicts separate ranges for 110 at the least possible frequency span. Releasing agreement on just one of the five stops allows a second clock to fit at lower cost. The signed word alone does not force agreement of elapsed readings.
+
 **How much would four dates at 233 settle (OW-26 and OW-27)?** [Two local ratios](../openRSI/switch/transit/intake/dial/RECTANGLE.md) give sharp bounds on the sum of two waits at 110 under repeatable directed delays. The proposed readings distinguish two clock models on A. Independent elapsed time and its relation to area remain open.
 
 **Which other observer could check a clock calibration (OW-26 and OW-27)?** On moved A, the [ratios measured separately at 186 and 110](../openRSI/switch/transit/intake/dial/EDGE.md) must differ by 55 if the directed delays repeat on the expanded set of contacts. A [specific autonomous clock](../openRSI/switch/transit/intake/dial/README.md) predicts 57 and 2 under dimension and frequency restrictions. The payment records leave other clocks possible. These are local timing tests. Physical flight, bearing and source response remain open.

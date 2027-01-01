@@ -116,6 +116,7 @@ def run():
         "../openRSI/switch/transit/intake/dial/edge.py",
         "../openRSI/switch/trine/joint.py",
         "../openRSI/switch/transit/intake/dial/rectangle.py",
+        "../openRSI/switch/transit/intake/dial/launch.py",
         "../openRSI/switch/transit/read.py",
         "../openRSI/switch/control_path/discrimination.py",
         "../openRSI/switch/returns_clock/clock.py",
