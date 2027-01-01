@@ -32,7 +32,7 @@ def grants(pair, rule, m, first_door):
     return {side: (m + int(first_door[side] == 2), 4), other: (m - 2, 1)}
 
 
-def run(A, a, idx, key, src, mask, q, rev):
+def run(A, a, idx, key, src, mask, q, rev, decision=None):
     _, pair, hand, first = key
     h = a.hand.copy()
     s = a.stock.copy()
@@ -47,9 +47,12 @@ def run(A, a, idx, key, src, mask, q, rev):
     count = C["T"]["BUDGET"]
     home, near, relay, other, side, far = D["outside"](pair)
     budget = grants(pair, mask, q, {near: 0, side: 0})
-    r = native["reserve"](
-        b, {x: count, y: count, **{int(idx[u]): g for u, (_, g) in budget.items()}}
-    )
+    funds = {x: count, y: count, **{int(idx[u]): g for u, (_, g) in budget.items()}}
+    visitor = int(idx[relay])
+    waiting = decision is not None
+    if waiting:
+        funds[visitor] = 1
+    r = native["reserve"](b, funds)
     offset = (first - int(r.progress[0])) % 2
     A["FUND"](r, {x: count}, limit=1 + offset, reverse=rev)
     assert r.debit[x] == 3 and not r.debit[y] and not r.credit[y]
@@ -71,7 +74,7 @@ def run(A, a, idx, key, src, mask, q, rev):
     settings = grants(pair, mask, q, doors)
     todo = {int(idx[u]): item for u, item in settings.items()}
     assert all(r.credit[i] < t for i, (t, n) in todo.items())
-    while todo:
+    while todo or waiting:
         assert at < end - 1
         if pay:
             A["FUND"](r, pay, limit=1, reverse=rev)
@@ -83,6 +86,12 @@ def run(A, a, idx, key, src, mask, q, rev):
             if r.credit[i] >= threshold:
                 pay[i] = g
                 del todo[i]
+        if waiting and r.credit[visitor] >= 25:
+            w = r.words(visitor).tobytes()
+            if w and w[-1] >= 3 and decision(w):
+                pay[visitor] = 1
+                settings[relay] = (0, 1)
+                waiting = False
     A["FUND"](r, pay, limit=end - at, reverse=rev)
     assert not r.remaining and not r.settled and r.debit[x] == r.debit[y] == 480
     log = []

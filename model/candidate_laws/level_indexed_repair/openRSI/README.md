@@ -60,6 +60,10 @@
 
 **What must a receiver remember?** [V’s third receipt](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/README.md#a-third-receipt-that-separates-the-trials) carries 103 or 102 after identical local entries and earlier reports of 94 and 97. One earlier comparison at 8 predicts which. A shorter release gives 100 in both trials. The peer makes no new receipts.
 
+**Which single wait suffices?** Over [two changes in program frequencies](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/TIMED.md), the answer at 0 to the first question from 33 gives both entropy slopes. Without a round origin, counts of receipt triples and longer issue strings recover them.
+
+**Which reply can two observers predict separately?** [One release](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/ENTRIES.md) makes the same prediction possible at 2 from 58 prior answers and at 0 from 21 receipt flags when it pays 33. A shorter history can miss a reversal. Two selections have the same four-home counts but different return rates.
+
 **What does observer 0 know by its eighth issue?** [Two leaves](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/ROUNDS.md) either recover the order of the purchases or leave one bit open. Observer 0 can tell which from its own entries. The exact entropy accounting continues for arbitrarily many rounds without resetting the label.
 
 **Can one observer predict all the order probabilities?** [Two consecutive receipt counts at 0](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/ORDERS.md) suffice with nine numbered path counts. With 141 path frequencies fixed, pooling the two intervals still determines a regional entropy slope but loses 18 independent predictions.
@@ -113,6 +117,10 @@
 **What would two regular clocks predict?** On [two five-buyer releases](switch/transit/intake/dial/returns/peer/drift/pulses/README.md) at least one of the signed changes in delivery time must exceed 8/15 of a period at 131 if the relative rate transfers. [Only 407 interval comparisons](switch/transit/intake/dial/returns/peer/drift/pulses/WEAK.md) give a different limit on six books.
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
+
+**When does a grant order become observable?** [Five preparations](shared_entropy/FIVE.md) suffice with all books, [nine](shared_entropy/HUB.md) with observer 0 alone. Both minima survive adaptive choices. [An earlier grant at 33](shared_entropy/ADVANCE.md) predicts the original exit count from two later totals at 7.
+
+**Can booking time be bounded locally?** The [serial device test](relay_work/SERIAL.md) gives the exact range of intake times at 38 compatible with a static line under two timing comparisons. A separate transmitter for collector payments changes the result.
 
 **Does it matter which histories we count?** [Four observers](shared_entropy/README.md) can hold all three work and purchase tables fixed and distinguish equal weights on histories from equal weights on grant orders. [One count at issue 109](shared_entropy/PROOF.md#a-short-reading-with-a-restricted-menu) tests the difference on four possible records. [Proof](shared_entropy/PROOF.md) · [Check](shared_entropy/count.py)
 
