@@ -4,6 +4,9 @@
 
 | Comparison | What follows | What remains open |
 |---|---|---|
+| [Which doors can W and P predict?](MARKS.md) | Two of W's receipts give the return bit. With the chart P's preceding 22 or 54 repayments or misses predict all four last doors. | Without the chart the cyclic reply history leaves 15 or 9 rotations ambiguous. |
+| [Can consecutive sends carry the change?](BUYER.md) | At P, histories of length 2, 6 or 7 exclude stationarity of the reweighted records. | A physical change could alter the history paired with each exterior pattern. |
+| [What if both ends report receipt counts?](PHASES.md) | Counts modulo nine rule out a common entropy gain on two placements with U at A. | The choice of report and its relation to a physical section. |
 | [What does W add after D reports?](CONDITIONAL.md) | The same gain at two work sections requires a specific rate of change at D. Exact cancellation excludes all rational rates for finite reports at rational probabilities. | The reported tours fix frequencies. The rates are conditional. |
 | [How long does 12 wait?](flights/README.md) | A round trip shared across two releases transfers one wait contrast to six intervals. | Two complete timing assignments reverse an order when round trips can vary. |
 | [Which return belongs to which arm?](path/turn/README.md) | On eight preparations the first unit of a necessary correction can communicate the missing order. | A swapped pair breaks the enrollment rule. Both buyers can signal at a sharp worst cost of ten. |
@@ -19,10 +22,14 @@
 
 The preparations differ. Only the three single-release comparisons at R, V and J use a common apparatus, and the pole and entropy tests use different weights. The sequence and filter tests draw on Qingyun Qian's results. The sampling test checks an assumption in Bo Chen's reconstruction.
 
+## Can local observers match one shared detector?
+
+[PC-91725](injections/README.md) asks the observers to guess the entire ordered sequence of distinct labels. A proposed proof rules out even approaching the joint optimum at each allowed size and overlap. The key is what that same detector must do on inputs with repeated labels. An [exchange of letters](injections/GAP.md) gives explicit lower bounds on the loss.
+
 ## Which signs can observers predict?
 
 * [PC-91658](equatorial/README.md) has a proof for four qubits at all coherences. The fixed X measurement also matches the best policy in two classes at every even size. [Earlier feedback](equatorial/EDGE.md) wins in a band with a sharp low noise edge for Shen’s family.
-* [PC-91359](PLANES.md) admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
+* [PC-91359](PLANES.md) has a [construction across arbitrarily many scales](SCALES.md) on both lists provided each nonaxial direction clears a gap proportional to the weak coefficient. An [exact four-setting test](EXTENDED.md) shows why extending that construction to an interior angle requires new correlations. It also admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
 * [PC-11629](BILOCAL.md) has an exact independent-source test for a relay with failures and a proposed experiment with a success threshold of 39/41. A physical trial closing the three loopholes remains open.
 
 These theorems concern the stated experimental probability tables. The reference law has yet to supply those apparatuses and probabilities.
@@ -32,6 +39,9 @@ These theorems concern the stated experimental probability tables. The reference
 Run from this folder with Python 3.11 or later and NumPy.
 
 ```sh
+python3 -IBS phase_cuts.py
+python3 -IBS forecast.py
+python3 -IBS buyer.py
 python3 -IBS triples.py
 python3 -IBS split.py
 python3 -IBS receiver.py
@@ -39,8 +49,12 @@ python3 -IBS exterior.py
 python3 -IBS path/check.py
 python3 -IB path/acquire.py
 python3 -IBS identify.py
+python3 -IBS injections/check.py
+python3 -IBS injections/gap.py
 python3 -IBS equatorial/geo.py
 python3 -IBS equatorial/edge.py
+python3 -IBS planes_scales.py
+python3 -IBS planes_extended.py
 python3 -IBS planes_sectors.py
 python3 -IBS planes_chords.py
 python3 -IBS planes_pair.py
