@@ -67,6 +67,8 @@ def run():
         "../experiments/source_cone_geometry/free_release/ow26_closure/retained_source/overlap/pages/mixtures/source/phase_channel/boundary_probe/six_histories/work_survey/fixed_guide/volume_slice/joint_records/paid_marks/two_jobs/intervals/held_reference/product/regional_cut/saturation/read.py",
         "../openRSI/switch/arms.py",
         "../openRSI/community/flights/check.py",
+        "../openRSI/community/path/turn/adaptive.py",
+        "../openRSI/community/path/turn/marker.py",
         "../openRSI/community/path/turn/check.py",
         "../openRSI/community/path/turn/gap.py",
         "../openRSI/switch/ratios.py",

@@ -36,6 +36,8 @@
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
+**Does choosing the next question help?** [P needs five comparisons](community/path/turn/READERS.md) in place of six at matched starts, and seven either way with the displacement hidden. One earlier receipt lets D predict its next 32 answers without knowing H's start.
+
 **How late can an informative payment arrive?** [One new gap at P](community/path/turn/GAP.md) identifies the minimum correction if the first payments arrive by contact 85. At 86 two preparations can give P identical records.
 
 **Can 12 use another trial to recover the missing wait?** [An echo at 27](community/flights/README.md) replaces the rare comparison if the round trip transfers. Two full assignments fit all 14,519 receipts and reverse the order of two waits at 12 when the travel assumption changes.
