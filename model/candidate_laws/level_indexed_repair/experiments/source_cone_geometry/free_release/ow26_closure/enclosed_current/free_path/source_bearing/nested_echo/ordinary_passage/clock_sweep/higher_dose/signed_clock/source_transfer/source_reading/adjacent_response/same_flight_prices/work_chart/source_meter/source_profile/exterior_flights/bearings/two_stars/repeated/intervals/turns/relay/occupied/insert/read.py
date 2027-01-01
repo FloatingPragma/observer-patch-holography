@@ -23,7 +23,7 @@ def fingerprint(value):
     return sha256(json.dumps(value, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
-def replay(panel, early, k):
+def replay(panel, early, k, *, follow=None):
     # Propagate the two registrations separately over the same directed payments.
     opening = {int(u): v for u, v in panel["opening"].items()}
     roster = {int(u): v for u, v in panel["roster"].items()}
@@ -102,18 +102,29 @@ def replay(panel, early, k):
     grant = dict.fromkeys((0, 7, 9, 16, 18, 29, 35), 48)
     grant[33] = k + int(not early)
     # Record the numbers of issues only to check the mechanism after prediction.
+    cuts = {}
     while any(active) or not groups:
         n, m = debit[33], debit[16]
         advance(grant if not groups else {})
         if not groups:
             save()
-        advance({16: 1} if not groups and early else {})
+        if follow and not cuts and len(words[16]) >= follow[0]:
+            assert len(words[16]) == follow[0] and words[16][-1] == 5
+            cuts = {str(u): len(words[u]) for u in (7, 16, 29, 33, 52, 54)}
+            if callable(follow[1]):
+                return follow[1](stock, words, advance)
+            advance(follow[1])
+        else:
+            advance({16: 1} if not groups and early else {})
         if not groups:
             save()
         groups.append((debit[33]-n, debit[16]-m))
     assert max(stock.values()) == 1
     text = {str(u): w.hex() for u, w in words.items() if w}
     row = dict(words=text, loss=loss, ordinary=snapshots[0], registered=snapshots[1], front=front)
+    if follow:
+        assert cuts
+        row = dict(words=text, front=front, loss=loss, cuts=cuts)
     compact = dict(words=fingerprint(text), direct=direct, marks=fingerprint(front["7"]), loss=loss)
     return row, compact, groups, marks7
 

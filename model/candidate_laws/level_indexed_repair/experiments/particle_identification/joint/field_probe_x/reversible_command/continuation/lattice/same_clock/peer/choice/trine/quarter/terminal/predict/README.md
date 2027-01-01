@@ -46,6 +46,8 @@ The squared norm of $A$ is $\operatorname{tr}(\Omega A^2)-\|[\sqrt\Omega,A]\|_{\
 
 Both controls preserve every junction product frequency and all balanced exterior distributions at all eight settings in both gate orders. Neither changes the N calibration. The second also preserves every exterior record frequency used to make the prediction. This separates the positive model's prediction from what those input records alone guarantee. Repair still admits the controls. The original orientation weights and the restriction to a common positive description remain physical premises.
 
+[Four junction settings](agreement/README.md) determine the terminal frequency without a positive matrix assumption. The new comparison uses the branch signs and a second gate order on copies with the same writer weights.
+
 ## Replay
 
 Run **python3 -IBS read.py** for the [replay](read.py) and **python3 -IBS test_predict.py** for the [regression tests](test_predict.py). The replay audits the 3,072 original trials, then compares exact weighted counts. No new native runs enter these controls.
