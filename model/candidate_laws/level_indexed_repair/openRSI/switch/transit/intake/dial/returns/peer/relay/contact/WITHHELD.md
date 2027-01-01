@@ -21,6 +21,8 @@ Let $(a_u,b_u)$ be the consecutive intervals at observer $u$ between its three c
 
 With the eleven earlier books these eight intervals can vary independently near a feasible assignment. Add **27, 44, 67, 98 and 133** to 46, 69, 71, 77, 96, 100, 131, 135, 168, 170 and 174. These five were selected on these purchases. The same assumption now covers additional payments.
 
+[The test with another unit at 54](ROUTE.md) finds fourteen exceptions to the predicted ratios on 126 eligible trials. The total spans still agree and six readings at 69 determine both intervals at 96.
+
 ## A measured difference transfers to 170
 
 Write $[i,j]_u$ for the interval from credit $i$ to $j$ at $u$. Each row compares two payments on the same directed contact and issue position. One reaches the receiving close directly. The other waits for the indicated payer. Subtract the first delay from the second. The result uses intervals only, so origins cancel.
