@@ -54,7 +54,8 @@ without the stationary preparation breaks the proposed order
 at C's first operation, which is an issue.
 
 The sum of local gaps on the path is
-\(1+(5-c)+(6-s)+(9-r)\), between 7 and 13. Suppose each reader
+\(1+(5-c)+(6-s)+(9-r)\), between 8 and 13. The minimum
+occurs at (3,4,6) and the maximum at (1,3,4). Suppose each reader
 assigns a fixed positive duration per operation, possibly
 different at each reader. Start the path at the reader with
 the shortest tick. Its own six gaps are shorter than the

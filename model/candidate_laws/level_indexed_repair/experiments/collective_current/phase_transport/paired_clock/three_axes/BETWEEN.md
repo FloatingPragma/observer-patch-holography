@@ -69,8 +69,8 @@ by one gap. Thus there are three orthogonal sets of 30 and
 two more vectors at 9 for the empty words. This raises the
 bound to 92.
 
-**Control with arbitrary dates.** Dropping the repeated gaps
-lowers the minimum to 48. At a blank credit, 32 orthogonal
+**Control with one arbitrary schedule shared by all preparations.**
+Dropping the repeated gaps lowers the minimum to 48. At a blank credit, 32 orthogonal
 states give negative X. At credit 9, 16 orthogonal states give
 positive X. The two sets are orthogonal. To attain the bound
 use a separate 24-position ring for each Z, with unitary shift
@@ -81,6 +81,10 @@ starting positions give all sixteen words when queried at
 offsets 7, 9, 15 and 17 modulo 24. Use multiples of 24 for
 the intervening credits and add full turns to keep all dates
 strictly increasing. This control uses no energy restriction.
+Allowing the dates themselves to depend on the preparation would
+encode the answers. A fixed Z bit and an X bit flipping every unit
+would then suffice, by choosing the next later integer of the required
+parity at each query.
 
 ## Why extra levels cannot lower the energy
 

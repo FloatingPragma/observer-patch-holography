@@ -21,6 +21,11 @@ def test_arbitrary_spacing_certificate():
 def test_four_payments_and_timing_alternatives():
     timing = run_path(str(HERE / "timing.py"))
     counts = timing["LAB"]["verify"]()
+    for level in counts:
+        gaps = [1+(5-c)+(6-s)+(9-r)
+                for panel, c, s, r in timing["LAB"]["RUN"]["settings"]()
+                if panel == level]
+        assert (len(gaps), min(gaps), max(gaps)) == (18, 8, 13)
     assert set(counts) == {5, 202}
     for panel in counts.values():
         assert sum(panel.values()) == 18
