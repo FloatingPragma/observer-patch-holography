@@ -257,3 +257,8 @@ def test_remote_fourth_receipt():
 
 def test_return_calibration_at_233():
     run_path(str(HERE.parent / "openRSI/switch/transit/intake/dial/fork/check.py"))["check"]()
+
+
+def test_clock_ratios_in_one_purchase():
+    path = HERE.parent / "openRSI/switch/transit/intake/dial/rates/check.py"
+    run_path(str(path))["check"]()
