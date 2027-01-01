@@ -31,3 +31,16 @@ the comparison or if old news suffices, report how that limits the
 test. A changed reading is a finite comparison with a supplied
 second grant. Its interpretation as elapsed duration needs a stable
 reference and a check of the effect of the additional traffic.
+
+## Instrument correction before acquisition
+
+The native reader rejected placement 100 at initialization. Its
+second counter must be on the odd lane (engine.py, Settlement).
+Keep the original 100 prediction and test it by matching the paid
+contacts from the opening. It will be a reconstruction. Use **71**,
+the payer immediately before 100 on the reference path, for the
+native counter. Make the same rise versus no rise prediction at
+215 with 71. On the active long trials the reference visits 71
+twice after the split, so we expect a rise of two. Check that the
+native and reconstructed 71 readings agree. No new test reading
+has been acquired yet.
