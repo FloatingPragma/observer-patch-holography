@@ -42,7 +42,9 @@
 
 **Which records enter the entropy rule?** Given the complete exterior experiment, [the joint entropy optimum](community/EXTERIOR.md) misses V's measured agreement rate by 1/13. [One additional clock](community/EXTERIOR.md#one-extra-exterior-setting-predicts-the-private-count) predicts all 40 agreements in aggregate. [One comparison at J](community/OPTIMUM.md) selects a 96-ticket census on a specified cover. [The third V and R](community/ENTROPY.md) can measure opposing entropy responses on the same experiment. [R's late page](community/RECEIVER.md) tests two nonorthogonal probes without pooling records.
 
-**Which Bell data admit classical records?** [PC-91359](community/PLANES.md) has an explicit local construction near a principal axis for every fixed finite list on one side. For [PC-11629](community/BILOCAL.md) an exact test with a failure label gives a sharp relay threshold in a proposed experiment. The general conjecture and the laboratory test remain open.
+**Can feedback beat a fixed quantum measurement?** For [PC-91658](community/equatorial/EDGE.md), the answer is yes at sufficiently large even sizes. A sharp asymptotic threshold near purity applies to one family of policies. The quantum apparatus is given.
+
+**Which Bell data admit classical records?** [Two sectors](community/SECTORS.md) allow arbitrarily large clusters separated by a gap. [No fixed number of monotone classes](community/PARTITIONS.md) suffices in general. [PC-91359](community/PLANES.md) has an explicit local construction near a principal axis for every fixed finite list on one side. For [PC-11629](community/BILOCAL.md) an exact test with a failure label gives a sharp relay threshold in a proposed experiment. The general conjecture and the laboratory test remain open.
 
 **Which observers can tell the preparations apart?** [Two private comparisons](measurement/clock/SEPARATE.md) separate the balanced Z and M pools. Across six preparations [a five-dimensional fit](measurement/clock/SIX.md) reproduces all the census weights but would allow a detector to beat even the full instructions. Keeping the three guessing limits forces a classical description of this menu.
 

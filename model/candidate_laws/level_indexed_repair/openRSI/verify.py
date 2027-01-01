@@ -48,6 +48,8 @@ def main():
     run("arrow/fragment.py")
     run("arrow/untimed.py")
     run("community/equatorial/geo.py")
+    run("community/equatorial/edge.py")
+    run("community/planes_sectors.py")
     run("community/planes_chords.py")
     run("community/planes_pair.py")
     run("community/planes.py")
