@@ -1,0 +1,5 @@
+# Replace the pause by one opening purchase
+
+**2a and 2b · Transfer from the passive comparison.** After the source preparation, add the ordinary two units at each U for direct Z. At the same opening, grant 51 at 1096 on Level 4 or 33 at 32674312 on both Level 202 placements. Release once to settlement. No further grants, early decisions, parking or relay instructions.
+
+A sparse search starting with all positive U signs on Level 4 and width five identified these empty stations and amounts. It used a marker carried by the active third V writer. It also required J's original five entries and R's first two incoming signals. Test transfer to all instructions at both gate orders and to width six on the native instrument. Use the same passive registration and phase detector, with the test date changed to R's third receipt on Level 4 and retained at 14 on Level 202. Predict a missing report by that date with one unit less and no remedy from the earlier clock readings. Keep absent readings separate from zero reports. No claim of a globally minimal purchase.

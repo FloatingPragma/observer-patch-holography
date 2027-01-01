@@ -1,0 +1,9 @@
+# One local decision and free service
+
+**2a and 2b · Forecast before the comparison runs.** Begin with the archived direct Z payment histories on Level 4 and the two bounded Level 202 placements. Keep all three V receivers. Every receiver has retained its own sign on its first receipt and U's sign on its second. Each has already paid its partner. Add a fixed list of grants independent of all signs. Each V may make one immediate issue, without any ordering between the three V operators. Use its first sign alone, paying immediately on minus. Release all remaining stock to ordinary service. Controls use the second sign alone or give no early permission to anyone.
+
+We selected the grants in a preliminary search on the post-Z contacts of Level 4 and width five, using just amounts, incoming directions and hand positions. We looked for eight distinguishable continuations of J's payment order as the early sends vary, then reduced the budget. These are instrument designs. The control is allowed exactly the same grants. No relay will get an order to forward, no issue can be parked and no launch window follows the first one.
+
+* On Level 4 predict recovery of the second V decision by J credit 11, the first by 14 and the third by 22. On width five predict recovery of the second by 15, the third by 17 and the first by 19. Transfer the latter decoding to width six.
+* Use the earlier Z record and the delivered signs to predict all seven other products on matched releases. Use only whether the incoming doors or intervening issues agree with the eight calibrated histories. Even the full control payment words should give no advantage guessing the balanced Z and M pools.
+* Check all 128 instructions and orders per placement, matched original prefixes, every contact count and the native opposite traversals. Every report should be obtainable by grant and local payment only. The grant choice and the V observers' permission remain supplied.
