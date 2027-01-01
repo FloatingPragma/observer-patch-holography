@@ -65,6 +65,8 @@ For the new U–B registration all 16 pairs per level still have identical retai
 
 The gains between operations 48 and 50 and between 50 and 52 are 3 then 0, or 0 then 3. The nine U→B dispatches retain the same local operation and credit counts. The gain dates a change in U’s information. Treating that gain as elapsed time would assign zero to a strictly ordered span. The [independent timing check](../period_bounds/dispatch/OFFSETS.md#change-which-receipt-brings-the-news) permits either ordering of the two U gaps under increasing priority. The interval ratio and the [midpoint](../midpoint/README.md) remain conditional.
 
+[Changing only U’s priority](PRIORITY.md) moves the intermediate mark at U in three of six settings and leaves B’s entire retained record unchanged.
+
 ## Replay
 
 Run `python -IBS read.py` and `python -IBS certificate.py` here with Python 3.11 or later. They check the hashes of the [original](../circuit_train.json.gz), [additional orientations](../return_phase/held.json.gz) [first prospective archive](new.json.gz) and [pair follow-up](pair.json.gz). With the law’s dependencies and a C compiler, run `python -IB acquire.py` to reproduce the first prospective archive. Add `--pair` for the fresh Level 5 set. Running `python -IB dispatch.py` verifies the extra registration and its recorded marks. Both traversals run to settlement and check the retained prefixes. The evidence concerns those prefixes on prepared trials. A patch is not the complete Level 202 sphere. The counts are exact comparisons with shared preparations, with no estimate of a population frequency or a physical second.

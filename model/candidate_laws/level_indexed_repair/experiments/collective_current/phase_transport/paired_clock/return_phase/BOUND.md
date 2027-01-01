@@ -8,7 +8,7 @@
 | 16 through 26 dimensions | 5.5 | 7.5 |
 | Unrestricted finite dimension with a return of the prepared state at T | 5.5 | 7.5 |
 
-The unequal column minimizes over allowed shapes. For the specific ratio 1,1,2 the minimum is 7.5 in **any** dimension admitting it, even without a state return. The general lower bound for arbitrary shapes at dimension 27 or higher without a return is left open here.
+The unequal column minimizes over allowed shapes. For the specific ratio 1,1,2 the minimum is 7.5 in **any** dimension admitting it, even without a state return. Without a return an [independent inequality](UNRESTRICTED.md) gives at least 6 for arbitrary unequal shapes in any dimension. The exact minimum beyond the table remains open.
 
 Use the [same hypotheses and records](SPACING.md). A reads its payer slot and position in the intake. Three positive gaps repeat, L is their sum, and T=4L refers only to A. The predictor is closed, has one time-independent Hamiltonian and answers a fixed query with certainty, with no outside tick index, feedback or new input. Extra unoccupied dimensions are allowed. None of these energy costs has been measured on the physical apparatus.
 
