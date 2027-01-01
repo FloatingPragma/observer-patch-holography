@@ -116,3 +116,8 @@ def test_sign_delivery_and_calibration():
 def test_modular_switch_on_two_populations():
     result = run_path(str(PEER / "choice" / "trine" / "share" / "rate.py"))["check"]()
     assert result == {F(1, 4): (1, F(1, 4)), F(1, 10): (F(17, 20), F(11, 20))}
+
+
+def test_correlated_donors_and_half_interval():
+    rates = run_path(str(PEER.parent / "half_step" / "read.py"))["check"]()
+    assert rates == (F(7, 16), F(1, 16), F(1, 4), F(1, 4))
