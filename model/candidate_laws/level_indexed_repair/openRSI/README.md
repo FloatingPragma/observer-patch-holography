@@ -2,6 +2,8 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How evenly could the clocks run?** [Two chains of deliveries](switch/RATIOS.md) force a spread greater than 1 + √3 at one of 5, 44 and 46 in comparable units. The bound is sharp over eight releases. Nine other clocks can each bound a ratio at 27.
+
 **What can H tell without seeing P’s book?** [Three early reply pairs](switch/ARMS.md) identify the opening. One later sign distinguishes two feedback rules giving the same four-sign statistics.
 
 **Which wait matters at 12?** [The single turn from 25 to 5](switch/IMMEDIATE.md) links the incoming readings. All 240 exterior books and the other 47 waits can leave six receipt intervals undetermined.
@@ -33,6 +35,10 @@
 **Which delay is fixed?** In [two registered returns](../openwave/ordinary/two_echoes/README.md) X has the same complete journal. A fixed delay from the last sending credit requires two different ratios of successive intervals. Fixed travel times from actual issues fit both records.
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
+
+**How late can an informative payment arrive?** [One new gap at P](community/path/turn/GAP.md) identifies the minimum correction if the first payments arrive by contact 85. At 86 two preparations can give P identical records.
+
+**Can 12 use another trial to recover the missing wait?** [An echo at 27](community/flights/README.md) replaces the rare comparison if the round trip transfers. Two full assignments fit all 14,519 receipts and reverse the order of two waits at 12 when the travel assumption changes.
 
 **What is the price of identifying a return?** [An early payment or silence](community/path/turn/README.md) lets P and H turn all four signals for six or eight units. With both orders possible on Z− the sharp worst first cost is ten.
 

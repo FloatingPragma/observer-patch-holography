@@ -37,6 +37,8 @@ def main():
     run("community/path/four.py", *([] if args.offline else ["--native"]))
     run("community/path/arms.py")
     run("community/path/memory.py")
+    run("community/flights/check.py")
+    run("community/path/turn/gap.py", *([] if args.offline else ["--native"]))
     run("community/path/turn/check.py")
     run("community/path/check.py")
     if not args.offline:
@@ -92,6 +94,7 @@ def main():
     run("switch/loops.py")
     run("switch/gaps.py")
     run("switch/arms.py")
+    run("switch/ratios.py")
     run("switch/immediate.py")
     run("switch/memory.py")
     run("switch/trine.py")

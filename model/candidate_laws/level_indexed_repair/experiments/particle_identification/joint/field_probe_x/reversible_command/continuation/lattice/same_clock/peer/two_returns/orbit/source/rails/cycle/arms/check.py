@@ -9,6 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 HASH = {
+    "one_unit": "c04a8b45afb14a4a25680c6fb5a8df22cb46c26021fe3578a479679efea0782c",
     "local": "be56224c064db995767b8809f94dc21755dcf814dfcdb8b42f85e1e7b554bb3b",
     "arms2": "4e49b68a4efaa858eb14efd111b9de7509a24fae4a04c10585f83027c0f9208c",
     "arms202": "e522873ce6c5163f22db7bd43ec61c5fa647d217ebd4f1520b2277e63d1c4ba9",
@@ -49,7 +50,12 @@ def replay(lab, row, word, period):
             assert send[u][(hand[u] + lab["side"]) % 3] == u + 1
         else:
             assert send[u][hand[u]] == u - 1 and take[u] == [u - 1]
-    if "actions" in row:
+    if "pulses" in row:
+        schedule = {
+            period * j: tuple(int(u == v) for u in range(2, 10))
+            for j, v in enumerate(row["pulses"], 1)
+        }
+    elif "actions" in row:
         schedule = {
             96 * i + offset: tuple(row["actions"][2 * i + j])
             for i in range(4)
