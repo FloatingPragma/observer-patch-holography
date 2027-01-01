@@ -162,3 +162,8 @@ def test_return_with_both_source_books_hidden():
 def test_paid_volume_and_separate_report_times():
     for name in ("reply_area/extension", "work_reports"):
         run_path(str(HERE / "tidal_shape" / name / "read.py"))["check"]()
+
+
+def test_return_with_matched_available_work():
+    path = HERE / "tidal_shape/loops/transfer/return/phase/funds/forecast/contrast.py"
+    run_path(str(path))["check"]()

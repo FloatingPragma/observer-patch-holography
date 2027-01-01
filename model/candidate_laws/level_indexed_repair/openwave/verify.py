@@ -62,6 +62,7 @@ def run():
         "../experiments/tidal_shape/loops/transfer/return/phase/flights/read.py",
         "../experiments/tidal_shape/loops/transfer/return/phase/funds/read.py",
         "../experiments/tidal_shape/loops/transfer/return/phase/funds/forecast/read.py",
+        "../experiments/tidal_shape/loops/transfer/return/phase/funds/forecast/contrast.py",
         "../experiments/tidal_shape/work_reports/read.py",
         "../experiments/tidal_shape/reply_area/extension/read.py",
         "../experiments/tidal_shape/reply_area/endpoints/read.py",

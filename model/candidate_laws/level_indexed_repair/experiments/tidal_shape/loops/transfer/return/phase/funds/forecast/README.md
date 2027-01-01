@@ -42,3 +42,20 @@ On the new panel, before extending 14’s record, both openings still fit in 54 
 The input amounts are measured in paid work. Every date above belongs to the named observer. The grants explain the missing replies and the extra intake in the earlier miss on this apparatus. They do not convert a receipt into proper time, identify work with inertial mass, or separate time in transit from waiting. [Two different waits](../../flights/README.md) remain possible with fixed travel and the same local evidence. A physical test must fix or cancel that uncertainty and predict a second comparison, such as a released probe’s measured range.
 
 Run `python3 -IBS read.py` here. With NumPy and a C compiler run `python3 -IB acquire.py` to compare both panels and the earlier registrations to native settlement. No change to the repair law was used.
+
+## Can matching all available work remove the difference?
+
+In this [retrospective comparison](contrast.py), match A and B at the same grants. The openings have cleared. At each buyer one unit remains, so the jobs it could pay for with everyone else held still equal the new grant. Elsewhere the available work is zero. The two openings even have the same occupancies at all 295 calibrated stations. Their next doors differ at ten stations. The equality of available work is for the opening, without assuming simultaneous later observations.
+
+Require the same issue at the same count at 46 and **every signed entry at 31** from receiving it through the first issue back, including peer ordinals and credits. At 46 count both receipts to the return and intakes to the return. A new intake is separated from the last by an issue, since 46 retains one unit and spends at its next service after a receipt.
+
+| Loading | Pairs with two answers | Matched launch and relay | Both counts differ at 46 | Only receipts differ | Only intakes differ | Neither differs |
+|---|---:|---:|---:|---:|---:|---:|
+| First | 47 | 19 | 5 | 2 | 2 | 10 |
+| Further transfer | 47 | 20 | 4 | 0 | 2 | 14 |
+
+For grants four and eleven on the first panel, the common launch follows 46[187]. At 14 entry 129 is from 31 on A and from 5 on B. On A, 46 hears 27 at 189 and pays 71 **before** hearing 31 at 190. On B it hears 31 at 189. An issue between the two receipts on A excludes a mere reordering within one intake. Conversely, four pairs preserve receipt counts and change the number of intakes. Neither count alone fixes how long the trip took in physical units.
+
+**What survives a change of clock units?** Suppose each signed contact has a fixed positive time cost at its reader across these two purchases, possibly different for every peer, direction and directed ordinal. The span at 31 then agrees exactly. In the span at 46, A inserts just the receipt from 27 and the payment to 71. Subtracting any common positive multiple of 31’s wait from each return still leaves A longer by the sum of those two costs. Thus repeatable total travel, a fixed relative rate and these additive clocks cannot all hold together, even at equal opening work. A clock sensitive to earlier history could change this conclusion. The comparison alone does not locate the additional time on the route.
+
+Run `python3 -IBS contrast.py` for the paired comparison. It uses the same two archives and their calibration.
