@@ -194,3 +194,20 @@ def test_clock_and_predictor_bounds():
 def test_two_frozen_clock_predictions():
     result = run_path(str(LEVEL202 / 'rate_error/extension.py'))['check']()
     assert result == {19: 101, 25: 99}
+
+
+def test_solo_receipts():
+    assert run_path(str(LEVEL202 / 'rate_error/singleton.py'))['check']() == [19, 25, 22, 28]
+
+
+def test_flight_floor_and_clock_error():
+    assert run_path(str(LEVEL202 / 'rate_error/delay.py'))['check']() == {
+        19: (11900, (203, 203)), 25: (11898, (197, 197)),
+        22: (11902, (209, 210)), 28: (11900, (209, 210)),
+    }
+
+
+def test_reflection_on_the_free_train():
+    assert run_path(str(LEVEL202 / 'rate_error/reflection.py'))['check']() == {
+        19: (75, 2), 25: (82, -4), 22: (75, -4), 28: (79, -4),
+    }

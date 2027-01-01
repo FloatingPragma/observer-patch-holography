@@ -136,3 +136,12 @@ gave identical local books and registered marks at each cut.
 
 [Which payer sets the rate?](../inlet_clock/README.md) ·
 [Joint clock and energy test](ENERGY.md)
+
+## When individual operations take time
+
+[Two more openings](DELAY.md) test a lower bound on the delay before
+Q records a payment arriving alone. With equal operation and delivery
+floors of one seventh of a mean step, the best date tolerance is five
+sevenths. A faster clock admits zero waiting at the same tolerance.
+[The joint sign at X and Y](REFLECTION.md) also tests whether a
+positive decay measured every fourteen receipts could supply a clock.
