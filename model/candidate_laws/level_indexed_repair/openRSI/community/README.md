@@ -6,6 +6,7 @@
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
 | [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
+| [One answer reverses the entropy order](loop/README.md) | On a loop, 25 is harder to predict than 8 until observer 0 answers one adaptive question. The last paths give all work minors. | One free circuit. [Three bits](loop/SPHERE.md) rule out a common Gram matrix on the complete Level 0 cold panel. |
 | [Which inlets sample the whole survey?](paired/INLETS.md) | Five of twelve positions. Two new free releases recover all 2,448 or 16,398 joint cells under both priorities. | Physical selection of inlet and survey. |
 | [One feeder book and two reports](paired/REGISTRATION.md) | All twelve reports on 865 consecutive dates follow from two final doors and 285 reply bits. | Live delivery before settlement. |
 | [X tests the sampling rule](paired/LOCAL_RULE.md) | On one cycle the work calibration changes the frequency of two consecutive passive returns. | Selection of the sampled entrances. |
@@ -65,10 +66,13 @@ python3 -IBS buyer.py
 python3 -IBS paired/weights.py
 python3 -IBS paired/exterior.py
 python3 -IB paired/date_exterior.py
+python3 -IBS loop/read.py
+python3 -IBS loop/sphere.py
 python3 -IBS paired/feeder.py
 python3 -IBS paired/inlets.py
 python3 -IBS paired/free.py
 python3 -IBS paired/registration.py
+python3 -IB loop/acquire.py
 python3 -IB paired/inlet_books.py
 python3 -IB paired/native_cuts.py
 python3 -IBS paired/local_rule.py
