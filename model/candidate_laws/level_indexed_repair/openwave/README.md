@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can two observers predict a boundary change (OW-26)?** On [one free release](../experiments/tidal_shape/reply_area/three/README.md) two local periods predict the paid surveys. At equal work volume Y has higher conditional entropy and a smaller [ellipsoid surface](../experiments/tidal_shape/reply_area/three/SURFACE.md). The relation transfers exactly for squared projected areas. Proper area and gravitational response remain open.
+
 **Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
 
 **Can B render P's decision at constant entropy (OW-26)?** [Yes for a chosen clock report](../openRSI/switch/control_path/tick/README.md) counting every entrance. [P's specific records](../openRSI/switch/control_path/prior/README.md) still matter in later comparisons. The weighting [disagrees with the paid response](../experiments/tidal_shape/reply_area/four/turns/README.md), so the balance cannot establish stationarity at fixed physical volume.
