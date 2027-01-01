@@ -126,3 +126,11 @@ def test_correlated_donors_and_half_interval():
 def test_three_receipt_quarter_turn():
     quarter = PEER / "choice" / "trine" / "quarter"
     assert run_path(str(quarter / "check.py"))["check"]() == (1, F(5, 8), 1)
+
+
+def test_quiet_gate_and_outlet_jobs():
+    quarter = PEER / "choice" / "trine" / "quarter"
+    peak, rates = run_path(str(quarter / "completed" / "read.py"))["check"]()
+    assert peak == F(33, 40)
+    assert tuple(rates) == (1, F(3, 4), 1, F(5, 8), F(3, 4))
+    assert run_path(str(quarter / "work" / "read.py"))["check"]() == (3072, 96)
