@@ -2,6 +2,8 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How evenly could the clocks run?** [Two chains of deliveries](switch/RATIOS.md) force a spread greater than 1 + √3 at one of 5, 44 and 46 in comparable units. The bound is sharp over eight releases. Nine other clocks can each bound a ratio at 27.
+
 **What can H tell without seeing P’s book?** [Three early reply pairs](switch/ARMS.md) identify the opening. One later sign distinguishes two feedback rules giving the same four-sign statistics.
 
 **Which wait matters at 12?** [The single turn from 25 to 5](switch/IMMEDIATE.md) links the incoming readings. All 240 exterior books and the other 47 waits can leave six receipt intervals undetermined.

@@ -94,6 +94,7 @@ def main():
     run("switch/loops.py")
     run("switch/gaps.py")
     run("switch/arms.py")
+    run("switch/ratios.py")
     run("switch/immediate.py")
     run("switch/memory.py")
     run("switch/trine.py")

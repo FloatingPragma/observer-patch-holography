@@ -4,6 +4,8 @@
 
 **Can two trials share a clock calibration (OW-27)?** [Seven returns at 27](../openRSI/community/flights/README.md) predict an ordering of waits at 12 if their durations tie and the round trip transfers. Allowing travel to change can reverse the prediction. The record alone leaves both choices open.
 
+**How much must the intervals vary (OW-27)?** [Observer 5 with 44 and 46](../openRSI/switch/RATIOS.md) forces a spread above 1 + √3 at one clock with constant conversions. Any greater bound works on the eight orders. A physical measurement must separate varying local periods from varying conversion factors.
+
 **Which turns can H distinguish (OW-03)?** [A second window six exchanges later](../openRSI/switch/ARMS.md) detects the difference between two controllers on X+ in H’s own book. The turn protocol is supplied. A frequency of free motion remains open.
 
 **What measurement is missing at 12 (OW-27)?** [Two waits after hearing different payers](../openRSI/switch/IMMEDIATE.md) give all six spans under repeatable travel. Even the other 47 immediate waits can leave the duration after receipt 231 undetermined. The archive supplies the order.
