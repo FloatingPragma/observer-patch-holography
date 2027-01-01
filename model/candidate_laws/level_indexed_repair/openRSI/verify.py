@@ -34,6 +34,8 @@ def main():
     run("community/exterior.py")
     run("community/identify.py")
     run("../openwave/ordinary/two_echoes/check.py")
+    run("community/path/four.py", *([] if args.offline else ["--native"]))
+    run("community/path/arms.py")
     run("community/path/memory.py")
     run("community/path/check.py")
     if not args.offline:
@@ -81,6 +83,9 @@ def main():
     run("switch/volume.py")
     run("switch/loops.py")
     run("switch/gaps.py")
+    run("switch/memory.py")
+    run("switch/trine.py")
+    run("switch/issues.py")
     run("switch/bypass.py")
     run("switch/paths.py")
     run("switch/forecast.py")

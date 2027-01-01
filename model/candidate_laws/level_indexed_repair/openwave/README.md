@@ -1,5 +1,9 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**What information survives the receipt cut (OW-03)?** [N can forecast outstanding payments](../openRSI/switch/MEMORY.md) at all nine addresses. [The quantum dimension](../openRSI/switch/TRINE.md) depends on which subsequent commands the description must preserve. This test uses supplied funding and establishes no free oscillation.
+
+**Can the receivers price the missing issue interval (OW-27)?** [Six sends](../openRSI/switch/ISSUES.md) bound it using two calibrated clocks under repeatable delivery. Two enclosures exclude fixed prices per issue and receipt. The calibration and travel times remain open.
+
 **Can P and Y predict a return at H?** [With F’s whole book hidden](../experiments/tidal_shape/echo_feed/README.md) the prediction holds for all 290 reports, including 33 delayed by one contact. One placement also gives all 133 extra input counts. The unit is a receipt at H.
 
 **Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) bound six intervals. [Three rotated issue pairs](../experiments/tidal_shape/loops/ROTATION.md) give the sum of the gaps under repeatable travel. Their division and the net travel asymmetry remain open. [Two senders at 5](../experiments/tidal_shape/loops/PRICES.md) exclude fixed nonnegative prices for local entries if the timing contrasts repeat.

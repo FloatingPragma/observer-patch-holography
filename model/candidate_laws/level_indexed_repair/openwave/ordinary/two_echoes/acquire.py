@@ -54,7 +54,8 @@ def compare(level, sites, reverse, late, tag=False):
     alt = Settlement(start).advance(reverse=True)
     assert b.settled and alt.settled and np.array_equal(b.tape, alt.tape)
     assert b.stock[sites + [a.sink]].tolist() == [1] * len(sites) + [8]
-    assert list(b.journal(x)) == list(alt.journal(x))
+    journals = [list(b.journal(u)) for u in sites]
+    assert journals == [list(alt.journal(u)) for u in sites]
     assert not b.page.any()
     return dict(
         level=level,
@@ -63,7 +64,8 @@ def compare(level, sites, reverse, late, tag=False):
         late=late,
         tag=tag,
         bea=int(a.bea),
-        x_journal=list(b.journal(x)),
+        x_journal=journals[0],
+        all_journals=journals,
         x_marks=b.known[x].tolist(),
         addresses=[a.address(u) for u in sites],
         sink=a.sink,
@@ -84,7 +86,7 @@ def main():
         for reverse in (False, True)
         for late in (False, True)
     ]
-    fields = {"x_journal", "x_marks", "tag", "bea"}
+    fields = {"all_journals", "x_journal", "x_marks", "tag", "bea"}
     original = [{k: v for k, v in r.items() if k not in fields} for r in rows]
     assert (
         sha256(
@@ -104,6 +106,19 @@ def main():
         for reverse in (False, True)
         for late in (False, True)
     )
+    # Deduplicate the actual local records, excluding apparatus metadata.
+    census = [
+        (
+            r["level"],
+            tuple(json.dumps(j, sort_keys=True) for j in r.pop("all_journals")),
+        )
+        for r in rows
+    ]
+    assert len({books[0] for _, books in census}) == 6
+    assert len({(level, books[0]) for level, books in census}) == 7
+    assert len({books[1] for _, books in census}) == len(set(census)) == 20
+    assert len({books[0] for _, books in census[16:20]}) == 1
+    assert len({books[1] for _, books in census[16:20]}) == 4
     path = HERE / "books.json.gz"
     data = (json.dumps(rows, indent=2, sort_keys=True) + "\n").encode()
     if sys.argv[1:]:

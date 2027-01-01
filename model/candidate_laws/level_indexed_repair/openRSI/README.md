@@ -2,6 +2,10 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Do nine addresses determine the next reading?** [N’s seventh receipt](switch/MEMORY.md) also predicts the payments still owed. [A 15-dimensional quantum fit](switch/TRINE.md) to a pooled report needs 18 dimensions if it must preserve two command choices.
+
+**Can 25 and 27 price the missing gap at 12?** [Two enclosures](switch/ISSUES.md) exclude fixed prices per issue and receipt under repeatable travel. A price specific to one payer admits a range of durations across all 74 sends.
+
 **Can the other observers check the six intervals at 12?** [A path through 44, 67 and 42](switch/BYPASS.md) gives a second prediction from three local issue dates at 12. Opposite orderings give bounds even when 12 withholds all dates. A common difference of travel times around the loop remains to calibrate.
 
 **Can an early path record coexist with interference in the returns?** [One bit from N](switch/PATHS.md) separates all 32 returns selected by W, P and Z. A common two-path instrument predicts 1/12 at every phase for this return. Four local entries constrain the quantum dimension needed to keep all nine terminal answers.
