@@ -79,6 +79,8 @@ For each purchase separately, assign each close the sum of signed delays on a pa
 
 **Controls.** Set all delays to 10,000. On A or B add one on 83 to 114 and subtract one on 110 to 83, or reverse both signs. This moves $Z$ while leaving $S$ fixed. On B instead add one on 2 to 11 and subtract one each on 41 to 22 and 43 to 24, or reverse all three. This moves $S$ while leaving $Z$ fixed. The [strict fits](read.py) check all individual orders. Both directions of ambiguity survive without a change to the books. The extra purchases at 5 and 14 each force $Z=0$ internally. Transferring that equality to A and B would be a further premise. Even agreement of a complete signed book does not suffice to transfer every duration ratio, as $G/D$ shows.
 
+**[Can a fixed sum of delivered counts give these observers a clock?](three/README.md)** Three shorter returns through 79 already test the idea on the same five purchases. Under repeatable intake delays even the best fit with all counts misses one of the three by at least one eleventh.
+
 ## Reproduce
 
 From this directory run `python3 -IBS read.py`, `python3 -IBS compare.py` and `python3 -IBS readings.py`. With NumPy and a C compiler, run `python3 -IB prehistory.py`, `python3 -IB acquire.py` and `python3 -IB marks.py`. Each acquisition compares against the existing archive by default.

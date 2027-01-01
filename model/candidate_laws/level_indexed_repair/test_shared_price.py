@@ -184,3 +184,14 @@ def test_entropy_at_matched_work_and_pair_counts():
     path = HERE / "tidal_shape/reply_area/four/turns"
     for name in ("entropy.py", "bias.py"):
         run_path(str(path / name))["check"]()
+
+
+def test_two_surveys_on_one_release():
+    path = HERE / "tidal_shape/reply_area/three"
+    for name in ("read.py", "orbits.py", "surface.py"):
+        run_path(str(path / name))["check"]()
+
+
+def test_opposite_drive_and_phase_selection():
+    path = HERE / "tidal_shape/reply_area/three/phases.py"
+    run_path(str(path))["check"]()

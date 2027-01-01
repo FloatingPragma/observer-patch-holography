@@ -1,6 +1,10 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can two observers predict a boundary change (OW-26)?** On [one free release](../experiments/tidal_shape/reply_area/three/README.md) two local periods predict the paid surveys. At equal work volume Y has higher conditional entropy and a smaller [ellipsoid surface](../experiments/tidal_shape/reply_area/three/SURFACE.md). [Reversing the input](../experiments/tidal_shape/reply_area/three/TRANSFER.md) preserves the work predictions and reverses the entropy order. Equal sampling across fourteen phases restores the relation for squared projections. Proper area and gravitational response remain open.
+
 **Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
+
+**Can 110 add up the delivered ticks (OW-26 and OW-27)?** [A twelve-reader comparison](../openRSI/switch/transit/intake/three/README.md) excludes any fixed nonnegative weighting if the directed delays vary by less than 1/88 of the reference return. With two more readers and exact repeatability the best fixed weights miss at least one of three gaps by one eleventh. The physical spread remains open.
 
 **Which comparison must 110 remember (OW-26 and OW-27)?** [Five purchases](../openRSI/switch/transit/intake/CLOCK.md) give identical signed books at 110 and its three neighbours. Two delivered marks from 75 identify the purchase before the long reply. By the reply every latest mark has become 93. The interval ratios separate under a repeatability assumption still to be tested physically.
 
@@ -15,6 +19,8 @@
 **What if B's area stays fixed too (OW-26)?** B records strictly more last-door entropy, even given both neighbours, on [a changed exterior](../openRSI/switch/aperture/README.md) and separately on [a controlled drive](../openRSI/switch/control_path/CALIBRATION.md). No common area correction can restore saturation at the lower setting if the change is allowed. In the four-reader chart [opposite sides](../openRSI/switch/sections/README.md) also disagree on the sign of the entropy change. These are finite tests of candidate premises. The detector, proper volume and physical variation still need calibration.
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
+
+**Which records need to agree for the exit comparison (OW-26)?** [Two buyers suffice](../openRSI/community/sphere/LOCAL.md) for the collector marks at 32 and 33. Their [77,760 matched readings](../openRSI/community/sphere/TWO.md) include exactly 23,104 joint marks as predicted from issue counts. Exchanging two grants can change a comparison while leaving every local book intact. The experiment supplies their order and one-unit clearance. Proper time and gravitational response remain open.
 
 **Which controlled sampling gives the product prediction (OW-26)?** On Level 0 [a schedule at ten sites](../openRSI/community/sphere/TEN.md) gives the full table. Every fixed set of nine misses at least half the patterns from a single start. The sampling rule for an unprepared history is still open.
 
