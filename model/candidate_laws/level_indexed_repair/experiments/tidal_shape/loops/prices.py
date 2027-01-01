@@ -14,15 +14,17 @@ L = run_path(str(HERE / "listener.py"))
 BASES = (12, 0)
 
 
-def intervals(books, row, source):
+def intervals(books, row, source, label=None):
     """One trial only. Match issues and receipts by directed ordinal."""
     targets = row["roster"][str(source)][0]
 
     def arrivals(v):
         counts = Counter()
-        for incoming, peer in books[v]:
+        for i, (incoming, peer) in enumerate(books[v]):
             # Physical peers survive a reversal of the receiver's priority.
-            counts[v, peer, incoming] += 1
+            key = (v, peer, incoming) if label is None else label(v, i)
+            if key is not None:
+                counts[key] += 1
             if incoming and peer == source:
                 yield counts.copy()
 

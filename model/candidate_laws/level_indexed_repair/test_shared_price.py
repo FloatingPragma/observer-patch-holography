@@ -117,3 +117,7 @@ def test_rotated_launches_and_clocks_shared_by_two_senders():
 def test_extra_input_and_held_return():
     for name in ("read.py", "reserve.py"):
         run_path(str(HERE/"tidal_shape/echo_feed"/name))["check"]()
+
+
+def test_local_memory_and_the_range_of_a_receipt_ratio():
+    run_path(str(HERE/"tidal_shape/loops/history.py"))["check"]()

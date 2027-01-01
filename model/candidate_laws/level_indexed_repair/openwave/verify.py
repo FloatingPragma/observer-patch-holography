@@ -51,6 +51,7 @@ def run():
         "../experiments/tidal_shape/loops/anchor.py",
         "../experiments/tidal_shape/loops/bypass.py",
         "../experiments/tidal_shape/loops/prices.py",
+        "../experiments/tidal_shape/loops/history.py",
         "../experiments/tidal_shape/loops/rotation.py",
         "../experiments/tidal_shape/echo_feed/read.py",
         "../experiments/tidal_shape/echo_feed/reserve.py",

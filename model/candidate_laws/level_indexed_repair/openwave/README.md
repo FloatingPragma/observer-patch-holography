@@ -6,7 +6,7 @@
 
 **Can P and Y predict a return at H?** [With F’s whole book hidden](../experiments/tidal_shape/echo_feed/README.md) the prediction holds for all 290 reports, including 33 delayed by one contact. One placement also gives all 133 extra input counts. The unit is a receipt at H.
 
-**Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) bound six intervals. [Three rotated issue pairs](../experiments/tidal_shape/loops/ROTATION.md) give the sum of the gaps under repeatable travel. Their division and the net travel asymmetry remain open. [Two senders at 5](../experiments/tidal_shape/loops/PRICES.md) exclude fixed nonnegative prices for local entries if the timing contrasts repeat.
+**Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) bound six intervals. [Three rotated issue pairs](../experiments/tidal_shape/loops/ROTATION.md) give the sum of the gaps under repeatable travel. Their division and the net travel asymmetry remain open. [Two senders at 5](../experiments/tidal_shape/loops/PRICES.md) exclude fixed nonnegative prices for local entries if the timing contrasts repeat. [Eleven recent entries](../experiments/tidal_shape/loops/HISTORY.md) suffice for a joint clock fit. At 27 one interval must exceed two others together, with any ratio above one possible in this class.
 
 **Does a fixed volume select a change of area?** [A’s first replies](../experiments/tidal_shape/reply_area/README.md) give the work ruler on a prepared path. At [fixed work volume](../experiments/tidal_shape/reply_area/four/README.md), two labelled sections move in opposite directions. The unlabelled tetrahedra are congruent. The physical section and source remain open.
 
