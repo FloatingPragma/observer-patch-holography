@@ -60,3 +60,5 @@ If $|E_j|\le d_j$ and $d_7<h$, where subscripts 1, 5 and 7 denote the three rows
 The [background reader](backgrounds.py) reconstructs all eight backgrounds on each opening from the native paid journals. Four backgrounds on 1500 give zero at all three cuts and serve as additional blanks. On 1502 every background gives one shared distinction at every cut. The addition on 1500 follows from the measured three-component pattern. It makes no assumption of linearity in the number of grants. Run `python3 -ISB backgrounds.py`.
 
 The sign predictions above use the specified boundary-cohort entropy. The [retained interior donor bit](../regional_algebra/INTERIOR.md) instead gives a positive mixing contrast on both backgrounds. A [two-shell volume test](../shell_survey/README.md) can distinguish these hypotheses with the core volume unmeasured.
+
+[Two overlapping surveys](CHORDS.md) use five measured boundaries to predict a sign reversal. The comparison cancels a central inverse-square contribution and an isotropic tide. Its rays end at the outer marker.
