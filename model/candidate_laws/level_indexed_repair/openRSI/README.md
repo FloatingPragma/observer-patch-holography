@@ -4,6 +4,8 @@
 
 **Can observers test which order is possible?** [Two calibrations](switch/ROUTES.md) characterize finite permutation routes with arbitrary noise in the final label. On an ideal quantum switch, [three pairs of laboratory settings](switch/ORDER.md) separate it from any classical choice of order by at least 0.1 on one of five probabilities. The bound is attained. This is a conditional quantum process theorem.
 
+**How early can both observers confirm the answer?** By [F’s 43rd receipt from P](measurement/clock/AGREEMENT.md), U and W each have the first bit and enough evidence that the other can read it. At 42 two releases on each placement still fail this test.
+
 **What returns after two pulses?** [W’s clock](measurement/clock/CHOICE.md) recovers both commands and the opening from three adaptive advances. The click total returns while the complete records distinguish the preparations.
 
 **Which facts can the payees compare?** On the reference repair law [one bit each](measurement/clock/PARITY.md) identifies all eight dates of F’s live detector. A single extra clock question can make a classical description possible. [Three](measurement/clock/ROBUSTNESS.md) and [five](measurement/clock/FIVE.md) settings give different sharp noise bounds on a more restricted report.
