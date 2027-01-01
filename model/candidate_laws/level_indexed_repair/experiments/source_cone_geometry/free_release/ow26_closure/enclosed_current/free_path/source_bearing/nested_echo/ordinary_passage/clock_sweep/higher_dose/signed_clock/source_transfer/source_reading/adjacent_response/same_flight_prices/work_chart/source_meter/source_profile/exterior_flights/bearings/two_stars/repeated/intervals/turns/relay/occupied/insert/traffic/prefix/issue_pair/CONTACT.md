@@ -1,0 +1,7 @@
+# Apply the correction only when the payer is 52
+
+**2b · Follow-up prediction.** The twelve matched [prefix comparisons](PLAN.md) and the retrospective whole-order test with uniform consecutive issues at 52 are in hand. The next comparison was chosen using the fork discrepancy. It holds on the Late original in a preliminary calculation. Reserve the other 53 payment lists in the same archives. The receipt sequences are known. The new test is exact feasibility under changed clock assumptions.
+
+Keep the four reference calendars, ε=1/512 and the one-third subtraction at 35 in ε units. On 33 and 35 apply the correction **only at receipts from 52**. Every other arrival keeps its uncorrected reading. This lets a receiver choose its reading using the actual incoming door. In particular, 16's payment to 33 and its next one to 7 arrive at 12j+5½ and 12j+4 respectively.
+
+Give 16's consecutive issues the same spacing τ=ε/3 as 52's. Fix the flight of 16 to 7 at two. The implied flight to 33 is now 3½+τ. Also use this value in reverse. Fix the remaining flights at two. For all 72 calibrated triples at 16, after the receipt at Uj, impose dispatches at 12j+2−τ, 12j+2 and 12j+2+τ. Thus the arrival at the third payee 29 must be at 12j+4+τ. Retain the spacing at 52 on all adjacent issues of its record. Require a strict fit through settlement for every other operation as well. Compare this with the first convention that corrects **all** receipts in the intake. Neither τ nor a flight time in seconds is measured here.
