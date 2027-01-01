@@ -1,6 +1,6 @@
 # Can a busy reader change the clock result?
 
-**2b · Level-indexed repair v0.1.** On the [two redesigned purchases](README.md), **all 205 gaps at 0 and 5 still follow if handling extra receipts can only add time** in the model below. On B even the round through 83 at 110 stays fixed. On A it can change. If a reader can also handle a larger intake faster, exactly 127 of the 205 consecutive gaps remain fixed. The rest can move while every book stays unchanged. No physical time unit or final law follows.
+**2b · Level-indexed repair v0.1.** On the [two redesigned purchases](README.md), **all 205 gaps at 0 and 5 still follow if handling extra receipts can only add time** in the model below. On B even the round through 83 at 110 stays fixed. On A it can equal or exceed the reference round. If a reader can also handle a larger intake faster, exactly 127 of the 205 consecutive gaps remain fixed. The rest can move while every book stays unchanged. No physical time unit or final law follows.
 
 ## Allow different delays at different readers
 
@@ -28,9 +28,17 @@ These calculations use local widths and matched payments throughout. The uniform
 
 ## What survives without knowing the handling prices?
 
-If $a,b$ are individually nonnegative, their zero sums at 0 and 5 make both adjustments vanish there. So the differences of $s$ are the differences of $t$. All 103 gaps on A and 102 on B are fixed. On B the opposing signs at 112 and 223 force $T=R$. Thus the [two-unit lower bound](README.md) for B stays sharp in this larger class. Every cheaper alternative already failed with zero adjustments.
+If $a,b$ are individually nonnegative, their zero sums at 0 and 5 make both adjustments vanish there. So the differences of $s$ are the differences of $t$. All 103 gaps on A and 102 on B are fixed. On A the identity at 112 gives $T\ge R$. On B the opposing signs at 112 and 223 force $T=R$. Thus the [two-unit lower bound](README.md) for B stays sharp in this larger class. Every cheaper alternative already failed with zero adjustments.
 
 If signed adjustments are allowed, two closes of the same width at one station still cancel the receiving term. This covers 65 consecutive gaps on A and 62 on B. To change every other gap, begin at a strict uniform solution. At 0 and 5 set $b_u(w)=\delta(w-1)$ and $a_u(w)=-b_u(w)$. Shift each close there by $b_u(w)$ and keep the other dates. Each edge equation still holds and $R$ stays fixed. A sufficiently small positive $\delta$ preserves every strict comparison on these finite books. The 38 remaining A gaps and 40 remaining B gaps all change. The same test applies to a longer interval whenever its two closes have equal width.
+
+## A reader that dates the last payer
+
+Now allow a stable shift $\ell_v(j)$ of the reported date at $v$ when its intake ends with payer $j$. Add the shift at the receiving close and subtract the one at the sending close in the equation for the reported difference. In a finite strict solution small shifts preserve every recorded order. In particular a difference at one reader changes if its endpoint payers differ. There is no need to change the underlying contact prices.
+
+On A only 30 gaps have the same final payer and 15 of those also have the same width. The counts on B are 36 and 16. Thus **66** survive a free payer offset with nonnegative handling, and **31** survive it with signed handling. To see exactness, choose distinct small shifts for the three payers, then choose the width shift above still smaller. No previously changed gap returns to its former duration. Equality of both labels cancels both shifts.
+
+The [same-payer test](OFFSETS.md) selects longer intervals to avoid this ambiguity. A delay depending separately on each visit would require a further comparison.
 
 ## A control for the contrast at 110
 

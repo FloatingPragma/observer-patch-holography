@@ -11,6 +11,8 @@
 
 [A forecast at observer 110](RETURNS.md) tests what an earlier mark says about the next reply and two independent books. It predicts 24 of 25 new replies. The same forecast gives both duration ratios in 23 of those 25 under the signed handling model. [A fourth reading](FOURTH.md) shows why even a fixed sum of all delivered credit counts can fail as a clock.
 
+The [exterior comparison](EXTERIOR.md) tests the two duration ratios after allowing a common price table for five local readings as well as a separate price for each contact. Six readers sit out the calibration.
+
 The [handling test](HANDLING.md) allows the time at either end of a contact to depend on how many receipts arrive together. All 205 gaps survive nonnegative extra handling costs. The round comparison on A can change.
 
 ## What is compared
@@ -56,6 +58,10 @@ Giving three each to 79 and 83 moves the middle closes to 22 and 16 and keeps th
 Under [common prices across the eight trials](../../../../../openRSI/switch/transit/intake/README.md), 818 gaps are fixed, and the round through 79 at 110 equals $R$. For the eight remaining gaps the only residual is $T-R$. If the ratio of these two particular rounds transfers from the five-unit test to those trials, the shared ends force it to be one. The gap 231 to 232 at 0 then takes 20 rounds. At 5 the corresponding gaps are 257 to 258 on moved A and 256 to 257 on moved B, both 30 rounds. Both priorities are included.
 
 For a separate test keep the original buyer list and total cost. Starting from seven each, move one unit from 44 to 0 on A, or from 44 to either 5 or 14 on B. Extend common directed prices across the earlier eight trials and just **one** of these additional purchases at a time. Each raises the rank from 210 to 211 and puts $T-R$ in the span. On B neither single transfer alone fixes that contrast when allowed its own prices. Thus cross-purchase stability changes the answer.
+
+The [pooled comparison](pooled.py) shows why the equality needs care. With fixed directed prices the eight trials use 422 directed contacts and constrain 152 of 208 two-way contacts to have round $R$. Either the pulse or the move from 44 to 0 adds the same missing equation, raising that count to 153. Equal prices on all contacts are always compatible with the ordered books here, since each retained arrow advances one service transition. This test removes one alternative, leaving 55 round comparisons free to differ from $R$. It does not measure a duration.
+
+**If handling a double intake costs more**, even transferring all contact and handling prices between purchases can leave a difference. On A at ordinary priority, pooling the pulse with the eight forces $T-R=-h_{83}(2)$ in the [handling model](HANDLING.md). A small positive sending delay after a double intake at 83, together with the four price changes in the checker, shifts $T$ and preserves the entire recorded order. In contrast, pooling the move from 44 to 0 with the eight forces $T=R$ even here. On its own the moved purchase can still admit a difference.
 
 Even a bound on transfer error would help. If each of the two new round durations differs from its earlier counterpart by at most a fraction $\epsilon<1$ after a common change of units, their equality bounds $T/R$ between $(1-\epsilon)/(1+\epsilon)$ and $(1+\epsilon)/(1-\epsilon)$. Hence each remaining gap is within $2\epsilon/(1-\epsilon)$ rounds of the stated integer under the earlier common-price premise. The books give no independent numerical bound on this error.
 

@@ -22,7 +22,7 @@ def width(words, close):
     return i-j
 
 
-def forest(words, edges):
+def forest(words, edges, *, types=None, handling=True):
     # Subtract the receiver's handling term at each vertex. The new
     # edge cost has a base price and a term for the originating width.
     # Negative second indices label these terms, never contacts.
@@ -30,8 +30,11 @@ def forest(words, edges):
     for x, y in edges:
         cost = {(x[0], y[0]): 1}
         k = width(words, x)
-        if k != 1:
+        if handling and k != 1:
             cost[x[0], -k] = 1
+        if types is not None:
+            # Negative first indices put the shared price variables last in elimination.
+            cost[(-1, *types[x, y])] = 1
         adj[x].append((y, cost, 1))
         adj[y].append((x, cost, -1))
     path, root, basis = {}, {}, {}
@@ -91,7 +94,7 @@ def test(words, edges, split):
     if split:
         assert not reduce(add(LAB["DELTA"], {(223, -2): 1}), basis)
     alternative(edges, words, split)
-    same = changed = 0
+    same = changed = same_payer = both = 0
     for u in (0, 5):
         closes = [(u, i) for i, (inc, _) in enumerate(words[u])
                   if inc and (i+1 == len(words[u]) or not words[u][i+1][0])]
@@ -101,11 +104,14 @@ def test(words, edges, split):
             n, rem = divmod(sum(v for (_, j), v in f.items() if j >= 0), 2)
             assert not rem and n > 0
             assert not reduce(add(f, CUT["ROUND"], -n), basis)
+            match = words[u][x[1]] == words[u][y[1]]
+            same_payer += match
             if width(words, x) == width(words, y):
                 same += 1
+                both += match
             else:
                 changed += 1
-    return same, changed
+    return same, changed, same_payer, both
 
 
 def main():
@@ -115,10 +121,11 @@ def main():
     survey = json.loads(decompress((HERE / "survey.json.gz").read_bytes()))
     for priority, cases in enumerate(trials):
         w, start = LAB["decode"](source[a], cases[a]["to0"], "to0", priority)
-        assert test(w, LAB["links"](w, start, source[a]["sink"])[2], False) == (65, 38)
+        assert test(w, LAB["links"](w, start, source[a]["sink"])[2], False) == (65, 38, 30, 15)
         case = survey["reversed" if priority else "split"]
         w, start = LAB["decode"](source[b], case, "split", priority)
-        assert test(w, LAB["links"](w, start, source[b]["sink"])[2], True) == (62, 40)
+        assert test(w, LAB["links"](w, start, source[b]["sink"])[2], True) == (62, 40, 36, 16)
+    print("66 with the same last payer. Of these 31 also have the same width.")
     print("127 equal-width intervals. All 205 fixed for nonnegative handling surcharges.")
 
 
