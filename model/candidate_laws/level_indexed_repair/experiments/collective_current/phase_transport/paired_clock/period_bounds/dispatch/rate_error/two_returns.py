@@ -198,6 +198,10 @@ def check():
             leaves = {x: [], y: []}
             direct += n
             if p == 662994:
+                for j, i in ((3, 1), (18, 7)):
+                    s = lab["sites"][3]
+                    assert books[p][j-1:j+1] == bytes((2, 3))
+                    assert sent[p, j] == (s, i) and sent[s, i+1] == (p, j+1)
                 assert sent[p, 1] == (f, 1) and sent[f, 12] == (p, 15)
                 for word, expected in ((books[p][:15], (0, 2, 5)), (books[f][:12], (4, 4, 2))):
                     wraps = sum(a >= b for a, b in zip(word, word[1:]))

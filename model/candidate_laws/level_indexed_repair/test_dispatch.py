@@ -217,3 +217,9 @@ def test_one_flight_on_two_mode_records():
     assert run_path(str(LEVEL202 / 'rate_error/two_returns.py'))['check']() == (
         1056, {5: 43, 6: 90, 7: 11},
     )
+
+
+def test_opposite_span_orders_with_the_same_whole_books():
+    assert run_path(str(LEVEL202 / 'rate_error/crossed/read.py'))['check']() == {
+        662994: 20460, 1728332: 19486,
+    }

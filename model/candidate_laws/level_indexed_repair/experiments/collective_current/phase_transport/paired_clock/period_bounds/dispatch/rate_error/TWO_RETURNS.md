@@ -95,6 +95,15 @@ reciprocal delivery. Measuring both on an independent local reference
 could distinguish the table entries. Counting repeated contacts
 does not measure this difference.
 
+### A uniform clock fails the common flight test
+
+Uniform phases would set d = T/12. At P 662994 in all three releases,
+P3 pays S1 and S2 pays P4. P18 pays S7 and S8 pays P19. Both P
+spans run from code 2 to code 3 and would take T/6. Two deliveries
+of at least d use up that entire interval, leaving no positive time
+at S. A shorter flight to S could escape this test. The common
+minimum matters.
+
 ## Where the clock stops working
 
 A single six-phase rule for every observer fails. At the first
@@ -109,6 +118,10 @@ X46 → Y99 and Y120 → X63 put Y100 through Y117 strictly inside
 X46 through X63. But X1–63 and Y55–117 have identical codes. Such
 a rule would give the two inner sets of 17 gaps identical lengths.
 Peer information, longer memory or different rates remain possible.
+
+A [second experiment](crossed/README.md) tests even separate clocks
+using the entire operation lists. The order reverses between two
+releases even though the leaves keep identical lists.
 
 ## Where did the sixth receipt cost time?
 
