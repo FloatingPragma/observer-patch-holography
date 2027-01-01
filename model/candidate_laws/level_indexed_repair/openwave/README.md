@@ -10,9 +10,15 @@
 
 **Can 233 beat chance with separate probe readings (OW-26 and OW-27)?** [Seven are necessary and sufficient](../openRSI/switch/transit/intake/dial/seven/README.md) for the two minimum clock hypotheses below 1/242 turn of calibration error. The independent probe, shared winding and its phase references remain supplied.
 
+**Which reports change the recoil test (OW-26)?** [M’s earlier sum](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/recoil/IMPULSE.md) predicts L’s sum on joint admission and twelve more on serial admission for either caller. V and L each have one direction of new reports that can spoil cancellation of local reactions. The physical pricing rule remains open.
+
+**Which clocks can reveal the funding (OW-26)?** [Matching the four central readings](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/series/README.md) leaves three pairs of possible witnesses. One complete pair recovers donor 2’s original contribution. [Repeated purchases](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/series/REPEAT.md) test a recurring price. On the [two terminal jobs](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/recoil/README.md) a single change of reporting clock reveals the donor and can change the recoil inference.
+
 **Which reports can be predicted before release (OW-26)?** On the [453-caller comparison](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/MENU.md) the same payments give 92 arrivals at V on each arm. For 39 callers one earlier comparison at 61 distinguishes the reports, even after subtracting the last mark. No arriving path goes through 61.
 
 **What can the source buy (OW-26)?** [197 grants versus 200](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/README.md) buy the same next jobs after equal payment totals. [402 versus 405](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/README.md) also match all three-receipt phases, at the cost of a six-payment difference. One receiver still hears 103 versus 102 from the same payer. The three-grant saving prices the jobs under a common exterior calibration. The price of retained records remains open.
+
+**Does an area calibration transfer (OW-26)?** On [two regions using the same marks](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/MIXTURE.md) 0 compares first with 7 and then with 65. Identical section changes require opposite entropy slopes. A positive average of work areas fits the first comparison on its own. This excludes a common rule using only the intrinsic section geometry for both comparisons.
 
 **Does one work area balance the entropy (OW-26)?** [Every positive budget](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/BUDGETS.md) fails on at least one of two changes at fixed work volume. [A registered payment](../openRSI/community/paired/EXPOSURE.md) determines an independent slope on two other placements. The proper-area response remains open.
 
@@ -41,6 +47,12 @@
 **Can two regular clocks keep the same delivery times (OW-26 and OW-27)?** [A sharp comparison at 131 and 170](../openRSI/switch/transit/intake/dial/returns/peer/drift/pulses/README.md) forces a change exceeding 8/15 of a period at 131 across the tested menu if the rate ratio transfers. The clocks and the change in handling require independent checks.
 
 **When can the two clock predictions agree (OW-26 and OW-27)?** [At a within-contact delay range of 7/270](../openRSI/switch/transit/intake/dial/returns/peer/drift/README.md) of 131’s first return on 12-31 and 0-31. Below this bound the later return ratios must differ despite identical signed books and mutual reports at 131 and 170. Comparing local intervals can test this bound without aligning clock origins.
+
+**What can a station learn from an extra payment opportunity (OW-27 calibration)?** [Two extra units](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/reserve/VISITS.md) let 69 and 96 distinguish one visit from two on matched purchases. The proof uses the ordinary payer list and the observed response of neighbours. Duration per visit remains open.
+
+**How much earlier history does the local clock need (OW-27 calibration)?** [On five menus](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/reserve/TRANSFER.md) a passive reader of the next five signed partners needs at least four earlier signs at common fixed positions. Two cheaper rules break on the new purchases. The paired test with two units still works.
+
+**Can an observer detect an otherwise silent visit (OW-27 calibration)?** [Two units at the closing receipt](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/reserve/README.md) give a local issue count separating two and four additional handoffs on all 785 intervals. The active probe changes later payments. The duration of a visit remains open.
 
 **How much memory is enough to recover a timing assignment (OW-26 and OW-27)?** [Counting intakes at 69](../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/COUNTING.md) and keeping one bit across intakes at 96 recover all tested dates through credits 85 and 79 respectively on 390 eligible trials. Most admit other assignments.
 

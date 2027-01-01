@@ -4,6 +4,8 @@
 
 [Signed records on two collars](books.json.gz) · [Three prescriptions](turns.json) · [Acquisition and replay](check.py) · [Conditional pricing proof](Forcing.lean)
 
+**Which clocks matter?** [Eight further purchases](series/README.md) settle all 64 choices of second-neighbour clocks when the four central readings are kept. [Repeating the substitution](series/REPEAT.md) exposes the assumption on how energy stored in the records can grow.
+
 ## What the observers match
 
 Use the [earlier preparation](../README.md). Observer 2 pays its three neighbours once each before loading the common surroundings. Leave the three vacant on the blank. The earlier comparison recovered all three units of work but still left 31 different next payees after matching the holdings. Here the buyers act only at contact depths six and seven from 2, with one budget admitted at once per arm. No payment reaches a collector.

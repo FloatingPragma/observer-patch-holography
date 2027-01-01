@@ -4,6 +4,8 @@
 
 [First trials](books.json.gz) · [Held trials and purchases](sales.json.gz) · [Independent reader](check.py) · [Eight workers](../README.md)
 
+[Follow-up on both sides of the ring](exchange/README.md) · Ten of 324 settings selected from the singles predict the joint work, periods and trips. The [relative timing test](exchange/SPLIT.md) on those settings also constrains the [clock alignment](exchange/SPACING.md).
+
 ## One experiment on the original opening
 
 Start with one unit at each worker except 21 and 38. These neighbours each face the exterior collector. Leave both empty, fill either, or fill both. Let the preparation clear. A second way to fill both is to fund 21 three times, clearing after each grant. The first unit stays. The second buys a payment to the collector. The third buys a payment to 38. This **donated** preparation leaves the same holdings as filling both directly. The next door at 21 differs.

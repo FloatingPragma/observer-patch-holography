@@ -18,7 +18,8 @@ IDS = T["IDS"]
 OUT = HERE / "books.json.gz"
 
 
-def take(a, idx, hand, pair, fill, mark, rev):
+def take(a, idx, hand, pair, fill, mark, rev, reporter=19):
+    assert idx[40] == 0 and idx[reporter] == a.bea
     h = a.hand.copy()
     s = a.stock.copy()
     for i, u in enumerate(IDS):
@@ -71,7 +72,8 @@ def take(a, idx, hand, pair, fill, mark, rev):
     assert not b.settled and not b.remaining and int(b.progress[0]) == start + end
     words = [b.words(idx[u]).tobytes().hex() for u in IDS]
     reports = [
-        b.front[j, : int(b.credit[idx[u]])].tolist() for j, u in enumerate((40, 19))
+        b.front[j, : int(b.credit[idx[u]])].tolist()
+        for j, u in enumerate((40, reporter))
     ]
     return [bills, grant, words, reports]
 

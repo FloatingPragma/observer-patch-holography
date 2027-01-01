@@ -52,9 +52,15 @@
 
 **Can 233 choose between its clocks with separate measurements?** [Seven two-level probes](switch/transit/intake/dial/seven/README.md) suffice for a uniform advantage if they share one winding. At 1/242 turn of uncertainty the phase sets meet. The probe and the calibration are supplied.
 
+**When does a caller become distinguishable?** [On the four releases](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/recoil/IMPULSE.md), the clock reports available at V already identify the caller at its first issue on one order. M’s earlier sum predicts a change at L of zero or twelve independent of the caller.
+
+**Which records settle an ambiguity about the source?** [Eight purchases](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/series/README.md) classify 64 clock selections. A complete pair of second neighbours can recover donor 2’s funding. In a [separate test of fresh grants](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/recoil/README.md) switching the reporting clock to 120 lets V tell two callers apart from its third receipt.
+
 **How many extra readings does V need?** [One bit from 61](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/MENU.md) suffices on all 453 single grants. The two preparations defeat any forecast from the common offers, the three receipt counts, V and 61’s signed entries and V’s earlier reports alone.
 
 **What must a receiver remember?** [V’s third receipt](../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/README.md#a-third-receipt-that-separates-the-trials) carries 103 or 102 after identical local entries and earlier reports of 94 and 97. One earlier comparison at 8 predicts which. A shorter release gives 100 in both trials. The peer makes no new receipts.
+
+**Which observer pair can use the same area rule?** [On 33’s clocks](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/MIXTURE.md) a positive combination of fifteen budgets can fit any required differential on the first pair at fixed mean volumes. Changing the second observer reverses the sign required by a matched section change.
 
 **What do the cuts between purchases reveal?** [One payment question](community/paired/EXPOSURE.md) fixes two entropy slopes even when the signed histories of seven observers agree in distribution. On a separate four-home experiment [three area readings](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/BUDGETS.md) suffice to identify a modular price. The separate histograms can miss it.
 
@@ -83,6 +89,12 @@
 **What would two regular clocks predict?** On [two five-buyer releases](switch/transit/intake/dial/returns/peer/drift/pulses/README.md) at least one of the signed changes in delivery time must exceed 8/15 of a period at 131 if the relative rate transfers. [Only 407 interval comparisons](switch/transit/intake/dial/returns/peer/drift/pulses/WEAK.md) give a different limit on six books.
 
 **How much can the delivery times change?** At 131 the two ratios on 12-31 and 0-31 first admit agreement at [7/270 of the reference](switch/transit/intake/dial/returns/peer/drift/README.md) in within-contact variation. On the 50 pair a different reference gives a threshold below 0.7 percent.
+
+**Why does the paired test work?** [The ordinary records](switch/transit/intake/dial/returns/peer/relay/contact/reserve/VISITS.md) establish when adding two units exposes a second opportunity to pay. The predicted counts held on 1,646 further comparisons at 69 and 96, including all 58 with two visits and only one ordinary issue.
+
+**Which local reading transfers to a new preparation?** [Varying four neighbours](switch/transit/intake/dial/returns/peer/relay/contact/reserve/TRANSFER.md) breaks two rules that pass 2,431 earlier comparisons at 69 and 96. The paired reserve test passes all 254 available comparisons on the new purchases.
+
+**Can identical local payment sequences hide different numbers of handoffs?** [A grant to the reader](switch/transit/intake/dial/returns/peer/relay/contact/reserve/README.md) separates 93 matching pairs at 69. Two units recover the chain increment on all 785 tested intervals at 69 and 96. A one-unit signed reader misses at least seven.
 
 **Can 69 predict its next report from 96?** [At the sixteenth intake](switch/transit/intake/dial/returns/peer/relay/contact/COUNTING.md), 69 predicts an increase of four on the next close. All 126 eligible F trials and ten further comparisons agree. Two local counting rules reproduce one feasible timing assignment on 390 trials over short intervals.
 
