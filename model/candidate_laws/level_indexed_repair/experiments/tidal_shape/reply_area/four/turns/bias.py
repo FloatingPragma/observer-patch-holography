@@ -93,6 +93,21 @@ def acquire(row, w, doors, base, mode):
 
 def score(row, w, doors, readings, schedule, logs, mode):
     turns, credits, _ = T["from_logs"](row, logs, schedule, w, 1, readings)
+    # from_logs checks that D's signed surplus picks precisely these repeats.
+    advances, repeats = [], []
+    for before, after in zip(readings, readings[1:] + readings[:1], strict=True):
+        (repeats if before == after else advances).append(before)
+    assert len(advances) == len(repeats) == 55
+    return (
+        turns,
+        credits,
+        census(w, doors, readings, mode, 2),
+        census(w, doors, advances, 0, 1),
+        census(w, doors, repeats, mode, 1),
+    )
+
+
+def census(w, doors, readings, mode, multiple):
     pairs = [
         Counter((s[i], s[j]) for s in readings) for i, j in combinations(range(4), 2)
     ]
@@ -107,28 +122,32 @@ def score(row, w, doors, readings, schedule, logs, mode):
             -1 if w == 0 else 4
         ):
             witness += doors[1][s[1]] == u
-    assert witness == 6 + mode
+    assert witness == 3 * multiple + mode
     p = E["probabilities"](counts)
     R["chart"](p, *E["geometry"](p), 1)
     deviations = Counter(
         tuple(sorted(g.values())) for g in groups.values() if len(set(g.values())) > 1
     )
-    assert deviations == ({(5, 6, 7): 2, (3, 4, 5): 2} if mode else {})
+    sizes = (2 * multiple, 3 * multiple)
+    assert deviations == ({(x - 1, x, x + 1): 2 for x in sizes} if mode else {})
     # Every changed group admits all three doors. Measure the exact integer
     # counts above and separately evaluate the reported log deficit.
-    delta = (
+    delta = sum(
+        t * log(t * len(g) / g.total()) for g in groups.values() for t in g.values()
+    ) / len(readings)
+    assert abs(delta - abs(mode) * deficit(multiple)) < 1e-14
+    return pairs, counts
+
+
+def deficit(multiple):
+    return (
         sum(
-            t * log(t * len(g) / g.total()) for g in groups.values() for t in g.values()
+            (j - 1) * log((j - 1) / j) + (j + 1) * log((j + 1) / j)
+            for j in (2 * multiple, 3 * multiple)
         )
-        / 110
+        * 2
+        / (55 * multiple)
     )
-    assert abs(delta - abs(mode) * DEFICIT) < 1e-14
-    return turns, credits, pairs, counts
-
-
-DEFICIT = (
-    sum((j - 1) * log((j - 1) / j) + (j + 1) * log((j + 1) / j) for j in (4, 6)) / 55
-)
 
 
 def check(native=False, record=False):
@@ -170,7 +189,15 @@ def check(native=False, record=False):
         with path.open("xb") as out:
             out.write(compress(raw, mtime=0))
     assert decompress(path.read_bytes()) == raw
-    print(seen, "drives, count 6 or 5 or 7, deficit in nats", DEFICIT, "native", native)
+    print(
+        seen,
+        "drives, count 6 or 5 or 7, deficit in nats",
+        deficit(2),
+        "repeats",
+        deficit(1),
+        "native",
+        native,
+    )
 
 
 if __name__ == "__main__":

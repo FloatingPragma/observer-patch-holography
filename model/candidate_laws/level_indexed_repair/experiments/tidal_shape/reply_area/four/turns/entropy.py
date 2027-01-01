@@ -64,6 +64,7 @@ def check():
     archive = json.loads(decompress((T["HERE"].parent / "books.json.gz").read_bytes()))
     seen = {}
     cases = 0
+    repeats = {}
     for row in archive:
         if row["funds"] != 5400:
             continue
@@ -91,8 +92,33 @@ def check():
                 assert g[i][i] * g[j][j] - g[i][j] ** 2 == p[name]
             assert q == p["bl"] + p["br"] + p["lr"] == v * (2 * a + 2 * cc - 1)
             assert seen.setdefault(label, q) == q
+            # One advance at each position per complete ordinary sweep.
+            sweeps = T["CP"]["SWEEPS"].get(label, 1)
+            advancing = Counter({s: sweeps for s in tour})
+            assert inspect(advancing, doors, w)[:2] == (F(31, 55), v)
+            extra = hist - advancing
+            if label != "base":
+                h = extra.total()
+                assert h == hist.total() - 55 * sweeps
+                qr, vr, *_ = inspect(extra, doors, w)
+                assert vr == v and qr * h + 31 * sweeps == q * hist.total()
+                assert repeats.setdefault(label, qr) == qr
+                # A necessary determinant identity for one work ruler.
+                count = Counter()
+                for s, n in extra.items():
+                    for event in E["sample"](s, doors, w)[1]:
+                        count[event] += n
+                pr = E["probabilities"](count)
+                assert pr["volume"] == v and pr["uw"] == 3 * v
+                ar, cr = pr["bw"] / v, pr["ub"] / v
+                lam = F(hist.total(), h)
+                defect = 3 * ar * cr - ar - cr - 1 / v
+                assert defect == 3 * lam * (lam - 1) * (a - 3) * (cc - F(8, 3)) < 0
+                assert E["geometry"](pr) is None
             cases += 1
     assert cases == 72 and seen["base"] == F(31, 55)
+    assert len(repeats) == 5
+    print("Repeats only", repeats)
     print("72 equalities and 12 matched controls. Pair sums", seen)
 
 
