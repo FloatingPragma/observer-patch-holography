@@ -29,11 +29,11 @@ def extend(roster, words, dates, clock):
                     assert dates.setdefault(target, base + z * 2) == base + z * 2
 
 
-def check(full=True):
+def compare_rows(rows, full=True):
     total = 0
     trials = 0
     missing = 0
-    for roster, e, row in B["panel"]():
+    for roster, e, row in rows:
         words = row["words"]
         dates = dict(B["door_dates"](bytes.fromhex(words["29"])))
         clock = {k: 3 * v for k, v in F["phase"](words, e, 0)}
@@ -70,6 +70,11 @@ def check(full=True):
         trials += count
         extra = {(18, 35): 1534, (35, 18): 1534}
         total += T["compare"](row, roster, e, additional=dates, flight_excess=extra)[0]
+    return trials, total, missing
+
+
+def check(full=True):
+    trials, total, missing = compare_rows(B["panel"](), full)
     assert (trials, total) == (4464, 2784198)
     assert missing == (124 if full else 0)
     return trials, total, missing
