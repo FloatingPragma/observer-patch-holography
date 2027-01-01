@@ -2,6 +2,8 @@
 
 Observer 33363974 can record which of couriers 33363973 and 33363969 arrived last while every dated page, including its own, agrees under their interchange. Its two differing receipts occur at local events 9 and 10. Every other native word agrees through three replies and 223 further payments. This isolates one recorded binary distinction on the occupied catcher for a proposed relative-phase measurement. [Bilateral books, funding and pages](books.json.gz)
 
+The [free release](first_release/README.md) tests what an earlier change in funding can do without a commanded arrival order. An independent observer can already identify the source before the catcher sees a difference.
+
 ### 2a, 2b · Same catcher on two passes
 
 33363969 first pays one unmarked unit to the vacant catcher. Write 0, 1 and 2 for couriers 33363971, 33363973 and 33363969. In the [original shutter](../README.md), each courier carries all three passive marks and two dated pair pages. Reversing the last two arrivals in 012 changes one retained page at the catcher. An immediate paid reply can disclose the earlier writer to the exterior. Use those very same books as the positive control.
