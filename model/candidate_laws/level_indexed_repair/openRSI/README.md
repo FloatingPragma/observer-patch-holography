@@ -46,6 +46,8 @@
 
 **Could retaining part of D restore an entropy maximum?** [Two closer changes of shape](switch/control_path/partitions/README.md) finish a finite exclusion covering every deterministic register of the last four doors that preserves B given both neighbours. Applying it to gravity requires the proposed ruler and allowed variations.
 
+**Could 110 use the incoming marks as a clock?** [Three returns through 79](switch/transit/intake/three/README.md) separate two proposals. If the directed intake delays repeat, a fixed nonnegative sum of delivered tick counts misses at least one interval by one eleventh or more. A factor of 6/5 in tick prices suffices for these three readings. The test does not fix the prices.
+
 **Which earlier comparison matters ([PC-010417](https://openrsi.foundation/openrsi-physics/commons/p/PC-010417/), PC-001069)?** [Two marks at 110](switch/transit/intake/CLOCK.md) identify five purchases before the next long reply. All four neighbouring signed books agree, and every latest mark after the reply is 93. The readings fix the cost of forgetting the earlier comparison. With repeatable directed delays inside each purchase the five interval predictions are disjoint. Incompatible measurements and the derivation of quantum probabilities remain open.
 
 **Which records have to survive?** [Earlier replies at P](switch/control_path/prior/README.md) identify B's door. B can reproduce the decision and [balance the entropy of its report](switch/control_path/tick/README.md) using its own receipt count. The clock grouping is supplied. One common B-only report cannot preserve the selected P words without at least one error in three at the specified neighbour comparison.
@@ -61,6 +63,8 @@
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
+
+**What if only two reports matter?** For 32 and 33 the [shortest list on these two buyers](community/sphere/LOCAL.md) has 77,760 positions. [Two complete runs](community/sphere/TWO.md) confirm the joint prediction. Withholding grant order can change which reports belong together even with all local books available.
 
 **How can the readers obtain uniform frequencies?** [Ten sites](community/sphere/TEN.md) suffice for a tour through every last-door pattern on complete Level 0. Nine cannot. The original five preserve a bit that 19 observers can compare.
 

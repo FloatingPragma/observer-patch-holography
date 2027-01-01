@@ -52,6 +52,9 @@ def main():
         run("switch/transit/intake/marks.py")
     run("switch/transit/intake/compare.py")
     run("switch/transit/intake/readings.py")
+    if not args.offline:
+        run("switch/transit/intake/three/acquire.py")
+    run("switch/transit/intake/three/check.py")
     run("switch/transit/read.py")
     run("switch/control_path/discrimination.py")
     run("switch/returns_clock/clock.py", *([] if args.offline else ["--native"]))
@@ -69,6 +72,9 @@ def main():
     run("community/phase_cuts.py")
     run("community/forecast.py")
     run("community/buyer.py")
+    run("community/sphere/buyers.py")
+    run("community/sphere/sharp.py")
+    run("community/sphere/two.py")
     run("community/sphere/registers.py")
     run("community/sphere/reports.py")
     run("community/sphere/witnesses.py")
@@ -89,6 +95,7 @@ def main():
     run("community/path/check.py")
     run("community/path/tally/check.py")
     if not args.offline:
+        run("community/sphere/two_native.py")
         run("community/sphere/schedule.py")
         run("community/sphere/acquire.py")
         run("community/sphere/continuous.py")
