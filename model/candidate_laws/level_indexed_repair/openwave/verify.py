@@ -85,6 +85,8 @@ def run():
         "../experiments/tidal_shape/reply_area/three/phases.py",
         "../experiments/tidal_shape/reply_area/three/future.py",
         "../experiments/tidal_shape/reply_area/three/balance.py",
+        "../experiments/tidal_shape/reply_area/three/echo/hidden/read.py",
+        "../experiments/tidal_shape/reply_area/three/echo/pilot/read.py",
         "../experiments/tidal_shape/reply_area/three/closure/history.py",
         "../experiments/tidal_shape/reply_area/three/crossing_dates/clearance.py",
         "../experiments/tidal_shape/reply_area/three/closure/read.py",

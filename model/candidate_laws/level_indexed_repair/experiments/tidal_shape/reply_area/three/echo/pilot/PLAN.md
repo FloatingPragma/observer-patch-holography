@@ -10,3 +10,7 @@ From each short clearance read the earlier restoring purchase at P. With price $
 | With 35 | 29,778 | 34,149 | 39,339 · 15,570 · 7,371 · 3,384 |
 
 The paired differences compare cleared free releases. Check separately whether any observers’ books are prefixes. Also test the slope times P’s measured pilot count against the four clock totals in the earlier unpaired 24,000-unit releases and intermediate openings halfway to the predicted increment. Allow a bounded unfinished turn per worker. The 24,000-unit readings suggested this test. Treat only the fresh releases as prospective. The rates count observer receipts. Optical transit, proper time and gravity would need further implications.
+
+## A shorter test after these releases
+
+After opening all 32 new releases and seeing six equal words per reader over the double increment, before extra purchases, predict that the single increment $m$ beyond 300 produces exactly the first of these six words on every worker. A change of $m-1$ should preserve all downstream words while removing one final issue at S and changing S’s hand. Keep the four payer and priority combinations and both layouts. In a separate check, move the comparison from 300 to 600 initial extra units. Predict that increasing 600 by $m$ gives the same receipt increments and full restoration. Check whether the added word is a cyclic rotation of the earlier one at each observer.
