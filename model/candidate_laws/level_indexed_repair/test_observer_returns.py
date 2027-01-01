@@ -237,6 +237,18 @@ def test_w_reads_the_bill_across_cleared_batches():
         audit["PRICE"]["read_bill"](31, 4, True)
 
 
+def test_w_and_c_clock_comparison():
+    from fractions import Fraction
+
+    lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
+           / "source_normalization/clock_readout/intervals/batches")
+    audit = run_path(str(lab / "next_reading.py"))
+    assert audit["check"]() == 3072
+    # W1 < C1 < C2 < W2 < W3 < C3. Equal ticks fail even at the boundary.
+    pair = ([0, 2, 2], [1, 1, 3])
+    assert audit["RATES"]["test_pair"](pair) == Fraction(1)
+
+
 def test_w_source_contrast_and_clock_reports():
     lab = (HERE.parent / "source_cone_geometry/free_release/ow26_closure"
            / "source_normalization/clock_readout/intervals")

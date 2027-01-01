@@ -13,7 +13,7 @@ W, C = PEER["W"], PEER["ABC"][2]
 CLOSED = (13, 22, 33)
 
 
-def capture(width, reverse, plans=None):
+def capture(width, reverse, plans=None, extension=None):
     from continuation import reserve, advance_reserved
 
     data = PEER["extended"]()
@@ -40,6 +40,8 @@ def capture(width, reverse, plans=None):
     saved = PEER["load"](HERE / "books.json.gz") if plans else None
     result = {}
     for key, row in old["cases"].items():
+        if extension and key not in extension[0]:
+            continue
         donors = len(bytes.fromhex(row["formation"].get("2", "")))
         direct = [u for u, bid in row["source"] if len(bid) == 1
                   and str(u) not in row["formation"]]
@@ -47,6 +49,10 @@ def capture(width, reverse, plans=None):
         assert made == row["formation"]
         pulse = rig["fund"](start, [2] * 3)
         assert book(start, pulse) == row["pulse"] and pulse.credit[0] == 0
+        if extension:
+            result[key] = extension[1](key, pulse, push, book, marks, seal,
+                                       data["cases"][key]["shots"])
+            continue
 
         def run(stops):
             bank = pulse

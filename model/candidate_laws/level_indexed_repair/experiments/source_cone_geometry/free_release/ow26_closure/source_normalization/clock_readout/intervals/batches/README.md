@@ -4,6 +4,8 @@
 
 [Plan](PLAN.md) · [Earlier single grants](../README.md) · [Independent purchase](../../../README.md) · [Five new predictions](TRANSFER.md)
 
+[A second observer tests the clocks](CLOCKS.md). Three preparations give W the same book and price. C can predict which of two later reports W will learn. A separate batch on blank forces a product of interval spreads greater than 14 even after removing every wait between grants.
+
 ## Two readings at W
 
 Keep the 15 preparations of A (7), B (25) and C (…788037). Clear a pulse of three units at 2. Grant 33 more units to W (…788144) in any positive batches, with ordinary settlement after each batch. W and C are the registered pair. Supply the start and end of the series. W excludes the closing marker. Keep the grant boundaries hidden.
