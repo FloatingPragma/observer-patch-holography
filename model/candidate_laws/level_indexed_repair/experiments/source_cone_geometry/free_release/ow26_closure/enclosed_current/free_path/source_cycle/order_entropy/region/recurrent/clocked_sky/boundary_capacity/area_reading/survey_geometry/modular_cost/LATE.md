@@ -4,6 +4,8 @@
 
 [Reader](late.py) · [Signed books](forks.json.gz) · [Order of clearance](CLEAR.md)
 
+[Seven contact readings](SECTIONS.md) test the weights at fixed volume. [A single larger release](WINDOW.md) realizes the equal weights for 79 successive intervals at 2.
+
 ## The two frequencies
 
 Use the [10,800 units at 12](FORKS.md#what-the-two-observers-count). At 2 a launch goes to 7. Mark one if 2 pays the collector X and then receives from 7 before the next launch. Otherwise mark zero. Write $C_j$ for the frequency of two ones $j$ launches apart, counting every starting launch. There is no restriction on the intervening bits.

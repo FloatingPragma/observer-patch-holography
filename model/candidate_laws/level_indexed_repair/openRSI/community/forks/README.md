@@ -6,6 +6,8 @@ There is a [local test on every finite tree](THEOREM.md). Each fork counts how o
 
 [Signed books](doors.gz) · [Exact reader](read.py) · [Native acquisition](acquire.py) · [Law](../../../SPEC.md)
 
+[38 and 33 predict a return at 64](PULSES.md) · [Two clocks and the full source](source/IDENTIFY.md) · [Equal work volume and two entropies at 129](PRICE.md)
+
 ## What was changed
 
 We ran level-indexed repair v0.1. The final law has not been found. Retain the Level 2 tree in this order, **38, 37, 35, 33, 56, 100, 0, 7, 96, 129, 64, 134**. In the extended preparation keep one further neighbour, 1 at the first door of 64. Its doors 0 and 1 collect, door 2 returns to 64. Keep the feeding path $58\to43\to46\to45\to56$ in both preparations. Preserve all contacts among retained homes. Route every unused door to the collector. Use seed 1492, one resident at each home, blank labels and **14,000,000 extra units at 58**. Use both receipt priorities and both traversals of independent work.
@@ -45,7 +47,7 @@ $$ H=\ln3+V\ln(9/8)-Q\ln(3/2). $$
 | Two receipts at 64 | 12,110 after reduction | 11,786 and 11,768 | 1,974 and 1,974 |
 | All extended entrances | 284,397 | 276,855 and 276,675 | 46,377 and 46,449 |
 
-The first comparison recovers the exact difference $H_{33}-H_{38}=18\ln(3/2)/12110$ and the common triple frequency of the original twelve-home [work ellipsoids](../../../experiments/tidal_shape/reply_area/three/SURFACE.md). The second changes the triple frequency by $72/284397$ between centres. The equal-volume argument would fail there. The selection transfers frequencies to the original survey. It supplies no new work measurements on thirteen homes, identification with proper area or law of gravitational motion.
+The first comparison recovers the exact difference $H_{33}-H_{38}=18\ln(3/2)/12110$ and the common triple frequency of the original twelve-home [work ellipsoids](../../../experiments/tidal_shape/reply_area/three/SURFACE.md). The second changes the triple frequency by $72/284397$ between centres. The equal-volume argument would fail there. The selection transfers frequencies to the original survey. The [later purchases on the intact network](source/README.md) instead match the census weighted by source expenditure. Proper area and gravitational motion remain open.
 
 On the extended entrance census, and separately on the selected twelve reports, the uniform reference gives zero relative entropy. Any finite separating cover of these reports with compatible projected references and positive weights gives the same unique optimum. The law and preparation establish the frequencies on these two specified clocks and selections. A physical choice among other preparations and observables remains open. The continued cycles have zero entropy rate.
 

@@ -29,7 +29,7 @@ SITES = tuple(DOORS)
 TREE = SITES[3:]
 
 
-def acquire(amount=DEPOSIT, seeds=SEEDS):
+def acquire(amount=DEPOSIT, seeds=SEEDS, *, doors=DOORS):
     import numpy as np
 
     folder = next(p for p in HERE.parents if (p / "service.c").exists())
@@ -37,7 +37,8 @@ def acquire(amount=DEPOSIT, seeds=SEEDS):
     from opening import prepare
     from engine import Settlement
 
-    ids = list(SITES)
+    sites = tuple(doors)
+    ids = list(sites)
     rows = []
     for seed, reverse in product(seeds, (False, True)):
         a = prepare(2, seed=seed, reverse_priority=reverse)
@@ -46,10 +47,10 @@ def acquire(amount=DEPOSIT, seeds=SEEDS):
         active[ids] = True
         near = np.full_like(a.near, X)
         priority = np.full_like(a.priority, -1)
-        for u in SITES:
-            near[u] = [v if v in DOORS else X for v in a.near[u]]
-            assert tuple(near[u]) == DOORS[u]
-            peers = [v for v in a.priority[u] if v in DOORS]
+        for u in sites:
+            near[u] = [v if v in doors else X for v in a.near[u]]
+            assert tuple(near[u]) == doors[u]
+            peers = [v for v in a.priority[u] if v in doors]
             priority[u, : len(peers)] = peers
         stock = active.astype(np.int32)
         stock[12] += amount
@@ -73,7 +74,7 @@ def acquire(amount=DEPOSIT, seeds=SEEDS):
                 reverse,
                 priority[ids].tolist(),
                 a.hand[ids].tolist(),
-                [bank.words(u).tobytes().hex() for u in SITES],
+                [bank.words(u).tobytes().hex() for u in sites],
             ]
         )
     return json.dumps(rows, separators=(",", ":")).encode()
@@ -117,21 +118,22 @@ def cycles(root, number, period):
     return orbits
 
 
-def replay(row, seed, reverse, amount=DEPOSIT):
+def replay(row, seed, reverse, amount=DEPOSIT, *, doors=DOORS):
+    sites = tuple(doors)
     assert row[:2] == [seed, reverse]
-    peers, hands, archive = (dict(zip(SITES, col, strict=True)) for col in row[2:])
+    peers, hands, archive = (dict(zip(sites, col, strict=True)) for col in row[2:])
     words = {u: bytes.fromhex(w) for u, w in archive.items()}
-    for u in SITES:
+    for u in sites:
         assert sorted(v for v in peers[u] if v != -1) == sorted(
-            v for v in DOORS[u] if v != X
+            v for v in doors[u] if v != X
         )
         assert hands[u] in range(3)
-    made = {u: bytearray() for u in SITES}
+    made = {u: bytearray() for u in sites}
     extra = Counter({12: amount})
     lane = 0
     while extra[X] < amount:
         received = defaultdict(list)
-        for u in SITES:
+        for u in sites:
             if u % 2 != lane:
                 continue
             if u != 12:
@@ -140,7 +142,7 @@ def replay(row, seed, reverse, amount=DEPOSIT):
                 k = hands[u]
                 hands[u] = (k + 1) % 3
                 made[u].append(8 + k)
-                v = DOORS[u][k]
+                v = doors[u][k]
                 extra[u] -= 1
                 extra[v] += 1
                 if v != X:

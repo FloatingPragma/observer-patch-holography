@@ -39,3 +39,9 @@ def test_positive_reports_and_latent_opening_weights():
 def test_receipt_order_before_the_next_spend(monkeypatch):
     monkeypatch.setattr("sys.argv", ["late.py"])
     run_path(str(ROOT / "late.py"), run_name="__main__")
+
+
+def test_contact_geometry_and_consecutive_forecasts(monkeypatch):
+    for name in ("sections.py", "window.py"):
+        monkeypatch.setattr("sys.argv", [name])
+        run_path(str(ROOT / name), run_name="__main__")
