@@ -4,6 +4,8 @@
 
 For example, on Level 202, ticket `000` gives observer 32674306 the hexadecimal receipts `1b 2c` on L and `1b 3c` after the exchange. Drop the three low door bits to get masks (3, 5) and (3, 7). Read 7 as minus, 3 or 5 as plus. The product changes from plus to minus. In both runs the observer's next payment is `3a`. Its merged labels lose the distinction.
 
+The [two-population check](RATE.md) uses these same two receipts to test whether the entropy slope can set the switch rate with a common clock.
+
 ## How the answers arrive
 
 These are new runs. The original Level 4 source positions work. On the earlier Level 202 mounts the second group's y outlet has only private neighbours or drains. For this relay design both windows therefore place the second group around 33360920 and 33360909. The first group and the [source program](../device.py) stay fixed. We repeat every preparation and all four alternatives on separate copies.

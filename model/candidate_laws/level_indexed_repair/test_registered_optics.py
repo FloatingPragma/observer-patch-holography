@@ -111,3 +111,8 @@ def test_sign_delivery_and_calibration():
     trine = PEER / "choice" / "trine"
     assert run_path(str(trine / "share" / "read.py"))["check"]() == 768
     assert run_path(str(trine / "calibrate.py"))["check"]() == (165, 3)
+
+
+def test_modular_switch_on_two_populations():
+    result = run_path(str(PEER / "choice" / "trine" / "share" / "rate.py"))["check"]()
+    assert result == {F(1, 4): (1, F(1, 4)), F(1, 10): (F(17, 20), F(11, 20))}

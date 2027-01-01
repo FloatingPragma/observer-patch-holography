@@ -51,6 +51,8 @@ The two measured endpoints are 1 and 1/4. Every odd multiple of $\pi/\log 3$ fit
 
 The experiment completes a preparation by selecting preloaded instructions. It provides no continuous trajectory, physical elapsed time, or energy unit. Indeed a continuous reversible affine action confined to the convex hull of the six measured preparations is trivial. It would continuously permute finitely many vertices and so fix each one. A clock interpretation requires more physical operations or preparations. Even an intermediate L frequency of 5/8 is reproduced by a fair mixture of the endpoints. A useful next measurement would distinguish that mixture from the quarter turn, which requires access to the missing imaginary direction.
 
+The [second population test](share/RATE.md) makes this distinction measurable. When the reference follows the population of each input, even a shared distribution of modular times misses at least one switched frequency by 12.9 percentage points.
+
 ## Checks
 
 Run `python3 -IBS calibrate.py` for the [exact audit](calibrate.py). The disjoint groups have no cross traffic. Their two stored halves give every book for a mixed order. We checked that prediction in 768 additional native trials with `python3 -IB acquire.py --opposite` on the original three mounts. The [single observer delivery](share/README.md) is a separate test of the matching orders.
