@@ -131,3 +131,6 @@ Run `python3 -IBS bids.py` for the [new measurements](bids.json.gz)
 and previous settings. It replays 3,938,848 working deliveries on the
 new copies. Run `python3 -IB sweep.py --bids` in the native environment
 to regenerate them in both sender orders. [First series](README.md#replay)
+
+[Impose the two comparisons together](JOINT.md) and both earlier
+flight times fail under the half-tick and steady-reply assumptions.
