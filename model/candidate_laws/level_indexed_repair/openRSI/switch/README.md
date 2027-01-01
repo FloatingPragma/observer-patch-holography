@@ -6,6 +6,8 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [What N still owes](MEMORY.md) | N predicts 18 inputs from seven receipts with intervening issues. | [A smaller quantum fit](TRINE.md) loses a bit or a choice of command. |
+| [Dating two issues at 12](ISSUES.md) | Arrival spans at 25 and 27 bound the separation if each outward travel time repeats. | Fixed issue and receipt prices at each receiver fail. |
 | [A path around 12](BYPASS.md) | A six-observer comparison predicts all six intervals without assuming repeatable handling. | The loop can have an unknown directional travel difference. |
 | [One bit about the paths](PATHS.md) | Each of the 32 returns identifies a path together with the first payer. Four local entries require nine independent directions per terminal effect. | A different instrument can remove that marker. A phase scan is still open. |
 | [N’s first incoming payment](FORECAST.md) | The previous B and one door beat the reversible prediction. At seven receipts N gets both next readings. | [Selecting a visit by its answer](PREDICTABLE.md) can reproduce certainty. |

@@ -1,6 +1,14 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
-**Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) give bounds on six durations from the other clocks and the order at 12. Three issue dates would determine the durations if the net travel asymmetry vanished. The first link rules out constant travel with fixed positive entry prices.
+**What information survives the receipt cut (OW-03)?** [N can forecast outstanding payments](../openRSI/switch/MEMORY.md) at all nine addresses. [The quantum dimension](../openRSI/switch/TRINE.md) depends on which subsequent commands the description must preserve. This test uses supplied funding and establishes no free oscillation.
+
+**Can the receivers price the missing issue interval (OW-27)?** [Six sends](../openRSI/switch/ISSUES.md) bound it using two calibrated clocks under repeatable delivery. Two enclosures exclude fixed prices per issue and receipt. The calibration and travel times remain open.
+
+**Can P and Y predict a return at H?** [With F’s whole book hidden](../experiments/tidal_shape/echo_feed/README.md) the prediction holds for all 290 reports, including 33 delayed by one contact. One placement also gives all 133 extra input counts. The unit is a receipt at H.
+
+**Can 12 withhold its clock readings (OW-27)?** [Six local books](../openRSI/switch/BYPASS.md) bound six intervals. [Three rotated issue pairs](../experiments/tidal_shape/loops/ROTATION.md) give the sum of the gaps under repeatable travel. Their division and the net travel asymmetry remain open. [Two senders at 5](../experiments/tidal_shape/loops/PRICES.md) exclude fixed nonnegative prices for local entries if the timing contrasts repeat.
+
+**Does a fixed volume select a change of area?** [A’s first replies](../experiments/tidal_shape/reply_area/README.md) give the work ruler on a prepared path. At [fixed work volume](../experiments/tidal_shape/reply_area/four/README.md), two labelled sections move in opposite directions. The unlabelled tetrahedra are congruent. The physical section and source remain open.
 
 **Can one terminal rate reveal coherence (OW-03)?** [The first payer and a return](../openRSI/switch/PATHS.md) identify the path on each of the 32 returns in 384 selected windows. When the bit stays available a common two-path instrument gives 1/12 at every phase. No free oscillation or phase preparation is established.
 
@@ -12,7 +20,7 @@
 
 **Which part of the delay can the observers identify (OW-27)?** [27 and 12](../openRSI/switch/GAPS.md) constrain the tick variation needed for a constant rate and delay. [Both directions](../experiments/tidal_shape/loops/EXCHANGE.md) rule out uniform spacing of both receipt counts even with variable waits on nine preparations. [Six readers](../openRSI/switch/ALTERNATING.md) can cancel additive local costs. [Eighteen neighbours](../experiments/tidal_shape/loops/HIDDEN.md) recover 272 of 312 arrival positions and 98 of 113 returning marks exactly after a funding change. The first reading is sensitive to receiver priority. The second survives priority reversal. [Three observers](../experiments/tidal_shape/loops/ANCHOR.md) can transfer one earlier interval to six later ones with repeatable costs. A route via 44, 67 and 42 isolates the missing delay difference.
 
-**What would distinguish inward from outward release (OW-26 and OW-27)?** On a static spherical band with vanishing optical traces, [two optical readings and one measured span](../experiments/tidal_shape/BAND.md) would also predict a pulse ratio and endpoint bearing. Synthetic controls reverse the release while preserving both optical readings. Calibrated measurements on the weighed source remain open.
+**What would distinguish inward from outward release (OW-26 and OW-27)?** On a static spherical band with vanishing optical traces, [two optical readings and one measured span](../experiments/tidal_shape/BAND.md) would also predict a pulse ratio and endpoint bearing. [Two probe shapes and one oblique ray](../experiments/tidal_shape/STATION.md) give a second route with a common pilot. Calibrated measurements on the weighed source remain open.
 
 **What fixes the entropy response (OW-19)?** At [Z’s paid acknowledgement](../experiments/source_cone_geometry/free_release/ow26_closure/retained_source/overlap/pages/mixtures/source/phase_channel/boundary_probe/six_histories/work_survey/fixed_guide/volume_slice/joint_records/paid_marks/two_jobs/intervals/held_reference/product/regional_cut/saturation/README.md) the same four changes of preparation weight give opposite signs for two choices of admissible records. Z can read the slope if the choice is supplied. Physical selection of the records and the conversion to a source for motion and lensing remain open.
 
@@ -23,6 +31,8 @@
 **When can J compare all three pairs of sources (OW-03)?** With [ordered reports](../openRSI/measurement/clock/PREFIX.md), J reaches the guessing limit for all three pairs at its fourth receipt. The operators choose their slots from their first two signs.
 
 **What if 18 removes the local response (OW-26/27)?** [The centred direction test](../openRSI/switch/CENTRED.md) admits spatial balance and predicts unequal incident energies for a common product mass on the specified branch. The controlled readings are work counts.
+
+**Would more local memory settle the timing (OW-03/27)?** [Two registered echoes](ordinary/two_echoes/README.md) give X identical complete journals but incompatible interval ratios under fixed delays from the last sending receipt. Constant travel times from actual issues fit every working contact. A single label makes the intervening payment detectable.
 
 **Do four unprompted cycles predict a fifth (OW-03/27)?** [X and D alternate as caller](ordinary/README.md) in two ordinary Level 202 releases. The same four-entry clock calibration fits the four cycles and fails on the next reply. Keeping the fixed delays requires at least 57 local entries. With separate delays for the two trials, 52 are necessary and sufficient. [A third neighbour](ordinary/README.md#the-third-neighbour-changes-the-first-four-cycles) requires 53 entries even for the first four cycles.
 

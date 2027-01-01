@@ -2,6 +2,10 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Do nine addresses determine the next reading?** [N’s seventh receipt](switch/MEMORY.md) also predicts the payments still owed. [A 15-dimensional quantum fit](switch/TRINE.md) to a pooled report needs 18 dimensions if it must preserve two command choices.
+
+**Can 25 and 27 price the missing gap at 12?** [Two enclosures](switch/ISSUES.md) exclude fixed prices per issue and receipt under repeatable travel. A price specific to one payer admits a range of durations across all 74 sends.
+
 **Can the other observers check the six intervals at 12?** [A path through 44, 67 and 42](switch/BYPASS.md) gives a second prediction from three local issue dates at 12. Opposite orderings give bounds even when 12 withholds all dates. A common difference of travel times around the loop remains to calibrate.
 
 **Can an early path record coexist with interference in the returns?** [One bit from N](switch/PATHS.md) separates all 32 returns selected by W, P and Z. A common two-path instrument predicts 1/12 at every phase for this return. Four local entries constrain the quantum dimension needed to keep all nine terminal answers.
@@ -21,6 +25,10 @@
 **Can a later comparison change the calibration?** [X's second receipt](measurement/clock/mark/README.md) exposes the parity of three splits. The original payment words remain intact. [Changing who pays first](measurement/clock/mark/ACCESS.md) breaks one mixture equality. A different registration preserves its equality against all exterior feedback. [J's ten reports](measurement/clock/COMPRESSION.md) give a sharp test of which measurements a nine-dimensional description could allow.
 
 **When does one book suffice?** With [three paid reports](measurement/clock/PREFIX.md), J already has the six-cell result on its first new receipt. At 18 [three local purchases](switch/CENTRED.md) test a different reading of the work directions. They constrain the ratio of two incident energies if the same pair of products emerges in each collision.
+
+**Which delay is fixed?** In [two registered returns](../openwave/ordinary/two_echoes/README.md) X has the same complete journal. A fixed delay from the last sending credit requires two different ratios of successive intervals. Fixed travel times from actual issues fit both records.
+
+**Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
 **Can a single release supply the frequencies?** [A counts entrances from P](community/path/README.md) and sees all 21 door triples once per tour. Seven attempts, scored for a reply or its absence, let A predict C’s numbered door when reached. Every receipt taken together would give different weights.
 
@@ -70,6 +78,7 @@ On the four U57 grant choices, [a change of registered clock](switch/CONTACT.md)
 
 | Public problem | What was established | Scope and outstanding check |
 |---|---|---|
+| [PC-000313 · Decoherence and low entropy](https://openrsi.foundation/openrsi-physics/commons/p/PC-000313/) | [Three identically coupled pointers](arrow/README.md) in one typical draw separate dephasing, persistent records and coherent fringes. [Withholding time](arrow/UNTIMED.md) costs an extra logarithmic number of label cells. Reading an internal clock removes that growing cost. | A counterexample to sufficiency in a supplied spin family. The physical macrospace, probabilities and autonomous clock of the repair law remain to derive. |
 | [PC-091658 · Adaptive equatorial measurements](https://openrsi.foundation/openrsi-physics/commons/p/PC-091658/) | [At four qubits](community/equatorial/README.md) adaptive phases cannot improve the fixed X test at any coherence. Two policy classes extend to every even size. | Arbitrary earlier feedback at larger even sizes remains open in part of the coherence range. |
 | [PC-091359 · Planar Bell correlations](https://openrsi.foundation/openrsi-physics/commons/p/PC-091359/) | [One arbitrary direction](community/CHORDS.md) may be omitted in the polygon bound. [Two restored settings](community/PAIR.md) give an exact nine-setting example valid against every finite Bob list. | Sufficient conditions on the lists. The full disk conjecture remains open. |
 | [PC-009566 · Probe dependence of modular depth](https://openrsi.foundation/openrsi-physics/commons/p/PC-009566/) | [Two bulk scalars](modular_band/README.md) give distinct positive finite critical intervals. One extra component restores equality. | Fixed large-N holographic example. No difference of extremal surfaces follows. |
