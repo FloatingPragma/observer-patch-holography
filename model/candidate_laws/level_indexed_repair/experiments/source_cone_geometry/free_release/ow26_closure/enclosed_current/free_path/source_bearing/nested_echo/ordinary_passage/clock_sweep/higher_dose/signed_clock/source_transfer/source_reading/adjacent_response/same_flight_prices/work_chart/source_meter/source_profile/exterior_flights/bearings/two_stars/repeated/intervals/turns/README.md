@@ -134,3 +134,8 @@ A [test at the initial opening](opening/README.md) rejects the
 fifteen-position clock on a further preparation. It distinguishes
 two nineteen-position clocks with the same prediction cost and
 bounds the ratio of the two measured contacts' transit durations.
+
+A [third observer](relay/README.md) now encloses 16's first reply
+on a copy with a matching local history. Calibrating continuously
+occupied words excludes a hidden turn at 16 on the two tested
+grids. Allowing a silent turn in the reference restores that possibility.

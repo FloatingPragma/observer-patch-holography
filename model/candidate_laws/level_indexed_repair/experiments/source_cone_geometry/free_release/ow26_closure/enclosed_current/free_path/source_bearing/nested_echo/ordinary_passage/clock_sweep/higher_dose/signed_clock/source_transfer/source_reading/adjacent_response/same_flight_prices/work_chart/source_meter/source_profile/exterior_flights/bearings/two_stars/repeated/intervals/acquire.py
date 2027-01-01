@@ -14,7 +14,7 @@ LAB = run_path(str(HERE.parents[1] / "acquire.py"))
 A, E, F, P = (LAB[k] for k in "AEFP")
 
 
-def openings():
+def sources():
     archived = P["load"](HERE.parents[1] / "books.json.gz")
     panel = F["calibration"]()[0]["panels"]["97"]
     mesh = A["prepare"](202, seed=1477)
@@ -32,12 +32,17 @@ def openings():
             source, _, _ = E["spend"](opened, funds, reverse)
             pair = archived["pairs"][label]["7/20"]
             assert LAB["pair"](source, (7, 20), reverse) == pair
-            base = A["reserve"](source, {7: 1})
-            cut = base.credit+base.debit
-            A["advance_reserved"](base, {7: 1}, reverse=reverse)
-            assert base.settled and P["suffix"](base, cut) == pair["shots"][0]["books"]
-            assert base.credit[18] == pair["shots"][0]["credit18"]
-            yield mesh, reverse, label, base
+            yield mesh, reverse, label, source, pair
+
+
+def openings():
+    for mesh, reverse, label, source, pair in sources():
+        base = A["reserve"](source, {7: 1})
+        cut = base.credit+base.debit
+        A["advance_reserved"](base, {7: 1}, reverse=reverse)
+        assert base.settled and P["suffix"](base, cut) == pair["shots"][0]["books"]
+        assert base.credit[18] == pair["shots"][0]["credit18"]
+        yield mesh, reverse, label, base
 
 
 def capture():

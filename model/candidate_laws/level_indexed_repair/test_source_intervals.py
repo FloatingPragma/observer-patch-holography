@@ -32,3 +32,12 @@ def test_identically_priced_clocks_at_the_initial_neighbours():
     assert lab["check"]() == [
         (-2, 7, Fraction(119, 16)), (2, 8, Fraction(135, 16)),
         (2, 9, Fraction(151, 16)), (-2, 9, Fraction(151, 16))]
+
+
+def test_enclosed_reply_and_mark_controls():
+    from fractions import Fraction as F
+
+    lab = run_path(str(HERE / "turns/relay/read.py"))
+    assert lab["check"]() == (
+        {"free": 112, "pilot": 110629, "control": 110533},
+        [(F(32, 137), F(32, 135)), (F(256, 1225), F(256, 1207))])
