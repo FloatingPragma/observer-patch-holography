@@ -15,7 +15,7 @@ APP = run_path(str(HERE.parent / "acquire.py"))
 F, C = APP["F"], APP["C"]
 
 
-def release(a, ids, sites, order, reverse, budget):
+def release(a, ids, sites, order, reverse, budget, *, after_grant=None):
     p, h, d, s, x, f, y = sites
     stock = np.zeros_like(a.stock)
     for u in sites:
@@ -53,6 +53,8 @@ def release(a, ids, sites, order, reverse, budget):
             cut = {str(u): len(b.words(ids[u])) for u in sites}
         if t in plan:
             C["advance_reserved"](b, plan[t], limit=0)
+        if t == 28 and after_grant is not None:
+            after_grant(b, ids, p)
         if t >= 28 and budget == 21:
             bills[str(t)] = APP["purchase"](b, ids, (p,))
         if budget == 56 and 60 <= t <= 84:

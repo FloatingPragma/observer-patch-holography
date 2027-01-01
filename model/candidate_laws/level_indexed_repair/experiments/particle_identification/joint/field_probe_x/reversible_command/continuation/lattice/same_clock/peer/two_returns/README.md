@@ -1,5 +1,7 @@
 # Two rhythms, one return time and two independent job bills
 
+[Dating H's anonymous receipts and predicting P's bill and door](one_unit/README.md)
+
 [Two fair answers at H reveal a relative phase](mixer/README.md) · [Predicting D's bill and Y's return](mixer/LATER.md)
 
 [Which interval contains the other after swapping the funding?](enclosure/README.md) · [Two clocks that still fit](enclosure/TIMING.md)
