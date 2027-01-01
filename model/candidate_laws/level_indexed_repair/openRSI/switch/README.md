@@ -9,6 +9,7 @@
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
 | [How much of D to remember](control_path/partitions/README.md) | On five changes of drive, every deterministic summary retaining B given its neighbours gains entropy somewhere. | The summary uses the four last doors. The fixed work section and the admissible variations need physical calibration. |
+| [Four dates at 233](transit/intake/dial/RECTANGLE.md) | On B the two waits at 110 vary independently before 233 reports. Its local ratios give sharp bounds on their sum. | Even all 79 newly occupied readers can agree on every date while the waits vary. Independent duration readings remain open. |
 | [Uninterrupted dial](transit/intake/dial/README.md) | On moved A the minimum dimensions for three launch sectors through 0[231] and 5[257] are 222 and 231. [Sharp frequency thresholds](transit/intake/dial/BAND.md) test the later readings. | [The supplied hand](transit/intake/dial/HAND.md) advances on credits. A free clock and its frequency band are hypotheses. |
 | [The same three payments](transit/intake/dial/EDGE.md) | Three local interval ratios must agree if delays repeat, while receipt counts give 1, 1 and 1/2. | Releasing one payment equation lets the last ratio change. |
 | [Joint ticket measurements](trine/JOINT.md) | With known supports four or five settings check the independent writer-order assumption. | The sharp spin comparison uses a supplied quantum calibration. |

@@ -4,6 +4,8 @@
 
 **Could B retain part of D (OW-26)?** [Two closer drives](../openRSI/switch/control_path/partitions/README.md) exclude saturation for every deterministic summary of the last four doors that preserves B given its neighbours, if those work-volume variations are admitted. [Two memory tests](../openRSI/switch/control_path/TWICE.md) and [a parity bound](../openRSI/switch/control_path/parity/README.md) address supplied alternatives. The physical entropy and gravitational comparison remain open.
 
+**How much would four dates at 233 settle (OW-26 and OW-27)?** [Two local ratios](../openRSI/switch/transit/intake/dial/RECTANGLE.md) give sharp bounds on the sum of two waits at 110 under repeatable directed delays. The proposed readings distinguish two clock models on A. Independent elapsed time and its relation to area remain open.
+
 **Which other observer could check a clock calibration (OW-26 and OW-27)?** On moved A, the [ratios measured separately at 186 and 110](../openRSI/switch/transit/intake/dial/EDGE.md) must differ by 55 if the directed delays repeat on the expanded set of contacts. A [specific autonomous clock](../openRSI/switch/transit/intake/dial/README.md) predicts 57 and 2 under dimension and frequency restrictions. The payment records leave other clocks possible. These are local timing tests. Physical flight, bearing and source response remain open.
 
 **What can 110 predict one receipt ahead (OW-26 and OW-27)?** [Two current marks and one retained bit](../openRSI/switch/transit/intake/pulse/NEXT.md) recover the exact next mark on 1,485 new purchases. [Reconstruction by other observers](../openRSI/switch/transit/intake/pulse/README.md) tests which comparisons are shared. [Ratios from a single return](../openRSI/switch/transit/intake/pulse/RIGIDITY.md) require repeatable prices by intake type and equal totals on paths that rejoin. Neither physical duration nor the gravitational response follows from the count test alone. Grades unchanged.
@@ -23,6 +25,10 @@
 **What if B's area stays fixed too (OW-26)?** B records strictly more last-door entropy, even given both neighbours, on [a changed exterior](../openRSI/switch/aperture/README.md) and separately on [a controlled drive](../openRSI/switch/control_path/CALIBRATION.md). No common area correction can restore saturation at the lower setting if the change is allowed. In the four-reader chart [opposite sides](../openRSI/switch/sections/README.md) also disagree on the sign of the entropy change. These are finite tests of candidate premises. The detector, proper volume and physical variation still need calibration.
 
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
+
+**Which inlet gives the work survey in one free release (OW-26)?** [Five of twelve](../openRSI/community/paired/INLETS.md) force the full joint table for eight readers. New releases at 6 and 10 reproduce every frequency. The conversion from work surface to physical response remains open.
+
+**Can observers date a free release without a grant counter (OW-27)?** On the moved feeder, [285 reply bits and two last doors](../openRSI/community/paired/REGISTRATION.md) reconstruct 865 consecutive reports at each of twelve observers after settlement. This gives order. A duration calibration remains open.
 
 **Can a selected sample imitate the work calibration (OW-26)?** [On each short cycle](../openRSI/community/paired/LOCAL_RULE.md) weights on X’s receipts can reproduce all fourteen counts. Two consecutive returns expose a change from equal sampling. The rule is supplied.
 
