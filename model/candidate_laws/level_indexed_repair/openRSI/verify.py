@@ -37,6 +37,12 @@ def main():
     run("community/path/four.py", *([] if args.offline else ["--native"]))
     run("community/path/arms.py")
     run("community/path/memory.py")
+    run("switch/aperture/check.py")
+    if not args.offline:
+        run("switch/aperture/acquire.py")
+    run("switch/sections/check.py")
+    run("switch/control_path/control.py", *([] if args.offline else ["--native"]))
+    run("switch/control_path/calibration.py")
     run("switch/reciprocity.py")
     run("community/cut_entropy.py")
     run("community/phase_cuts.py")

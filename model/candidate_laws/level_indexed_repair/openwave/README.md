@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**What if B's area stays fixed too (OW-26)?** B records strictly more last-door entropy, even given both neighbours, on [a changed exterior](../openRSI/switch/aperture/README.md) and separately on [a controlled drive](../openRSI/switch/control_path/CALIBRATION.md). No common area correction can restore saturation at the lower setting if the change is allowed. In the four-reader chart [opposite sides](../openRSI/switch/sections/README.md) also disagree on the sign of the entropy change. These are finite tests of candidate premises. The detector, proper volume and physical variation still need calibration.
+
 **Which volume stays fixed (OW-26)?** [The four readers' work tetrahedron](../openRSI/switch/GROUND.md) has a different volume from a section using the accounting ground. [Two reciprocal paths](../openRSI/switch/RECIPROCITY.md) with unchanged calibration would give the wrong sign for the conditional entropy test. The tours supply the reference counts. A physical variation remains open.
 
 **Does W need a new announcement from D (OW-26)?** [Two receipts](../openRSI/community/MARKS.md) already give the relevant bit on all 1,320 cuts. [The same counter at both ends](../openRSI/community/PHASES.md) excludes a common gain on two placements. [P's consecutive sends](../openRSI/community/BUYER.md) exclude a stationary interpretation of the proposed reweighting with the recorded histories fixed.

@@ -42,6 +42,8 @@
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
+**Can an area term offset B's entropy increase?** [Two one-deposit releases](switch/aperture/README.md) and [four laboratory drives](switch/control_path/README.md) each change the shape at fixed work volume and fixed section at B. Neither the last-door entropy nor the entropy given the neighbouring doors can be balanced by any common area coefficient. [Two detectors](switch/control_path/CALIBRATION.md) pass a stronger equality test and predict different success rates on a fair arm choice. The detector and physical ruler remain open.
+
 **Which four points fit in one work chart?** [Six distances among U, B, W and D](switch/GROUND.md) fit a Euclidean tetrahedron. Their common accounting ground cannot be a fifth point there. [Two paths to D and back](switch/RECIPROCITY.md) constrain the response needed by a common entropy gain even for real rate changes.
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
