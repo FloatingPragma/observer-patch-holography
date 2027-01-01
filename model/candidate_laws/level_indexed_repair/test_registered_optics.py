@@ -169,3 +169,10 @@ def test_relative_phase_and_two_clock_readings():
         for p in (662994, 1728332)
         for k, late in (("free", -49), ("F", -15), ("Y", -36))
     }
+
+
+def test_four_turns_after_writing():
+    path = PEER / "choice" / "trine" / "quarter" / "turns" / "read.py"
+    total, scores = run_path(str(path))["check"]()
+    assert total == 2232
+    assert scores == (F(5, 8), 1, F(1, 4), F(5, 8), F(5, 8))

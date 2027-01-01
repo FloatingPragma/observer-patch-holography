@@ -145,3 +145,8 @@ floors of one seventh of a mean step, the best date tolerance is five
 sevenths. A faster clock admits zero waiting at the same tolerance.
 [The joint sign at X and Y](REFLECTION.md) also tests whether a
 positive decay measured every fourteen receipts could supply a clock.
+
+On a separate [two-frequency experiment](TWO_RETURNS.md), the order
+of payments alone restricts the ratio of two proposed periods. Even
+with both periods fixed, the direct travel time can take any value
+between zero and half a contact interval, excluding the endpoints.

@@ -18,7 +18,7 @@ A = run_path(str(HERE.parent / "acquire.py"))
 LAB = A["FREE"]["REG"]["RIG"]["LAB"]
 
 
-def layout(width, sense):
+def layout(width, sense, *, count=2, drain=False):
     a, ids = A["mesh"](width, sense)
     blocked = {-1, A["physical"](a, 0), A["physical"](a, a.bea)}
     cells = []
@@ -31,9 +31,13 @@ def layout(width, sense):
     def install(u, v):
         x, eu = other(u, v)
         y, g = other(v, u)
+        if drain:
+            outlet = other(x, u)[1]
         branches = other(g, v)
         for i, j, k in product(range(2), repeat=3):
             names = dict(u=u, v=v, x=x, y=y, g=g, eu=eu, cu=other(eu, u)[i])
+            if drain:
+                names["outlet"] = outlet
             for side, r in enumerate(branches):
                 e, s = other(r, g)[:: 1 - 2 * (j if side == 0 else k)]
                 names["r" + str(side)] = r
@@ -61,12 +65,17 @@ def layout(width, sense):
             cells.append(cell)
             blocked.update(cell.values())
             break
-        if len(cells) == 2:
+        if len(cells) == count:
             break
-    assert len(cells) == 2
+    assert len(cells) == count
     hand, stock, mask = map(np.zeros_like, (a.hand, a.stock, a.mask))
     chart = {}
     for cell in cells:
+        if drain:
+            hand[ids[cell["x"]]] = A["doors"](a, ids, cell["x"]).index(cell["outlet"])
+            # Keep the three empty readers from writing new pair pages.
+            for role in ("x", "y", "outlet"):
+                mask[ids[cell[role]]] = 7
         for name, (target, m, n) in D["template"]().items():
             u = cell[name]
             h = ids[u]

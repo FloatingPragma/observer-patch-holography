@@ -44,6 +44,8 @@ The preparation weights, including those of the additional test, are supplied. R
 
 ## Can the switch be moved or priced?
 
+With [additional pairs written in advance](turns/README.md) the experimenter can now choose a turn **after** writing and still test the same eight questions. Alternating four paid calls gives the complete cycle. An extra question and a reversed order reveal the retained instructions.
+
 With a fixed detector and a [gate after settlement](completed/README.md), the best average accuracy on the five sharp questions is 33/40. The preparation switch reaches 40/40. At the [final outlet](work/README.md) opposite signs can fund identical paid jobs. The deposit price cannot measure a nonzero gap between the two poles.
 
 ## Replay

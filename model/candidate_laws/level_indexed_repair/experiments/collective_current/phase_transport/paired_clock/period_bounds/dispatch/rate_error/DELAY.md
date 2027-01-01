@@ -106,6 +106,27 @@ choice of step, flight and tolerance. The records supply no such
 calibration. Counting a later receipt behind an earlier one cannot
 settle this comparison.
 
+### Do paths through other neighbours change the threshold?
+
+The threshold survives on both bounded widths. Some dates that work
+on the 85 books fail once a payment can leave the sample and come
+back. The [full check](excursions.py) adds those path constraints and
+verifies new dates against every local gap and every transfer through
+the cut. Each opening at width 54 has 982,958 operations and 490,658
+payments between readers. Width 58 with reverse enumeration has
+1,136,377 operations and 567,249 such payments.
+
+Both endpoint constructions at 9/77 and 1/7 extend, so the same
+interpolation works. At 1/14 the construction with zero waiting on
+all internal payments also extends. Outside the sample the same
+gap and delivery floors apply. The date tolerance and upper bounds
+on waiting apply only inside. Each replay continues to settlement
+to check the fingerprint. Later operations cannot precede the cut
+on any payment path.
+
+Run `python3 -IB excursions.py` and `python3 -IB excursions.py --wide`
+with NumPy and the settlement compiler available.
+
 ## An energy test without a local gap floor
 
 Suppose X, H and C each use a [closed predictor](../../../three_axes/contacts/SPEED.md)
