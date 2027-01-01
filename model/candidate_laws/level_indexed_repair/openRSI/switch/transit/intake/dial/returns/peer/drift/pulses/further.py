@@ -69,6 +69,62 @@ def bounds(lo, hi, c):
     )
 
 
+def paired_predictions(cases, low, high):
+    """Three order constraints force a minimum separation between ratios."""
+    from fractions import Fraction as F
+
+    # P=19, Q=17, C=8, a=64 is in the closure. Increasing C gives strict room.
+    assert max(17 * j - 19 * i - 8 * n for i, j, n in low) == 64
+    assert min(17 * j - 19 * i + 8 * n for i, j, n in high) == 64
+    assert min(n for _, _, n in high) > 0
+    assert (19, 25, 0) in low and {(10, 14, 2), (27, 33, 2)} <= high
+    assert F(16, 7 * 19 + 49 * 8) == F(16, 525)
+    assert F(8, 19 + 6 * 8) == F(8, 67)
+    assert F(6 * 8, 2 * 19 + 18 * 8) == F(24, 91)
+
+    def stops(w, n):
+        return [i for i, e in enumerate(w[131], 1) if e == (1, 170)][n - 1 : n + 2]
+
+    for buyer, (w, a, marks) in cases.items():
+        assert (a[9], a[16], a[27]) == (
+            74,
+            123 - (buyer in (50, 71)),
+            194 + 2 * (buyer in (31, 50)),
+        )
+
+    def pair(left, right, n, credits, raw):
+        w, a, m = cases[left]
+        z, b, q = cases[right]
+        positions = stops(w, n)
+        assert positions == stops(z, n)
+        assert positions == raw and w[131][: positions[-1]] == z[131][: positions[-1]]
+        assert [23 + sum(f for f, v in w[131][:i]) for i in positions] == credits
+        return a[n - 1 : n + 2], b[n - 1 : n + 2], m["131"]["131"], q["131"]["131"]
+
+    a, b, m, q = pair(27, 31, 27, [117, 121, 124], [186, 195, 201])
+    assert a == [188, 194, 200] and b == [188, 196, 200]
+    assert m[:101] == q[:101] and m[:102] == q[:102] and m[102] != q[102]
+    w, _, p = cases[27]
+    z, _, r = cases[31]
+    assert w[170][:174] == z[170][:174]
+    assert [i for i, e in enumerate(w[170], 1) if e == (0, 131)][26:29] == [
+        162,
+        169,
+        174,
+    ]
+    assert p["131"]["170"][:87] == r["131"]["170"][:87]
+    assert sum(f for f, v in w[170][:174]) == 87
+    assert w[170][167] == (1, 215) and sum(f for f, v in w[170][:168]) == 85
+    assert p["135"]["170"][:84] == r["135"]["170"][:84]
+    assert [v["135"]["170"][84] for v in (p, r)] == [117, 118]
+    assert w[135][:200] == z[135][:200]
+    assert tuple(w[135][194:196]) == ((1, 170), (0, 174))
+    a, b, m, q = pair(5, 12, 29, [124, 127, 129], [201, 207, 211])
+    assert a == [200, 212, 218] and b == [200, 206, 218]
+    assert m[:102] == q[:102] and (m[102], q[102]) == (104, 103)
+    print("Matched 131 and 170 reports. First distinguishing 135 mark at 170[101].")
+
+
 def panels():
     raw = decompress((HERE / "payer.json.gz").read_bytes())
     assert sha256(raw).hexdigest() == P["DIGEST"]
@@ -85,9 +141,26 @@ def panels():
             lo, hi = P["constraints"](row, prefixes[group][key])
             low.update(lo)
             high.update(hi)
+            na, nb = prefixes[group][key]
+            assert nb[0] == 4
+            if group == "4" and key == "A/27-29-46-71":
+                assert (10, 14, 2) in hi
+            if key == "A/long6-0":
+                assert (27, 33, 0) in lo and na[27] == nb[32] == 196
             if key == "A/long6-71":
+                assert na[27] == 194 and nb[32] == 196
                 assert (27, 33, 2) in hi
 
+    tariff = []
+    pairs = {}
+    assert all(
+        key in groups[group]
+        for group, key in (
+            ("4", "A/27-29-46-71"),
+            ("final", "A/long6-71"),
+            ("final", "A/long6-0"),
+        )
+    )
     spans = []
     total = 0
     assert (27, 33, 2) in high
@@ -102,10 +175,25 @@ def panels():
             lo, hi = P["constraints"](row, (a, b))
             low.update(lo)
             high.update(hi)
+            # A common price rule on the signed prefix, with the same upper cap.
+            if group == "payer_marks":
+                assert b[0] == 4
             if group == "further":
+                assert b[0] == 2 and w[135][:2] == ((0, 100), (0, 170))
+                charges = [0]
+                for e in w[135]:
+                    charges.append(charges[-1] + int(e in ((0, 100), (0, 170))))
+                mapped = [[charges[n] for n in side] for side in (a, b)]
+                assert all(mapped[1][j] == 2 * (j + 1) for j in range(len(b)))
+                tariff.append(bounds(*P["constraints"](row, mapped), 26))
+                if u in (27, 31):
+                    assert [mapped[0][i] - mapped[0][i - 1] for i in (27, 28)] == [2, 2]
                 assert key == f"B/further7-{u}" and r["start"]["135"][0] == 21
                 marks_at_b(w, marks["135"]["170"], b)
                 total += len(b)
+                pairs[u] = w, a, marks
+                if u == 71:
+                    assert (19, 25, 0) in lo
                 assert bounds(lo, hi, 22)[0] == (128 if u in (50, 71) else 126)
                 if u in (50, 71):
                     assert (12, 17, 0) in lo
@@ -114,6 +202,11 @@ def panels():
                 assert all((hi == 51) == (u in (31, 50)) for _, hi in bounds3)
         assert buyers == set(D["BUYERS"])
     assert 2 * P["required"](low, high) == 25 and bounds(low, high, 26) == (128, 130)
+    assert len(tariff) == 12 and (
+        max(v[0] for v in tariff),
+        min(v[1] for v in tariff),
+    ) == (128, 146)
+    paired_predictions(pairs, low, high)
     assert total == 457
     for side in zip(*spans, strict=True):
         assert (max(x for x, y in side), min(y for x, y in side)) == (9, 51)

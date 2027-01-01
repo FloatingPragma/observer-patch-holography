@@ -4,6 +4,8 @@
 
 [Purchase records](../../../../radar/further.json.gz) · [Unit grants](units.json.gz) · [Replay](further.py) · [Which rates can continue?](RATES.md)
 
+[The interval test at 131](SPLIT.md) allows the local rates to vary and compares two rules for charging the same entries.
+
 ## What the observers compare
 
 Start at the settled B cut at 18's credit 57 before the collar, with ordinary priorities. Let $A_i$ be the $i$th receipt at 131 from 170, and $B_j$ the $j$th at 170 from 135 after this cut. Order follows local signed entries and each issue before its matched receipt, paired by directed ordinal. Let $N(E)$ count entries on 135's post-cut book in the past of $E$, including issues. Test the [one-journal formula](PAYER.md)
