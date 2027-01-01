@@ -59,7 +59,13 @@ reversal on the same contacts. An effective time reversal of a
 coarser reading would need its own justification.
 
 The correlation test excludes one stationary interpretation of the enrolled
-frequencies. It leaves open oscillatory motion, timing correlated
+frequencies. Repetition can also give an obstruction. For a
+twelve-periodic sign word sampled uniformly, six steps of 14 return
+the same sign. A positive self-adjoint contraction with that perfect
+return must fix the reading, since only eigenvalue one can have sixth
+power one. Any change under a two-position shift contradicts this
+account if the repetition continues.
+The test leaves open oscillatory motion, timing correlated
 with the history and changes in the reading under time reversal.
 There is no measured energy from taking the logarithm of a decay.
 For example, with s = 0 on mask 19, moving the starts to 49 through

@@ -1,11 +1,10 @@
 # Which clock comparison survived a longer run?
 
-**2b · On longer records, equal mean steps survived and a ratio of
-75 to 74 failed.** Both descriptions passed the first withheld test
-on bounded Level 202. Neither permits treating all receipt gaps as
-identical. Under a stated criterion the two readers have to agree
-on their mean step in the limit. The criterion itself needs a
-physical justification.
+**2b · Which entries get dates matters.** Two proposed step ratios
+passed through receipt 96 on bounded Level 202. With every receipt
+dated in native order, 75 to 74 failed at the original tolerance on
+longer books. At intake closes it passes through 159 on both books.
+The records establish order. Which gaps have a physical price is open.
 
 ## The new reading
 
@@ -24,7 +23,8 @@ reader. No clocks have to start together.
 | 19 | 102 | 101 | **102** | Yes |
 
 Both original limits held at **all 16** withheld positions 89–96.
-The equal-step control passed all eight panels too. We then reserved
+In 15 cases the mark equals the one twelve receipts earlier plus
+twelve. The equal-step control passed all eight panels too. We then reserved
 a [longer comparison](PLAN.md#additional-test-after-the-96-credit-comparison).
 With every offset still allowed, the original vector first fails
 at cap 99 on mask 25 and cap 101 on mask 19. The latter failure
@@ -98,8 +98,25 @@ comparison at X74 as well. The bound becomes
 The best possible limit is now **1/2**, and approaching it requires
 **x/y → 1**. The common equal-step construction attains this limit
 through 159 receipts. Larger tolerances still admit unequal steps.
-This forces a relative rate for these two readers under the specified
-optimization. It neither fixes all rates nor selects a physical unit.
+Equality follows only in this limit. At J = 5/7, used in the
+[delay test](DELAY.md), 75 to 74 also fits all the receipt orders
+through 159 when issues have no minimum price.
+
+### If observers date only the end of each intake
+
+Keep every precedence and the original receipt counts. Apply the
+error bound only to a receipt immediately followed by a recorded
+issue. On masks 19 and 25 through 159 the sharp lower limit for
+75 to 74 is then **70/149**, below the original 145/298. The
+intervening operations still have to occur in order.
+
+The [replay](closes.py) keeps each dated receipt and its latest
+dated predecessor at each other observer. Earlier predecessors give
+weaker inequalities. The resulting bounds on offsets have a solution
+at 70/149 with ties and none with strict order. Every increase in J
+loosens each bound. On integer weights adding 1/86 per edge detects
+a zero cycle, since a simple cycle visits at most 85 readers. This
+is a retrospective comparison. Identifying a close uses the next entry.
 
 ## How to check the limits
 
@@ -126,7 +143,7 @@ credits apart. Their weights equalize the two index differences.
 ## Reproduce
 
 Use Python 3.11 or later. Run `python3 -IBS check.py`,
-`python3 -IBS extension.py` and `python3 -IBS mario.py`. For native
+`python3 -IBS extension.py`, `python3 -IBS closes.py` and `python3 -IBS mario.py`. For native
 acquisition with NumPy and a C11 compiler, run `python3 -IB acquire.py`,
 then `python3 -IB later.py` and `python3 -IB extend.py`. Each verifies
 its archive after decompression. The acquisition limits 116, 132 and
@@ -147,6 +164,6 @@ sevenths. A faster clock admits zero waiting at the same tolerance.
 positive decay measured every fourteen receipts could supply a clock.
 
 On a separate [two-frequency experiment](TWO_RETURNS.md), the order
-of payments alone restricts the ratio of two proposed periods. Even
+restricts the ratio if both periods are constant. Even
 with both periods fixed, the direct travel time can take any value
 between zero and half a contact interval, excluding the endpoints.
