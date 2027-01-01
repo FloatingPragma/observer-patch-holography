@@ -42,6 +42,8 @@
 
 **Could a detector with memory look reversible?** [Ten correlations](community/path/MEMORY.md) or two later lags exclude a reversible stationary transfer for every nonconstant report repeating over the 21 entrances. Each of the first ten comparisons can be decisive.
 
+**How much must the tick durations vary?** [An exact test for any two clocks](switch/transit/TWO.md) gives the full range of admissible duration bands from matched order. On [48 trains](switch/transit/README.md) with both buyers tested, one of B or W must allow a longest gap over 23/8 times its shortest. A separate echo ambiguity survives even with receipt dates.
+
 **Which return did the clock select?** On 23,760 starts [P and Q](switch/returns_clock/MEMORY.md) agree on every triple frequency and select zero common second endpoints. The measured wait distinguishes them. [A separate detector test](switch/control_path/DISCRIMINATION.md) gives sharp entropy thresholds for remembering the exit and discriminating the arms at B.
 
 **Can an area term offset B's entropy increase?** [Two one-deposit releases](switch/aperture/README.md) and [four laboratory drives](switch/control_path/README.md) each change the shape at fixed work volume and fixed section at B. Neither the last-door entropy nor the entropy given the neighbouring doors can be balanced by any common area coefficient. [Two detectors](switch/control_path/CALIBRATION.md) pass a stronger equality test and predict different success rates on a fair arm choice. The detector and physical ruler remain open.

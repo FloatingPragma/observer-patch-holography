@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can B and W use fixed tick durations (OW-26 and OW-27)?** [Two nested intervals](../openRSI/switch/transit/README.md) exclude every constant conversion even on one train. Across both buyers a factor greater than 23/8 is necessary on one clock. [Comparing the replies](../openRSI/switch/transit/ECHO.md) still leaves a range of propagation times. A physical clock and a separate handling measurement remain open.
+
 **How could B choose an entropy (OW-26)?** [Three absolute readings and an exit check](../openRSI/switch/control_path/DISCRIMINATION.md) distinguish a candidate pure quantum memory from finite classical registers under the stated calibrations. The detector readings are open. The [choice of comparison](../openRSI/switch/returns_clock/MEMORY.md) matters even on identical records. A counts different waits under schedules giving B identical two-step frequencies.
 
 **What if B's area stays fixed too (OW-26)?** B records strictly more last-door entropy, even given both neighbours, on [a changed exterior](../openRSI/switch/aperture/README.md) and separately on [a controlled drive](../openRSI/switch/control_path/CALIBRATION.md). No common area correction can restore saturation at the lower setting if the change is allowed. In the four-reader chart [opposite sides](../openRSI/switch/sections/README.md) also disagree on the sign of the entropy change. These are finite tests of candidate premises. The detector, proper volume and physical variation still need calibration.
