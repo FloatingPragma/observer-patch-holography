@@ -2,6 +2,8 @@
 
 [How Y measures the wait at F from its own incoming marks](pace/README.md)
 
+[How much must a receipt clock vary, even if every payment can wait?](loop/README.md)
+
 **2a and 2b · One payment rule predicts work and an echo.** On the [longer Level 202 releases](../LATER.md), H always counts three payments from P for the return via Y. Looking back along the same exchange, Y counts **two or three receipts** for the return via H. Which answer Y gets follows from the payments to two other observers. Moving a single grant tests that implication. Reversing the move later constrains the possible travel times even when the observers choose unrelated clock origins.
 
 [Staged predictions](PLAN.md) · [One move](books.json.gz) · [Two opposite moves](double.json.gz) · [Independent replay](read.py)

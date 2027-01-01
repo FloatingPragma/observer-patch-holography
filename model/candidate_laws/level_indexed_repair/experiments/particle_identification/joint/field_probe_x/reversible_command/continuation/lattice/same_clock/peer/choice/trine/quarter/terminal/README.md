@@ -1,5 +1,7 @@
 # A phase signal in a single payment
 
+[Which terminal frequencies can the junction and two reference readings predict?](predict/README.md)
+
 **2a and 2b · The final recipient sees the difference.** Observer 32674308 receives one payment. Changing the order at one gate takes the number of payments carrying mask 5 from **2 to 8 in 32 trials**. The observer's entire record agrees on each matched trial for the other seven detector choices, including the original population measurement Z. At the sensitive setting N, even knowing any two of the three incoming signals at the junction gives identical statistics. Their combination changes what gets paid.
 
 | Placement | Junction | Return relay | Final recipient |
