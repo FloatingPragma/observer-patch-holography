@@ -138,7 +138,7 @@ written or a machine-checked proof. \tagRecorded\ is computed from the books of 
 registers on a screen that the rule settled, named with its size and its opening.
 \tagPrepared\ is read on a settled history that also carries a specified preparation,
 such as a source given extra units, a pulse or a mounted detector. Each of these two
-tags names its run by a label R1 to R70, a row of the register of runs
+tags names its run by a label R1 to R71, a row of the register of runs
 (Table~\ref{tab:archive}). \tagSupplied\ marks a calibration, a detector response, a
 chart or an action that is put in by hand, and \tagOpen\ a link that is open.
 
@@ -1785,6 +1785,16 @@ space: at \(192\) grants one of them would have to move by \(0.0806\), and doubl
 the dose moves none by more than \(0.0087\). \rf{Supplied:} the opening, the launch, three cuts on the prices.
 \rf{Records:}
 \lirref{experiments/collective_current/phase_transport/radiated_phase/work_ruler/held_receivers/README.md}{five receivers and prices}.\\
+R71 & \textbf{Rule, prepared.} Two bounded Level~\(202\) placements.
+\rf{Preparation:} \(P,H,D\) start with 321 units each. Two branches receive
+one and two regular inputs per exchange. \(P\) can pay its neighbours extra
+units before service resumes. \rf{Read:} intake sizes at \(P\), receipts at
+\(H\) and one answer from the faster branch distinguish 23 ordinary turns from 24.
+The two branch phases advance by one and two eighths on an ordinary turn
+and by one eighth each on an extra set of three payments.
+\rf{Supplied:} the drive, grants, commands and matching of contacts.
+\rf{Records:} \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/README.md}{clock counts}
+and \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/FLOW.md}{phase comparisons}.\\
 \end{longtable}
 }
 
@@ -1881,6 +1891,14 @@ that yields the correlations of the pair state is open.
 \paragraph{Clocks, ranges and charts.} Credits turn the observer's clock hand. Three
 debits turn its gateway hand once. A signed departure and acknowledged return give a
 round-trip count. Range requires a clock calibration, signal speed and turnaround time.
+Which count can a second observer recover? We use Emad Mostaque's
+criterion~\cite{MostaqueRecords}. A record fixes an answer if at least one admissible
+history gives that record and all such histories agree on the answer.
+On two copies \(H\) counts 24 payments from \(P\) between two exchanges.
+The intake sizes at \(P\) agree for seven exchanges at each end.
+Yet \(P\) counts 23 payments from \(H\) on one copy and 24 on the other.
+One neighbour's record of whether its own partner paid it
+at a specified exchange distinguishes the copies. \tagPrepared[R71]
 On a bounded Level~202 preparation register~45 hears the reply after one credit. With a supplied label gate,
 its own book also holds register~66's \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/cut_variance/echo_clock_marks/README.md}{receipt and departure counts},
 giving a wait of zero, one or two credits on that clock. \tagPrepared\
@@ -3234,7 +3252,7 @@ Every run cited in the papers of this series is a row of Table~\ref{tab:archive}
 records of the runs R1 to R47 are available for download at \url{\ophruns}, in the release
 \texttt{20261227-lir-v1}, whose manifest has the SHA-256
 \texttt{a4ae94857c9b84c7\allowbreak{}984e102e87211edb\allowbreak{}af9623ba19a99882\allowbreak{}e519f11a3ecf3ca1}.
-The records of R48 to R70 are in the repository, linked from their rows.
+The records of R48 to R71 are in the repository, linked from their rows.
 Nine of the ten complete histories of the runs R1 to R3 replay in the browser simulator
 linked there.
 
@@ -3502,6 +3520,11 @@ M.~H.~Stone, ``On one-parameter unitary groups in Hilbert space,''
 \bibitem{norland}
 S.~Norland, \emph{OPH investigations}, finite screen and receiver audit, 2026.
 \href{https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md}{Audit, experiments and reproduction instructions}.
+
+\bibitem{MostaqueRecords}
+Emad Mostaque, \emph{Intelligent Epistemology: MU and Epistemic Zero},
+Intelligent Internet, 2026.
+\href{https://github.com/emad-ii/tfp/blob/38712be438c93e6f91ec6fb443898ebe425bacd3/proof/Edition/RelationalMethod.lean}{Lean proofs of the relational method, Results 2 and 3}.
 
 \end{thebibliography}
 }
