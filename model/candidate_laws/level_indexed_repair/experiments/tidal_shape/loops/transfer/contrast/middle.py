@@ -1,6 +1,10 @@
 """What can an identical signed book at 233 determine about its middle stop?"""
 
+from collections import Counter, defaultdict
 from fractions import Fraction as F
+from gzip import decompress
+from hashlib import sha256
+import json
 from pathlib import Path
 from runpy import run_path
 
@@ -38,6 +42,57 @@ def witness(pred, succ, rc, edges, path, root, delta):
     start, middle, end = [times[rc[233, j]] for j in (3, 4, 5)]
     assert end-start == 8*UNIT
     return F(middle-start, end-start), F(sum(n*price[k] for k, n in contrast().items()), UNIT)
+
+
+def score():
+    source, cases, _ = LAB["archive"]()
+    raw = decompress((HERE / "middle.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "6d11b24e48584e4561e613727e45337e9ab85eadb7846c962bcfa3ab6043e0de"
+    marks = json.loads(raw)
+    assert marks.keys() == cases.keys()
+    books = set()
+    prefixes = Counter()
+    scores = Counter()
+    histories = [defaultdict(Counter) for _ in range(3)]
+    for key, case in cases.items():
+        w, row = LAB["LAB"]["panel"](source, case, 0, tuple(map(int, key.split("-"))))
+        pred, _, rc, edges, _ = EDGE["expanded"]((w, row))
+        books.add(w[233])
+        first, later = marks[key]
+        events = [(233, j) for j, (inc, _) in enumerate(w[233]) if inc]
+        assert len(events) == len(first) == len(later) == 6
+        for i, u, expected in ((1, 50, first[0]), (2, 50, first[1]), (4, 186, later[3])):
+            past = LAB["TEST"]["R"]["reached"](pred, events[i-1])
+            count = sum(w[s][j][0] for s, j in past if s == u)
+            assert count and row["start"][str(u)][0]+count == expected
+        if key in ("0-5-50", "29-46-50"):
+            continue
+        prefixes[tuple(first[:2]), later[3]] += 1
+        # A stronger retrospective control gives the predictor every signed entry
+        # on a payment chain to the indicated receipt, excluding grant metadata.
+        for event, histogram in zip(events[:3], histories, strict=True):
+            cone = LAB["TEST"]["R"]["reached"](pred, event) | {event}
+            lengths = Counter(u for u, _ in cone)
+            assert all(i < lengths[u] for u, i in cone)
+            signature = tuple((u, w[u][:n]) for u, n in sorted(lengths.items()))
+            histogram[signature][later[3]] += 1
+        guess = 9 if first[1] >= 99 else 10
+        path, root, basis = HAND["forest"](w, edges, handling=False)
+        x, y, z = [rc[233, i] for i in (3, 4, 5)]
+        assert root[x] == root[y] == root[z]
+        k = add(path[y], path[x], -1)
+        g = add(path[z], path[x], -1)
+        outer = not reduce(add(g, ROUND, -8), basis)
+        inner = not reduce(add(add(k, contrast()), ROUND, 3-guess), basis)
+        scores.update(dict(hit=guess == later[3], outer=outer, inner=inner,
+                           both=inner and outer, all=inner and outer and guess == later[3]))
+    assert [(len(h), sum(max(group.values()) for group in h.values()))
+            for h in histories] == [(18, 60), (22, 61), (88, 88)]
+    assert len(books) == 1
+    assert prefixes == {((86, 101), 9): 36, ((86, 101), 10): 35, ((83, 96), 10): 8,
+                        ((83, 101), 9): 6, ((83, 101), 10): 3}
+    assert scores == dict(hit=50, outer=35, inner=21, both=12, all=9)
+    print("88 tests.", dict(scores))
 
 
 def check():
@@ -81,3 +136,4 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     check()
+    score()

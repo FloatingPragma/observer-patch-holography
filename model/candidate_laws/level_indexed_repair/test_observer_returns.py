@@ -72,3 +72,7 @@ def test_receipt_groups_and_broken_paths():
         counts, result = reader["check"](source, tag, cases[tag], reports[tag])
         assert result == spans
         assert counts[106, False] + counts[143, False] == misses
+
+
+def test_identical_book_and_two_compatible_dates():
+    run_path(str(PRICE / "middle.py"))["check"]()
