@@ -114,3 +114,7 @@ requires either unequal durations or a change in relative flight.
 [Freeze both records and predict the next reply](PAYER.md).
 The same test uses a separate count of arrivals from 52 to
 compare four observers.
+
+[Two readings at 104](dials/README.md) predict the order of two
+payments at 180 for every later funding choice at 52 and 54
+after U51. The same record can give two answers at 192.
