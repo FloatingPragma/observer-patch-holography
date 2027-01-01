@@ -61,6 +61,48 @@ For attainment take $8N$ equally occupied consecutive levels starting at zero wi
 
 The two nine-position examples even admit identical energies **and level populations**, with different readouts. For the weaker task at H, simply predicting the code at actual operations, nine equally spaced Fourier positions in T suffice for both, each with $ET/h=4$. The [earlier price for two branch bits](pause/PROOF.md) has fewer questions and cannot be used for this task.
 
+## Can one fixed reader implement both clocks?
+
+Yes, with a cost in distinguishable preparations. Hold T, the Hamiltonian and the detector fixed. Change only the initial preparation. Take the four different relative phases from one through four grants at F. On each placement use P's complete intakes 33 through 96. Each preparation requires a single sharp answer to whichever one of the six questions is asked at the proposed dates. Give no separate instruction to the reader about the grid, phase or query date.
+
+| Proposals to support on one placement | Minimum predictor dimension |
+|---|---:|
+| Eight positions, four relative phases | 256 |
+| Either single nine-position proposal, four relative phases | 288 |
+| Both nine-position proposals, four relative phases | 576 |
+
+For each program (grid and input phase) take the states at all 8N equally spaced positions during the first eight contacts. They include positions with no query. Any two different entries in this list have a common future delay that gives different certain answers. To see this, order their two position numbers and let j be the difference. The [check](clock_budget.py) finds a queried position t in the second eight contacts of the first program and t+j in the second or third eight contacts of the second. Their answers differ. The two elapsed intervals from the chosen starts are identical. This check uses both orders of the programs and includes j = 0 for distinct programs.
+
+Different certain answers imply orthogonal supports. A common unitary preserves that orthogonality on going back to the chosen starts. Counting these positions gives the lower bounds without assuming the hidden state returns. A separate Fourier clock of 8N positions for each program, with the fixed measurement acting on each copy according to its recorded answers, attains them. Taking the direct sum leaves the minimum mean energy per preparation unchanged.
+
+Consequently the two nine-position clocks can share a Hamiltonian and a measurement at equal energy, but a common fixed reader needs twice the dimension to support both through its initial preparation alone. This is a conditional memory requirement. The existence of two descriptions of the books does not require an observer to implement both.
+
+## How much excess delivery does each clock require?
+
+The timing team identified five payments in the ordinary release at P = 662994. The [reader](clock_budget.py) verifies these links on the [original books](books.json.gz). Each number is an operation on its own book, counting from one. U is 663003 and V is 662996.
+
+    H51 → V32 < V33 ← U34 < U35 → D50 < D51 ← F47 < F48 → P56
+
+Write S for the sum of the four strictly positive intervals marked by <. Let $W_{AB}$ be the time from the indicated issue at A to its recording at B in excess of d. All five excesses are nonnegative by the flight floor. If all flights last d these are waits. Otherwise an excess can also reflect longer travel.
+
+On the proposed clock, H51 is at $11T+u+(u+d-s)$ and P56 at $10T+t$. The difference less d is $g_1-g_0$ by the direct payment equations. Tracing the displayed path backwards on two links gives
+
+$$
+W_{UV}+W_{FD}=S-(g_1-g_0)+W_{HV}+W_{UD}+W_{FP}.
+$$
+
+The first two grids have $g_1-g_0=0$. The third has $g_1-g_0=-T/9$. On **every** grid at least one of U to V and F to D must have positive excess. On the third, at least one exceeds the floor by **more than T/18**, a whole direct flight. A uniform bound of one extra direct flight on each link would exclude this grid. It would not establish that the other two meet the bound.
+
+Suppose instead all deliveries have exactly the same duration d. Then $g_1>g_0$. Since $g_1=g_4$, two more grid positions are needed. The only ten-position candidate has gaps $(1,2,2,1,2,2)$, $d/T=1/20$ and $S=T/10$. This calculation gives necessary conditions for that stronger assumption.
+
+There is an independent conditional cost. At V, U, D and F the respective pairs of codes are (3,4), (0,1), (4,5) and (1,2). If a separate closed predictor at each station gives those two different answers with certainty, the two-answer bound gives
+
+$$
+S/T\ \ge\ \sum_{i\in\{V,U,D,F\}}\frac{1}{4e_i},\qquad e_i=E_i T/h .
+$$
+
+On the ten-position candidate with identical delivery, at least one of the four budgets must therefore reach **10**. These predictors are distinct from P's predictor. Applying its budget to those stations requires a further premise.
+
 ## A local way to separate the three accounts
 
 At H compare the span from the first issue to the second with the span from the second to the third, using an independently calibrated interval standard. The ratio is 1, 1, 2 down the table. Compare the next gap from code 2 to code 3 on a turn with that receipt, in the same units of the second-to-third gap. This gives 2, 3, 2. Counting the payments in each gap cannot measure those ratios. A sharper test of this clock must supply an interval reading, a justified restriction on its dynamics, or a different observable that the three accounts predict differently.
