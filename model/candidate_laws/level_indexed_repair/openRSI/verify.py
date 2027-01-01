@@ -144,6 +144,7 @@ def main():
     run("shared_entropy/joint.py")
     run("shared_entropy/count.py")
     run("relay_work/span_check.py")
+    run("relay_work/replies.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/paths.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/check.py")
     run("switch/transit/intake/dial/returns/peer/relay/contact/memory.py")

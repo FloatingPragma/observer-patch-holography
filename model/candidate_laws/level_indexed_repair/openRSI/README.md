@@ -114,6 +114,8 @@
 
 **Does it matter which histories we count?** [Four observers](shared_entropy/README.md) can hold all three work and purchase tables fixed and distinguish equal weights on histories from equal weights on grant orders. [One count at issue 109](shared_entropy/PROOF.md#a-short-reading-with-a-restricted-menu) tests the difference on four possible records. [Proof](shared_entropy/PROOF.md) · [Check](shared_entropy/count.py)
 
+**What does a timed reply measure?** [Two turnarounds](relay_work/REPLIES.md) resolve independent round trips through 23 given its local intervals and a receipt gap at 38. With receipt and issue origins separate, the [eight observers](relay_work/CYCLE.md) can still test a directional difference and one alternating sum. [Check](relay_work/replies.py)
+
 **Can two clocks keep a fixed relative period on one history?** [Three receipts at each reader](relay_work/SPANS.md) exclude that calibration on 168 histories. Two earlier payers and a local issue count predict the sharp product bound. [Records](relay_work/spans.json.gz) · [Check](relay_work/span_check.py)
 
 **Can different histories agree on every later payment?** [Two turn counts and four reports](relay_work/PAYMENT.md) distinguish 220 classes under specified interventions. Earlier receipts can still differ within a class. Sixteen early counts predict 1,944 purchases on continuing histories. [Records](relay_work/spend.json.gz) · [Separation test](relay_work/jobs.json.gz) · [Check](relay_work/payment.py)

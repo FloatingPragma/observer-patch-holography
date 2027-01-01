@@ -180,6 +180,7 @@ def run():
         "../openRSI/shared_entropy/joint.py",
         "../openRSI/shared_entropy/count.py",
         "../openRSI/relay_work/span_check.py",
+        "../openRSI/relay_work/replies.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/paths.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/check.py",
         "../openRSI/switch/transit/intake/dial/returns/peer/relay/contact/memory.py",

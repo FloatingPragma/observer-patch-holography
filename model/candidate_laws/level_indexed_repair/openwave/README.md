@@ -72,6 +72,8 @@
 
 **Which entropy predicts the exit at 33 (OW-26 calibration)?** [Matching three tables](../openRSI/shared_entropy/README.md) fixes the work volume. Equal weights on distinct histories predict more exits through door 1 on a specified route than equal weights on grant orders. Observers 0 and 33 can test this together. The physical ensemble remains open.
 
+**Can the readers separate flight and handling (OW-27 calibration)?** [Two matched replies](../openRSI/relay_work/REPLIES.md) give sharp bounds on a four-receipt interval in units of a proposed uniform clock at 38. The [six-link comparison](../openRSI/relay_work/CYCLE.md) can test reciprocity without common clock origins. The durations and the propagation interpretation are conditional.
+
 **How far can two receipt clocks depart from a fixed conversion (OW-27 calibration)?** [On one history](../openRSI/relay_work/SPANS.md) a gap at 40 contains three at 23 and the next fits inside three. The sharp spread bound depends on the grant split and two early payers. Proper time and a gravitational cause remain open.
 
 **Which clocks and purchases predict the same future payments (OW-27 calibration)?** [Two turn counts and four job reports](../openRSI/relay_work/PAYMENT.md) distinguish 220 classes on the stated continuations. Sixteen early counts predict 1,944 prices at a sponsor's 71st receipt. Physical durations and conversion of grants to energy remain open.
