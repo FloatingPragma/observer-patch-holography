@@ -1,5 +1,7 @@
 # Predicting D's work and Y's return dates from P and H
 
+[Looking back along the same exchange, Y sees two or three receipts. Which payment decides?](echo/README.md)
+
 **2a and 2b · Sixteen new Level 202 releases.** P and H identify the response on earlier copies. With no reading from D or Y as input, they predict **128 of 128** later return dates and **64 of 64** differences in the work bills at D. The competing phase predicts none of the 128 dates. These are exact finite comparisons on the [same apparatus](README.md).
 
 [Forecast before the longer releases](PLAN.md#withhold-d-and-all-the-later-y-returns-on-a-new-funding) · [Records](later.json.gz) · [Independent replay](later.py)

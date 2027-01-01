@@ -27,14 +27,21 @@ def archive(name="books"):
     return json.loads(raw)
 
 
-def replay(lab, chart, key, panels):
+def replay(lab, chart, key, panels, *, echo=None, double=False):
     p, h, d, s, x, f, y = sites = lab["sites"]
     w = lab["w"]
-    late = key[2:] == "56"
+    late = echo is not None or key[2:] == "56"
     assert w == (y if late else chart[h][0][1])
     run = lab["runs"][key]
     stock = Counter(dict(zip(sites, (28, 321, 321, 1, 1, 1, 1), strict=True)))
-    plan = {16: (s if key[1] == "S" else x, 1), 28: (p, int(key[2:]))}
+    plan = {16: (s if key[1] == "S" else x, 1), 28: (p, 56 if late else int(key[2:]))}
+    if echo is not None:
+        assert key[2:] in ("early", "late")
+        plan[echo - int(key.endswith("early"))] = (f, 1)
+        if double:
+            assert echo == 66
+            plan.update({69: (f, 7), 82 - int(key.endswith("late")): (f, 1)})
+    buyers = (p, d) if echo is not None else ((d,) if late else (p,))
     first = {"F": (2, 0), "Y": (0, 2), "V": (1, 2), "W": (0, 1)}[key[0]]
     early = False
     hand, counts = Counter(), Counter()
@@ -115,11 +122,16 @@ def replay(lab, chart, key, panels):
             if str(t) in bills:
                 assert t not in stops
                 stops.add(t)
-                APP["purchase"](chart, stock, hand, (d if late else p,), bills[str(t)])
+                APP["purchase"](chart, stock, hand, buyers, bills[str(t)])
         lane = 1 - lane
         idle = 0 if paid else idle + 1
     expected = {"21": {*range(28, 37), 52}, "56": {*range(60, 69), 84}}
-    assert early and stops == expected.get(key[2:], set()) and not plan
+    target = (
+        expected.get(key[2:], set()) if echo is None else {echo - 1, echo, echo + 1}
+    )
+    if double:
+        target.update((81, 82, 83))
+    assert early and stops == target and not plan
     assert run["marks"] == [marks[r] for r in readers]
     assert logs[d].count(TRIPLE) >= 92 and logs[h].count(TRIPLE) >= 92
     assert {str(u): log.hex() for u, log in logs.items()} == run["words"]
