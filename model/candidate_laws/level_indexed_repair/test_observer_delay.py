@@ -59,3 +59,7 @@ def test_repeatable_turns_and_variable_handling_on_one_train():
 
 def test_direct_turnaround_and_two_complete_timing_controls():
     run_path(str(ARRIVAL / "turnaround.py"))["check"]()
+
+
+def test_direct_delivery_and_order_reversals_on_each_book():
+    run_path(str(ARRIVAL / "ratio.py"))["check"]()
