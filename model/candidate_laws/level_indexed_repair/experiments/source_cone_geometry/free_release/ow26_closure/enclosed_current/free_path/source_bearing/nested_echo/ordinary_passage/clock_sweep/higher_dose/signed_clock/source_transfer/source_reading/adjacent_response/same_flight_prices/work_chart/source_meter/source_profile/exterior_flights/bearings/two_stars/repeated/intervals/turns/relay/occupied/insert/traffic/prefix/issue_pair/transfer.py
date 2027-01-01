@@ -10,7 +10,7 @@ THIRD = run_path(str(HERE.parent / "third.py"))
 C, R, F = A["C"], A["R"], A["F"]
 
 
-def compare(row, roster, e):
+def compare(row, roster, e, *, additional=None, flight_excess=None):
     words = row["words"]
     fixed = dict(F["phase"](words, e, 0))
     dates = {key: 3 * t for key, t in fixed.items()}
@@ -44,7 +44,12 @@ def compare(row, roster, e):
         send = (24 * b + 9) * 1536 + 2 * (z - 2)
         impose(target, send + 6144)
         marks += int(target[0] == 79)
-    graph = C["graph"](row, roster, e, fixed=dates, scale=1536)
+    if additional is not None:
+        for target, date in additional.items():
+            impose(target, date)
+    graph = C["graph"](
+        row, roster, e, fixed=dates, scale=1536, flight_excess=flight_excess
+    )
     assert C["solve"](graph, 4610, 4610, True)
     return len(graph[0]) - row["loss"], marks
 
