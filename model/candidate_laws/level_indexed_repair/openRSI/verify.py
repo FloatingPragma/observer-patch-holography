@@ -1,0 +1,36 @@
+"""Recheck the three OpenRSI comparisons and the related OpenWave measurement."""
+
+import argparse
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+HERE = Path(__file__).resolve().parent
+
+
+def run(script, *args):
+    print("Checking", script, flush=True)
+    subprocess.run([sys.executable, "-B", str(HERE / script), *args], check=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--offline", action="store_true", help="use archived payments")
+    parser.add_argument("--prior", type=Path, help="public comparison inputs.csv")
+    parser.add_argument("--export", type=Path, help="save expanded facets in a new folder")
+    args = parser.parse_args()
+    opts = ["--offline"] if args.offline else []
+    if args.prior:
+        opts.extend(["--prior", args.prior])
+    with TemporaryDirectory() as tmp:
+        out = args.export or Path(tmp) / "examples"
+        run("cuts/verify.py", *opts, "--export", out)
+        run("cuts/audit.py", out)
+    run("memory/check.py")
+    run("clock/test_clock.py")
+    run("../openwave/clock_response/check.py")
+
+
+if __name__ == "__main__":
+    main()
