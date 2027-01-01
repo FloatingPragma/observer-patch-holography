@@ -7,7 +7,7 @@ HERE = Path(__file__).resolve().parent
 R = run_path(str(HERE / "read.py"))
 
 
-def paired(panel):
+def paired(panel, maps=None):
     links = defaultdict(set)
     degree = Counter()
     roster = {int(u): v for u, v in panel["roster"].items()}
@@ -38,6 +38,8 @@ def paired(panel):
                     links[prev].add((key, old-recv))
                     degree[key] += 1
                 prev, old = key, recv
+        if maps is not None:
+            maps[arm] = pairs
         assert received == sent
         assert len(sent) == 37463
         # Confirm the flight inequalities from the actual directed ordinals.

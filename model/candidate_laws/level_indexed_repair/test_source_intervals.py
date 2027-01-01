@@ -84,3 +84,10 @@ def test_equal_flight_with_the_receipt_moved():
 def test_clock_intervals_recovered_from_funding_at_33():
     lab = run_path(str(HERE / "turns/relay/occupied/insert/bids.py"))
     assert lab["check"]() == (58, 3938848, 11164, 219)
+
+
+def test_common_flight_and_measured_clock_bounds_together():
+    from fractions import Fraction as F
+
+    lab = run_path(str(HERE / "turns/relay/occupied/insert/joint.py"))
+    assert lab["check"]() == (2, F(47, 438))
