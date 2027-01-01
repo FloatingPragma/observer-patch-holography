@@ -9,6 +9,8 @@
 
 **These changes are minimal for the joint test** among integer purchases at these twelve buyers, counted in units moved at ordinary priority. Both winning comparisons repeat at reversed priority at 27. The purchases were selected by searching the possible payments. The repeats test the orders. This is a finite design result. A clock realizing the assumed prices, a physical time unit and the final law remain open.
 
+[A forecast at observer 110](RETURNS.md) tests what an earlier mark says about the next reply and two independent books. It predicts 24 of 25 new replies. The same forecast gives both duration ratios in 23 of those 25 under the signed handling model. [A fourth reading](FOURTH.md) shows why even a fixed sum of all delivered credit counts can fail as a clock.
+
 The [handling test](HANDLING.md) allows the time at either end of a contact to depend on how many receipts arrive together. All 205 gaps survive nonnegative extra handling costs. The round comparison on A can change.
 
 ## What is compared

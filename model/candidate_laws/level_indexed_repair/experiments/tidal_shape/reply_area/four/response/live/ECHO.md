@@ -22,6 +22,16 @@ Give every working register one resident and S nine extra units. In S's own book
 
 S pays all neighbours once in its first three payments. B spends its one new unit on C. At C the only possible first payment in this exchange came from B. When C pays back, B takes that payment together with S's second. That puts B at three receipts. Its two issues now include S in either cyclic order. When C turns away, B has only S's second payment to spend. Its next door decides whether S hears from B. This argument allows arbitrary initial doors at the other stations, subject to the stated contacts and quiet preparation.
 
+## Which local contact pattern is enough?
+
+The place of the receipt matters. Later in the book B can reach three credits by another route. Even in the selected window S learns which way C paid only because B was aimed at C. A return from B's other neighbour could give the same reading if B began there instead.
+
+There is a sharp local condition for this two-preparation comparison. Assume simple reciprocal working contacts in two alternating lanes with three doors each. An unused door may drain. Call B's third neighbour X. Look at S's other working neighbours. **None may touch X and at most one may touch C.** This is necessary and sufficient for the table to hold for every choice of the other initial doors when the change at C advances by one.
+
+Each other neighbour of S gets one unit and pays one. Let $i$ and $j$ count their payments to C and X respectively. C has $1+i$ units to spend and X has $j$. When C advances one door past B, it reaches B again only on its third issue. Thus $i\le1$ and $j=0$ suffice. If two others can pay C, both can do so and make the turned C pay B. If one can pay X, X can pay B while C pays B too, giving mark 4. Both failures use the same service rule. If C can advance **two** doors as well, even one other contact to C can cause a false return on C's second issue. For that larger comparison the exact condition is absence of any four-cycle through the S to B contact.
+
+The [local enumeration](corners.py) checks all sixteen choices of available contacts for S's two other neighbours. This is a calculation on the rule. The sphere measurements above use the stricter pattern in both preparations. No clock duration is assigned to a service.
+
 ## Four units at every working station
 
 Now remove the nine extra units and start everyone with four units. This time both versions of C pay all three doors at first. The ordinary words and registered marks of S through the intake after six issues agree for all 96 pairs. Both read 6 from B. Applying the quiet rule to this record would give no valid answer.
