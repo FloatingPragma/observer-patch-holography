@@ -33,6 +33,9 @@ def main():
     run("community/receiver.py")
     run("community/exterior.py")
     run("community/identify.py")
+    run("community/path/check.py")
+    if not args.offline:
+        run("community/path/acquire.py")
     run("community/planes.py")
     run("community/bilocal.py")
     run("community/triples.py")

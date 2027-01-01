@@ -4,6 +4,7 @@
 
 | Comparison | What follows | What remains open |
 |---|---|---|
+| [A single release on a path](path/README.md) | A predicts B and C's payments from seven reply bits. One tour visits all 21 admissible triples. | The path is prepared. Counting all receipts changes the weights. |
 | [Three answers at H](TRIPLES.md) | The forecast matches 144 triples. Two programs agree on all three pair distributions and disagree on the triple at each placement. | A classical record explains the answers. Comparing P and H is supplied. |
 | [The first pair and the buyer](SPLIT.md) | Giving the buyer's sign together with one private split requires exactly three quantum dimensions on four preparations. | Whether a physical operation preserves the public two-dimensional description on repeated use. |
 | [R's late page](RECEIVER.md) | The last report makes three quantum dimensions necessary and sufficient for R's single measurement on four preparations. | An independent justification for the probe and operation model. |
@@ -31,6 +32,8 @@ python3 -IBS triples.py
 python3 -IBS split.py
 python3 -IBS receiver.py
 python3 -IBS exterior.py
+python3 -IBS path/check.py
+python3 -IB path/acquire.py
 python3 -IBS identify.py
 python3 -IBS planes.py
 python3 -IBS bilocal.py
