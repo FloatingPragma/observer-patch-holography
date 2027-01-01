@@ -1,5 +1,7 @@
 # A phase that two payees can read together
 
+[P measures relative phase on its own clock and H dates a return](source/README.md) · [Where the quantum interpretation fails](source/DETECTOR.md)
+
 [What one payee can recover from early payments](exterior/README.md) · [Which payment clocks fail on matched histories?](PREFIX.md)
 
 **2a and 2b · Relative phase on a receipt clock.** F pays P and D. After a one-unit intervention, the two payees agree that each still sees the same distribution of entire 80-contact payment sequences. But when they compare P's answer with D's two contacts later, the fraction of disagreements switches between **zero and one half**. This is an observable change in relative timing. A classical pair of repeating payment streams explains it exactly.
