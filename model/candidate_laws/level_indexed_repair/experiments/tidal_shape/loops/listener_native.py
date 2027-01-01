@@ -18,13 +18,24 @@ swap = run_path(str(HERE.parents[1] / "collective_current/two_remaining/nearby.p
 SOURCE = json.loads(gzip.decompress((HERE / "source.json.gz").read_bytes()))
 
 
-def record(reverse, priority, readers=(12, 27), shifts=(0, 1)):
+def record(
+    reverse,
+    priority,
+    readers=(12, 27),
+    shifts=(0, 1),
+    *,
+    transfers=None,
+    arms=None,
+    turn=(),
+):
     assert readers[0] % 2 == 0 and readers[1] % 2 == 1
     physical = LAB["prepare"](202, seed=1477)
     stock = np.zeros_like(physical.stock)
     stock[list(LAB["layers"](physical))] = 1
     if priority:
         physical.priority[27] = physical.priority[27, ::-1].copy()
+    for v in turn:
+        physical.priority[v] = physical.priority[v, ::-1].copy()
     mesh, ix = swap(
         replace(physical, stock=stock, mask=np.zeros_like(physical.mask)), *readers
     )
@@ -54,6 +65,8 @@ def record(reverse, priority, readers=(12, 27), shifts=(0, 1)):
     opened = clear(bank, {0: 1})
     records = {}
     for label, row in SOURCE.items():
+        if arms is not None and label not in arms:
+            continue
         funds = {
             u: v
             for u, v in zip(
@@ -67,11 +80,20 @@ def record(reverse, priority, readers=(12, 27), shifts=(0, 1)):
             assert [cut.credit[h], cut.debit[h], cut.stock[h], cut.hand[h]] == entry
         start = cut.credit + cut.debit
         records[label] = {}
-        for shift in shifts:
-            which = ("collar", "moved", "twice")[shift]
+        purchases = (
+            transfers
+            if transfers is not None
+            else {
+                ("collar", "moved", "twice")[shift]: ((46, 14, shift),)
+                for shift in shifts
+            }
+        )
+        for which, changes in purchases.items():
             funds = {int(h): q for h, q in row["collar"]["grants"].items()}
-            funds[46] -= shift
-            funds[14] += shift
+            for payer, recipient, amount in changes:
+                funds[payer] -= amount
+                funds[recipient] += amount
+            assert min(funds.values()) >= 0
             result = clear(cut, funds)
             rows = {
                 str(ix[h]): result.words(h)[start[h] :].tobytes().hex()

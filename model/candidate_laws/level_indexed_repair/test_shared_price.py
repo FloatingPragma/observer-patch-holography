@@ -138,3 +138,8 @@ def test_meeting_angles_and_pulse_predictions():
 
 def test_fixed_work_volume_and_two_entropy_readings():
     run_path(str(HERE / "tidal_shape/reply_area/endpoints/read.py"))["check"]()
+
+
+def test_local_receipt_forecast_and_dispatch_decoding():
+    for name in ("read.py", "wait.py", "relay.py"):
+        run_path(str(HERE / "tidal_shape/loops/transfer/return" / name))["check"]()
