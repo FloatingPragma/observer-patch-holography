@@ -4,6 +4,8 @@
 
 [Replay](flight.py) · [Earlier clock test](../../../../radar/README.md) · [Six and seven extra buyers](../../relay/PULSES.md) · [Intake closes including handling](README.md)
 
+A [separate test on 64 settings](PRICE.md) allows the pulse dates to depend on four more readers.
+
 ## What one extra buyer changes
 
 Compare B/27-44-71 with B/0-27-44-71. Here B before a slash names the preparation. The signed local word lists each issue or receipt with the peer's name. At 131 all 104 entries agree. Its 12th and 13th receipts from 170, called $A_{12},A_{13}$, are at lifetime credits 67 and 70 in both cases.
