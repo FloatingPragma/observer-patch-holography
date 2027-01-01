@@ -4,6 +4,8 @@
 
 [Exact replay](timed.py) · [54 uninterrupted banks](rounds.json.gz)
 
+[A third change](PHASE.md) keeps even the joint list of returns initiated by all three leaves. The first door with six interval counts recovers every first variation of the supplied program frequencies.
+
 ## Two changes at fixed work
 
 Use [the same six programs](ROUNDS.md#where-a-round-ends) on the same 54 openings. No new label enters after preparation. At a fixed opening pick programs independently across rounds. Start each cell of opening and program at probability $1/324$. In the table add the indicated amount at buyer 33 and subtract it at buyer 7. All other weights stay fixed. Thus conditional changes at each opening are 54 times as large. Use $|t|,|u|<1/324$.
