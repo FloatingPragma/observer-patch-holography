@@ -50,4 +50,4 @@ Y/X-1=\exp((y-x)/H)+\exp((y-D)/H)-1
 $$
 exceeds $1/20000$. The replay bounds $\exp(1/H)$ between $1+1/H$ and $H/(H-1)$, inverts for negative powers and rounds every multiplication outwards. Using just the indices instead gives five misses on each A and none on B.
 
-In a separate check on the six further pairs already recorded, the tables pass through 297. At 298 both A openings require $Y_{922}\to X_{852}$ and B requires $X_{850}\to Y_{920}$. The two tables reverse those orders. This excludes those fits. It leaves open other prices and separate intervals on the longer experiment.
+In a separate check on the six further pairs already recorded, the tables pass through 297. At 298 both A openings require $Y_{922}\to X_{852}$ and B requires $X_{850}\to Y_{920}$. The two tables reverse those orders. This excludes those fits. A [replacement with separate intervals](SEPARATE.md) fits the 302 pairs. [A change of donor](SINGLE.md) then rejects both replacements and gives a strict bound at 7.
