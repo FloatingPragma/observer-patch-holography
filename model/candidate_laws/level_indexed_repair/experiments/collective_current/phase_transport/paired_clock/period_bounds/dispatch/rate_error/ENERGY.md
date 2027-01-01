@@ -1,8 +1,9 @@
 # Can one clock test distinguish two energy proposals?
 
 **2a and 2b.** Reader B can fit two [proposed schedules](../../../three_axes/contacts/README.md)
-to its receipts. A second reader Z puts different requirements on
-those schedules. This test uses B and Z on the **same** bounded
+to its receipts. The two schedules agree on B’s intake closes.
+Reader Z distinguishes their timing requirements when the receipts
+within an intake carry separate dates. This test uses B and Z on the **same** bounded
 Level 202 records, masks 15 and 31, original decreasing priority.
 It does not identify them with the X and Y experiment. Only the
 [criterion for clock variation](README.md) transfers.

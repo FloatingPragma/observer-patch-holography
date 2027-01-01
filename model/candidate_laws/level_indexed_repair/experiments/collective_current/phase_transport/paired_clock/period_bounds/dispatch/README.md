@@ -117,4 +117,4 @@ about the particular run.
 * [Direct returns on mask 28](intake_clock/ECHO.md) show how timing from an issue changes the inferred delay after subtracting the other reader’s wait.
 * [The six job bills](outlet_value/README.md) rule out interpreting either signal as a conserved outlet price with equally valued worker grants.
 * [Two job bills predict two returns](work_return/README.md) on separate ordinary releases. [The waiting bounds](work_return/WAITS.md) check one set of clock prices against both probes and every control.
-* [Direct inlet rates](inlet_clock/README.md) identify the payer where long averages agree. A [longer clock test](rate_error/README.md) rules out transferring the short optimum. [Two nested contacts](rate_error/ENERGY.md) put the clock error and the required energies in one inequality.
+* [Direct inlet rates](inlet_clock/README.md) check payer stamps in full receipt order. A [longer clock test](rate_error/README.md) rules out transferring the short optimum when every receipt gets a date at the original tolerance. [Two nested contacts](rate_error/ENERGY.md) put the clock error and the required energies in one inequality.

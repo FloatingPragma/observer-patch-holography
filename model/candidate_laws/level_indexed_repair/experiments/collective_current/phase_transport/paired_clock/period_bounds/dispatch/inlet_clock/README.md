@@ -40,8 +40,9 @@ widths are two individually and three summed.
 ## What the timing resolves
 
 * Both wrong choices of payer stamp pass the 48-receipt rate comparison.
-  All 1,260 substitutions fail the width bound. The short record identifies
-  the inlet even when long rates agree.
+  The receipt code already identifies the payer. The width check rejects
+  all 1,260 wrong stamps in full receipt order. At [intake closes](../rate_error/closes.py)
+  alone 280 of those substitutions pass.
 * Exact repetition fails on 138 of 35,102 eligible 12-receipt windows.
   The first departures from four arrivals and twelve credits occur at Z
   over receipts 69 to 81. The endpoint bound survives all of them.
