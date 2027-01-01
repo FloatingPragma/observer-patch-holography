@@ -157,6 +157,27 @@ def reflection(pays):
     return True
 
 
+def single_history(paid, fired):
+    """Compare all four five-group windows before and after, with no wrap."""
+    before, after = paid[13:21], paid[25:33]
+    rotations = []
+    for door in (0, 1):
+
+        def words(block):
+            return [tuple(pair[door] for pair in block[j : j + 5]) for j in range(4)]
+
+        a, b = words(before), words(after)
+        assert len(set(a)) == 4 and Counter(a) == Counter(b)
+        shift = a.index(b[0])
+        assert a[shift:] + a[:shift] == b
+        rotations.append(shift)
+    mismatch = [sum(u[k][0] != u[k + 2][1] for k in range(4)) for u in (before, after)]
+    if fired:
+        assert mismatch == [0, 2] and sorted(rotations) == [2, 3]
+    else:
+        assert before == after
+
+
 def feedback(lab, page, native):
     """Use only the opening sign and paid prefix to partition the runs."""
     sites = lab["sites"]
@@ -172,6 +193,7 @@ def feedback(lab, page, native):
         pilot = paid[17:21]
         fired = any(not pilot[k][0] and not pilot[k + 2][1] for k in (0, 1))
         fires += fired
+        single_history(paid, fired)
         reported = sign if pilot[0][0] != pilot[2][1] else -sign
         VERIFY["replay"](chart, sites, run, q, z, "auto", fired)
         oldsign, free = page[z, q, ""]

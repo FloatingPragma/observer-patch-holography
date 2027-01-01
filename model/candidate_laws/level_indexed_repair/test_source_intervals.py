@@ -15,3 +15,11 @@ def test_clock_transfer_on_both_sources():
     lab = run_path(str(HERE / "read.py"))
     assert lab["check"]() == {"3,3,0,0,0": 1200, "4,1,1,0,0": 1088, "4,0,1,0,1": 1200}
     assert lab["original"]() == 115971
+
+
+def test_occupied_turns_and_single_grant_returns():
+    lab = run_path(str(HERE / "turns/read.py"))
+    ordinary = (130, 320, 342, 67, [(1, 0), (1, 12), (63, 0), (63, 54)])
+    changed = (132, 332, 346, 67, [(1, 12), (63, 0), (63, 32)])
+    assert lab["check"]() == {
+        "3,3,0,0,0": ordinary, "4,1,1,0,0": changed, "4,0,1,0,1": ordinary}
