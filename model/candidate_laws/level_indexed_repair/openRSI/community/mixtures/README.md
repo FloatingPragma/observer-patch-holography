@@ -4,6 +4,8 @@
 
 Give U 18 units and D 54 units together. In both openings B records **18** receipts. W records **27** with E at U and **30** with E at D. A single conversion of W's receipt rate relative to B's fits both sources separately. It fails for this joint purchase. The source counts must be independently agreed. Allowing an extra conversion of D's funding can hide the difference again.
 
+[Two joint measurements and a stationarity test](SELECTION.md) select the uniform weights on 144 patterns. [W’s seven-entry test](SEVEN.md) identifies the opening even after arbitrary earlier purchases that have cleared.
+
 **If the split is hidden**, even complete ordinary books at B and W can agree. [A purchase on W’s first receipt](HIDDEN.md) separates those openings and predicts a reading at U.
 
 ## What did the readers compare?
