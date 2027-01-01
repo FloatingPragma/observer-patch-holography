@@ -12,7 +12,7 @@ N, C = A["N"], A["C"]
 RELAYS = {270: (270, 221, 327), 268: (268, 219, 323)}
 
 
-def collect(callers):
+def collect(callers, reporter=25):
     data, roster = {}, {}
     refs = {0: C["load"]("census.json.gz")["trials"]["original"]["52"]}
     for h, name in ((270, "books"), (268, "second")):
@@ -28,7 +28,9 @@ def collect(callers):
             for k in ("purchase", "books"):
                 assert probe[k] == base[k]
             for key, rows in base["readings"].items():
-                assert rows == [r[1:] for r in probe["arrivals"] if r[0] == int(key)]
+                width = 3 if reporter == 25 else 2
+                assert [r[:width] for r in rows] == [
+                    r[1:width+1] for r in probe["arrivals"] if r[0] == int(key)]
             tests = {}
             for caller in callers:
                 live = after
@@ -40,7 +42,7 @@ def collect(callers):
             case = dict(past=past, probe=probe, trains=tests)
             assert data.setdefault(str(h), case) == case
             print("Earlier payer", h, "reverse", reverse, flush=True)
-    assert N["collect"](reporter=25, follow=follow) == C["load"]("../books.json.gz")
+    assert N["collect"](reporter=reporter, follow=follow) == C["load"]("../books.json.gz")
     assert len(data) == 3
     return json.dumps(dict(trials=data, roster=roster), sort_keys=True, separators=(",", ":")).encode()
 
@@ -48,10 +50,14 @@ def collect(callers):
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. --record creates the archive once.")
-    for name, callers in (("relay", (7, 52)), ("relay_held", (18, 16, 33, 35, 79))):
+    for name, callers, reporter in (
+        ("relay", (7, 52), 25), ("relay_held", (18, 16, 33, 35, 79), 25),
+        ("relay_new", (0, 3, 5, 25), 25),
+        ("relay_five", (7, 52, 18, 16, 33, 35, 79, 0, 3, 5, 25), 5),
+    ):
         path = HERE/(name+".json.gz")
-        raw = collect(callers)
-        if sys.argv[1:] and name == "relay_held":
+        raw = collect(callers, reporter)
+        if sys.argv[1:] and name in ("relay_new", "relay_five"):
             with path.open("xb") as out:
                 out.write(gzip.compress(raw, mtime=0))
         assert raw == gzip.decompress(path.read_bytes())
