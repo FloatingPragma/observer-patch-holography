@@ -73,3 +73,6 @@ is needed to decide which description the readers should use.
 
 Run `python -IBS waiting.py` here. The intervals belong to the named
 readers. The comparison introduces no clock outside their records.
+
+[Testing both phase schedules](OFFSETS.md) gives a local gap bound at U
+and an energy test that allow different durations on different contacts.

@@ -16,10 +16,11 @@ def test_held_reply():
     # Only the prefix of three other readers, physically cut before Ada pays.
     code = """
 import json, sys
+from pathlib import Path
 sys.path.insert(0, '.')
 from prefix import acquire, earlier
 bank = acquire(1477)
-spec = json.load(open('prefix.json'))[0]
+spec = json.loads(Path('prefix.json').read_text())[0]
 words = {int(u): iter(bank.words(int(u))[:n]) for u, n in spec['cut'].items()}
 p = earlier(bank.a, words, int(bank.words(0)[0] & 7))
 assert p['predictions'] == [2439] and p['launch'] == 2437
@@ -65,3 +66,8 @@ def test_flight_bounds():
     assert bounds[2, 2, 2] == bounds[1, 1, 4] == Fraction(1, 72)
     assert bounds[4, 1, 1] == bounds[1, 4, 1] == Fraction(1, 96)
     run_path(str(LEVEL202 / 'waiting.py'))['check']()
+
+
+def test_clock_alternatives():
+    run_path(str(LEVEL202 / 'offsets.py'))['check']()
+    run_path(str(LEVEL202 / 'energy.py'))['check']()
