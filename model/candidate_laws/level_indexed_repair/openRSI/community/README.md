@@ -5,6 +5,7 @@
 | Comparison | What follows | What remains open |
 |---|---|---|
 | [B at three later comparisons](path/tally/README.md) | P's tally gives two conditional draws, then a predicted third reading on every one of 32,832 starts. | The reader selects the waits. The records retain memory. |
+| [A and C identify the exterior](RECEIPTS.md) | Two receipts predict a return. Eleven branch answers identify the tree at every measured cut. [Both endpoint entropies](TREES.md) rise with their own work area after conditioning on the adjacent branch. | A different weighting can reverse the derivative at the same central frequencies. |
 | [Which doors can W and P predict?](MARKS.md) | Two of W's receipts give the return bit. With the chart P's preceding 22 or 54 repayments or misses predict all four last doors. | Without the chart the cyclic reply history leaves 15 or 9 rotations ambiguous. |
 | [Can consecutive sends carry the change?](BUYER.md) | At P, histories of length 2, 6 or 7 exclude stationarity of the reweighted records. | A physical change could alter the history paired with each exterior pattern. |
 | [What if both ends report receipt counts?](PHASES.md) | Counts modulo nine rule out a common entropy gain on two placements with U at A. | The choice of report and its relation to a physical section. |
@@ -40,6 +41,8 @@ These theorems concern the stated experimental probability tables. The reference
 Run from this folder with Python 3.11 or later and NumPy.
 
 ```sh
+python3 -IBS trees.py
+python3 -IBS receipts.py
 python3 -IBS phase_cuts.py
 python3 -IBS forecast.py
 python3 -IBS buyer.py

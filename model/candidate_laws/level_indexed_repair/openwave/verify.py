@@ -81,6 +81,8 @@ def run():
         "../openRSI/switch/control_path/calibration.py",
         "../openRSI/switch/reciprocity.py",
         "../openRSI/community/cut_entropy.py",
+        "../openRSI/community/trees.py",
+        "../openRSI/community/receipts.py",
         "../openRSI/community/phase_cuts.py",
         "../openRSI/community/forecast.py",
         "../openRSI/community/buyer.py",

@@ -48,6 +48,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**How far back does C need to look?** [Thirty-one local pairs](community/RECEIPTS.md) and the receipt count agree at C before entrance 10,845. The preceding receipt identifies the opening. [The complete tree count](community/TREES.md) lets each central reader predict the other two readers' tables.
+
 **Which branch has W already heard from?** [Two local receipts](community/MARKS.md) supply the return bit for the conditional entropy derivative. [Consecutive sends at P](community/BUYER.md) distinguish selecting entrances from a stationary change on the same histories.
 
 **Which entropy does W add after D shares a record?** [One derivative at D](community/CONDITIONAL.md) would permit a common gain on two work sections. No two finite Shannon reports with rational probabilities and rational rates can achieve that exact cancellation at the measured point.

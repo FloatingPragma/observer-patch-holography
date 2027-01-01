@@ -45,6 +45,8 @@ def main():
     run("switch/control_path/calibration.py")
     run("switch/reciprocity.py")
     run("community/cut_entropy.py")
+    run("community/trees.py")
+    run("community/receipts.py")
     run("community/phase_cuts.py")
     run("community/forecast.py")
     run("community/buyer.py")
