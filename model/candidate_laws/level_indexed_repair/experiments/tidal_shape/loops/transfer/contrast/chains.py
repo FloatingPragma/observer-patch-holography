@@ -59,8 +59,7 @@ def reports(data, source):
         assert count > 0
         return start(v)+count
 
-    assert latest(75, 90, 112) >= 33
-    return latest(112, 33, 75), w[75][receipt(75, 91)][1]
+    return latest(75, 90, 112), latest(112, 33, 75), w[75][receipt(75, 91)][1]
 
 
 def certificate(rows):
@@ -178,11 +177,29 @@ def combine(basis, other):
         A["reduce"](row, basis, True)
 
 
+def offset(data, last):
+    """One exact change of the common mismatch in every original purchase."""
+    _, _, rc, edges = data
+    region = {233: (2, 3, 5, 6, 7), 186: (13, 14), 145: (19,), 149: (20,),
+              112: (37,), 280: (2, 4, 5), 284: (2, 3, 4), 237: (4,)}
+    moved = {rc[u, i] for u, stops in region.items() for i in stops}
+    assert len(moved) == 17 and last[0] in moved and last[1] not in moved
+    assert moved.isdisjoint({rc[112, 22], rc[54, 55], rc[54, 63], rc[54, 79]})
+    change = {(186, 233): 1, (280, 231): -1}
+    counts = Counter()
+    for x, y in edges-{last}:
+        step = int(y in moved)-int(x in moved)
+        assert step == change.get((x[0], y[0]), 0)
+        counts[step] += 1
+    assert counts[1] == 4 and counts[-1] == 2
+
+
 def withhold(data, n, pooled):
     """Use every first-service equation except the second delivery from 112."""
     w, _, rc, edges = data
     last = rc[112, 37], rc[81, 51]
     assert last in edges
+    offset(data, last)
     add = A["add"]
     for full in (False, True):
         path, root, basis = equations(data, {last}, full)
@@ -212,24 +229,27 @@ def calibrate(pooled, gap):
     rows, records, *_ = A["archive"]()
     pre = P["READER"]["archive"]()
     for arm, tag, pay in (("A", "0-12", (108, 112)), ("A", "0-14", (108, 112)),
-                          ("B", "12-50", (108, 112)), ("A", "0-25", (112,))):
+                          ("B", "12-50", (108, 112)), ("A", "0-25", (112,)),
+                          ("A", "31-50", (112,))):
         key = arm+"/0/02/"+tag
         data = A["panel"](rows, key, pre[tag][1] if arm == "A" else records[key])
         A["possible"](data)
-        assert P["LAB"]["outcome"](data) == (52, pay)
+        end = 50 if tag == "31-50" else 52
+        assert P["LAB"]["outcome"](data) == (end, pay)
         rc = data[2]
-        link = rc[112, 37], rc[81, 52]
+        link = rc[112, 37], rc[81, end]
         assert link in data[3]
         for held in ({link}, set()):
             eq = dict(pooled)
             _, _, aux = equations(data, held)
             combine(eq, aux)
             free = bool(A["reduce"](gap, eq))
-            assert free == (bool(held) or pay == (112,))
+            assert free == (bool(held) or tag == "0-25")
 
 
 def run():
     score, transfers, rows = Counter(), Counter(), {}
+    local = Counter()
     pooled, spans = {}, []
     for key, data, n, source in matched():
         A["possible"](data)
@@ -238,11 +258,13 @@ def run():
         transfers[menu, compare(key, data, n, rows)] += 1
         if menu == "B":
             continue
-        mark, payer = reports(data, source)
+        own, mark, payer = reports(data, source)
+        local[own, payer] += 1
         score[mark, payer, n] += 1
         if tag == "12-25":
             assert (mark, payer, n) == (83, 54, 36)
             assert P["peer"](data)[:2] == ((8, 36), (8, 36))
+    assert local == {(36, 54): 17, (35, 54): 9, (36, 48): 3, (35, 48): 2}
     assert score == {(83, 54, 36): 9, (81, 54, 36): 9, (83, 54, 35): 6,
                      (83, 48, 35): 5, (81, 54, 35): 2}
     assert transfers == {("A", True): 11, ("A", False): 9, ("peer", True): 4,

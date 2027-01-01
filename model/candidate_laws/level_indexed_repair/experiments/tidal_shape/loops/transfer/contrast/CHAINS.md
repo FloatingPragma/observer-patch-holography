@@ -87,4 +87,25 @@ The [miss on B](ORDER.md) supplies a useful comparison precisely because its mee
 
 For each purchase the replay subtracts the receiving adjustment from every event date, cancels the local origins and retains the linear equations around closed paths. The endpoint kinds on each interval agree, so the subtracted terms cancel there. With shared prices, take the union of the path equations, keeping the event dates separate. The common equal-delay assignment supplies strict feasibility across purchases. No physical clock measurements establish transfer of these costs. An independent comparison of the two sender intervals remains the test.
 
+## A change of dates that preserves the records
+
+An [explicit check](chains.py) locates the common mismatch in the 48 original purchases. In each, move the following 17 closes together by a small amount $d$.
+
+| Home | Lifetime receipt numbers |
+|---|---|
+| 233 | 2, 3, 5, 6, 7 |
+| 186 | 13, 14 |
+| 145 | 19 |
+| 149 | 20 |
+| 112 | 37 |
+| 280 | 2, 4, 5 |
+| 284 | 2, 3, 4 |
+| 237 | 4 |
+
+After the omission, the only matches crossing this set are four entering on 186→233 and two leaving on 280→231. Every retained match on either contact crosses in the indicated direction. Raise the first directed price by $d$ and lower the second by $d$ across all 48. This preserves every retained equation and, for sufficiently small changes, every strict order. It shifts $L-T$ by $d$ with $T$ and $E$ unchanged. The example works already with directed prices alone and persists in every larger family containing that assignment.
+
+The pooled comparison uses a calibration purchase where the **same hop** from 112[37] to 81 is timed. On A with 31 and 50 that payment is alone at 81[50]. Its equation also fixes the common mismatch when included and leaves it free when omitted. Thus a second payer in that intake is unnecessary. The comparison still assumes prices transfer between purchases.
+
+The [new single purchase test](LAUNCH.md) changes the exits earlier on the path and keeps all prices within a purchase. It identifies exactly which two additional delays would have to be compared.
+
 Run **python -IBS chains.py** for the full check, including the wider test of the report at 112. The replay uses the archives of the [earlier comparison](PEER.md).

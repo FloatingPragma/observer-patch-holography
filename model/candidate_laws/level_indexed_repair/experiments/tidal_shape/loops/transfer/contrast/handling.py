@@ -22,7 +22,7 @@ def width(words, close):
     return i-j
 
 
-def forest(words, edges, *, types=None, handling=True):
+def forest(words, edges, *, types=None, handling=True, extra=None):
     # Subtract the receiver's handling term at each vertex. The new
     # edge cost has a base price and a term for the originating width.
     # Negative second indices label these terms, never contacts.
@@ -35,6 +35,9 @@ def forest(words, edges, *, types=None, handling=True):
         if types is not None:
             # Negative first indices put the shared price variables last in elimination.
             cost[(-1, *types[x, y])] = 1
+        if extra is not None:
+            for term in extra(x, y):
+                cost[(-2, *term)] = 1
         adj[x].append((y, cost, 1))
         adj[y].append((x, cost, -1))
     path, root, basis = {}, {}, {}

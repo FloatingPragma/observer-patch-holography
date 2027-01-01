@@ -148,3 +148,24 @@ def test_six_obstructions_to_a_fixed_counter():
             assert lab["compare"](key, data, n, rows)
             lab["withhold"](data, n, {})
     lab["certificate"](rows)
+
+
+def test_two_launch_intervals_in_one_purchase():
+    lab = run_path(str(PRICE / "launch.py"))
+    lab["earlier_correction"]()
+    rows, *_ = lab["A"]["archive"]()
+    books = lab["upstream"]()
+    key = "A/46-71"
+    row = lab["source"](rows, key)
+    for home, receipt in ((149, 20), (186, 14)):
+        for amount in (20, 32):
+            dose = home, receipt, amount
+            data = lab["purchase"](row, key, books[key][str(dose)], dose)
+            assert lab["comparison"](data, 36, dose) == (True, amount == 32)
+            if amount == 32:
+                lab["branches"](data, dose)
+                assert lab["without_receiver"](data, 36, dose) == (True, home == 149)
+    # One intake starts with two receipts from the same home. Its first
+    # receipt has no matching first service. The second has no later payer.
+    data = next(lab["LAB"]["LAB"]["archive"]())[2]
+    assert lab["service"](data, (28, 6), (49, 1)) == (1, ())

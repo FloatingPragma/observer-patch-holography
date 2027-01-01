@@ -17,11 +17,11 @@ Read the last credit of 75 registered at 112[33]. If it reaches 83, predict paym
 | B | 25 | 81 | 35 | 54 | 51 from 54 and 112 | 36/8 |
 | B | 27 | 83 | 36 | 48 | 51 from 54 and 112 | 35/8 |
 
-On B with 12, 81 has no close at 51. The prediction of a payer at 75 still works. The timing prediction at 54 fails, as does the proposed transfer to 81. Of the six tests, a constant payer would get three. Retrospectively, 75 could also distinguish the payer by testing its own mark for 112 against 36.
+On B with 12, 81 has no close at 51. The prediction of a payer at 75 still works. The timing prediction at 54 fails, as does the proposed transfer to 81. Of the six tests, a constant payer would get three. Within these nine purchases, 75 could also distinguish the payer retrospectively by testing its own mark for 112 against 36.
 
 We compare separate registrations with identical signed books. The release tells 75 which credit of 112 has reached it. Reading the content at 112[33] requires comparing books or forwarding that bit. These tests establish a finite relation on the listed purchases. The six cases share preparation choices.
 
-**A wider control fails.** In the [wider replay](CHAINS.md), on the 31 earlier qualifying purchases from the two A menus in [the peer comparison](PEER.md), reconstruct the report from the signed order. This set includes the three A purchases above. A report of 81 predicts the right payer on 11 of 11. A report of 83 predicts the right payer on only 5 of 20. The combined 16 of 31 loses to always choosing 54 (26 of 31). The ratio score is 20 of 31 against a best constant of 18. With extra buyers 12 and 25 the report is 83, yet 75 receives from 54 and the ratio stays 36/8 even under signed width adjustments. Neither rule transfers exactly across the menu.
+**A wider control fails.** In the [wider replay](CHAINS.md), on the 31 earlier qualifying purchases from the two A menus in [the peer comparison](PEER.md), reconstruct the report from the signed order. This set includes the three A purchases above. A report of 81 predicts the right payer on 11 of 11. A report of 83 predicts the right payer on only 5 of 20. The combined 16 of 31 loses to always choosing 54 (26 of 31). The ratio score is 20 of 31 against a best constant of 18. With extra buyers 12 and 25 the report is 83, yet 75 receives from 54 and the ratio stays 36/8 even under signed width adjustments. The local test at 75 against 36 gives only 12 of 31. None of these rules transfers exactly across the menu.
 
 ## What escapes three observers?
 
@@ -57,6 +57,12 @@ The echoes run from 7[150] through 0[216] to 7[151] and from 7[153] through 0[21
 To verify the first identity and the equality to the local difference, [the replay](order.py) sums costs along a spanning forest and eliminates all closed path equations over the rationals. The residuals of $8T-35E-8D$ and $D-h_0(3,7)+h_0(5,7)$ vanish. The residual of $D$ alone is nonzero. An equal-delay assignment extends to the strict order. A small change along a free direction preserves the order and positive prices. The records therefore allow different corrections. This inference uses the past through 79. Only the three readings needed to evaluate $D$ are already over by 74.
 
 For buyer **25** on A and C the same calculation forces $D=0$ and $8T=36E$. Thus even with full lists the identical views would have to yield two different values of **$(T-D)/E$**. Its sharp worst error is again 1/16 on these two purchases. For buyer **12** on A and C, $D=0$ but this corrected ratio remains free. An independent clock at 54 could test these predictions. No clock rate was measured here.
+
+## Where the error bound holds
+
+On A and C the [longest payment counts](CHAINS.md) from the purchase boundary, relative to 54[55], are 16, 28, 36, 44 and 58 at 63, 68, 71, 74 and 77. The next two readings are 68 and 70 with buyers 12 or 27, and 70 and 72 with 25. The two extra handoffs occur between 77 and 78. The same values are possible with equal contact delays in units of one handoff. Thus the lower bound of 1/16 applies in any family containing this assignment. The bound is sharp for the corrected ratio on 25 and 27 under the full list model.
+
+The [further test](launch.py) separately allows a signed adjustment per receiver and number of later receipts in the intake, or per sender and ordinal of the issue after the close. In either extension the corrected ratio is free on all six purchases. With the receiving adjustment the uncorrected 36/8 still holds for buyer 25. With the ordinal adjustment none of the six uncorrected ratios is fixed. The wider families need their own error analysis.
 
 ## Replay
 
