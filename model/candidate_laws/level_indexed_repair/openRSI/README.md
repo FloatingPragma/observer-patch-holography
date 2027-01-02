@@ -8,6 +8,8 @@
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 
+**How can 10 test two coherent field arrivals?** [Five free tidal readings](phase_marks/COHERENT.md) would separate them from one fixed ray under two combinations of small-ball balances. Two extra readings distinguish transverse flow from the polarization signal. The archived receipts alone leave physical overlap open.
+
 **Can 19 and 40 jointly predict a spare payment at 23?** [Two sponsor reports](phase_marks/SPONSORS.md) agree with all 2,400 marked balances. [One delayed grant](phase_marks/DELAYED.md) preserves all eight passive contact records and makes that rule fail. A mounted test gives 10 a payment in only one arm.
 
 **Can 23 spend what 19 reads?** [A spare job](phase_marks/BEAM.md) predicts the excess on 2,112 probe reports and misses 64 reports on another preparation. Across 40 fresh settings, each successful early purchase removes just the selected excess. [The momentum test](phase_marks/KICKS.md) identifies two contacts per station. A [separate free triangle](phase_marks/TRIANGLE.md) could determine a sign without calibrating clock rates.

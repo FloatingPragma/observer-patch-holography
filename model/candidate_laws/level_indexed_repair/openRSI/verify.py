@@ -50,6 +50,7 @@ def main():
     run("first_tick/driven.py")
     run("phase_marks/sponsors.py")
     run("phase_marks/delayed.py")
+    run("phase_marks/coherent.py")
     run("clock/returns/collapse.py")
     run("clock/returns/tail_meter.py")
     if not args.offline:

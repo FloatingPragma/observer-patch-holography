@@ -43,6 +43,7 @@ def run():
         "../openRSI/first_tick/driven.py",
         "../openRSI/phase_marks/sponsors.py",
         "../openRSI/phase_marks/delayed.py",
+        "../openRSI/phase_marks/coherent.py",
         "../openRSI/clock/returns/collapse.py",
         "../openRSI/clock/returns/tail_meter.py",
         "../openRSI/clock/burst/read.py",
