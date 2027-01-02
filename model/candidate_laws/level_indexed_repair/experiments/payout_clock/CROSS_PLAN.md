@@ -40,3 +40,14 @@ before the native replication.
   transfer suffice to give the issue readings. The added
   information is a proposed supplement and the numerical dates
   are a convention. No measured duration is assumed.
+
+## Additional control on the two sender clocks
+
+A separate payment recurrence suggested a test with no intermediate
+clearance. On a fresh copy from the same first clearance give 37, 25,
+32, 2, 5 to 21, 38, 10, 3, 8 respectively in one joint grant. Expect
+16 receipts at each endpoint. At the two issues numbered 4 on each
+link expect W before U, at 13 expect U before W, at 16 expect W before
+U. Predict equal confirmed counts at each pair, respectively (2,1),
+(11,10), (14,13) relative to opening. These three collinear pairs
+would rule out affine dates on those inputs within one grant.

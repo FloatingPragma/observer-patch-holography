@@ -27,8 +27,9 @@ PATHS = [(30, 24, 39, 0, 20), (16, 13, 5, 15, 19), (4, 16, 41, 23, 1),
          (0, 40, 40, 0, 0), (17, 12, 11, 4, 20)]
 CROSS = [(0, 1, 6, 5), (0, 0, 3, 11), (0, 2, 10, 0),
          (7, 3, 0, 2), (0, 1, 12, 1), (0, 0, 0, 12)]
+LINE = [(37, 25, 32, 2, 5)]
 PANELS = {"purchases": BATCHES, "twins": TWINS, "single": SINGLE, "rates": RATES,
-          "short": SHORT, "paths": PATHS, "cross": CROSS}
+          "short": SHORT, "paths": PATHS, "cross": CROSS, "line": LINE}
 
 
 def capture(batches, sequence_length=1):
@@ -96,7 +97,7 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = ArgumentParser(description=__doc__)
     panels = parser.add_mutually_exclusive_group()
-    for name in ("twins", "single", "rates", "short", "paths", "cross"):
+    for name in sorted(PANELS.keys() - {"purchases"}):
         panels.add_argument("--" + name, action="store_const", const=name, dest="panel")
     parser.set_defaults(panel="purchases")
     parser.add_argument("--record", action="store_true")
