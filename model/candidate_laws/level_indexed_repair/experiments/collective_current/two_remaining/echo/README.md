@@ -16,6 +16,11 @@ give a useful prediction in credits, without any assigned dates.
 
 [Plan](PLAN.md) · [Proofs](PROOF.md) · [Exact check](verify.py) · [Native replay](acquire.py)
 
+**[Two endpoint clocks on opening 1486](INTERVALS.md).** A separate
+comparison uses archived Level 202 records. Fixed delivery fits the
+marks of 19 and 40, but forces a longest gap over 18 times the shortest
+on at least one book per purchase. Allowing waits changes the bound.
+
 ## What the readers compare
 
 **1 · Payments.** Use the [ordinary service](../../../../SPEC.md) without

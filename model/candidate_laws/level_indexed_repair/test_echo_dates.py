@@ -81,6 +81,10 @@ def test_reported_examples():
                 assert D["spans"](*arms[peer])[j - 1] == (p, q, j)
 
 
+def test_fixed_delivery_spread():
+    run_path(str(HERE / "intervals.py"))["verify"]()
+
+
 def test_transfer_and_forecasts():
     groups, waits, scale, cross = V["verify"]()
     assert [g[1] for g in groups] == [27, 35, 36]
