@@ -4,6 +4,8 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[Coasting between 19 and 40](TRANSIT.md) tests a release, a bearing and a delay against a flat accelerating control. The [sharp lower speed](COAST.md) for two crossings is about 0.57716 times light speed on the proposed contrast. [One bit from an independent clock](HALFTURNS.md) would test the duration of the 93-receipt prefix.
+
 [Four dates at 40](ENVELOPE.md) can exclude a proposed contrast even with arbitrary waits. The complete test constructs dates at 19 and strengthens the conditional release prediction.
 
 At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate contrast. The [31 round trips](ACKNOWLEDGEMENTS.md) give a test even with waits. At 0 and 1040 [two different clocks](ROLES.md) fit the carried marks through all three laps.

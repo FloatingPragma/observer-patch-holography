@@ -35,3 +35,15 @@ def test_flight_time_at_extreme_purchases():
 
 def test_one_clock_rate_interval():
     run_path(str(THERMAL / "shells/envelope.py"))["check"]()
+
+
+def test_half_turns_at_40():
+    run_path(str(THERMAL / "shells/halfturns.py"))["check"]()
+
+
+def test_probe_transit_times():
+    run_path(str(THERMAL / "shells/transit.py"))["check"]()
+
+
+def test_minimum_probe_speed():
+    run_path(str(THERMAL / "shells/coast.py"), run_name="__main__")
