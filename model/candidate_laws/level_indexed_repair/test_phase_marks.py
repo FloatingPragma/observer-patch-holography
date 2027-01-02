@@ -88,3 +88,7 @@ def test_two_inputs_and_registration_waits():
 
 def test_frequency_samples_and_direct_range():
     run_path(str(HERE.parent / "clock/returns/sweep.py"))["check"]()
+
+
+def test_one_grant_energy():
+    run_path(str(HERE / "energy.py"))["check"]()

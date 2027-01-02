@@ -323,6 +323,7 @@ def run():
         "../openRSI/community/forks/comparison/seven.py",
         "../openRSI/community/forks/comparison/crossed.py",
         "../openRSI/phase_marks/levels.py",
+        "../openRSI/phase_marks/energy.py",
         "../openRSI/phase_marks/five.py",
         "../openRSI/phase_marks/flights.py",
         "../openRSI/phase_marks/order.py",
