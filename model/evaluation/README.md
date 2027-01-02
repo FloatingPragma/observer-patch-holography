@@ -28,15 +28,31 @@ On expanded cards the checker compares the common wording and order with the req
 
 ## Generated results and earlier evidence
 
-[Duet's evaluator](../archived_laws/duet/evaluate_law.py) uses the [shared checks](evaluate.py)
-to verify its evidence and generate `EVALUATION.json` and [the scorecard](../archived_laws/duet/SCORECARD.md).
-Edit the `oph` section of [its assessment](../archived_laws/duet/assessment.json) for assessments by checklist ID. Run `python -m model.candidate_laws.duet.evaluate_law --write` to regenerate both files.
+Duet, Rays and Return Vote replay the checklist used for their original assessments.
+The [historical extract](requirements_e3639d1446.txt) contains the table and proof-map line
+from [the requirements at e3639d1446](https://github.com/FloatingPragma/observer-patch-holography/blob/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws/REQUIREMENTS.md).
+Its line references belong to that revision. The extract supplies no grades or evidence.
+The same parser and status checks apply to both editions. The current guide continues to
+govern live cards. The sync command leaves the archive unchanged.
+
+To verify the extract in a checkout with that revision, compare the selected lines in source order.
+
+```sh
+git show e3639d14469daeb1801a6cff83923950168ae26f:model/candidate_laws/REQUIREMENTS.md |
+  grep -E '^\||\[OPH proof map\]' | cmp - model/evaluation/requirements_e3639d1446.txt
+```
+
+The first command below renders both complete Duet files from the saved
+[`EVALUATION.json`](../archived_laws/duet/EVALUATION.json) and checks the other two archived cards.
+The second runs [Duet's evaluator](../archived_laws/duet/evaluate_law.py) on the evidence
+and compares both generated files with the archive, including [the scorecard](../archived_laws/duet/SCORECARD.md).
+The original module name works through the [compatibility path](../candidate_laws/__init__.py).
 For the archived [Janus v1](../archived_laws/janus/README.md), `python -m model.archived_laws.janus.replay` settles its stored runs again
 and compares them with the records.
 
 ```sh
+python -m pytest -q model/evaluation/test_scorecard.py
 python -m model.candidate_laws.duet.evaluate_law --check
-python -m pytest -q model/evaluation
 ```
 
 **The live checks** (`carrier_checks`, `parameter_check`). The cell has the 12-port, 30-seam incidence of the

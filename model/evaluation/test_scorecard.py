@@ -1,4 +1,5 @@
-"""Keep every active scorecard tied to the detailed OPH tests and the same release order."""
+"""Check live scorecards and the original requirements of archived assessments."""
+from hashlib import sha256
 import json
 import re
 import sys
@@ -99,6 +100,47 @@ def test_stale_or_missing_requirement_is_rejected():
                   card.replace(" | Deferred | ", " | Closed | ")):
         with pytest.raises(ValueError):
             sc.check_card(stale)
+
+
+def test_archived_checklist_matches_the_historical_extract():
+    # Original proof-map line and table in source order, as documented in README.md.
+    digest = sha256(sc.ARCHIVED_GUIDE.read_bytes()).hexdigest()
+    assert digest == "c8d64c1109d5cd27fa386711570783f2be3931b633d697738ec322c5ed89cecb"
+
+
+@pytest.mark.parametrize("name", ("duet", "rays", "return_vote"))
+def test_archived_cards_keep_their_original_requirements(name, monkeypatch, tmp_path):
+    path = sc.LAWS.parent / "archived_laws" / name / "SCORECARD.md"
+    text = path.read_text(encoding="utf-8")
+    monkeypatch.setattr(sc, "LAWS", tmp_path)  # No live guide in this replay.
+    sc.check_card(text, archived=True)
+    for changed in (text.replace("#L2395", "#L2452", 1),
+                    text.replace("511 keV", "512 keV", 1),
+                    text.replace(" | Deferred | ", " | Closed | ", 1)):
+        assert changed != text
+        with pytest.raises(ValueError):
+            sc.check_card(changed, archived=True)
+
+
+def test_duet_renders_the_complete_saved_evaluation():
+    from model.candidate_laws.duet import evaluate_law as duet
+
+    report = duet.LAW / "EVALUATION.json"
+    card = duet.LAW / "SCORECARD.md"
+    data = json.loads(report.read_bytes())
+    rendered = duet.outputs(data)
+    assert set(rendered) == {report, card}
+    for path, text in rendered.items():
+        assert path.read_bytes() == text.encode("utf-8")
+
+    status, note = data["oph"]["A1"]
+    assert status == "Partial"
+    for replacement in (["Conditional", note], [status, "[Other evidence](changed.md)"]):
+        data["oph"]["A1"] = replacement
+        assert duet.outputs(data)[card] != rendered[card]
+    data["oph"]["A1"] = [status, "Missing link"]
+    with pytest.raises(ValueError, match="evidence link"):
+        duet.outputs(data)
 
 
 @pytest.mark.parametrize("key", sc.OPH)

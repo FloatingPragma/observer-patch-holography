@@ -1,4 +1,4 @@
-"""Create or check candidate scorecards against the single requirements table."""
+"""Create or check candidate scorecards and replay the archived checklist."""
 
 import argparse
 from itertools import groupby
@@ -7,6 +7,7 @@ import re
 from urllib.parse import unquote, urlsplit
 
 LAWS = Path(__file__).resolve().parents[1] / "candidate_laws"
+ARCHIVED_GUIDE = Path(__file__).with_name("requirements_e3639d1446.txt")
 HEADING = "## Common scorecard"
 FULL_HEADER = "| ID | What the law must establish | Status | Evidence or first open premise |"
 COMPACT_HEADER = "| ID | Criterion | Status | Evidence or first open premise |"
@@ -18,8 +19,11 @@ OPENWAVE = tuple(f"OW-{i:02}" for i in range(1, 32))
 
 
 def requirements():
-    """Read titles, order and exact wording from REQUIREMENTS.md only."""
-    text = (LAWS / "REQUIREMENTS.md").read_text(encoding="utf-8")
+    """Read the current titles, order and exact wording from REQUIREMENTS.md."""
+    return _parse_requirements((LAWS / "REQUIREMENTS.md").read_text(encoding="utf-8"))
+
+
+def _parse_requirements(text):
     lines = [line for line in text.splitlines() if line.startswith("|")]
     if lines[:2] != ["| ID | What the law must establish | Sources and hypotheses |", "|---|---|---|"]:
         raise ValueError("Expected the requirements table")
@@ -46,8 +50,9 @@ def section(assessments=None, *, template=False, archived=False, reference_law=F
     if unknown:
         raise ValueError(f"Unknown requirements: {sorted(unknown)}")
     ready = reference_law or all(assessments.get(key, ["Open"])[0] == "Closed" for key in OPH)
-    # Keep generated cards in sync when the paper and its line links move.
-    source = (LAWS / "REQUIREMENTS.md").read_text(encoding="utf-8")
+    # Duet, Rays and Return Vote replay the proof map and rows from their assessment.
+    guide_file = ARCHIVED_GUIDE if archived else LAWS / "REQUIREMENTS.md"
+    source = guide_file.read_text(encoding="utf-8")
     proof_map = re.search(r"\[OPH proof map\]\(([^)]+)\)", source)
     if not proof_map:
         raise ValueError("Missing OPH proof map in REQUIREMENTS.md")
@@ -72,7 +77,7 @@ def section(assessments=None, *, template=False, archived=False, reference_law=F
         FULL_HEADER,
         DIVIDER,
     ]
-    for key, statement, sources in requirements():
+    for key, statement, sources in _parse_requirements(source):
         if key.startswith("*"):
             if reference_law and key == "**7**":
                 statement = "**OpenWave · local results on the OPH reference law**"
