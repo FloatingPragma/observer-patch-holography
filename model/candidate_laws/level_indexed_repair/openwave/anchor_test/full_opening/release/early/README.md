@@ -6,6 +6,8 @@ The free payers repeat every two receipts. The six-date response can distinguish
 
 [New records](books.json.gz) · [Acquisition](acquire.py) · [Equal remaining counts](matched.json.gz) · [Second acquisition](matched.py) · [Replay and proof checks](read.py) · [Earlier free reports](../CONTROL.md) · [Earlier grants](../whole/README.md)
 
+[Six bits from W's payers](PAYERS.md) · [Change W's next payment](../detector/README.md) · [Three visits at W](../../../../../openRSI/phase_marks/SPLIT.md)
+
 ## One question at W
 
 Use the [twelve bids](../CONTROL.md#the-smallest-report-for-both-experiments) with matching free books at worker 35, called W. After the occupied opening clears, pay 25 and then the bidder once each, clearing after each payment. Release n units each at 0 and 1 together, n equal to 96 or 102. The twelve free words at W agree at a fixed size and priority, including its issues. Throughout, an intake is a run of receipts with no intervening issue. An immediate issue at W's next opportunity after a receipt closes the group.
