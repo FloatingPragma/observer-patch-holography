@@ -64,6 +64,8 @@ All **896** successful continuations include the repeat scan. On the other 128, 
 
 The recurrence is an operational prediction even without an assignment of elapsed time. To apply the quantum bound we additionally require the equal intervals. The later data do not count as an independent test of all models that predict the same alternation. Run `python3 -IBS clock.py` for the first five signatures, the exact spectral arithmetic and the [new receipts](later.json.gz).
 
+[Timing the failures](DETOUR.md) gives a further test. The companion persisted on two delayed arrivals in a new preparation. Under the same calibration the [frequency bounds](BANDS.md) exclude treating the two bills as the sole determinant of a single oscillation frequency.
+
 ## Scope
 
 This is a sharp bound for the **specified comparisons**, with the other source off. It does not encode the entire launch history. In particular the phase state can forget what B received before release. The earlier eight-level fit lacks room for the independent sharp prices here. It was tested on different purchases. The clock and price requirements both matter. If a price is supplied as an external label, its three values no longer force three orthogonal supports. If the two sources interact, the minimum clock prediction already fails on the left. The equal-spacing assumption must be checked against the [timing comparisons](TIMING.md). Neither the conversion nor its use for an individual particle follows from the dimension bound.

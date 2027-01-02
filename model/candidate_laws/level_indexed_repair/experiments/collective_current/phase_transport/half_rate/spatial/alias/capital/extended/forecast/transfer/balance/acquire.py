@@ -83,7 +83,7 @@ def purchase(K, b, nodes, layout, opening):
     return log, changed
 
 
-def branch(K, parent, nodes, rev, layout, funding):
+def branch(K, parent, nodes, rev, layout, funding, *, single_steps=32):
     import numpy as np
 
     b = K["fork"](parent)
@@ -104,7 +104,8 @@ def branch(K, parent, nodes, rev, layout, funding):
     before = start
     # Keep the complete post-cut pages. Service boundaries allow the
     # intervention to be audited without serving as elapsed time.
-    goal = 32 if sum(funding) == 1 else 20
+    assert single_steps in (32, 40)
+    goal = single_steps if sum(funding) == 1 else 20
     for i in range(goal):
         if i == 20:
             # Allocate a further bounded continuation. The pending services,

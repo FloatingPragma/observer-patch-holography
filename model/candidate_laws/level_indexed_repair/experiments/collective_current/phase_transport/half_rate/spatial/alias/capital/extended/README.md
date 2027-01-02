@@ -1,6 +1,6 @@
 # The shortest workload that keeps the joint price
 
-**2a · OW-03 and OW-30.** At two consecutive appointments the same 32-payment job costs **33 grants** for equal launches and **34** for opposite launches, using separate copies. These totals are the minimum over every ordering of the payments and every placement of new grants among the three workers. Changing one worker's quota by a single payment in either direction removes the distinction.
+**2a · OW-03 and OW-30.** At two consecutive appointments the same 32-payment job costs **33 grants** for two first or two opposite launches and **34** for a first beside an opposite launch, using separate copies. These totals are the minimum over every ordering of the payments and every placement of new grants among the three workers. Changing one worker's quota by a single payment in either direction removes the distinction.
 
 [Local forecast](PLAN.md) · [Native orders](orders.json.gz) · [Acquisition](acquire.py) · [Exact reader](read.py) · [Shorter job](../README.md)
 
@@ -75,6 +75,8 @@ The reader also checks all **7,140** workloads through 33 payments independently
 
 ## What the price measures
 
-The equal-launch saving survives optimization. It is a resource for this finite task. The two-appointment totals compare costs on independent trials. If $h$ adjacent reader pairs disagree, the combined minimum across both pairs and two appointments is $66+h$. A single affine conversion to energy would give equal energy steps. The [proposed massive waves](../../FIT.md) at $h=0,1,2$ have frequencies in ratio $1:5:7$ and unequal steps. A relation between a work bill and squared frequency alone cannot establish that the energy is proportional to frequency. The energy of a freely propagating excitation remains to be identified independently.
+The equal-launch saving survives optimization. It is a resource for this finite task. The two-appointment totals compare costs on independent trials. On first/opposite launches, if $h$ adjacent reader pairs disagree, the combined minimum across both pairs and two appointments is $66+h$. A single affine conversion to energy would give equal energy steps. The [proposed massive waves](../../FIT.md) at $h=0,1,2$ have frequencies in ratio $1:5:7$ and unequal steps. A relation between a work bill and squared frequency alone cannot establish that the energy is proportional to frequency. The [1, 9, 17 fit](../../page_sum/README.md) instead has equal frequency steps and the same sampled signs. The energy of a freely propagating excitation remains to be identified independently.
+
+Across [all 64 settings](forecast/README.md), subtract from 68 one grant for each arm and appointment with both a near primary payment from the companion and a far intervening one. Two blanks and two double launches each cost 34 per arm over two appointments. At a fixed combined bill of 68, the [short job](forecast/transfer/balance/ten/README.md) costs anywhere from 8 through 12.
 
 Run **python3 -IBS read.py** here for the signed records and exhaustive comparison. Run **python3 -IB acquire.py** with the native dependencies to repeat the purchases byte for byte.

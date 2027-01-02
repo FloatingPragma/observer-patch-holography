@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-03 and OW-30.** Four observers can weigh the two inputs separately. They save exactly one grant for each funded supplier on the same joint task. The prices add even when the readings interfere. With only one supplier funded, its neighbour gives the same ten answers on all 1,024 trials. A [fourteen-dimensional quantum fit](CLOCK.md) to the separate prices and clock readings gives a further [six-mark prediction](LATER_PLAN.md).
 
-[First forecast](PLAN.md) · [Purchases and free continuations](accounts.json.gz) · [Acquisition](acquire.py) · [Checker](read.py) · [Clock calibration](TIMING.md)
+[First forecast](PLAN.md) · [Purchases and free continuations](accounts.json.gz) · [Acquisition](acquire.py) · [Checker](read.py) · [Clock calibration](TIMING.md) · [Two delayed returns](DETOUR.md) · [Frequency bounds](BANDS.md) · [Two jobs on the same release](ten/README.md)
 
 ## What a second observer can buy
 
