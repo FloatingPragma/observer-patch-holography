@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Would an extra payment split the free flight (OW-04)?** [Worker 25 at credit 77](quiet_doors/README.md) is the only decision that all 703 two-site releases together miss when workers remember their received packets. A three-site test closes it. These observations force all 38 single flights through collection on one opening.
+
 **Which clock marks must agree (OW-03 and OW-27 calibration)?** [C predicts U's later answers](../openRSI/commands/MARKS.md) from a local order and a delivered V mark. Fixed dates for the matching C records and strictly increasing dates for V's departures require [different transit delays](../openRSI/commands/MARKS.md#what-difference-one-tick-makes). No proper duration has been measured here.
 
 **Can B tell when to act from its book alone?** In [108 immediate replies](../openRSI/commands/MIX.md#how-much-timing-the-gate-needs) B knows the decision but records no intake at the programmed release. This tests the local clock premise for OW-03. [Reversible answers](../openRSI/commands/RUN.md) on the same circuit retain a classical explanation. The laboratory supplies the release timing.
