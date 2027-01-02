@@ -75,7 +75,7 @@ The [optical capture at X](optical_x/README.md) saves one grant on this same cal
 
 [A single clock exposure](pulse_price/README.md) tests the same price against W's receipt order. Two other observers predict the price and the response to reversing the probes. A payment from the clock itself can imitate one capture.
 
-[A shared work counter](common_supply/README.md) relates this grant to a second laboratory. [A resting payment there](../../../../collective_current/phase_transport/half_rate/independent_time/CAUGHT_SIGNAL.md) saves one grant before release and changes the following rhythm on five openings. A sixth keeps the work saving without the alternating response.
+[A shared work counter](common_supply/README.md) relates this grant to a second laboratory. [A resting payment there](../../../collective_current/phase_transport/half_rate/independent_time/CAUGHT_SIGNAL.md) saves one grant before release and changes the following rhythm on five openings. A sixth keeps the work saving without the alternating response.
 
 ## Reproduce
 
