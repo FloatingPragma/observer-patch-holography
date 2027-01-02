@@ -76,3 +76,15 @@ def test_three_paths_and_range():
 
 def test_priority_flat_range_and_source():
     run_path(str(HERE.parent / "clock/returns/priority.py"))["check"]()
+
+
+def test_three_receipt_calendars():
+    run_path(str(HERE.parent / "clock/returns/three_rates.py"))["check"]()
+
+
+def test_two_inputs_and_registration_waits():
+    run_path(str(HERE.parent / "clock/returns/receiver.py"))["check"]()
+
+
+def test_frequency_samples_and_direct_range():
+    run_path(str(HERE.parent / "clock/returns/sweep.py"))["check"]()
