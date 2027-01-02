@@ -16,10 +16,10 @@ PEERS = ((16, 7), (18, 83), (16, 33), (16, 83))
 OUT = HERE / "partners.json.gz"
 
 
-def acquire():
+def acquire(registrations=PEERS):
     data = {False: {}, True: {}}
     shots = {label: cases for label, _, _, _, cases, _ in RADAR["load"]()}
-    peers = [M["peer_openings"](*p) for p in PEERS]
+    peers = [M["peer_openings"](*p) for p in registrations]
     for ordinary, *twins in zip(M["S"]["sources"](), *peers, strict=True):
         mesh, rev, label, source, _ = ordinary
         copies = [(np.arange(mesh.sink + 1), source)]
@@ -34,7 +34,7 @@ def acquire():
             M["compare"](runs)
             b = runs[0][1]
             marks = {}
-            for (a, v), (_, twin) in zip(PEERS, runs[1:], strict=True):
+            for (a, v), (_, twin) in zip(registrations, runs[1:], strict=True):
                 for i, (reader, peer) in enumerate(((a, v), (v, a))):
                     marks[f"{reader}/{peer}"] = twin.front[
                         i, : b.credit[reader]

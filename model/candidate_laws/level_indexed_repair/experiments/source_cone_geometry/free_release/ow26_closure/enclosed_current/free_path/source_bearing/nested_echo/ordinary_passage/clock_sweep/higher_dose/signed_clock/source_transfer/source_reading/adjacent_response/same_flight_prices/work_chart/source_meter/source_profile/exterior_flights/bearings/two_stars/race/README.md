@@ -14,6 +14,8 @@ read the answer agreed. They used different clock numbers.
 
 [Two single grants before training](RADAR.md) give a second test of the extra reply time. [Adding a third launcher](TURNS.md) tests two ratios on local clocks.
 
+[Which message reaches 35?](WINDOW.md) · [A ratio at 52](RECEIPTS.md) · [Uneven receipt intervals](SPREAD.md)
+
 ## What the observers can compare
 
 Continue each of the [three preparations](../repeated/README.md)
