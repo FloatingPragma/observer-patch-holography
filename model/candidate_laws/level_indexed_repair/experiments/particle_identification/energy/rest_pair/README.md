@@ -75,6 +75,8 @@ The [optical capture at X](optical_x/README.md) saves one grant on this same cal
 
 [A single clock exposure](pulse_price/README.md) tests the same price against W's receipt order. Two other observers predict the price and the response to reversing the probes. A payment from the clock itself can imitate one capture.
 
+[A shared work counter](common_supply/README.md) relates this grant to a second laboratory. [A resting payment there](../../../../collective_current/phase_transport/half_rate/independent_time/CAUGHT_SIGNAL.md) saves one grant before release and changes the following rhythm on five openings. A sixth keeps the work saving without the alternating response.
+
 ## Reproduce
 
 Run `python3 -IBS verify.py` here for the independent receipt reconstruction, the altered-record checks and the [replay values](replay.json). Run `python3 -IB verify.py --native` with the model dependencies to repeat all acquisitions at both intake priorities and both collar widths (three and five). Each archive stores the matching local books once per priority. The native run checks equality on the wider region. Check `RestWork.lean` with `lake env lean` from the repository's Lean environment.
