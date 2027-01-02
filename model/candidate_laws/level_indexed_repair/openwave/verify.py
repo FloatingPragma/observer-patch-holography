@@ -500,6 +500,7 @@ def run():
         "../openRSI/thermal/shells/pilot.py",
         "../openRSI/thermal/shells/warning.py",
         "../openRSI/thermal/shells/both.py",
+        "../openRSI/thermal/shells/price.py",
         "../openRSI/thermal/shells/cost.py",
         "../openRSI/thermal/shells/route.py",
         "../openRSI/thermal/shells/overlap.py",
