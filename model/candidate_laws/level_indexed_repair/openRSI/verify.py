@@ -656,6 +656,7 @@ def main():
     run("clock/reference_floor.py")
     run("clock/sharp_reference.py")
     run("clock/mixed_ball.py")
+    run("clock/thirty.py")
     run("clock/two_anchors.py")
     run("switch/field.py")
     run("switch/turn.py")
