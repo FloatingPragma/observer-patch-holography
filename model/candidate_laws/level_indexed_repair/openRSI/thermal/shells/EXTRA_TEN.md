@@ -43,7 +43,7 @@ Write $L=120+3N/10$. Each observer can recover this reference locally. It is the
 
 In particular, the two-unit test asks 19 whether its previous mark advances by three or stays fixed. In the first three rows both endpoints keep the same signed entries in the two trials. In the self-funded rows the reader keeps the same list of receipt marks. With a supplied signal of clearance a **single** unit at 10 suffices for 19. There are no new entries at 19 in the plain branch, a receipt and issue in the other.
 
-For $N=40,60,80,\ldots$, the two-unit and five-unit tests allow 19 to select between the two prior [delay constraints](TEN_DELAYS.md) using subsequent native readings. This is a discriminator within a specified pair of preparations. Other histories could share the same answer. The grants and the clearance cuts are external. No clock rate, duration or energy per unit follows from the test.
+For $N=40,60,80,\ldots$, the two-unit and five-unit tests allow 19 to select between the two prior [delay constraints](TEN_DELAYS.md) using subsequent native readings. This is a discriminator within a specified pair of preparations. Other histories could share the same answer. The grants and the clearance cuts are external. No clock rate, duration or energy per unit follows from the test. On all twenty native books, [equal and unequal receipt intervals at 40](RELAY_MARK.md) fit both purchases. Take the mark price zero and then positive. The [six constant delays](TEN_DELAYS.md#two-intervals-at-40-test-six-constant-delays) make an additional, testable prediction.
 
 ## Why the tests apply at every positive multiple of 20
 

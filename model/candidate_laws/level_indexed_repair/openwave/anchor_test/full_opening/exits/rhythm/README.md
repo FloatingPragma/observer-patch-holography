@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-02, OW-03, OW-30.** On one complete Level 0 opening, observer 32 predicts how much work two other observers will need. It keeps only the signs of its own payments. The rhythm repeats every twelve postings, even when the price changes. What changes is the **phase of its first harmonic**. The same calibration fails on a second opening.
 
-[Prediction before the runs](PLAN.md) · [Signed records](books.json.gz) · [Acquire](acquire.py) · [Read](read.py) · [Check arbitrary dates](cycles.py) · [First arrival](ARRIVAL.md) · [LDC](https://ldc.floatingpragma.ai/?view=openwave&experiment=blind-switch)
+[Prediction before the runs](PLAN.md) · [Signed records](books.json.gz) · [Acquire](acquire.py) · [Read](read.py) · [Check arbitrary dates](cycles.py) · [Read without a launch index](RELATIVE.md) · [First arrival](ARRIVAL.md) · [LDC](https://ldc.floatingpragma.ai/?view=openwave&experiment=blind-switch)
 
 ## Ask 32 before paying for the test
 

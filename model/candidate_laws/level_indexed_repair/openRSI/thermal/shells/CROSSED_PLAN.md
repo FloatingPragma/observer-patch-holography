@@ -1,0 +1,11 @@
+# Crossed count test of the clock assumption
+
+**2b · OW-26 and OW-27 · forecast before collecting the full panel.** Use bounded opening 1486 after first clearance with command, shift and route zero and thresholds 113 and 118. On separate copies give one batch to 3, 10, 8 and 23, then clear. Retain the eight signed books and both histories of carried endpoint marks. Repeat at both intake priorities and reverse traversal within each. Compare one complete purchase at a time. No service step supplies a duration.
+
+The [turn balances](CYCLES.md) and earlier trials suggest these predictions. We used the equations to design the panel. Previous scans include some of the settings.
+
+* At total 1040 enumerate the feasible pairs L,R of receipt counts at 19,40 with every hand returning. Take the lower midpoint of the allowed integer turns at 3 to choose one grant vector per pair. Expect 1,327 pairs. At observers 21 and 38 expect $(9L+3R)/8$ and $(3L+9R)/8$ receipts.
+* Withhold the endpoint books and measure L as payments from 8 at 3 and R as payments from 23 at 10. Compare with the totals at 19 and 40. Independently check the observed net expenditures of the four funders and the complete turns.
+* At 3 use three preparations with grants $(312,728,0,0)$, $(624,416,0,0)$ and $(0,0,1040,0)$ in that order of funders. Expect $(21L+55R)/24$ receipts. **Control.** On $(0,0,0,1040)$ expect 288 instead of 1328. On a separate smaller purchase $(0,0,78,442)$ predict L=72, R=240 and 171 at 21.
+
+Test whether the squared clock ratios at fixed supported stations admit **any** common positive function H of the local count, up to fixed station gains, with $H(192)\ne H(264)$. Require a common stationary comparison with two independent rows spanning the squared durations, as for fixed radii and vacuum term in a spherical vacuum band. We predict H proportional to the count on 167 of the 170 distinct values for the first four observers. The three readings at 3 should force the remaining values if the comparison extends to those trials at that observer. Alternatively test transfer to the smaller purchase at 19, 40 and 21 alone. Test the fourth reading at 3 separately. A common function and stationary geometry are hypotheses. These acquisitions measure counts and order only.

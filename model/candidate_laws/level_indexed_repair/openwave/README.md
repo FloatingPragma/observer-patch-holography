@@ -14,6 +14,10 @@
 
 **Does a small timing error erase the need for information (OW-26 and OW-27)?** The [number of reports needed at 40](../openRSI/thermal/shells/REPORTS.md) drops from four to three to one under a finite detector budget. [Tracing the six readings at 23](../openRSI/thermal/shells/INGRESS.md) identifies one incoming and one outgoing payment across the additional past. Neither a calibrated budget nor physical energy coverage follows from these counts.
 
+**Can 40 test the delays (OW-26 and OW-27)?** [Two receipt gaps at 40 and one at 23](../openRSI/thermal/shells/TEN_DELAYS.md#two-intervals-at-40-test-six-constant-delays) check the six constant delays on the purchase with the extra unit. Equal gaps at 40 exclude those six constants.
+
+**Which clocks can all three observers keep (OW-26 and OW-27)?** With 23 dating completed payouts by receipt count, [three receipts at 40](../openRSI/thermal/shells/RETURN_PRICES.md) exclude both proposed prices at a stationary conversion. Letting 23 [also price the latest mark of 19](../openRSI/thermal/shells/RELAY_MARK.md) restores both. A phase reading at 23 remains to be taken.
+
 **Can the size of a payout affect delivery (OW-26 and OW-27)?** [Three singles and a double](../openRSI/thermal/shells/SINGLE_LAGS.md) let 23 check the change using the midpoint of two local dates and a bound on the single delays. Timing the existing returns would also need a bound on variation of the return leg.
 
 **Does the first clock interval matter (OW-26 and OW-27)?** A [binary payout question](../openRSI/thermal/shells/FIRST_PERIOD.md) tests how 40 treats a mark that predates the purchase. With at most six occupied energies and exact later timing, a [phase discrepancy of at least five sixths of a turn](../openRSI/thermal/shells/TAIL_CLOCK.md) follows for a separate payout test. Neither premise is certified by the order of payments.
@@ -35,6 +39,8 @@
 **Which clock comparison needs three observers (OW-26 and OW-27)?** In seven of eight balanced cases from 60 units per donor, [two paths through the same books](../openRSI/thermal/shells/TRIADS.md) force total delay variation. Timing the individual payments still admits one common travel time. An autonomous detector at 23 would face a higher energy cost at minimum variation. [A separate reading at 19](../openRSI/thermal/shells/TRIT.md) uses just the endpoint delays. Physical energy and geometry remain open.
 
 **Can an observer see a relay delay change in advance (OW-27 and OW-26)?** At 23 [two signs predict both endpoints](../openRSI/thermal/shells/WARNING.md) on balanced exposures of 40, 60, 80 and every further multiple of 20 per side. An intake after payment 90 on the 347 and 300 trial warns before 40 sees its first different mark on 92. This predicts receipt order. Elapsed time and gravity remain open.
+
+**Does the same clock work on an eighth preparation (OW-26/27)?** At receipt 142, 40 [hears more than a frozen clock allows](../openRSI/thermal/shells/TRANSFER_EIGHT.md). Even [a free refit](../openRSI/thermal/shells/REFIT_EIGHT.md) with the earlier period targets fails. [One extra case](../openRSI/thermal/shells/ONE_MORE_PRICE.md) restores consistency and places receipt 7 near the midpoint on row 4. Only an independent timing comparison can check that fraction.
 
 **Can one timer test both descriptions (OW-26/27)?** [The date of one receipt](../openRSI/thermal/shells/CONTRAST_SWITCH.md) would predict a comparison of light turns and an unread clock fringe on two proposed calibrations. [Two paths](../openRSI/thermal/shells/TWO_LINKS.md) separately bound delivery delays. [Nine recorded blocks](../openRSI/thermal/shells/PRICE_RANK.md) exclude a square-root ratio to within 0.25% for a fixed class of clocks. Proper intervals, stationary transfer and an autonomous clock remain open.
 

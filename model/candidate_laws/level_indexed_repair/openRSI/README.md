@@ -20,6 +20,10 @@
 
 **How much slack lets 40 do without a report?** A finite detector energy ceiling at 19 gives [two exact thresholds](thermal/shells/REPORTS.md) between four, three and one choices at 40. Without that ceiling any positive slack suffices. On the separate six readings at 23, [42 additional entries](thermal/shells/INGRESS.md) have only one payment in, from 23’s own earlier book.
 
+**When do constant delays force unequal intervals?** With one extra unit at 10, [the difference of two gaps at 40](thermal/shells/TEN_DELAYS.md#two-intervals-at-40-test-six-constant-delays) must match a receipt interval at 23 if every fresh advance has constant delay on its directed link. The bound also covers delays that vary.
+
+**Which information must a third clock use?** On command one the [return to 23](thermal/shells/RETURN_PRICES.md) excludes two price rules at 40 if 23 just counts receipts. [Pricing the mark from 19 at 23](thermal/shells/RELAY_MARK.md) admits both rules on all twenty records. The position of launch 7 between launches 4 and 10 distinguishes alternatives that require different quantum clocks.
+
 **Can 23 test the transfer delay?** [Three single payouts](thermal/shells/SINGLE_LAGS.md) leave a double payout for a check. Their replies identify the round trips to time. The two proposed clocks at 40 separate under much looser timing bounds than a test of the number of occupied energies requires.
 
 **Does one old mark affect the clock test?** [Every third receipt](thermal/shells/FIRST_PERIOD.md) at 40 can require two, four or eleven occupied energies at 23 under different timing assumptions. With a measured spectral width, [a separate test with errors](thermal/shells/TAIL_CLOCK.md) predicts how far the first six gaps must depart from the later timing.
@@ -41,6 +45,8 @@
 **Can every pair fit fixed delays while the three observers together cannot?** [19, 23 and 40](thermal/shells/TRIADS.md) give seven such cases on 1486 command one. The eighth fits all six delays. Reading two signed entries at 23 gives a [sharp energy cost](phase_marks/SIX_READINGS.md) for the same interval under a passive detector hypothesis. [A three-answer detector at 19](thermal/shells/TRIT.md) separately constrains two returns timed by 40.
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
+
+**Can a mixed input defeat a pure visibility check (PC-015017)?** [Five extra scans](clock/MIXED_BALL.md) extend a uniform bound to the whole ball of mixtures of two levels. With more levels, [two reference preparations per instrument](clock/TWO_ANCHORS.md) and a quadratic number of scans predict arbitrary coherent and mixed contrasts without dividing by an energy gap. [Two local tests](thermal/shells/RECIPROCAL.md) would discriminate timing proposals without matching the two laboratories’ frequencies. The experiments remain open.
 
 **What could one timed receipt predict (PC-015017)?** [Receipt 7 on 40](thermal/shells/CONTRAST_SWITCH.md) selects between two predictions for a turn of light and zero versus full clock interference. [The same answers](thermal/shells/FOUR_LEVELS.md) cost three times the minimum energy width with a common start. On the separate two-level calibration [25 scans](clock/POLES.md) give a sharp worst error factor below 3.323 and a [reference check](clock/REFERENCE_FLOOR.md). The passive clock, proper durations and fringes require independent measurements.
 

@@ -24,6 +24,8 @@ def test_three_observers():
         "thermal/shells/first_period.py",
         "thermal/shells/tail_clock.py",
         "thermal/shells/single_lags.py",
+        "thermal/shells/return_prices.py",
+        "thermal/shells/relay_mark.py",
         "thermal/shells/launch_clock.py",
         "thermal/shells/two_gaps.py",
         "thermal/shells/first_gap.py",

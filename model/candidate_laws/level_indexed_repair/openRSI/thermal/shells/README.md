@@ -4,6 +4,10 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[An eighth purchase](TRANSFER_EIGHT.md) breaks two fitted clocks at 40's receipts 142 and 151. [Refitting the sixteen prices](REFIT_EIGHT.md) gives incompatible bounds on the period. [One extra case](ONE_MORE_PRICE.md) restores the eight fits and changes the prediction for receipt 7. [Four clearances](OPPOSITE_CUTS.md) on another grant reverse the order of two durations with equal marginal counts.
+
+[Six sector readings](FREE_SECTOR.md) test a three-level clock against a sharp price threshold. [Two local fringes](RECIPROCAL.md) require no shared transition or station gain. At 23 a [half-frequency pilot](HALF_GAP.md) would distinguish an exact midpoint from a class of two-energy explanations on command one. [Ten events](DOUBLE_WINDOW.md) show when 40 could have received a payment before 23 finished paying.
+
 [Receipt 7](CONTRAST_SWITCH.md) between 6 and 8 on 40 predicts a launch comparison and, for two proposed clocks, **zero versus full interference** using the same gate events. [Two stopped copies](FOUR_LEVELS.md) per setting require less energy width if restarted. [A full word](DARK_HOLDS.md) needs many more levels. The proper durations and passive clock remain to be measured.
 
 [Nine complete blocks](PRICE_RANK.md) force a relative error above 0.25% for nonnegative prices by phase and mark advance under a square-root target. [Two delivery paths](TWO_LINKS.md) impose a minimum variation of delay. [Changing the command](PAYOUT_LAG.md) gives a separate test of reciprocal delays at payout completion.
@@ -37,6 +41,10 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 [Two local releases](TWO_FALLS.md) transfer the six-reading bound at 23 to 19 and 40 under source coverage. Their local clock and transverse measurements suffice without a supplied radius.
 
 [A finite energy ceiling at 19](REPORTS.md) gives exact delay tolerances for needing four, three or one possible reports at 40. [The six readings at 23](INGRESS.md) add 42 signed entries to the first reading’s past. Their single incoming payment comes from 23 itself.
+
+[Two gaps at 40](TEN_DELAYS.md#two-intervals-at-40-test-six-constant-delays) test whether six delays can stay constant on X. Their difference must equal one gap at 23.
+
+[Three returns and receipts](RETURN_PRICES.md) constrain the prices at 40 if 23 dates by count. A [three-observer construction](RELAY_MARK.md) instead lets 23 price the mark of 19. The midpoint at 23 tests which delivery rule and which quantum clocks can account for the readings.
 
 [Matched returns](SINGLE_LAGS.md) let 23 test the delay of a double payout using three singles. The note gives the precision needed to distinguish two clocks at 40 and a stricter limit for counting occupied energies.
 
