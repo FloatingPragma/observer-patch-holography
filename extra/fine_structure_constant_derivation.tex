@@ -52,13 +52,12 @@ One cell of a holographic screen can be read twice. From outside it is a small p
 charge acts with a certain strength, the fine-structure constant. If both readings describe the same cell, the area fixes
 the strength and the strength fixes the area, and the two must fit. We write this demand as an equation for one number. The
 outside reading is a formula, the inside reading a short chain of declared steps that contains only pure numbers. We prove that for two
-such declared chains the equation has exactly one solution, and we enclose it by interval arithmetic: the inverse coupling
+such chains the equation has exactly one solution, and we enclose it by interval arithmetic: the inverse coupling
 is \(136.9948\ldots\) for the first and \(137.0356601\ldots\) for the second. Neither equals the measured value
 \(137.035999\). The second misses by \(2.5\) parts per million, and both chains were written down when the measured value was
-known, so no prediction is claimed. Measured data for the screening by quarks give \(136.383\), further away, and we prove that no count of
-states can supply the missing screening: it has to be read as a response. So the demand fixes the number once the chain
-is given, and which chain is right, self-reference alone does not settle. We name the measurement on the records of the
-model that would decide it.
+known, so no prediction is claimed. Measured data for the screening by quarks give \(136.383\), further away, and we prove
+that no count of states determines the missing screening. A response does: measured on the records of the model, it would
+fix the constant with a stated error. That measurement is open.
 \end{abstract}
 
 \section{The argument in one page}
@@ -69,8 +68,8 @@ spacing of spectral lines. The Standard Model takes its value from measurement, 
 value since Sommerfeld introduced it in 1916~\cite{kragh2003}. Observer Patch Holography (OPH) changes the question. In OPH observers
 write their records on a holographic screen, a finite sphere of cells, the pixels of the title, each with a fixed small
 area. A constant is no dial set from outside the world. It is what observers read on their records, and a quantity read twice on one cell has to
-agree with itself. This paper shows that the demand leaves exactly one value for each declared inside reading. With the
-chains declared here the value is \(137.03566\) against the measured \(137.035999\). The chains were written down when the
+agree with itself. This paper proves that the demand leaves exactly one value for each declared inside reading. The closer
+of the two chains declared here gives \(137.03566\) against the measured \(137.035999\). Both were written down when the
 measured value was known, so no prediction is claimed. A measured response of the model's own current would decide which
 inside reading is right.
 
@@ -106,8 +105,8 @@ area rule at the cell's edge, the change of couplings with scale, and the screen
 \item For each of two declared chains the equation has exactly one solution (Theorem~\ref{thm:unique}). \tagProved
 \item Neither solution is the measured constant, and measured screening by quarks does not close the gap
 (Section~\ref{sec:compare}). \tagProved
-\item No count of states fixes the screening. Any finite list of thresholds can be made to give any value
-(Theorem~\ref{thm:counts}). \tagProved
+\item No count of states fixes the screening. Any finite list of thresholds can be normalized to give any value above its
+remainder (Theorem~\ref{thm:counts}). \tagProved
 \item A response of the model's own electric current, read on its records, would turn the equation into a prediction with a
 stated error (Theorem~\ref{thm:measured}). That reading is open. \tagOpen
 \end{enumerate}
@@ -192,7 +191,7 @@ Declared piece & Formula \\
 \midrule
 Scales of cell and start & \(E_{\rm cell}=E_P/\sqrt P\) and \(M=E_P\,\e^{-2\pi}P^{1/6}\), with the Planck energy \(E_P\) \\
 Drift of the couplings & \(\alpha_i^{-1}=x+\frac{b_iL}{2\pi}\) with \((b_1,b_2,b_3)=(\frac{33}5,1,-3)\), \(\alpha_Y=\frac35\alpha_1\) \\
-End of the weak force & \(\mu=\frac v2\sqrt{4\pi(\alpha_2+\alpha_Y)}\) with \(v=E_{\rm cell}\,\e^{-2\pi x/4}\), couplings taken at \(\mu=M\e^{-L}\) \\
+End of the weak force & \(\mu=\frac v2\sqrt{4\pi(\alpha_2+\alpha_Y)}\), weak scale \(v=E_{\rm cell}\,\e^{-2\pi x/4}\), couplings taken at \(\mu=M\e^{-L}\) \\
 Area rule at the edge & \(\bar\ell_{\SU(2)}(4\pi^2\alpha_2)+\bar\ell_{\SU(3)}(4\pi^2\alpha_3)=P/4\) \\
 Screening by charges & eight thresholds \(\vartheta_j=c_jv\) and the one-loop response \eqref{eq:screen} \\
 Reduction for colour & factor \(S=1-3\alpha_3/\pi\) on the five coloured thresholds \\
@@ -224,19 +223,15 @@ This is the one-loop vacuum polarization of a charged pair. With \(a=z/4\) the i
 \(-\frac5{18}+\frac1{6a}+\frac{(2a-1)\sqrt{1+a}\,\operatorname{arsinh}\sqrt a}{6a^{3/2}}\). The eight declared sizes are
 \[
 \begin{array}{ll}
-Q=1,\ N=1: & c=2.0703011\times10^{-6},\ 4.2807682\times10^{-4},\ 7.1994160\times10^{-3},\\[2pt]
+Q=1,\ N=1: & c\approx2.0703011\times10^{-6},\ 4.2807682\times10^{-4},\ 7.1994160\times10^{-3},\\[2pt]
 Q=\frac23,\ N=3: & c=6^{-6}/\sqrt2,\ 6^{-3}/\sqrt2,\\[2pt]
 Q=-\frac13,\ N=3: & c=6^{-6}/\sqrt2,\ 6^{-4}/\sqrt2,\ 6^{-2}/\sqrt2 .
 \end{array}
 \]
-The three values for \(Q=1\) are rounded from \(c_k=2^{-1/3}6^{-14/3}\,r_k^2/(r_0r_1r_2)^{2/3}\) with
-\(r_k=1+\sqrt2\cos(\frac29+\frac{2\pi k}3)\). These sizes are declared. Reading them from the model
-would need lasting patterns followed over very many rounds on a sphere of \(20\cdot4^{202}\) cells, far beyond any
-simulation. On the repair law one released unit persists on every causal cut, every split of the causal order into earlier and
-later events, until it is collected~\cite{ophExecutable} \tagProved, runs follow one to the home that catches it
-\tagPrepared[R59], and the rest work of two units held at rest, the funding each saves a fixed task, adds on one scale
-anchored at a supplied \(511\)~keV \tagPrepared[R60]. The species of such a pattern, the inertia of a moving
-body and a frequency are open. \tagOpen
+The chain uses the exact numbers \(c_k=2^{-1/3}6^{-14/3}\,r_k^2/(r_0r_1r_2)^{2/3}\) with
+\(r_k=1+\sqrt2\cos(\frac29+\frac{2\pi k}3)\) for \(Q=1\), and the decimals above are rounded. All eight sizes are declared,
+and no record of the repair law supplies one: on the law one released unit persists until it is collected, and the species
+and the frequency of such a pattern are open~\cite{ophExecutable}. \tagOpen
 
 \begin{lemma}[Only pure numbers]
 \label{lem:pure}
@@ -306,9 +301,8 @@ and through which all sixty rotations of the icosahedron act~\cite{ophGauge}. \t
 the executable-model paper's proposition \emph{The instrument meets the four demands} checks these four demands for
 it~\cite{ophExecutable}. \tagSupplied\ On the declared five-level code the algebra exponentiates to
 \(S(U(3)\times U(2))\), which contains the weak centre \(\exp H_3\) (the gauge paper's proposition \emph{The group on the
-code}). \tagProved\ An ordinary payment records its gateway and applies no response, and no record of the law shows the
-response acting on a content that observers follow. The global form of the group on the law's records (scorecard row
-OPH-08) is open. \tagOpen
+code}). \tagProved\ An ordinary payment applies no response, and the global form of the group on the law's records
+(scorecard row OPH-08) is open. \tagOpen
 
 \paragraph{The factor \(4\pi^2\).} Near a cut, the vacuum weighs a state by \(\e^{-2\pi K}\), with \(K\) the generator
 of the local boost; this is the theorem of Bisognano and Wichmann~\cite{bisognanoWichmann}. A label \(R\) with electric energy
@@ -432,10 +426,10 @@ measured value, and no prediction is claimed.
 
 \paragraph{The measured value.} The recommended value is \(\alpha^{-1}=137.035999177(21)\)~\cite{codata2022}. It rests on
 two kinds of measurement. One holds a single electron in a trap, measures its magnetic moment and compares it with the
-theory of quantum electrodynamics; the newest such measurement gives \(137.035999166(15)\)~\cite{fan2023}. The other times the recoil of an atom that absorbs a
+theory of quantum electrodynamics, which gives \(137.035999166(15)\)~\cite{fan2023}. The other times the recoil of an atom that absorbs a
 photon: caesium gives \(137.035999046(27)\)~\cite{parker2018} and rubidium \(137.035999206(11)\)~\cite{morel2020}. The two
-recoil values differ by more than five of their combined standard deviations, so the eighth digit is under debate. None
-of this touches the comparison below, which fails in the fifth digit.
+recoil values differ by more than five of their combined standard deviations, so the seventh decimal place is under debate.
+None of this touches the comparison below, in which the best chain departs in the fourth.
 
 \begin{center}
 \begin{tabular}{@{}L{0.46\textwidth}ll@{}}
@@ -449,9 +443,8 @@ First chain with measured screening by the strong force & \(136.3828\) & \(-0.65
 \end{tabular}
 \end{center}
 
-All three are excluded: the measurement is accurate to \(0.00000002\). The second chain gives \(1/\alpha=137.03566\)
-against the measured \(137.035999\), a difference of \(2.5\) parts per million and sixteen thousand times the experimental
-uncertainty. Both chains were written down when the measured value was known, so no prediction is claimed.
+All three are excluded: the measurement is accurate to \(0.00000002\). The second chain misses by \(2.5\) parts per
+million, sixteen thousand times the experimental uncertainty.
 
 \paragraph{The comparison pixel and the missing transport.} Set the measured value \(A_{\mathrm C}=137.035999177\) into
 \eqref{eq:loop}. The corresponding comparison pixel is
@@ -488,13 +481,10 @@ the declared factor \(S\) hides a gap of \(0.65\) that belongs to the other step
 \(\alpha_3=0.1183\), \(\sin^2\theta_W=\alpha/\alpha_2=0.2307\) and \(1/\alpha=128.308\) at its stopping point. The fit of the
 Standard Model at the \(Z\) pole gives \(29.589\), \(0.1187(17)\), \(0.23129(4)\) and \(127.930(8)\) in the
 \(\overline{\rm MS}\) scheme~\cite{pdg2024}. Put into the area rule \eqref{eq:close}, these measured couplings give
-\(0.4073\) against \(P/4=0.4077\). The chain is one loop, it was written down with these values known, and the agreement
-is retrospective.
+\(0.4073\) against \(P/4=0.4077\). The chain is one loop, and the agreement is retrospective.
 
 \paragraph{The cell area used elsewhere.} The root \(P_\star=1.6309682414\) of the second chain is the area of one cell in the
-other papers of this series and one of the two inputs of the model. The chain is a declared self-consistency chain
-for the electromagnetic coupling. It was written when the coupling was known, misses it by \(2.5\) parts per million
-and uses no astronomical data. The other input is the size \(202\) of the screen, a whole number and the one number chosen to match observation. One
+other papers of this series and one of the two inputs of the model. The chain uses no astronomical data. The other input is the size \(202\) of the screen, a whole number and the one number chosen to match observation. One
 coarse comparison with the sky, good to a factor of two in the vacuum rate, located it, and nothing continuous was
 fitted~\cite{ophVacuum}. The screen of size \(202\) has \(20\cdot4^{202}\) cells, and its area
 is \(A_{202}=20\cdot4^{202}P_\star\ell_P^2=3.52057\times10^{53}\ \mathrm{m}^2\). The conversion into square metres uses the
@@ -624,10 +614,11 @@ Weinberg~\cite{gqw1974}. The slopes \((33/5,1,-3)\) are those of the supersymmet
 more closely~\cite{drw1981}. This paper takes both as declared steps. Its new element is the starting point: the common
 coupling at the cell is fixed by the area rule, so the length of the walk follows from the cell.
 
-\paragraph{The area rule and edge entropy.} The quantity \(\bar\ell_G\) is the entropy of the electric labels on a cut. In
-lattice gauge theory the entanglement entropy of a region contains the term \(\sum_Rp_R\log d_R\) from the labels on the
+\paragraph{The area rule and edge entropy.} In
+lattice gauge theory the entanglement entropy of a region contains the term \(\sum_Rp_R\log d_R\) from the electric labels on the
 links that cross its boundary, as Buividovich and Polikarpov and Donnelly showed~\cite{buividovich2008,donnelly2012}. The
-area rule sets this entropy per cell equal to \(P/4\), the form of the Bekenstein--Hawking entropy~\cite{bekenstein1973}. The
+quantity \(\bar\ell_G\) is this term for the weights \(p_R\propto d_R\e^{-tC_R}\). The
+area rule sets it per cell equal to \(P/4\), the form of the Bekenstein--Hawking entropy~\cite{bekenstein1973}. The
 weight \(\e^{-tC_R}\) with \(t=4\pi^2\alpha\) is read as the modular weight of Bisognano and Wichmann~\cite{bisognanoWichmann}.
 
 \paragraph{Measurement and screening.} The recommended value~\cite{codata2022}, the measurements behind it
@@ -647,9 +638,7 @@ say it together: one solution for each chain, no count of states chooses the cha
 
 Equation \eqref{eq:loop} with a declared chain has exactly one solution in the declared window, and the printed digits are
 proved. Supplied are the outside reading, all rows of Table~\ref{tab:declared} and the premise that both readings concern one
-cell. Neither chain returns the measured value. The second gives \(1/\alpha=137.03566\) against the measured \(137.035999\),
-a difference of \(2.5\) parts per million, and both chains were written down when the measured value was known, so no
-prediction is claimed. Self-reference alone does not settle which chain is right: every chain that
+cell. Neither chain returns the measured value. Self-reference alone does not settle which chain is right: every chain that
 closes is consistent, a count of states cannot fix the screening, and a measurement has to decide.
 
 On the repair law~\cite{ophExecutable} a payment moves one unit across a contact and is booked as a debit and a credit that
@@ -657,8 +646,6 @@ name the same contact. The stock of a region therefore changes by what enters le
 observer admit a field of whole-number flows with a local balance as an effective description. \tagModel\ In the sketch
 the coupling is a supplied constant, and a supplied bench that compares the impedance of empty space with a quantum Hall
 resistance reads it back. Its reading agrees with the measured value by construction and tests neither chain. \tagSupplied
-% TODO(refactor): a reading interval of the bench (137.0352 to 137.0374 on a bounded region of the sphere of size 202) left
-% the draft: the register of runs has no row for it.
 \ Every additive real
 reading that the total collected and the later response of the law fix gives one grant the same value at every site
 \tagPrepared[R61]. With a supplied calibration two payments of one payer end with the signs \(+\frac13\) and
@@ -667,7 +654,7 @@ charged particle. The missing link is the electric
 calibration of that unit and the strength with which a current on matter responds to an influence that varies slowly in
 space and time, in units of the smallest charge (scorecard row OPH-07). \tagOpen\ That number would replace the declared
 chain, and Theorem~\ref{thm:measured} would make equation \eqref{eq:loop} a test. Whether the repair law with nothing
-supplied is the final law, the one that unifies the theory and discharges all premises, is open.
+supplied is the one repair law from which observers reconstruct exactly our Universe is open.
 
 \section*{Where to check each step}
 \begin{center}\small

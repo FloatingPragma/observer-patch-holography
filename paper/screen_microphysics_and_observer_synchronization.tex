@@ -29,8 +29,7 @@
 \newcommand{\lean}[1]{\texttt{#1}}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 
-% TODO(refactor): the title names carriers and native seam repair. The repair law is a payment rule, and the
-% fair repair of a seam is the theorem beside it. The author decides whether the title stays.
+% TODO(refactor): author's decision on the title, which names carriers and native seam repair. The repair law is a payment rule.
 \title{Twelve-Port Icosahedral Carriers and Native Seam Repair:\\
 The Carrier Layer of Observer Patch Holography}
 \author{B.\ M\"uller \and Alexander Osika \and Kai Xue \and Ben Cassie
@@ -55,13 +54,11 @@ simple observer with twelve ports at the corners of an icosahedron. How should n
 differences? We prove that if a repair of two neighbouring counts is local, keeps the total, favours neither side and
 writes down what happened, one rule is left among all quantum operations. A unit that this fair repair cannot share out
 is never removed. Where each repair notes on its link what it moved, the links around a region read the change inside, a
-discrete Gauss law. Observers read the values that this balance leaves free as a field, which on finer screens becomes a
-free wave in two dimensions of space and one of time, with its modes, pulses and quantum ground state. In one cell the
-sixty rotations of the icosahedron fix three slow directions and Coulomb's law. Records only accumulate, so every clock
-runs one way, and nothing above the size of a cell marks a state of rest. The repair law of OPH departs from the fair rule
-in one respect: each cell keeps a pointer that remembers its own past. Its result is the same for every order of work,
-and its records keep a whole-number balance. The species and electric charge of the excitations that observers follow,
-and an independently calibrated clock unit, are open on the law. One table names every piece that is put in by hand.
+discrete Gauss law. Given the simplest reversible motion, the values that this balance leaves free become on finer
+screens a free quantum wave in two dimensions of space and one of time. In one cell the sixty rotations of the
+icosahedron fix three slow directions and Coulomb's law. Records only accumulate, so every clock runs one way. The repair
+law of OPH replaces the fair coin by taking turns. Its result is the same for every order of work, with the same balance.
+The electric charge of its excitations and the length of a clock tick are open.
 \end{abstract}
 
 \section{The argument in one page}
@@ -76,20 +73,17 @@ corner where fences meet, which no single household would notice. Let these
 rounds swing by a simple rule, and the village rings like a drum.
 \end{intuition}
 
-% TODO(refactor): the storyline of this paper was that native observers execute the one rule that four requirements
-% leave. With the payment rule as the repair law, the fair rule is the theorem for repairs of loads and the law
-% is stated beside it as a departure (Section sec:fair). The author decides whether this framing stands.
 In the story that OPH tells, the world is computed on a sphere of triangles, the
 \emph{homes}, which meet across their edges, the \emph{seams}. At each home sits one
 very simple observer, a \emph{native observer} of layer~1, and observers like us are
-layer~2, patches of very many homes. This paper carries layer~1, the carrier layer: the
-cell of twelve ports that carries the records of a home, the repair law that pays whole
-units through three of the ports, the one native repair of two \emph{loads}, the
-numbers of units that two neighbouring cells hold, that four plain requirements leave at
-a seam, and where the law departs from it. For the claim that the patch around an
-observer holds its history it supplies the field description: the values on the seams
-of a patch whose repairs have ended, read in two space dimensions and one time. It ends with how observers
-without a common clock compare their clocks. A native observer has no choice, no goal
+layer~2, patches of very many homes. This paper is about layer~1, the carrier layer. It
+describes the cell of twelve ports that carries the records of a home, and the repair law
+that pays whole units through three of the ports. It proves which repair of two
+\emph{loads}, the numbers of units that two neighbouring cells hold, four plain
+requirements leave at a seam, and says where the law departs from it. For the claim that
+the patch around an observer holds its history it supplies the field description: the
+values on the seams of a patch whose repairs have ended, read in two space dimensions and
+one time. It ends with how observers without a common clock compare their clocks. A native observer has no choice, no goal
 and no experience. Fairness is a property of a rule. Figure~\ref{fig:glance} shows the
 argument in four pictures.
 
@@ -171,34 +165,29 @@ open on it. \tagOpen
 
 \paragraph{Where the executable model enters.} From the repair law the theorems here
 need repairs that end and are written on their seam, records never revised and a clock
-in each observer's own records. In the rule alone, on the complete sphere
-of size \(0\) with the standard opening of the executable-model paper, every debit to a home other than a collector
-matches its credit \cite{ophExecutable}. \tagRecorded[R1]\ The opening, priority,
-clock weights and twelve-port response are supplied, and a charge that observers read on
-a moving excitation, a field description that moves by the step and an independently
-calibrated clock unit are open. A calibrated probe with opposite answers to a
-moving surplus and shortage would close the first.
+in each observer's own records. The law has all of these (Proposition~\ref{prop:law}).
+Section~\ref{sec:end} collects what goes in by hand and what is open on the law: a charge
+that observers read on a moving excitation, a field that moves by the step of
+Section~\ref{sec:step} and an independently calibrated clock unit.
 
-% TODO(refactor): this proposition restates the three settlement theorems and the corollary on one extra unit of
-% the executable-model paper, and the standard opening is defined there. It has to follow them if they change.
 \begin{proposition}[The repair law settles \cite{ophExecutable}]
 \label{prop:law}
 Let an opening have a finite stock and a path from every home to a collector. (a) The
 payments end. (b) The final stocks, the final hands and the number of payments through
 every gateway are the same for every order of work with the same grants at every home.
-\tagLean\ (c) Let every home hold two registers in two \emph{lanes} that pay in turn. Under
+(c) Let every home hold two registers in two \emph{lanes} that pay in turn. Under
 these alternating lanes with fixed priorities, every permutation of the
 independent payers and of the independent receivers writes the same journals, entry for
 entry, and no entry is revised. Another legal order keeps the counts of (b) and can
 change the journals. (d) If every home opens with at least one unit, one unit more at
 one home adds the payments of one unbranched chain from that home to a collector.
-\tagProved
+\tagLean
 \end{proposition}
 
 \noindent Parts (a) to (d) are the theorems ``The payments end'', ``The same counts for
 every order of work'' and ``One history under the lane rule'' and the corollary ``One
-extra unit'' of the executable-model paper \cite{ophExecutable}, and (a) and (b) are
-machine-checked for payments taken as single steps (Table~\ref{tab:check}).
+extra unit'' of the executable-model paper \cite{ophExecutable}. Lean checks (a), (b) and
+(d) for payments taken as single steps and (c) for the two lanes (Table~\ref{tab:check}).
 
 \section{One fair way to repair a seam}
 \label{sec:fair}
@@ -292,9 +281,7 @@ written, which further details it keeps and where the coin comes from. One way
 lets the two ends of a seam read the same quantity, each with independent noise of
 equal size, and gives a unit that is left over to the end with the higher reading.
 The contrast of the two readings is pure noise, so every allocation is a fair coin,
-whatever the quantity read. The cell and its loads are choices of a model, and the
-theorem says nothing about them.
-Each requirement does work
+whatever the quantity read. Each requirement does work
 (Figure~\ref{fig:fair}). Without locality, one could level all loads of the
 screen in one stroke. Without conservation, both ends could take the larger load.
 Without fairness, the odd unit could stay with the cell that brought it, or
@@ -311,28 +298,29 @@ passes all four is one rule.}
 \label{fig:fair}
 \end{figure}
 
-\paragraph{The repair law and the four demands.} The repair law of
-Section~\ref{sec:the-model} is a rule of whole units as well. In its executable form, with the two lanes
-of Proposition~\ref{prop:law}, one lane pays and the other receives in each half of a
-service. A register with more than one unit pays one unit
-at a time through the gateway its hand shows and moves the hand on, at most three
-units in that half, and a register takes at most one payment from each neighbour
-\cite{ophExecutable}. Three payments in a row use each gateway once, and the step of
-the hand from one gateway to the next is a third of a turn of the cell
-(Section~\ref{sec:cell}). \tagModel\ A payment keeps the total of the two stocks and is
-written on its seam. The premises of Theorem~\ref{thm:fair} exclude a decision by the
-past, since locality admits the two loads and a fresh record and nothing else, and
-fairness lets the place of an odd unit depend on the total alone. In the law the hand
-decides, and the hand is the home's own record of its past payments. The law therefore
-departs from these two premises, and the theorem does not cover it.
-% TODO(refactor): author's decision on the fair-repair theorem and the hand. Either restate the demands of Theorem thm:fair so that
-% the hand counts as the home's own record, and show that the payment rule passes the restated locality and
-% fairness, or keep the payment rule as a named departure from the theorem, as written here.
-By Proposition~\ref{prop:law} its final stocks, hands and gateway counts are the same
-for every order of work, the abelian property of a rotor router
-\cite{BondLevineAbelian}, and because the lanes alternate, every permutation of
-independent payers or receivers gives one history for the supplied priorities
-(Table~\ref{tab:supplied}). \tagProved
+\paragraph{The fair rule and the repair law.} Theorem~\ref{thm:fair} and the results on
+loads that rest on it, Propositions~\ref{prop:coherent}, \ref{prop:strict}
+and~\ref{prop:lasting}, Corollary~\ref{cor:excess} and Theorem~\ref{thm:stationary}, are
+theorems on a rule that shares two loads at a seam. The repair law of
+Section~\ref{sec:the-model} pays. Its payment keeps the total of the two stocks and is
+written on the seam, and the hand, the home's own record of its past payments, decides
+where the unit goes. Locality admits the two loads and a fresh record and nothing else,
+and fairness lets the place of an odd unit depend on the total alone. The law departs from
+these two demands, and the theorem does not cover it. \tagModel
+
+The fair rule matters to the story in two ways. It shows that a rule of repair need not
+be picked, because plain demands on what a repair may use, keep and write down leave one.
+And it finds what no sharing of whole units can remove, so matter in lumps needs no law of
+its own. The hand then gives what the coin cannot. The outcome of fair repair depends on
+the tosses and on the order of the repairs. The law ends with the same stocks, hands and
+gateway counts for every order of work (Proposition~\ref{prop:law}), the abelian property
+of a rotor router \cite{BondLevineAbelian}, and under its alternating lanes every
+permutation of independent payers or receivers gives one history for the supplied
+priorities (Table~\ref{tab:supplied}). \tagLean\ The law shares out in turn what the fair
+rule shares out by the coin. Any three payments in a row use each gateway once, and this
+demand alone fixes the rule up to its start and the sense of the turn, since payments
+\(k\) and \(k+3\) both take the gateway that the two between them leave out. \tagProved\
+One step of the hand is a third of a turn of the cell (Section~\ref{sec:cell}). \tagModel
 
 \paragraph{What recording removes.} How much freedom does the last requirement
 take away? Drop it, forget the record, and ask instead that the repair ignores
@@ -398,17 +386,13 @@ diagonal.
 
 \paragraph{Repairs even out.} With \(d=a-b\) one has
 \(a^2+b^2=\frac12(s^2+d^2)\). A fair repair leaves \(d\) at \(0\) or \(\pm1\), so it
-never raises the sum of squared loads, and it lowers it by two exactly when a
-\emph{double}, a cell of load two, meets an empty cell.
+never raises the sum of squared loads. Where loads are \(0\), \(1\) or \(2\) it lowers the
+sum, by two, exactly when a \emph{double}, a cell of load two, meets an empty cell. A
+payment of the repair law can widen a difference, since the payer does not read the
+receiver's stock. \tagModel\ That its payments end in one outcome all the same is
+Proposition~\ref{prop:law}, and the consensus paper shows in general when repairs served
+in any order do so \cite{ophConsensus}.
 
-A payment of the repair law can widen a difference, since the payer does not read the
-receiver's stock. \tagModel\ Why many repairs, served in any legal order, end in one
-outcome is shown in general in the consensus paper \cite{ophConsensus}, and for the
-repair law by Proposition~\ref{prop:law}.
-
-% TODO(refactor): Propositions prop:strict and prop:lasting and Corollary cor:excess are results on the fair rule
-% with a declared labelled code. The repair law has no such code. They are kept as results on fair repair; the
-% author decides whether they stay in this paper.
 \paragraph{What carries the charge.} The rule of the repair law declares no label and
 no charge for its units. \tagModel\ To see what a lasting unit of fair repair can
 carry, declare seven labels for the contents
@@ -496,8 +480,8 @@ Without the labels, the same list describes loads alone.
 
 \begin{corollary}[What fair repair of loads cannot remove]
 \label{cor:excess}
-Let \(n_0\), \(n_1\) and \(n_2\) count the empty cells, the singles and the doubles
-of the sphere. A strict repair removes one double and one empty cell together, the
+Let every load be at most two, and let \(n_0\), \(n_1\) and \(n_2\) count the empty
+cells, the singles and the doubles of the sphere. A strict repair removes one double and one empty cell together, the
 excess \(n_2-n_0\) never changes, and if repair stops once empty cells and doubles
 are not both present, \(|n_2-n_0|\) cells of one kind remain. \tagProved
 \end{corollary}
@@ -585,25 +569,37 @@ happened inside and in whatever order. The readings are written by the repair
 itself.
 
 \paragraph{The balance on the repair law.} A payment of the repair law is a write of
-the form~\eqref{eq:write} with \(\delta=\pm1\), the stock of a home in the place of
+the form~\eqref{eq:write} with \(\delta=\pm1\). The stock of a home stands in the place of
 \(q_u\) and the net count of payments across a seam in the place of \(E_s\), since the
 payer's debit and the receiver's credit name the same contact \cite{ophExecutable}.
-\tagModel\ Proposition~\ref{prop:gauss} therefore holds on the law for changes of
-stock, and stocks, collected units and units in flight add up to the opening stocks and
-grants \cite{ophExecutable}. \tagProved\ On the spheres of sizes \(0\) and \(1\) a
-payer's budget for its \emph{working} contacts, those with homes that are not collectors, and the recipient's count of arrivals differ on every causal cut by the unspent surplus plus the working payments in flight,
-so all contacts agree at the complete record of this chosen readout, where on the sphere of size \(0\) all \(3{,}070\) working debits match their credits
-(\lirref{experiments/settlement_accounts/SettlementAccounts.lean}{\lean{agreement\_iff}}). \tagRecorded[R1, R48]\
-Records exchanged between working registers alone never detect settlement, since the last payment goes to a collector (\leanref{ObserverPatchHolography/PayRule/LastPayment}{no\_shared\_reading}) \tagLean,
-and why the readout counts collector entries is open, as is agreement on all overlaps and under refinement. \tagOpen\
-The payment books are a candidate for the conserved current: every additive real reading of the pooled collection and the later response values a grant alike at every site (\lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_charge\_uniform}}) \tagLean, with coefficient one at all \(6{,}426\) working registers of the bounded region of the sphere of size \(202\). \tagPrepared[R61]\
-An electric calibration, opposite species and an independent probe response would identify the count with a charge and are open,
-as is a transported current, where a tested clock-stepped Amp\`ere update fails (OPH-07). \tagOpen
+\tagModel\ So every region of the law obeys the Gauss law: its stock changes by what
+payments across its boundary bring in, less what they take out, plus the grants
+(\leanref{ObserverPatchHolography/PayRule/RegionBalance}{balance\_books}). \tagLean
+
+The books also show when nothing is left to do. On the spheres of sizes \(0\) and \(1\)
+compare, at every contact between homes that are not collectors, what the payer has
+available for it with what the receiver counts. On every causal cut the two accounts differ by the
+unspent surplus plus the payments in flight, so all contacts agree exactly at the complete
+record (\lirref{experiments/settlement_accounts/SettlementAccounts.lean}{\lean{agreement\_iff}}),
+and on the sphere of size \(0\) all \(3{,}070\) such debits match their credits. \tagLean\
+\tagRecorded[R1, R48]\ The debits and credits alone cannot show it, since the last payment
+goes to a collector
+(\leanref{ObserverPatchHolography/PayRule/LastPayment}{no\_shared\_reading}). \tagLean\ Why
+an account counts the payments to collectors, and agreement on all overlaps and under
+refinement, are open. \tagOpen
+
+The payment books are a candidate for a conserved current. Every additive real reading
+that the pooled collection and the later response fix gives a grant the same value at
+every site
+(\lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_charge\_uniform}})
+\tagLean, with coefficient one at all \(6{,}426\) working registers of the bounded region
+of the sphere of size \(202\). \tagPrepared[R61]\ An electric calibration, opposite species,
+an independent probe response and a transported current would make the count a charge, and
+all four are open (OPH-07). \tagOpen
 
 With the declared labels every repair moves whole labels
 (Proposition~\ref{prop:lasting}), so every seam reading and every boundary sum is a
-whole number of thirds. The neighbours count
-charge the way a ledger counts transfers: entry by entry, each one whole. Why
+whole number of thirds. Why
 patterns without colour carry whole units of charge follows from the group that
 acts on the labels, in the gauge paper \cite{ophGauge}.
 
@@ -1424,8 +1420,7 @@ the martingale central limit theorem gives the Gaussian
 \(\kappa=\frac{6\cdot6}{12\cdot11}=\frac3{11}\).
 \end{proof}
 
-The rates are supplied. The theorem fixes no physical time unit, no geometric
-volume and no primordial amplitude.
+The rates, and with them the unit of time, are supplied.
 
 \paragraph{No preferred direction below rank six.} A rule built from the twelve
 port directions, such as a wave that hops along them, has the symmetry of the
@@ -1843,8 +1838,8 @@ along each history.
 \bigl(\tau_2(g)-\tau_2(e)\bigr)\bigl(\tau_1(f)-\tau_1(e)\bigr)
 =\bigl(\tau_2(f)-\tau_2(e)\bigr)\bigl(\tau_1(g)-\tau_1(e)\bigr).
 \]
-A pair of clocks that do not run at one steady rate relative to each other fails
-this test at some third event. \tagLean
+If the pairs of readings at the shared events do not lie on one line, some third event
+fails this test. \tagLean
 \end{enumerate}
 \end{proposition}
 
@@ -1856,6 +1851,16 @@ are two linear equations with
 library gives a control pair of clocks, not affinely related, that the third
 event rejects.
 \end{proof}
+
+Two observers that share no event can test their clocks by the order of their records.
+Call the interval between two successive counts a \emph{tick}. Let \(r_B\) be the largest
+ratio of ticks of \(W\) to ticks of \(B\) where a stretch of ticks of \(B\) encloses them,
+and \(r_W\) the same with the names exchanged. If the longest tick of each may exceed its
+shortest by at most the factors \(K_B\) and \(K_W\), the two clocks fit one order exactly
+when \(K_BK_W>r_Br_W\) \cite{ophExecutable}. \tagProved\ On a flight of the repair law near
+a source two ticks of each of two observers lie inside one of the other, so one of the two
+clocks has a tick more than twice as long as another of its own \cite{ophExecutable}.
+\tagLean\ \tagPrepared[R64]
 
 No theorem fixes the duration of one count: two declarations of the tick, one
 twice the other, give the same records and different frequencies in seconds. A
@@ -1947,18 +1952,12 @@ when time is reversed.
 So the direction of time is the direction in which records grow. A clock counts
 records (Section~\ref{sec:the-model}), and the count can only rise. On the repair law
 a record is never revised \cite{ophExecutable}. \tagModel\ By (b) fair repair settles
-one way as well: doubles beside empty
-cells are used up and never come back. Two observers who both hold two shared
+one way as well: a strict repair uses up a double, and no repair makes one. Two observers who both hold two shared
 events place them in the same order, because the order of records is one order
 for all observers and has no cycle \cite{ophConsensus}. So every comparison of
 Proposition~\ref{prop:clocks} has \(\alpha>0\), and all clocks of the screen run
-the same way. The proposition concerns records and clocks; the growth of entropy
-that large observers see around them is not derived here.
+the same way.
 
-% TODO(refactor): the statement of this subsection is tagged proved, as before the refactor. On the repair law
-% step 3 holds for the supplied priority, step 4 for the declared step (both in Table tab:supplied), and step 5
-% names the turns of the cell as rotations of reconstructed space as an open premise. The author decides whether
-% the abstract, item 10 of Section 1 and the summary keep the plain statement or state it for the declared field alone.
 \subsection{No frame to be at rest in}
 \label{sec:noframe}
 
@@ -2003,9 +2002,8 @@ of rotations with boosts along one direction leaves only the round light
 cone, and the Lorentz group keeps the containment of the caps by which journals grow
 \cite{ophEinstein}. \tagProved\ The sixty turns of the cell are such a group if they
 act as rotations there, a premise that no record of the repair law shows. \tagOpen
-% TODO(refactor): author's decision on the turns of the cell as rotations of space. This step used the
-% sixty turns as rotations of reconstructed space, and the gauge paper states that it identifies the turns with no
-% rotation of space. One of the two sentences has to give way across the stack. Here the action is a named premise.
+% TODO(refactor): author's decision for the stack. Step 5 needs the turns of the cell to act as rotations of
+% reconstructed space, a named premise here, and the gauge paper identifies them with no rotation of space.
 \end{enumerate}
 
 What is not claimed: the grid of the screen is visible at the scale of one cell. A
@@ -2093,9 +2091,7 @@ whole-number combinations of the six axes lie densely in space
 (Theorem~\ref{thm:completion}).
 
 \paragraph{Probability, Bell and clocks.} The averaging theorem of fair repair is
-the central limit theorem of Kipnis and Varadhan \cite{KipnisVaradhan1986}, the
-least-energy field is Thomson's principle \cite{DoyleSnell1984}, and the step
-bound is the condition of Courant, Friedrichs and Lewy \cite{CFL1928}. The
+the central limit theorem of Kipnis and Varadhan \cite{KipnisVaradhan1986}, and the
 settings of Proposition~\ref{prop:bell} enter the inequality of Clauser, Horne,
 Shimony and Holt \cite{CHSH1969} and stay below Tsirelson's bound
 \cite{Cirelson1980}. Lamport ordered the events of a distributed system by the
@@ -2114,8 +2110,6 @@ times and clocks that count records. For the direction of time OPH needs no
 special start: every clock counts records, and records only accumulate
 (Proposition~\ref{prop:arrow}).
 
-% TODO(refactor): the link to bit-string physics rested on the earlier law's arithmetic of signs. With whole units
-% and a hand, the common ground is finite, discrete, sequential events. The author decides whether the link stays.
 \paragraph{Whole units, rotors and confluence.} The repair law is a rotor router, and
 the independence of its outcome from the order of work (Proposition~\ref{prop:law}) is
 the abelian property of the networks that Bond and Levine study
@@ -2162,38 +2156,27 @@ tests it, and a checkpoint carries everything an observer's future depends on.
 A unit that fair repair cannot share out is never removed and moves whole, and an
 excess of doubles over empty cells, or of empty cells over doubles, lasts. Records only accumulate while the motions that write none can run
 backwards, so every clock runs one way. The order of independent work leaves no
-record, and nothing above the scale of a cell marks a state of rest
+record, and with the declared step nothing above the scale of a cell marks a state of rest
 (Section~\ref{sec:noframe}). Six channels read a quadratic response in
 three directions most evenly along the six axes of the icosahedron, whose twelve
 ends are the ports of the cell. Whole-number readings along these axes fill
 the space of three directions densely, and its completion is Euclidean space.
 
-In terms of records: where repairs write charge, observers around a region read it
-from their seams. If their seam and face values follow the step, a disturbance \(n\) rings away
-cannot reach them before step \(n\), long waves arrive equally fast from all
-sides, and their readings show the tones of Figure~\ref{fig:drum}.
-
 \paragraph{The standing on the repair law.} The payments of the repair law end with one
-outcome for every order of work (Proposition~\ref{prop:law}). \tagLean\ Under the
-alternating lanes every permutation of independent payers or receivers gives one history
-for the supplied priorities. \tagProved\ Every payment is written on the seam it
-crosses, so the whole-number balance of Section~\ref{sec:gauss} holds for changes of stock.
-\tagModel\ In the rule alone one unit more at one observer travels as one chain of
-payments with its forecast stamp \cite{ophExecutable}. \tagRecorded[R29]\ On the flight of
-a single unit three credits can last one common period at every home, and in tested traffic
-of many units no such period exists. \tagPrepared[R63]\ On a flight near a source two
-intervals of each of two observers lie inside one of the other, so one of the two clocks
-has an interval more than twice as long as another of its own \cite{ophExecutable}.
-\tagLean\ \tagPrepared[R64]\ The payment books
-fit the role of a conserved current, and the seam counts the role of \(E\) in the balance.
-For the supplied instrument the installed twelve-port algebra is shown (OPH-06)
-\cite{ophGauge}. \tagProved\ Not shown on the law are an electric charge that observers read
-on a moving excitation (OPH-07), a field description that moves by the step~\eqref{eq:step}
-(OPH-11), an independently calibrated clock unit (OPH-09) and the twelve-port response
-acting on matter that observers follow (OPH-07 and premise A1 of the executable-model
-paper, a complete port response). \tagOpen\
-Sections~\ref{sec:gauss} and~\ref{sec:step} name the readings that would show the first
-two, and Table~\ref{tab:supplied} those that would show the last two.
+outcome for every order of work, and under the alternating lanes every permutation of
+independent payers or receivers gives one history for the supplied priorities
+(Proposition~\ref{prop:law}). Every payment is written on the seam it crosses, so the
+Gauss law of Section~\ref{sec:gauss} holds for the stock of every region. \tagLean\ In the
+rule alone one unit more at one observer travels as one chain of payments with its
+forecast stamp \cite{ophExecutable}. \tagRecorded[R29]\ On the flight of a single unit three
+credits can last one common period at every home, and in tested traffic of many units no
+such period exists. \tagPrepared[R63]\ For the supplied instrument the installed
+twelve-port algebra is shown (OPH-06) \cite{ophGauge}. \tagProved\ Open on the law are an
+electric charge that observers read on a moving excitation and the twelve-port response
+acting on matter that they follow (OPH-07 and premise A1 of the executable-model paper, a
+complete port response), a field that moves by the step~\eqref{eq:step} (OPH-11) and an
+independently calibrated clock unit (OPH-09). \tagOpen\ Sections~\ref{sec:gauss}
+and~\ref{sec:step} and Table~\ref{tab:supplied} name the readings that would close them.
 
 \paragraph{What goes in by hand.} Table~\ref{tab:supplied} names every piece that the
 runs cited here supply and every piece that this paper declares. \tagSupplied\ The
@@ -2267,7 +2250,8 @@ supplied pieces of Table~\ref{tab:supplied} & proved, Lean, recorded, supplied &
 \lawref{settlement}{executable-model paper}; (a) and (b) for payments taken as single
 steps, \leanref{ObserverPatchHolography/PayRule/Stop}{\lean{no\_infinite\_chain}},
 \leanref{ObserverPatchHolography/PayRule/Settlement}{\lean{complete\_run\_eq},
-\lean{work\_final\_eq}}; the general lemma for repairs that end and join locally,
+\lean{work\_final\_eq}}; (c) \leanref{ObserverPatchHolography/PayRule/Lanes}{\lean{history\_eq}};
+(d) \leanref{ObserverPatchHolography/PayRule/Extra}{\lean{extra\_unit}}; the general lemma for repairs that end and join locally,
 \leanref{ObserverPatchHolography/AbstractRewriting}{\lean{newman\_unique\_nf}}\\
 One fair repair, Theorem~\ref{thm:fair}, and what a repair may keep coherent,
 Proposition~\ref{prop:coherent} & proved & proofs above\\

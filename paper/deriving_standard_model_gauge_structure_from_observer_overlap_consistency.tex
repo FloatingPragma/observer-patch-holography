@@ -48,18 +48,16 @@ Complete-Response and Observer-Transport Premises}
 
 \begin{abstract}
 Why does nature use the gauge group of the Standard Model? We answer in terms of what an observer can do to a small
-system that it reaches only through a fixed set of ports. Take a cell with twelve ports at the corners of an
-icosahedron. Suppose that different port settings have different effects, that every effect can be undone, that two
-effects applied in opposite orders differ by another effect on the list, and that every rotation of the cell is among
-the effects. We prove that these four conditions force the gauge algebra \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\). A
-code with five levels, three colours and a pair, realizes it with the group
-\((\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\). On this code every colour-neutral pattern carries a whole charge,
-anomaly cancellation selects one generation of matter, and a doublet with a nonzero value leaves exactly one charge
-unbroken, the electric charge. On a fine screen of such cells, small differences between neighbours become the free gauge
-field of this algebra in two dimensions of space and one of time. Most steps are checked in the Lean proof assistant. We
-test the premises on the repair law of Observer Patch Holography. The twelve-port response installed there meets the
-four conditions, and every additive reading of the law's records gives an added unit the same value at every site.
-Whether the law's own dynamics produces the response, the global form of the group and the coupling strengths are open.
+system reached only through twelve ports, placed like the corners of an icosahedron. Suppose that different
+settings of the ports have different effects, that every effect can be undone, that two effects in opposite orders
+differ only by a further such effect, and that every rotation of the cell is an effect. These four conditions force
+the gauge algebra \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\), and none can be dropped. A code of three colours and a pair
+realizes it. On this code colour-neutral patterns carry whole charges, anomaly cancellation selects one generation of
+matter and its mirror, and a doublet with a nonzero value leaves exactly the electric charge unbroken. On a fine screen of
+such cells, with a supplied field step, small differences between neighbours become the free gauge field of this algebra
+in 2+1 dimensions. A response that we install on the repair law of Observer Patch Holography
+meets the four conditions. Open are its origin in the law's own dynamics, the global form of the gauge group and the
+coupling strengths.
 \end{abstract}
 
 \section{The argument in one page}
@@ -93,7 +91,8 @@ kinds of tilt and a stretch, which hold \(1\), \(3\), \(3\) and \(5\) directions
 \item If the ports answer faithfully and reversibly, if the list of answers is
 closed, and if every turn of the cell acts through the answers, then the answers
 form \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\), sorted as \(8+3+1\)
-(Theorem~\ref{thm:current-algebra}). \tagProved
+(Theorem~\ref{thm:current-algebra}). Without any one of the four conditions other algebras
+fit. \tagProved
 \item A \emph{five-level code}, an inside of the cell with three colour levels and a pair,
 meets these conditions (Proposition~\ref{prop:gauge-realization}). \tagProved\ A twelve-port response that we install on the cell of the repair
 law meets them too (Proposition~\ref{prop:installed-response}). \tagSupplied\ \tagProved\
@@ -142,52 +141,41 @@ are the subject of this paper.
 
 \paragraph{What becomes natural.} In the Standard Model the gauge group is an input.
 Its internal directions are taken as given on a stage, present whether or not anyone
-reads them. So the group looks like a free choice, and so do the charges it allows.
-These puzzles arise from treating the internal directions as part of a background
-container. Here the observers who read the directions also name them, and the puzzles do
-not arise. An observer knows the inside of its cell only through its own ports, and a
-neighbour compares only by a carry rule built from them. Nobody can check another's
-names, only round trips, and this is gauge freedom (Section~\ref{sec:carry}). Under the
-four conditions on twelve ports no algebra other than
-\(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\) fits, and half a cell carries none
-(Theorem~\ref{thm:current-algebra}, Proposition~\ref{prop:half-cell}). Every cell of the
-repair law has such twelve ports, and the supplied response installed on them meets the
-four conditions (Proposition~\ref{prop:installed-response}). On the five-level code with
-its
-declared charges every pattern without colour, the three quarks of a proton among them,
-carries a whole number of electron charges, because a colour operation hides inside every
-full turn of the charge
+reads them, so the group looks like a free choice, and so do the charges it allows.
+Put the observers first. An observer knows the inside of its cell only through its own
+ports, and a neighbour compares only by a carry rule built from them. Nobody can check
+another's names, only round trips, and this is gauge freedom (Section~\ref{sec:carry}).
+Four conditions on twelve ports leave \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\) and no other
+algebra, and half a cell carries none
+(Theorem~\ref{thm:current-algebra}, Proposition~\ref{prop:half-cell}). On the five-level
+code with its declared charges every pattern without colour, the three quarks of a proton
+among them, carries a whole number of electron charges, because a colour operation hides
+inside every full turn of the charge
 (Theorem~\ref{thm:charge-quantization}, Proposition~\ref{prop:z6-matter}). Among the
 thirty-two patterns of one cell the quantum sums of the forces cancel for one generation
-and its mirror only. With one doublet they fix its charges up to a common factor
-(Proposition~\ref{prop:anomaly-sieve}, Theorem~\ref{thm:hypercharge}). On a fine screen,
-with a supplied field step, small carry rules become the free gauge field of the algebra
-(Theorem~\ref{thm:continuum}). The Standard Model
-stays right as the observers' description. What changes is where its group comes from.
+and its mirror only, and with one doublet they fix its charges up to a common factor
+(Proposition~\ref{prop:anomaly-sieve}, Theorem~\ref{thm:hypercharge}). The Standard Model
+stays right as the observers' description. What changes is where its algebra comes from.
 
 In the story told by Observer Patch Holography this paper carries the inside of the
 laws. Native observers, icosahedral cells with twelve ports, execute one fixed repair
-rule, and the laws are what their repairs leave. Here the gauge algebra is what four
-conditions on the twelve ports leave. Once the repairs have ended, the region of the screen around an
-observer, its patch, holds its history, and here the records of a patch admit a quantum field of this algebra
-in two space dimensions and one time.
+rule, and the laws are what their repairs leave. The gauge algebra is what four
+conditions on the twelve ports leave. The region of the screen around an observer, its
+patch, holds its history once the repairs have ended, and the records of a patch admit a
+quantum field of this algebra in two space dimensions and one time.
 
 \input{tex_fragments/THE_MODEL.tex}
 
 \paragraph{Where the executable model enters.}
 The response installed on the cell of the repair law is supplied, and it meets the four
 conditions of Theorem~\ref{thm:current-algebra} (Proposition~\ref{prop:installed-response}).
-\tagSupplied\ \tagProved\ Ordinary payments record their gateway and apply no response
-(Section~\ref{sec:executable-current}). \tagModel\ The first premise without a record is the response acting on a content that observers follow, read as two port
-settings applied to a content that a home keeps, in both orders, with the inverse. \tagOpen\
-Every additive real reading fixed by the
+\tagSupplied\ \tagProved\ The records of the law itself bear on the charge. Every additive real reading fixed by the
 total that the collectors receive and by the payments that follow gives a granted unit the
 same value at every home that is no collector, on the sphere of size \(0\), and at all
 \(6{,}426\) such registers of a bounded region of the sphere of size \(202\), where a home
 runs the rule in two registers
 (\lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_\allowbreak{}charge\_\allowbreak{}uniform}}).
-\tagLean\ \tagPrepared[R61]\ The electric calibration of this value, the matter current, the
-matter code, the global form of the group and the strengths are open on the law. \tagOpen
+\tagLean\ \tagPrepared[R61]\ The electric calibration of this value is open. \tagOpen
 
 \section{Comparing insides needs a carry rule}
 \label{sec:carry}
@@ -246,7 +234,7 @@ Which maps \(U_{yx}\) can occur? An observer can act on the inside of its cell
 only through its ports. If two frames differ by something that the ports cannot
 do, the comparison needs outside help. We therefore ask what twelve ports can do.
 
-\section{Twelve ports force the algebra}
+\section{Four conditions on twelve ports force the algebra}
 \label{sec:lie-type}
 
 \begin{intuition}
@@ -263,7 +251,8 @@ do.
 Pull a handle a little and the inside turns a little. Make a list of everything
 that twelve handles can do. Doing A and then B differs from doing B and then A by
 another small turn, and a complete list contains that one too. A list with this
-property is called a Lie algebra, and twelve entries leave few choices. The shape
+property is called a Lie algebra, and twelve entries leave few choices: an \(\su(4)\)
+would need fifteen handles and an \(\su(5)\) twenty-four. The shape
 of the cell makes the choice. Turn the cell, and the handles trade places. One
 setting looks the same after every turn: the equal pull on all twelve. So one
 entry stands alone, eleven remain, and eleven can be built from simple blocks in
@@ -292,7 +281,8 @@ anti-Hermitian, so \(e^{tD(a)}\) is unitary.
 \([\g,\g]\subset\g\).
 \item[Turns are answers.] Every rotation of the cell acts through the ports: for
 each \(\sigma\) there is \(u_\sigma\in G\) with
-\(u_\sigma D(a)u_\sigma^{-1}=D(\sigma a)\) for all \(a\).
+\(u_\sigma D(a)u_\sigma^{-1}=D(\sigma a)\) for all \(a\). A further factor in \(u_\sigma\) that
+commutes with every answer would change nothing.
 \end{description}
 The first three say that the response of the cell is complete. The last is the
 premise on transport between observers. Two neighbours see the same cell in two turned
@@ -425,18 +415,23 @@ handles whose turns are its own answers.
 \end{intuition}
 
 \begin{proof}
-\emph{The centre.} Since \(D\) is injective, \(\dim\g=12\), and \(D\) carries the
-action of the sixty turns on settings into the action
-\(X\mapsto u_\sigma Xu_\sigma^{-1}\) on \(\g\). By Lemma~\ref{lem:sorting} the
-answers kept by all turns form the line of \(D(1,\dots,1)\). The form
-\(-\Tr(XY)\) is positive on anti-Hermitian matrices and unchanged by commutators,
-so the orthogonal complement of an ideal is an ideal, and \(\g\) is the direct sum
-of its centre and of simple ideals, which are compact because the form is positive. As \(u_\sigma\) is a product of maps \(e^X\)
-with \(X\in\g\), conjugation with it fixes the centre pointwise and carries every
-ideal into itself. The centre therefore lies in the line of kept answers, and its
-dimension is \(0\) or \(1\).
+\emph{One line is kept.} Since \(D\) is injective, \(\dim\g=12\), and by the last condition
+a turn \(\sigma\) of the settings appears on \(\g\) as \(X\mapsto u_\sigma Xu_\sigma^{-1}\).
+So \(\g\) splits under the turns as the settings do. By Lemma~\ref{lem:sorting} the
+answers kept by all turns form one line, that of \(D(1,\dots,1)\).
 
-\emph{It is not zero.} The compact simple algebras of dimension at most twelve are
+\emph{A centre and simple blocks.} An \emph{ideal} of \(\g\) is a subspace that commutators
+with \(\g\) carry into itself. The form \(-\Tr(XY)\) is positive on anti-Hermitian matrices,
+and \(\Tr([Z,X]Y)=-\Tr(X[Z,Y])\), so the orthogonal complement of an ideal is an ideal. Splitting off one ideal after
+another writes \(\g\) as the direct sum of its \emph{centre}, the answers that commute with
+all answers, and of simple ideals, which are compact because the form is positive.
+
+\emph{Every turn respects this sum.} The map \(u_\sigma\) is a product of maps \(e^X\) with
+\(X\in\g\), and \(e^XYe^{-X}=Y+[X,Y]+\frac12[X,[X,Y]]+\cdots\). So a turn fixes each
+element of the centre and carries each ideal into itself. The centre therefore lies in the
+line of kept answers, and its dimension is \(0\) or \(1\).
+
+\emph{The centre is not zero.} The compact simple algebras of dimension at most twelve are
 \(\su(2)\), \(\su(3)\) and \(\mathfrak{so}(5)\), of dimensions \(3\), \(8\) and
 \(10\)~\cite{knapp2002}. Without a centre twelve would be a sum of these numbers,
 and \(3+3+3+3\) is the only one. So \(\g\) would be the sum of four ideals
@@ -462,24 +457,29 @@ trivially has dimension at most one, that \(12\) and \(11\) are sums of the
 numbers \(3\), \(8\), \(10\) only as \(3+3+3+3\) and as \(3+8\), and that a centre of
 dimension at most one and not zero then leaves \(1+3+8\). \tagLean\ The
 classification of compact simple algebras is taken from the literature, and the
-argument on the four ideals is the written one above. Status: proved for every cell
-that meets the four conditions; Propositions~\ref{prop:gauge-realization}
-and~\ref{prop:installed-response} check them for the five-level code and for the supplied
-response of the repair law.
+argument on the four ideals is the written one above.
 
-\paragraph{Where the conditions work.} Closure makes \(\g\) an algebra, and
-reversibility makes it a sum of a centre and simple blocks. The other two conditions
-are needed as well. If every port turns a phase of its own, the answers are faithful, reversible and closed,
-and the algebra is \(\mathfrak u(1)^{12}\): here the turns of the cell are no
-answers. If the two kinds of tilt are given \(\su(2)\) brackets and the other
-six directions commute with everything, the turns respect the brackets and the
-algebra is \(\su(2)^2\oplus\mathfrak u(1)^6\): again the turns move central
-directions and cannot be answers. If all ports turn one common phase, the answers
-are reversible and closed and every turn is trivially an answer, and the algebra
-is \(\mathfrak u(1)\): here different settings have equal answers. Together
-the four conditions leave one algebra. They are conditions on a cell. Whether a given
-cell meets them has to be checked, and the next section does so for the five-level code
-and for the supplied response installed on the cell of the repair law.
+\paragraph{Each condition is needed.} Drop one of the four, and another algebra fits.
+\begin{description}[leftmargin=2em,itemsep=1pt,font=\normalfont\itshape]
+\item[Turns are answers.] If every port turns a phase of its own, the answers are faithful,
+reversible and closed, and every turn of the ports respects their brackets, which are all
+zero. The algebra is \(\mathfrak u(1)^{12}\), and no answer turns the cell.
+\item[Faithful.] If all ports turn one common phase, the answers are reversible and closed and
+every turn is trivially an answer. The algebra is \(\mathfrak u(1)\).
+\item[Reversible.] On the five-level code of Section~\ref{sec:executable-current} let the
+stretches act by the real matrices \(S\) in place of \(iS\). The answers are faithful and
+closed, and the turns are answers, since they are built from tilts. The algebra is
+\(\mathfrak{sl}(3,\mathbb R)\oplus\su(2)\oplus\mathfrak u(1)\), and a stretch changes
+lengths.
+\item[Closed.] Give that code a second copy of the three colours, which the tilts turn along
+with the first and the stretches leave alone. The answers are faithful and reversible, and the
+turns are answers, since they are built from tilts. The commutator of two stretches turns the
+first copy alone, which is off the list. The pulses generate the larger algebra
+\(\su(3)\oplus\su(2)\oplus\su(2)\oplus\mathfrak u(1)\).
+\end{description}
+Together the four conditions leave one algebra. Whether a given cell meets them has to be
+checked. The next section does so for the five-level code and for the supplied response
+installed on the cell of the repair law.
 
 \subsection{The algebra cannot be changed alone}
 
@@ -617,12 +617,12 @@ back, since \(U_{\bar p}(-2\pi/5)\,U_p(2\pi/5)\) is the turn by \(72^\circ\) abo
 \paragraph{The double cover.}
 The operation \(u_R\) is fixed up to the sign of \(S_R\). So the sixty turns act on the
 code through the \(120\) operations \(R\oplus(\pm S_R)\), a copy of the binary
-icosahedral group, and all of them are made of the twelve answers. \tagProved\ Two words in
+icosahedral group, and all of them are made of the twelve answers. Two words in
 the fifth turns \(A\) and \(B\) of neighbouring ports can give one turn with opposite signs,
-as \(ABBBAAAB\) and \(BAAABBBA\) do. The \(120\) operations show the
-same signs on the \(24\) cosets of a subgroup of order five, and no fewer symbols show them,
-since a symbol moved by the sign has a stabilizer without the sign, the only operation of
-order two, so of odd order and, with no operation of order \(15\), at most five. \tagProved
+as \(ABBBAAAB\) and \(BAAABBBA\) do. A list of labels that the operations permute shows these
+signs only if it has \(24\) labels or more: a label that the sign moves is kept by no operation
+of even order, so it is kept by a subgroup of order at most five. The \(24\) cosets of such a
+subgroup are such a list. \tagProved
 
 The traces \(\Tr(H_pH_q)\) are \(2\) for \(p=q\), \(0\) for opposite ports and
 \(\tfrac45\) otherwise. As a matrix in \(p\) and \(q\) they have the eigenvalues \(10\)
@@ -631,14 +631,9 @@ positive, as the proposition requires. A computer has checked all \(66\) bracket
 the twelve answers and the action of the sixty turns by conjugation. These are
 calculations on the code. \tagModel
 
-% TODO(refactor): the paragraph "The clock hand as a drive of the code" stood here. It read
-% the hand of the earlier law (five gaps) as a drive of the code. The hand of the repair law
-% has three positions with supplied reference weights, and no counterpart on the code is
-% documented, so the paragraph is removed. The calculation on the code is independent of a law.
-
 \paragraph{The installed response of the repair law.}
 The premises are tested on the repair law~\cite{ophExecutable}, the reference candidate in
-the search for the unifying law from which observers reconstruct exactly our universe. The
+the search for the one law from which observers reconstruct exactly our universe. The
 response installed on its cell is a supplied instrument of thirteen real numbers, one per
 port and one shared. \tagSupplied\ A unit push at port \(p\) has the answer
 \(X_p=c_p-c_p^{-1}+\varphi\,(\bar c_p^{\,2}-\bar c_p^{-2})+X_\ast\) with
@@ -667,9 +662,10 @@ because \(\sin\frac{4\pi}5=\varphi^{-1}\sin\frac{2\pi}5\). For the length
 the fifth of a turn about \(p\). The group of the turns is simple, so the fifth turns
 generate it, and every \(u_\sigma\) is a product of pulses. The bracket formula is an exact
 calculation for all \(144\) ordered pairs, with \(\varphi^2=\varphi+1\) as the only
-relation~\cite{ophExecutable}. The ring parts \(X_p-X_\ast\) add up to zero, have rank
-eleven and leave the shared number alone, so the equal push has the answer \(12X_\ast\), and
-\(D(a)=0\) only for a constant setting with sum zero, which is \(a=0\).
+relation~\cite{ophExecutable}. The ring parts \(X_p-X_\ast\) leave the shared number alone, so
+\(D(a)=0\) asks for \(\sum_pa_p=0\) and \(\sum_pa_p(X_p-X_\ast)=0\). The ring parts have rank
+eleven and add up to zero. So the equal push has the answer \(12X_\ast\), and \(D(a)=0\) only for
+a constant setting with sum zero, which is \(a=0\).
 \end{proof}
 
 By Theorem~\ref{thm:current-algebra} the answers of the instrument form
@@ -701,7 +697,7 @@ moves a label and turns no content.
 
 \paragraph{Readings of the response.}
 Giving one port outside the gateway face the response of another lowers the rank of the
-answers from the twelve of Proposition~\ref{prop:installed-response} to eleven and changes
+answers from twelve to eleven and changes
 no gateway answer, so records of gateway labels cannot certify the complete response.
 \tagProved\ A fixture that connects the three contacts to another face of the cell probes
 three other ports, and four placements cover all twelve. This is a prediction for the
@@ -712,17 +708,17 @@ senders, which each hold one further record, and a supplied priority, reversed b
 runs, sets which arrival it takes first. A neighbour reads at its third credit, from its own
 book, which record and which gateway came first, in all \(16\) runs, and with one of the
 two records absent the two orders give it identical books. \tagPrepared[R7]\ A record is
-never revised, so it is no content on which an answer acts reversibly. The reading that would show the algebra to observers is the order of two
+never revised, so it is no content on which an answer acts reversibly.
+
+The reading that would show the algebra to observers is the order of two
 pushes on a retained content, with its inverse. For pulses of length \(1/200\) at two
 neighbouring ports the two orders differ in one component by \(5.0\times10^{-5}\) on the
 installed instrument and by zero on a commuting instrument that matches the spectrum of
 every single command. \tagSupplied\ A record of the law in which a named observer reads
-this difference is open. \tagOpen
-
-The group that acts on matter is fixed by the five-level code, which is declared and is no
-record of the law, so the weights, the quotient and the charge normalization that the
-following sections derive on it are open (row OPH-08, global group, charges, matter and
-statistics). \tagOpen
+this difference is open. The group that acts on matter is fixed by the five-level code,
+which is declared and is no record of the law, so the weights, the quotient and the charge
+normalization that the following sections derive on it are open on the law as well (row OPH-08,
+global group, charges, matter and statistics). \tagOpen
 
 \section{The group, and why colour-neutral patterns carry whole charges}
 \label{sec:global-form}
@@ -794,10 +790,11 @@ replace the declaration of the magnitudes: if a calibrated joint pulse acts thro
 factors on an elementary matter sector, moves at most two independent directions and gives the
 charge as the pulse less its colour part, the active levels are a triplet of charge magnitude
 \(\frac13\) and a pair with charges \(0\) and \(\pm1\)
-(\lirref{openwave/charge/rank_two/RankTwo.lean}{\lean{active\_\allowbreak{}costs}},
-\lean{unit\_\allowbreak{}of\_\allowbreak{}gap}, \lean{colour\_\allowbreak{}third}). \tagLean\
-On the installed instrument the joint command has rank eight, so the premise is not met there
-(\lirref{openwave/charge/rank_two/README.md}{exact check}). \tagModel
+(\lirref{openwave/charge/rank_two/README.md}{proof}; its counting steps are machine-checked,
+\lirref{openwave/charge/rank_two/RankTwo.lean}{\lean{active\_\allowbreak{}costs}},
+\lean{unit\_\allowbreak{}of\_\allowbreak{}gap}, \lean{colour\_\allowbreak{}third}). \tagProved\
+On the installed instrument the joint command has rank eight, so the premise is not met there.
+\tagModel
 
 A \emph{pattern} is a state of finitely many cells. A colour operation
 \(A\in\SU(3)\) acts on the colour levels of every single and leaves empty cells and
@@ -1635,8 +1632,8 @@ says that \(Y\) is half-odd. In both cases it says that \(T_3+Y\) is whole.
 \end{proof}
 
 A machine check confirms that the kernel on the realized fields has six elements and that
-one colour-neutral field of charge \(\frac13\) shrinks the kernel to the identity.
-\tagLean\ This is Theorem~\ref{thm:charge-quantization} seen from the fields.
+one further colour-neutral field of charge \(\frac16\) shrinks it to the identity; a charge of
+\(\frac13\) would leave two elements. \tagLean\ This is Theorem~\ref{thm:charge-quantization} seen from the fields.
 
 \paragraph{Reading the piece.}
 Observers who never agree on a frame can agree on the piece of a pattern.
@@ -1972,8 +1969,8 @@ and loops as the only gauge-invariant data~\cite{wilson1974}, and Kogut and Suss
 the Hamiltonian form, with electric fields on links and Gauss's law as the generator of
 gauge transformations~\cite{kogutsusskind}. Section~\ref{sec:field} takes both: the pair
 \((U_s,E_s)\), the face energy and the Gauss reading are theirs, and
-(\ref{eq:gauge-step}) is a time step of their flow. In OPH the group
-is forced by the cell, the link is the rule by which two observers compare frames, and the
+(\ref{eq:gauge-step}) is a time step of their flow. In OPH the algebra
+is forced by four conditions on the ports of the cell, the link is the rule by which two observers compare frames, and the
 lattice is the screen, so the continuum limit is a field in two space dimensions and one
 time. In that setting Polyakov showed that a compact abelian field confines through
 monopoles~\cite{polyakov1977}. The first-order limit of Theorem~\ref{thm:continuum} does
@@ -2000,8 +1997,8 @@ check of the four conditions on the supplied twelve-port instrument of the repai
 Wen, and Levin and Wen, showed that gauge bosons and fermions can emerge from the
 correlations of a spin system with no gauge field at the outset, through string-net
 condensation~\cite{wen2002,levinwen2005}. OPH shares the view that the gauge field is not
-fundamental. In string-net models the gauge group depends on the chosen model; here it is
-fixed by the cell, and the gauge redundancy is the freedom of each observer to name its own
+fundamental. In string-net models the gauge group depends on the chosen model; here four
+conditions on the cell fix its algebra, and the gauge redundancy is the freedom of each observer to name its own
 frame.
 
 \paragraph{Superselection sectors.}
@@ -2075,49 +2072,46 @@ and find a field that carries exactly these directions from cell to cell.
 
 Twelve ports that answer faithfully and reversibly, with no answer off the list, in a
 cell whose turns are its own answers, have the algebra
-\(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\): under these four hypotheses no other
-algebra fits, so the algebra cannot be changed without changing the cell, and half the
-cell carries none. This does not say
-that our world had to have this cell; it says that with this cell nothing else fits. A
-five-level code of three colours and one pair is an example, and the supplied response
-installed on the cell of the repair law is another. On the code the group is
-\((\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\), and colour-neutral patterns carry whole
-charges. Among the thirty-two patterns of the code the anomaly conditions select one
-generation and its mirror, the \(\mathbb Z_6\) leaves them alone, and a pointer that every
-observer reads alike tells the pieces apart. The turns that force the algebra also leave a
-mark in the angles: no direction below rank six, and two sixth-order signatures for
-signals that hop. Neighbours need a carry rule with values in this group. Where the rule is
-close to doing nothing, it is a field with twelve independent components, and with the
-supplied step and quiet state it becomes, inside a patch of a fine screen, the free
+\(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\). No other algebra meets the four conditions, each of
+them is needed, and half the cell carries no answers. This does not say that our world had to
+have this cell; it says that with this cell and these conditions nothing else fits. A
+five-level code of three colours and one pair is an example. On it the group is
+\((\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\), colour-neutral patterns carry whole
+charges, the anomaly conditions select one generation and its mirror among the thirty-two
+patterns, and one settled doublet leaves exactly the electric charge unturned. The turns of
+the cell also leave a mark in the angles: no direction below rank six, and two sixth-order
+signatures for signals that hop. Neighbours need a carry rule with values in this group. Where
+the rule is close to doing nothing, it is a field with twelve independent components, and with
+the supplied step and quiet state it becomes, inside a patch of a fine screen, the free
 gauge field of this algebra in two space dimensions and one time. Observers who send
 states around three overlapping loops, and compare how many come back unchanged, would
 find the numbers \(8\) and \(3\) without ever naming an internal direction. The labels
 on a cut weigh as a heat kernel under two named conditions that symmetry alone does
-not supply, and one settled doublet leaves exactly the electric charge unturned.
+not supply.
 
-The response installed on the cell of the repair law is a supplied
-instrument~\cite{ophExecutable}, and the four conditions are proved for it
-(Proposition~\ref{prop:installed-response}), so the theorem gives the local algebra of that
-apparatus alone (row OPH-06). \tagSupplied\ \tagProved\ Ordinary payments record their gateway and apply no response, and no record of a
-running law shows the response acting on a content that observers follow. Two pushes on a
-retained content in both orders, with the inverse, in the book of a named observer would
-show it. \tagOpen\ On the law one additive unit values a granted unit alike at every home
-that is no collector, and no charge on the code is an odd half of it. \tagLean\
-\tagPrepared[R61]\ Two payments of one home reach two catchers with opposite signs on a
-supplied calibration. \tagPrepared[R68]\ An electric calibration of the unit is open, and so
-are a transported current (row OPH-07), the matter
-representations and the global form of the group (row OPH-08). No coupling strength follows from the response, and the rank three of the gateway
-answers gives no channel for directions of space. \tagOpen\ What the large loops of a carry rule between cells return would decide two things. The
-first is the global form of the group. Four groups share the algebra and act on the code
+\paragraph{On the repair law.} The response installed on the cell of the repair law is a second
+example. It is a supplied instrument, and the theorem gives the local algebra of that
+apparatus alone (row OPH-06). \tagSupplied\ \tagProved\ On the law one additive unit values a
+granted unit alike at every home that is no collector \tagLean\ \tagPrepared[R61], and two
+payments of one home reach two catchers with opposite signs on a supplied
+calibration. \tagPrepared[R68]\ No record of a running law shows the response acting on a
+content that observers follow. Two pushes on a retained content in both orders, with the
+inverse, in the book of a named observer would show it. An electric calibration of the unit, a
+transported current (row OPH-07) and the matter representations (row OPH-08) are open too. No
+coupling strength follows from the response, and the rank three of the gateway
+answers gives no channel for directions of space. \tagOpen
+
+\paragraph{What large loops would decide.} The
+first question is the global form of the group. Four groups share the algebra and act on the code
 through \(G\), namely \(\SU(3)\times\SU(2)\times\U(1)\) divided by one of the four
 subgroups of \(\mathbb Z_6\)~\cite{tong2017}. Single small loops cannot tell
 them apart. Sweep a loop from a point over the sphere and back to a point, with a small
 turn at each face. The returned colour determinant winds around the unit circle a
 multiple of \(6\) times on the cover, where it equals \(z^6\), and a multiple of \(3\),
-\(2\) or \(1\) times on the other groups. On the spheres of sizes 1 and 2,
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/9814edc0e63a53a91dc786bd0490f9d49a21866a/model/candidate_laws/level_indexed_repair/openwave/charge/determinant_sweep/screen_survey/README.md}{paid loops sweep each complete screen through one receiving home}.
+\(2\) or \(1\) times on the other groups. On the spheres of sizes \(1\) and \(2\),
+\lirref{openwave/charge/determinant_sweep/screen_survey/README.md}{paid loops sweep each complete screen through one receiving home} \tagPrepared.
 The same arrivals admit phase assignments with winding one or two, and the gauge
-transformation that the loops return would select the form. \tagOpen\ The second is whether the field
+transformation that the loops return would select the form. The second question is whether the field
 with its commutators, beyond the first order, has a continuum limit. \tagOpen
 
 \section*{Where to check each step}
@@ -2148,7 +2142,7 @@ Twelve is \(3+3+3+3\), eleven is \(3+8\) & Theorem~\ref{thm:current-algebra} & \
 \leanref{Screen/A5OPH}{sum\_eq\_twelve}, \leanref{Screen/A5OPH}{sum\_eq\_eleven}\\
 The type is \(1+3+8\) & Theorem~\ref{thm:current-algebra} & \tagLean &
 \leanref{Screen/SMStructureAdequacySurface}{forced\_gauge\_type}\\
-Half a cell carries no answers & Proposition~\ref{prop:half-cell} & \tagProved & in the text\\
+Each of the four conditions is needed, and half a cell carries no answers & Section~\ref{sec:lie-type} & \tagProved & in the text\\
 The ports of the code & Proposition~\ref{prop:gauge-realization} & \tagProved & in the text\\
 The installed response & Proposition~\ref{prop:installed-response} &
 \tagProved & in the text; exact calculations~\cite{ophExecutable}\\
@@ -2165,8 +2159,8 @@ The kernel \(\mathbb Z_6\) & Proposition~\ref{prop:gauge-group} & \tagLean &
 No odd half of the unit, and the forms that forbid it &
 Theorem~\ref{thm:charge-quantization} & \tagLean &
 \lirref{openwave/ChargeSpectrum.lean}{\lean{no\_odd\_half}, \lean{forbids\_halves\_iff}}\\
-Rank two fixes the magnitudes & Section~\ref{sec:global-form} & \tagLean &
-\lirref{openwave/charge/rank_two/RankTwo.lean}{\lean{active\_costs}}\\
+Rank two fixes the magnitudes & Section~\ref{sec:global-form} & \tagProved &
+\lirref{openwave/charge/rank_two/README.md}{proof}, \lirref{openwave/charge/rank_two/RankTwo.lean}{\lean{active\_costs}}\\
 One unit at every paying home & Section~\ref{sec:the-model} &
 \tagLean & \lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_charge\_uniform}}; run R61~\cite{ophExecutable}\\
 Finite pulse words & Proposition~\ref{prop:native-gate-closure} & \tagProved & in the text\\

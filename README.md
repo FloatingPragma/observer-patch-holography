@@ -104,6 +104,18 @@ Space, and even the time we perceive, come in when observers describe it. A
 family tree works the same way: it says who descends from whom, and nobody lives
 inside it.
 
+**Observers cannot find one unified description of spacetime.** Spacetime is no
+container in which they exist, so nothing is there for them to agree on beyond
+their records. From those records they reconstruct two effective
+descriptions. Quantum field theory has to fit their microscopic observations,
+and general relativity in 3+1 dimensions their macroscopic ones. Wherever both
+apply, observers must agree on the predictions for the same measurements, once
+their perspectives, information and units are accounted for. Physics has looked
+for more than fifty years for one theory that merges the two. That search takes
+spacetime for a container, one of the main errors that OPH addresses. One repair
+law lies beneath both descriptions. That observers cannot unify them is the
+premise of our research, and no single fit proves it.
+
 **How much of this is shown?** The program runs, and its primitive observers end
 with one shared order of events. Under their stated conditions, the theorems
 below lead from records to light cones, three directions of space and Einstein’s
@@ -123,8 +135,8 @@ A sphere of 10¹²² cells is beyond simulation.
 Hand a sphere of cells a few units each. Every cell applies the same repair
 rule with its neighbours and writes down what it pays and receives. Could
 observers inside that process recover the physics of our Universe? Finding that
-rule, the unifying repair law with which observers reconstruct exactly our
-Universe, is the main goal of the project. The OPH reference repair law is
+rule, the one repair law from which observers reconstruct exactly our Universe,
+is the main goal of the project. The OPH reference repair law is
 [level-indexed repair](model/candidate_laws/level_indexed_repair/README.md),
 one local rule that runs unchanged on the sphere of every size, and you can run
 it on your own computer. Whether it is the final law is open.
@@ -409,7 +421,7 @@ they give to that order. [Proof](#space-and-time)
   fitted constant, held-out spirals come out typically within a factor of 1.4;
   six slow dwarfs turn about twice too fast, light far out bends too little, ten
   of 115 galaxies admit no common constant, and a flat expansion asks for at
-  least 1.28 times the baryons.
+  least 1.278 times the baryons.
   [Dark-matter paper](cosmology/oph_dark_matter_paper.pdf)
 
 ### 4. Layer 2 grows in that world
@@ -533,10 +545,11 @@ The [paper index](paper/README.md) adds the companion papers on
 ## What we are working on
 
 - **Finding the final repair law.** The main goal of the project is the
-  unifying repair law with which observers reconstruct exactly our Universe. It
-  has to give quantum measurement, gauge symmetry, relativistic 3+1D geometry
-  and Einstein gravity together. The OPH reference repair law is level-indexed
-  repair. On it, observers agree on one history and one causal order, three
+  one repair law from which observers reconstruct exactly our Universe. Its
+  records have to support both descriptions, quantum measurement with gauge
+  symmetry for what is small and relativistic 3+1D geometry with Einstein
+  gravity for what is large, and the two have to agree wherever both apply. The
+  OPH reference repair law is level-indexed repair. On it, observers agree on one history and one causal order, three
   neighbours forecast exactly how many credits an observer receives, and several
   geometries fit the tested order, a curved 3+1D spacetime among them. The
   opening, the priority among payments that arrive together, the clock weights

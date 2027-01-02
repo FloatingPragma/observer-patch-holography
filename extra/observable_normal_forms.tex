@@ -124,7 +124,9 @@ says where they are narrower than ours. Section~\ref{sec:related} says which par
 starts with the same visible data settle alike, in every order of work, exactly when
 no two consistent states share these data (Theorem~\ref{thm:cross-source-modulo}).
 A separate audit after the work is handled in the same way
-(Theorem~\ref{thm:audited-terminal}). \tagLean
+(Theorem~\ref{thm:audited-terminal}). \tagLean\ When two observers read two books apart, a
+test on the entries that occur together says whether their separate statistics fix the joint one
+(Proposition~\ref{prop:two-books}). \tagProved
 \item If states are almost consistent and look almost alike, two quantities of the
 system bound their distance (Theorem~\ref{thm:master-bound}), and the bound can be
 attained (Theorem~\ref{thm:sharpness}). The bound carries over to random orders of
@@ -183,7 +185,7 @@ contacts, where each further version adds what the neighbours held at the versio
 before, the consensus
 paper~\cite{ophConsensusProtocol} proves in its theorem \emph{A journal is a ball}
 that version \(r\) holds exactly the cells within \(r\) contacts, and in its theorem
-\emph{One set of settled journals} that each publication, a step in which a cell posts a new
+\emph{One set of settled journals} that each publication, a step in which a cell posts its next
 version, lowers a count by one, that two publications commute, and that the settled journals are the same for every order
 of work. There the first readings are the observation, and the statement is
 Theorem~\ref{thm:cross-source-modulo} with equality, reached by the count of
@@ -191,8 +193,8 @@ Section~\ref{sec:settling}. A version counts contacts. Elapsed time is a calibra
 reading of an observer's own clock, which these theorems do not supply.
 
 \paragraph{Where the executable model enters.}
-The repair law is the reference candidate in the search for the unifying repair law, and
-the final law has not been found~\cite{ophExecutable}. By the three theorems above every
+The repair law is the reference candidate in the search for the one repair law from which
+observers reconstruct exactly our Universe, and the final law has not been found~\cite{ophExecutable}. By the three theorems above every
 order of work ends with the same stocks, hands and gateway counts, and under the lane rule
 with the same journals. \tagProved\ With the rule alone, on the complete sphere of \(20\)
 cells from its standard opening, all \(3{,}070\) debits match their credits.
@@ -329,17 +331,14 @@ than to regions of a given spacetime. Here the algebra of an observer is the
 commutative algebra of functions of its observation. Averaging over a fibre
 (Theorem~\ref{thm:fiber-average}) is the commutative case of Umegaki's conditional
 expectation~\cite{umegaki1954}, and the companion paper on event
-algebras~\cite{ophEventAlgebras} proves the matrix case. Tomita's modular
-theory~\cite{takesaki1970} gives every faithful state a flow of its algebra. Bisognano
-and Wichmann~\cite{bisognanowichmann1975} found it to be a Lorentz boost for the vacuum
-and a wedge, Connes and Rovelli~\cite{connesrovelli1994} proposed it as physical time,
-and Borchers~\cite{borchers2000} reviewed its role in field theory. Observer Patch
-Holography reads an observer's clock as its calibrated modular flow. The attempts and
-versions counted in this paper are no such clock: they bound work and contacts, not
-elapsed time. Abramsky and Coecke~\cite{abramskycoecke2004} describe protocols by
-composing processes in sequence and side by side. The bounds of this paper compose in
-the same two ways, side by side in Theorem~\ref{thm:product-calculus} and in sequence
-along a tower in Theorem~\ref{thm:tower}.
+algebras~\cite{ophEventAlgebras} proves the matrix case. Observer Patch Holography reads an
+observer's clock as its calibrated modular flow, the flow that Tomita's theory~\cite{takesaki1970}
+gives every faithful state, which is a Lorentz boost for the vacuum and a
+wedge~\cite{bisognanowichmann1975,borchers2000} and which Connes and Rovelli proposed as physical
+time~\cite{connesrovelli1994}. The attempts and versions counted in this paper bound work and
+contacts and are no such clock. Abramsky and Coecke~\cite{abramskycoecke2004} describe protocols by
+composing processes in sequence and side by side, and the bounds of this paper compose in
+the same two ways (Theorems~\ref{thm:tower} and~\ref{thm:product-calculus}).
 
 \paragraph{What this paper adds.}
 The cross-source property as the right invariant, and its separation from confluence,
@@ -502,6 +501,51 @@ takes a second value \(1\ne B(c)\), no two consistent states share an observatio
 the observation \(1\) is unrealizable. \tagProved
 \end{example}
 
+\subsection{When two readers see only their own half}
+
+\begin{intuition}
+Ada and Bea each toss a coin, and each sees heads half the time. Do the coins always agree,
+always differ, or ignore each other? The separate counts cannot tell. Suppose one of the four
+pairs is impossible, say heads with heads. Then the two counts fix everything: whenever Ada has
+heads, Bea has tails. What made the difference is the round trip through the four pairs, and it
+is gone.
+\end{intuition}
+
+Here what is seen is split between two observers who meet only afterwards. Let a finite set of
+histories be given. Each history writes one word in the book of Ada and one in the book of Bea, and
+an end mark closes each word. Each observer reads her own book up to a \emph{stop} that she chooses
+from the entries she has read. Once the histories have weights, each knows the
+distribution of the word she reads. For a beginning \(X\) of Ada's book and \(Y\) of Bea's draw
+a graph: on one side the entries that can follow \(X\), on the other those that can follow
+\(Y\), and an edge between two entries when some history begins with \(X\) and \(Y\) and
+continues with these two.
+
+\begin{proposition}[Two books read apart]\label{prop:two-books}
+The two separate distributions fix the joint distribution of the two words read, for all weights of
+the histories and all stops, exactly when none of these graphs contains a cycle. \tagProved
+\end{proposition}
+
+\begin{proof}
+Let no graph contain a cycle, fix the stops, and let \(D(X,Y)\) be the difference, between two
+weightings with the same separate distributions, of the probabilities that the words read begin with
+\(X\) and \(Y\). If \(X\) or \(Y\) is empty, \(D(X,Y)=0\). Otherwise drop the last entries, which
+leaves \(X'\) and \(Y'\), and suppose \(D=0\) for all pairs of smaller total length. On the edges of the
+graph of \(X'\) and \(Y'\) the numbers \(D(X'a,Y'b)\) add up at the vertex \(a\) to \(D(X'a,Y')=0\) and at
+\(b\) to \(D(X',Y'b)=0\). A finite graph without cycles has a vertex with one edge as long as it
+has edges, and the number on this edge is zero. Remove it and repeat: \(D(X,Y)=0\). Conversely take one
+history for each edge of a shortest cycle and let both read one entry beyond \(X\) and \(Y\). Equal weights on every second
+edge and equal weights on the others give the same separate distributions and have no pair of words in
+common.
+\end{proof}
+
+A cycle therefore gives two worlds that neither observer can tell apart alone and that the
+two books laid side by side tell apart with certainty. On the repair law the books of two
+observers on a bounded region of the sphere of size \(202\), written under \(64\) sequences of commands
+from each of four openings, have no cycle when every receipt carries the last count known of the other, and from
+two of the openings they have one when these counts are hidden
+(\lirref{experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/lattice/JOURNALS.md}{record}).
+\tagPrepared
+
 \section{Almost consistent, almost the same print}
 \label{sec:stability}
 
@@ -590,7 +634,7 @@ the state exactly.}
 If \(\Phi(x)\le\delta_x\), \(\Phi(y)\le\delta_y\) and \(d(Bx,By)\le\eps\), then with
 \(h=\eta(\delta_x)+\eta(\delta_y)\)
 \begin{equation}\label{eq:master-bound}
- d(x,y)\ \le\ h+\omega\bigl(\eps+L\,h\bigr).
+ d(x,y)\ \le\ h+\omega\bigl(\eps+L\,h\bigr). \quad\text{\tagLean}
 \end{equation}
 \end{theorem}
 
@@ -709,8 +753,8 @@ fraction use \(\mathbf 1_{\{V>\delta\}}\le V/\delta\), sum the first bound over
 \(n<N\) and use \(\sum_n\kappa^n\le(1-\kappa)^{-1}\).
 \end{proof}
 
-When \(\xi>0\) these bounds hold at single times and on average. They do not keep a run
-inside the tube for all times, because persistent noise permits repeated excursions.
+When \(\xi>0\) these bounds hold at single times and on average. They do not keep \(V\le\delta\)
+for all times, because persistent noise permits repeated excursions.
 
 \subsection{Families, products and a changed rule book}
 
@@ -920,15 +964,15 @@ on the whole tower. Let \(Q_\infty\) be the set of sequences \((q_n)\) with
 \(\rho_nq_{n+1}=q_n\), and \(C_\infty\) the set of such sequences in the \(C_n\).
 
 \begin{theorem}[A solver on the limit]\label{thm:inverse-limit}
-Let \(\rho_n(C_{n+1})\subseteq C_n\), \(B_n\rho_n=\beta_nB_{n+1}\) and
-\(\rho_nN_{n+1}=N_n\rho_n\) for all \(n\). Then \(N_\infty(q_n)=(N_nq_n)\) maps
+Let \(\rho_n(C_{n+1})\subseteq C_n\) and \(B_n\rho_n=\beta_nB_{n+1}\) for all \(n\). Then \(N_\infty(q_n)=(N_nq_n)\) maps
 \(Q_\infty\) into \(C_\infty\), fixes \(C_\infty\) and keeps the observation
 \((B_nq_n)\). Two sequences in \(C_\infty\) with the same observation are equal.
 \tagProved
 \end{theorem}
 
 \begin{proof}
-By the third assumption \((N_nq_n)\) is again a compatible sequence, and it lies in the
+Both defects are zero, so \(\rho_nN_{n+1}=N_n\rho_n\) by
+Proposition~\ref{thm:one-step-naturality}, and \((N_nq_n)\) is again a compatible sequence, and it lies in the
 \(C_n\). Each \(N_n\) fixes \(C_n\) and keeps \(B_n\), so \(N_\infty\) fixes
 \(C_\infty\) and keeps the observation. Two consistent sequences with the same
 observation agree at every level, because each \(B_n\) is one-to-one on \(C_n\).
@@ -1066,8 +1110,8 @@ Conversely (R1) and (R2) give one probability row \(k_b\) on each fibre, and (R3
 \end{proof}
 
 The averaging chooses no picture and gives no rate at which another random repair comes
-close to it. To check (R1) to (R3) on a real table, the table has to be computed from the
-steps, not from the formula it is tested against.
+close to it. A real table is tested against (R1) to (R3) after it has been computed from the
+steps alone.
 
 \section{Four ways a search can fail}
 \label{sec:profile}
@@ -1314,8 +1358,8 @@ chooses a lit vertex while there is one settles within \(\mu(x_0)\) attempts.
 \item The sets of vertices flipped by the orders of work that settle are exactly the
 maximal independent sets of the graph \(G[L]\) that \(L\) spans. So the start has
 exactly one settled word if and only if no two vertices of \(L\) are neighbours.
-\item A unanimous word with value \(c\) is reached by some order exactly when the
-vertices holding \(1-c\) at the start are pairwise not neighbours. It is reached by every
+\item Let every vertex have a neighbour. A unanimous word with value \(c\) is reached by some order
+exactly when the vertices holding \(1-c\) at the start are pairwise not neighbours. It is reached by every
 fair order exactly when, in addition, no vertex holding \(c\) is lit at the start.
 \tagProved
 \end{enumerate}
@@ -1543,8 +1587,8 @@ with \(^+\) the Moore--Penrose pseudoinverse.
 
 \begin{theorem}[Linear criterion and bound]\label{thm:linear-certificate}
 The induced map \(C/G\to W\) is one-to-one exactly when \(\ker(B|_C)=G\), that is,
-\(\rank(B|_C)=\dim C-\dim G\). This holds over every field. Over the reals, for all
-\(x,y\in V\),
+\(\rank(B|_C)=\dim C-\dim G\). This holds over every field. If it is so over the reals, then for all
+\(x,y\in V\)
 \[
  d_{V/G}([x],[y])\le\kappa_A(\|Ax\|+\|Ay\|)
  +\kappa_B\bigl(\|B(x-y)\|+\|B\|\kappa_A(\|Ax\|+\|Ay\|)\bigr). \tag*{\tagProved}
@@ -1556,7 +1600,7 @@ The kernel of the induced map is \(\ker(B|_C)/G\). For the bound let \(c_x,c_y\)
 orthogonal projections of \(x,y\) onto \(C\). Then \(\|x-c_x\|\le\kappa_A\|Ax\|\), and the
 same for \(y\). Let \(h_x,h_y\) be the projections of \(c_x,c_y\) onto \(H\). Since
 \(C=G\oplus H\), they are the shortest representatives of \([c_x]\) and \([c_y]\), and
-\(B(h_x-h_y)=B(c_x-c_y)\) because \(B(G)=0\). So
+\(B(h_x-h_y)=B(c_x-c_y)\) because \(B(G)=0\). By the criterion \(B\) is one-to-one on \(H\), so
 \(\|h_x-h_y\|\le\kappa_B\|B(c_x-c_y)\|\le\kappa_B(\|B(x-y)\|+\|B\|(\|x-c_x\|+\|y-c_y\|))\),
 and the triangle inequality in \(V/G\) finishes the proof.
 \end{proof}
@@ -1568,9 +1612,9 @@ is the information-set condition of coding theory~\cite{HuffmanPless2003}.
 \begin{corollary}[Observing a linear evolution]\label{cor:observability}
 Let \(T:U\to U\) be linear, \(S:U\to Y\) a sensor, and \(G\subseteq U\) with
 \(T(G)\subseteq G\) and \(S(G)=0\). The record \(\mathcal O_kx=(Sx,STx,\dots,ST^kx)\)
-determines \(x\) modulo \(G\) exactly when \(\ker\mathcal O_k=G\). Over the reals the
-inverse of the smallest singular value of \(\mathcal O_k\) on \(G^\perp\) bounds the
-error. \tagProved
+determines \(x\) modulo \(G\) exactly when \(\ker\mathcal O_k=G\). Over the reals an error \(r\) in
+the record then moves \(x\) modulo \(G\) by at most \(r\) divided by the smallest singular value of
+\(\mathcal O_k\) on \(G^\perp\). \tagProved
 \end{corollary}
 
 This is the rank test for observability~\cite{Kailath1980}, read modulo a gauge.
@@ -1716,14 +1760,14 @@ Every Boolean function, Corollary~\ref{cor:boolean-circuit-compiler}, for formul
 Federations of repairs, Theorem~\ref{thm:federation}(a) & \tagLean & \leanref{Computation/FixedFederationProgress}{canonicalAcceptedStep\_\allowbreak wellFounded}, \leanref{Computation/FixedFederationExecution}{nodePathwiseWeakFair\_\allowbreak iff\_\allowbreak eventuallyStableConsensus}, \leanref{Computation/FixedFederationProgress}{fixedObserverEndpointUniqueOutput}\\
 Federations of repairs, Theorem~\ref{thm:federation}(b), (c) & \tagLean & \leanref{Computation/FixedFederationComplexity}{fixedProgram\_\allowbreak acceptedSteps\_\allowbreak triangle}, \leanref{Computation/FixedFederationExecutionExamples}{negComb\_\allowbreak size\_\allowbreak lowerSteps\_\allowbreak identity}, \leanref{Computation/FixedFederationFanoutControl}{canonicalAcceptedSteps\_\allowbreak lt\_\allowbreak pow}, \leanref{Computation/FixedFederationFanoutControl}{fanoutChain\_\allowbreak exceeds\_\allowbreak triangle}\\
 Federations of repairs, Theorem~\ref{thm:federation}(d) & \tagLean & \leanref{Computation/FixedFederationExecution}{fixedRoundRobin\_\allowbreak output\_\allowbreak after\_\allowbreak one\_\allowbreak cycle}, \leanref{Computation/FixedFederationExecutionExamples}{weakFair\_\allowbreak no\_\allowbreak uniform\_\allowbreak attempt\_\allowbreak bound}, \leanref{Computation/FixedFederationComplexity}{fixedProgram\_\allowbreak nodeBoundedWaste\_\allowbreak triangle}\\
-Corollary~\ref{cor:silent-quotient}, Proposition~\ref{lem:moduli}(c), Corollaries~\ref{cor:probabilistic} and~\ref{cor:model-perturbation}, Theorems~\ref{thm:uniform-family}, \ref{thm:product-calculus} (products), \ref{thm:limit}, \ref{thm:inverse-limit}, \ref{thm:equivariant-section}, \ref{thm:ballot}, \ref{thm:oph-cumulative-attempt-capacity}(d) for every \(w\), \ref{thm:functional-lipschitz}, \ref{thm:linear-certificate}, \ref{thm:complexity}, Corollaries~\ref{cor:fair-one}, \ref{cor:certified-solver} and~\ref{cor:observability}, Example~\ref{ex:rule90} & \tagProved & this paper\\
+Corollary~\ref{cor:silent-quotient}, Proposition~\ref{lem:moduli}(c), Corollaries~\ref{cor:probabilistic} and~\ref{cor:model-perturbation}, Theorems~\ref{thm:uniform-family}, \ref{thm:product-calculus} (products), \ref{thm:limit}, \ref{thm:inverse-limit}, \ref{thm:equivariant-section}, \ref{thm:ballot}, \ref{thm:oph-cumulative-attempt-capacity}(d) for every \(w\), \ref{thm:functional-lipschitz}, \ref{thm:linear-certificate}, \ref{thm:complexity}, Proposition~\ref{prop:two-books}, Corollaries~\ref{cor:fair-one}, \ref{cor:certified-solver} and~\ref{cor:observability}, Example~\ref{ex:rule90} & \tagProved & this paper\\
 Counts of the ballot on the icosahedron, Section~\ref{sec:settling} & \tagModel & exhaustive enumeration of the \(2^{20}\) words, \coderef{consensus/ballot_icosahedron.py}{script}\\
 \end{longtable}}
 
 \noindent The Lean proofs are checked in the public repository~\cite{ophrepository}.
 
 \bibliographystyle{plainnat}
-{\raggedright
+{\footnotesize\raggedright\setlength{\bibsep}{2.5pt plus 1pt}
 \bibliography{observable_normal_forms}
 \par}
 

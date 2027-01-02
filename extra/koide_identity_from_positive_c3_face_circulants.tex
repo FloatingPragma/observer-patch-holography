@@ -102,8 +102,8 @@ is \(3a^2+6\rho^2\). The angle has gone. \tagLean
 \(\rho/a=1/\sqrt2\) (Theorem~\ref{thm:koide}). \tagLean
 \item The eigenvalues are nonnegative in exactly the region of Figure~\ref{fig:chamber}. Inside it \(Q\) takes every value
 from \(\frac13\) to \(1\) (Theorem~\ref{thm:chamber}). \tagProved
-\item Read as square roots of the weights of its three modes, the response has \(Q=1/(3p_0)\), with \(p_0\) the weight of
-the even mode. Under declared premises that this paper does not derive, a uniform state conditioned on one event has
+\item If the coefficients of the response are square roots of probabilities, \(p_0\) for the even part, then
+\(Q=1/(3p_0)\). Under declared premises that this paper does not derive, a uniform state conditioned on one event has
 \(p_0=\frac12\) and so \(Q=\frac23\) (Theorem~\ref{thm:gns}). \tagConditional
 \item A leftover rotation of order three or five forces two equal eigenvalues, and leftover half-turns allow every triple
 (Proposition~\ref{prop:residual}). Symmetry alone fixes neither \(\rho/a\) nor \(\delta\). \tagProved
@@ -125,11 +125,11 @@ records are written. Each cell is an observer, an echosahedron: an icosahedron w
 be pushed and can answer, at each of its twelve corners. The three ports of one face are its gateways to the
 neighbouring cells~\cite{ophExecutable}. The rotations of the echosahedron that keep one face in place cycle the three
 corners of that face. Whatever an observer reads at these three corners with an instrument that respects the cell's
-rotations is therefore a response of the kind studied here. The identity tells the observer which part of the reading
-depends on the turning angle and which part does not.
+rotations is therefore a response of the kind studied here. Two observers whose responses differ only in the turning angle
+read different numbers and the same quotient, so each can predict the other's quotient from its own three numbers.
 
-\paragraph{Where the executable model enters.} The repair law is the reference candidate in the search for the unifying
-repair law, and the final law has not been found~\cite{ophExecutable}. Three more tags appear: \tagModel\ marks what
+\paragraph{Where the executable model enters.} The repair law is the reference candidate in the search for the one repair
+law from which observers reconstruct exactly our Universe~\cite{ophExecutable}. Three more tags appear: \tagModel\ marks what
 holds by the definition of the law, \tagSupplied\ a piece put in by hand, \tagOpen\ an unresolved link. A cell holds
 whole units and a hand that points at one of its gateways. A cell with more than one unit pays one through that gateway
 and moves its hand to the next of its three gateways, a step that is by calculation the third of a turn about the axis
@@ -184,9 +184,10 @@ right side of \eqref{eq:eigenvalues}. Inserting \(a\) and \(b\) and using \(1+\o
 with \(S\), and every real triple occurs.
 \end{proof}
 
-We call \(f_0\) the \emph{even mode}: all three corners move together. The two \emph{turning modes} \(f_1\) and \(f_2\) carry a
-phase that advances by a third of a turn from corner to corner, in the two senses of rotation. The even part \(aI\) of the
-response acts on the even mode alone, and the uneven part \(bS+\overline bS^2\) acts on the turning modes alone.
+The \emph{even part} \(aI\) of the response gives all three eigenvalues the same number. The \emph{uneven part}
+\(bS+\overline bS^2\) has trace zero and holds their differences. In the \emph{even mode} \(f_0\) all three corners move
+together. The \emph{turning modes} \(f_1\) and \(f_2\) carry a phase that advances by a third of a turn from corner to
+corner, in the two senses of rotation.
 
 \begin{remark}
 \label{rem:mirror}
@@ -198,10 +199,8 @@ multiple of \(\pi/3\). Three different eigenvalues need a response that can tell
 \paragraph{One copy on every face.} The rotations of the icosahedron form a group of sixty elements, the alternating group
 \(A_5\). It carries any face to any other, and the three rotations that keep a face in place cycle its corners. Every face
 therefore carries its own copy of the situation above, and a rotation that carries one face to another carries the response
-of the first to a response of the second with the same eigenvalues. The unordered spectrum belongs to the face and does not
-depend on which face is chosen to stand for the others. The sixty pairs of a face and one of its corners are permuted freely
-and transitively by the rotations, so nothing in the geometry singles out one face or glues the twenty copies into one common
-space of three modes. Every statement of this paper is a statement about one face.
+of the first to a response of the second with the same eigenvalues. Nothing in the geometry singles out one face or glues
+the twenty copies into one common space of three modes, and every statement of this paper is about one face.
 
 \section{The identity}
 \label{sec:identity}
@@ -209,7 +208,7 @@ space of three modes. Every statement of this paper is a statement about one fac
 \begin{intuition}
 Koide's quotient mixes squares and sums, and nothing in its formula hints at an angle or a cone. It looks like a bare
 formula as long as the three numbers are read one at a time. Read them as one arrow in space. Its shadow on the direction
-\((1,1,1)\) is the part that all three corners share, the rest is the unevenness between them, and Pythagoras adds the two.
+\((1,1,1)\) is the part that all three numbers share, the rest is the unevenness between them, and Pythagoras adds the two.
 Turning the triangle swings the uneven part round like the spoke of a wheel, without changing its length, so the arrow
 stays on a cone. The quotient measures the opening of this cone. The two facts the picture needs, that the three cosines
 sum to zero and their squares to \(\frac32\), are the Lean declarations
@@ -246,7 +245,7 @@ An observer who finds \(2/3\) may think the three numbers have been pinned down.
 each number by itself. It sees two totals. The sum of the shadows knows where the centre is, and the sum of their squares
 knows the centre and the size of the triangle. Neither knows the turn, just as the length of a bicycle spoke says nothing
 about where the valve stands. So the quotient compares the size with the centre, and \(2/3\) is the point at which what
-distinguishes the corners weighs as much as what they share. Lean states the quotient for every phase as
+distinguishes the three numbers weighs as much as what they share. Lean states the quotient for every phase as
 \leanref{ObserverPatchHolography/KoideCirculant}{koide\_quotient\_phase\_independent} and the equivalence of \(2/3\) with
 the balance as \leanref{ObserverPatchHolography/KoideCirculant}{koide\_eq\_two\_thirds\_iff}: proved.
 \end{intuition}
@@ -358,12 +357,11 @@ each pair of a mode and an orientation. Keep the marbles of one chosen event and
 keeps both marbles of the even mode and one marble of each turning mode, the even mode is drawn half of the time, and
 Section~\ref{sec:identity} showed that half the weight on the even mode is exactly \(2/3\). Corollary~\ref{cor:even} proves
 that the quotient reads the even weight, and Theorem~\ref{thm:gns} counts the marbles: proved given four declared premises,
-listed after the theorem, which this paper does not derive.
+listed after the theorem.
 \end{intuition}
 
-This section shows one exact way in which a finite record can produce the value \(\frac23\), under declared premises. The
-idea is the even share of \eqref{eq:angle}: if the squared coefficients of a response are probabilities, the even share is
-the probability of the even mode.
+The idea is the even share of \eqref{eq:angle}: if the squared coefficients of a response are probabilities, the even share
+is the probability of the even mode.
 
 \paragraph{The amplitude reading.} Let \(p_0\) be the probability of the even mode and \(p_1=p_2=p_c/2\) those of the
 two turning modes, with \(p_0+p_c=1\). The \emph{amplitude reading} of these weights is the response
@@ -371,8 +369,9 @@ two turning modes, with \(p_0+p_c=1\). The \emph{amplitude reading} of these wei
 C=\sqrt{p_0}\,I+\sqrt{p_c/2}\,\bigl(e^{i\delta}S+e^{-i\delta}S^2\bigr)
 \label{eq:amplitude}
 \end{equation}
-for a phase \(\delta\). The matrices \(I,S,S^2\) are orthonormal for the inner product \(\frac13\Tr X^\dagger Y\), so the
-squared coefficients of \(C\) are the three weights and add up to one.
+for a phase \(\delta\). It assigns \(I\) to the even mode and \(S\), \(S^2\) to the turning modes, which is a declaration. The
+matrices \(I,S,S^2\) are orthonormal for the inner product \(\frac13\Tr X^\dagger Y\), so the
+squared moduli of the coefficients of \(C\) are the three weights and add up to one.
 
 \begin{corollary}[The quotient reads the even weight]
 \label{cor:even}
@@ -421,15 +420,14 @@ An exact \(2/3\) comes out of nothing more than counting. Exact values seem to n
 none: it counts states, so after conditioning each block gets a weight in proportion to the number of states the event keeps
 in it. Think of a fair lottery with one ticket per state. The event holds two tickets for the even mode and two for the
 turning modes, so each side wins half the draws, and equal weights are equal sizes of the even and the uneven part. The
-proof below is a few lines of trace arithmetic. The theorem is conditional: it holds given the four premises named in it
-and listed below, and nothing in this paper derives them from the law.
+theorem is conditional: it holds given the four premises listed below.
 \end{intuition}
 
 \begin{proof}
 The conditioned state is \(X\mapsto\Tr(E_+X)/\Tr E_+\) with \(\Tr E_+=4\). The weight of the even mode is
 \(\Tr Z_0/4=\frac12\), and that of the turning plane is \(\Tr Z_c/4=\frac12\). The event treats \(f_1\) and \(f_2\) alike, so
-each turning mode carries \(\frac14\). Its square-root amplitude \((E_+/4)^{1/2}=E_+/2\) has coefficients \(\sqrt{1/2}\),
-\(\frac12\) and \(\frac12\) on the three modes. In \eqref{eq:amplitude} this is \(a=1/\sqrt2\) and \(\rho=\frac12\), so
+each turning mode carries \(\frac14\). The square roots of the three weights are \(\sqrt{1/2}\),
+\(\frac12\), \(\frac12\). In \eqref{eq:amplitude} this is \(a=1/\sqrt2\) and \(\rho=\frac12\), so
 \(\rho/a=1/\sqrt2\), and Corollary~\ref{cor:even} gives \(Q=\frac23\) wherever the eigenvalues are nonnegative.
 \end{proof}
 
@@ -540,30 +538,29 @@ Theorem~\ref{thm:chamber} gives the exact room of the phase.
 corrections that cancel~\cite{sumino2009}. This paper offers no dynamics: Theorem~\ref{thm:gns} counts states under declared
 premises.
 
-\paragraph{What is new.} New here are the identity for every Hermitian response that respects a turn of three corners, the
-exact positive chamber with its room of \(15^\circ\) at balance, the reading of the balance as equal weights of the even
-and the turning modes with an exact finite event that produces it under declared premises, and the boundary set by leftover rotations of the
-icosahedron, with the algebraic core checked by machine.
+\paragraph{What this paper adds.} It proves the identity for every Hermitian response that respects a turn of three
+corners and finds the exact positive chamber with its room of \(15^\circ\) at balance. It reads the balance as equal weights
+of the even and the turning modes, with an exact finite event that produces it under declared premises, and it finds the
+boundary set by leftover rotations of the icosahedron. The algebraic core is checked by machine.
 
 \section{What is proved}
 
 \begin{intuition}
 A single number fitting a clean fraction invites the hope that it fixes all three. That hope assumes the quotient carries
 the three numbers. It carries one ratio, the opening of the cone, and cannot read where on the cone the arrow points, as the
-length of a clock hand says nothing about the time it shows. Whoever wants the three numbers one by one has to measure the
+length of a clock hand says nothing about the time it shows. Whoever wants the three numbers has to measure the
 angle as well. Theorems~\ref{thm:koide} and~\ref{thm:chamber} and Proposition~\ref{prop:residual} are proved, with their
 algebraic core checked in Lean. Theorem~\ref{thm:gns} is proved given its declared premises.
 \end{intuition}
 
 For every Hermitian response of three corners that respects their cyclic turn and has nonnegative eigenvalues, Koide's
-quotient is \(\frac13+\frac23(\rho/a)^2\), and \(\frac23\) is the balance of the even and the uneven part. This needs
-\(\rho\le a\) and the phase of Theorem~\ref{thm:chamber}. Read as amplitudes, the balance is equal weight on the even mode
-and the turning modes, and one declared event produces it exactly. Leftover rotations of the icosahedron either force two
-equal eigenvalues or leave every triple possible.
+quotient is \(\frac13+\frac23(\rho/a)^2\), and \(\frac23\) is the balance of the even and the uneven part. Read as
+amplitudes, the balance is equal weight on the even mode and the turning modes, and one declared event produces it exactly.
+Leftover rotations of the icosahedron either force two equal eigenvalues or leave every triple possible.
 
 An observer who reads three nonnegative characteristic numbers at the corners of a face can form \(Q\) and obtain
-\(\rho/a=\sqrt{(3Q-1)/2}\). A second observer whose instrument is turned by another angle finds other numbers and the same
-\(Q\). A value for \(\rho/a\) or \(\delta\) has to come from the dynamics of the instrument or from a measurement. On the
+\(\rho/a=\sqrt{(3Q-1)/2}\). A second observer whose response differs only in the phase \(\delta\) finds other numbers and the
+same \(Q\). A value for \(\rho/a\) or \(\delta\) has to come from the dynamics of the instrument or from a measurement. On the
 repair law the hand of a cell has three positions and steps by the turn of the gateway face, and an ordinary payment
 applies no response~\cite{ophExecutable}. \tagModel\ Whether the law records a three-dimensional register on which the turn
 acts in this way, read by the same observers and resolving its three levels, is open. The nearest reading is a table
