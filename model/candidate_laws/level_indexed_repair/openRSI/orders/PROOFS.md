@@ -2,7 +2,7 @@
 
 This file contains the complete proofs of the theorems and propositions in the [README](README.md). The definitions are given there.
 
-Contents: [Product spacetimes](#product-spacetimes) · [Heights](#heights) · [One causal set that contains all others](#one-causal-set-that-contains-all-others) · [A hyperbolic surface](#a-hyperbolic-surface) · [Flat spacetimes](#flat-spacetimes) · [Curved spacetimes](#curved-spacetimes) · [Static spacetimes](#static-spacetimes) · [Two space dimensions](#two-space-dimensions) · [Books on a contact graph](#books-on-a-contact-graph)
+Contents: [Product spacetimes](#product-spacetimes) · [Heights](#heights) · [One causal set that contains all others](#one-causal-set-that-contains-all-others) · [A hyperbolic surface](#a-hyperbolic-surface) · [Flat spacetimes](#flat-spacetimes) · [Curved spacetimes](#curved-spacetimes) · [Static spacetimes](#static-spacetimes) · [Two space dimensions](#two-space-dimensions) · [Books on a contact graph](#books-on-a-contact-graph) · [One copy at Level 0](#one-copy-at-level-0)
 
 **Notation.** The letter $d$ with a metric as index is the distance of this Riemannian metric, and $\mathrm{Ric}(g)$ is the Ricci tensor of the metric $g$. Curvature $-1$ means constant curvature $-1$. The hyperbolic space of dimension $n$ is $H^n$. A group acts *properly discontinuously* on a manifold if every compact set meets only finitely many of its images. If the action is also free, the quotient is a manifold.
 
@@ -294,6 +294,38 @@ Draw $B$ without crossings in the plane or on the surface, with piecewise smooth
 2N-3N+2\Bigl(\tfrac12N+2-12\Bigr)+12=-8 ,
 ```
 
-so its genus is $5$. By Proposition 4(ii) the incidence order of six disjoint copies of $K_5$ does not occur in the recorded order of a run on a complete sphere. Whether one copy can occur is open.
+so its genus is $5$. By Proposition 4(ii) the incidence order of six disjoint copies of $K_5$ does not occur in the recorded order of a run on a complete sphere. At Level 0 one copy occurs for every opening with at least four units per register, as the [next section](#one-copy-at-level-0) shows. Whether two to five disjoint copies can occur is open.
+
+*One book per home.* Suppose that the two books of each home are joined into one, in any way that creates no cycle. Then Proposition 4 applies with the graph $B$ whose vertices are the homes and whose edges are the sides between neighbouring homes. This graph is planar, because the homes tile a sphere: put a vertex into each home and join neighbouring homes across their common side. By (i) the order $I(K_5)$ does not occur in any run on a complete sphere if the books are read in this way.
 
 *The bounded Level 202 patch.* Its $3226$ homes form a disc that contains one corner with $5$ homes. The graph of its registers has $6452$ vertices and $9500$ contacts. It is connected, and the same attachment of discs, including one disc for the closed walk along the boundary, gives $3050$ discs. The Euler characteristic is $6452-9500+3050=2$. So the surface is a sphere, and the graph is planar. By Proposition 4(i) the order $I(G)$ of a graph $G$ that is not planar does not occur in the recorded order of a run on this patch. The [program](check.py) counts the rings in the files of the law.
+
+## One copy at Level 0
+
+**Lemma 7.** Let $A_1,\dots,A_5$ be elements of a partially ordered set, and for each two indices $i < j$ let $B_{ij}$ be an element that follows $A_i$ and $A_j$ and none of the other three. Then these fifteen elements are different and have exactly the relations of $I(K_5)$.
+
+*Proof.* Suppose that $A_i\preceq A_j$ for some $i\neq j$, and let $k$ be a third index. The element that belongs to $j$ and $k$ follows $A_j$ and hence $A_i$, a contradiction. Suppose that $B\preceq B'$ for the elements of two different pairs. Then $B'$ follows both elements of the pair of $B$, and one of them is not in the pair of $B'$, a contradiction. Suppose that $B_{ij}\preceq A_k$. Then $A_i\prec A_k$ and $A_j\prec A_k$. At least one of $i$ and $j$ differs from $k$, which contradicts the first step. $\square$
+
+The lanes of the registers alternate, beginning with lane 0. In one *half service* the registers of one lane pay, and those of the other lane receive. A register with $s$ units pays $\min(3,\max(0,s-1))$ units in its half service, each through another door ([rule](../../SPEC.md#opening-and-service)). Write $(h,l)$ for the register of home $h$ in lane $l$.
+
+**Proposition 5.** Let every working register of a complete sphere of Level 0 start with at least four units. For every placement of the sources, every choice of the first doors and every priority of the receivers, the entries of the first two half services contain fifteen entries with exactly the relations of $I(K_5)$. These entries keep exactly the same relations if every influence that can pass over one contact in each half service is counted, whether a payment is made or withheld.
+
+*Proof.* The sphere has 20 homes, five at each of its twelve corners. Exactly one home is a collector ([rule](../../RULE.md)). Let $h_1,\dots,h_5$ be the homes around a corner $c$ in cyclic order, with indices modulo five. Let $o_j$ be the neighbour of $h_j$ that does not touch $c$. The homes $h_j,h_{j+1},o_j,o_{j+1}$ have a corner in common. Let $p_j$ be the fifth home at this corner. These are fifteen different homes, and the other five are those around the corner opposite to $c$. The collector home has three corners. Choose $c$ opposite to one of them. Then the fifteen homes work. Their neighbours are as follows.
+
+| Home | Neighbours |
+|---|---|
+| $h_j$ | $h_{j-1}$, $h_{j+1}$, $o_j$ |
+| $o_j$ | $h_j$, $p_{j-1}$, $p_j$ |
+| $p_j$ | $o_j$, $o_{j+1}$ and a home $q_j$ at the corner opposite to $c$ |
+
+In the first half service every working register of lane 0 has at least four units. So it pays one unit through each door. In the second half service the same holds for lane 1, whose registers have only received. Until the second half service the books of lane 0 contain payments alone.
+
+Let $A_j$ be the first entry of $(h_j,0)$. For the pair $j-1,j+1$ let $B$ be the last receipt of $(h_j,1)$ in the first half service. It follows payments of lane 0 at $h_{j-1}$, $h_{j+1}$ and $o_j$, and the payments before them in the same books. So it follows $A_{j-1}$ and $A_{j+1}$ and none of the other three.
+
+For the pair $j,j+1$ let $B$ be the last receipt of $(p_j,0)$ in the second half service. It follows payments of $(o_j,1)$, of $(o_{j+1},1)$ and, if $q_j$ works, of $(q_j,1)$. Before its payments $(o_j,1)$ has received from lane 0 at $h_j$, $p_{j-1}$ and $p_j$, so these payments follow $A_j$ and none of the other four. In the same way those of $(o_{j+1},1)$ follow $A_{j+1}$ alone. The register $(q_j,1)$ can have received only from $p_j$ and from two homes around the corner opposite to $c$. So $B$ follows $A_j$ and $A_{j+1}$ and none of the other three.
+
+The pairs $j-1,j+1$ and the pairs $j,j+1$ are all ten pairs. Lemma 7 gives the first statement.
+
+Now count every influence that can pass over one contact in each half service, paid or withheld. Influence passes from earlier to later, so this gives again an order on the entries, and it contains the recorded one. In the first half service $(h_j,1)$ can be influenced only from lane 0 at its three neighbours. In the second one $(p_j,0)$ can be influenced only from $(o_j,1)$, $(o_{j+1},1)$ and $(q_j,1)$, and these only from the registers named above. So each $B$ follows the same two of the five also in this larger order, and Lemma 7 applies to it. $\square$
+
+At higher levels this construction is not available, because $h_j$, $h_{j+1}$, $o_j$ and $o_{j+1}$ then meet at a corner with six homes. The [program](occurrence.py) checks the proposition on ten openings and lists fifteen entries for runs of Levels 1 to 3.

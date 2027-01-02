@@ -4,7 +4,7 @@
 
 Several observers compare their books and agree on an order of events: which event could influence which. The order contains no durations and no distances. Is there a spacetime in which exactly these influences are possible? Yes, for every countable order in which only finitely many events lie between any two events. Does the order single out one spacetime as the description of these events? No. One fixed spacetime carries all these orders as parts. It can be chosen flat, in every dimension from 2+1 on. There is also one metric on $\mathbb R^4$ that carries all of them and satisfies the dominant and the strong energy condition. So the order alone does not select a geometry.
 
-Some orders exclude some classes of spacetimes. Take five events without any relation among them, and for each two of the five one further event that follows exactly these two. These are 15 events with 20 relations. No globally hyperbolic spacetime of dimension 2+1 whose Cauchy surfaces are planes contains 15 events with exactly these relations. Flat spacetime of dimension 3+1 does. So does a flat spacetime of dimension 2+1 in which space has infinitely many handles.
+Some orders exclude some classes of spacetimes. Take five events without any relation among them, and for each two of the five one further event that follows exactly these two. These are 15 events with 20 relations. No globally hyperbolic spacetime of dimension 2+1 whose Cauchy surfaces are planes contains 15 events with exactly these relations. Flat spacetime of dimension 3+1 does. So does a flat spacetime of dimension 2+1 in which space has infinitely many handles. Fifteen such entries [occur in the books of level-indexed repair](#fifteen-entries-that-fit-into-no-plane-and-no-sphere) on complete spheres of Levels 0 to 3, if each register counts as one observer.
 
 The theorems concern the possible influences alone. They do not treat durations, clock readings or a uniform density of the events. The complete proofs are in [PROOFS.md](PROOFS.md).
 
@@ -84,7 +84,7 @@ For every $\Lambda < 0$ this spacetime violates the strong energy condition.
 
 **Proposition 3.** Let $n\ge3$, let $V$ and $A$ be positive smooth functions on an open interval $J$, and let $F$ be a Riemannian manifold of dimension $n-1$ with constant curvature $-1$. If the metric $-V(y)^2dt^2+dy^2+A(y)^2h_F$, where $h_F$ is the metric of $F$, on $\mathbb R\times J\times F$ is globally hyperbolic, then it violates the weak energy condition for every $\Lambda\ge0$.
 
-The metric of Proposition 2 has this form. Lemmas 1 to 6, Proposition 1 and Proposition 4 are in [PROOFS.md](PROOFS.md).
+The metric of Proposition 2 has this form. Lemmas 1 to 7 and Propositions 1, 4 and 5 are in [PROOFS.md](PROOFS.md).
 
 ## How the proofs work
 
@@ -110,15 +110,15 @@ Theorem 4.2 of the synthesis paper [Observers are all you need](../../../../../p
 
 ## What it says about level-indexed repair
 
-No measurement on the law enters this note. One statement uses the contact graph of its registers.
+The theorems above use no run of the law. In this section one statement uses the contact graph of its registers. The next section uses the books of runs.
 
 **The order on the law is a finite causal set.** Take the entries in the books of a finite settled run of the [reference law](../../SPEC.md) as events. Each register keeps one book. Each entry follows the preceding entry in the same book, and each receipt follows the issue of the same payment ([the causal order on the law](../../DETAILS.md#three-different-orderings)). Each of these relations points from an earlier step of the run to a later one. So there are no cycles, and the transitive closure is an order on finitely many events, a finite causal set. It is the order of recorded influence. With the same opening, links, first lane, receiver priorities and interventions it is [the same for every permissible order of independent senders and receivers](../../LOCAL_HISTORY.md). The delivery of a page can be added as an event. It follows the sealing of this page and the contact that carries it, and it precedes the next entry of the receiving book. The same reason shows that the result is a finite causal set.
 
 **What applies to it.** Theorems 1(i), 2 and 3(iii) and Proposition 2 apply to this order without any further premise. The order of payments and pages of every finite run has a strict embedding into the flat spacetime $C/\Gamma$ of each dimension from 2+1 on, and into the curved spacetime of Theorem 2. The entries of one book are a chain. In each of these reconstructions successive entries are joined by timelike curves, so each book lies on a timelike curve with finitely many corners. This is a property of the construction. The places and times in these embeddings also come from it. No observer has measured them, and the same order has embeddings into spacetimes with different dimension and curvature.
 
-**What the order of a run could exclude.** Assume that the recorded relations are exactly the causal relations among the entries. This is an additional premise, because a withheld payment can influence a later entry and leaves none itself. If 15 entries then have exactly the relations of $I(K_5)$, Theorem 3(i) excludes every reconstruction by a globally hyperbolic spacetime of dimension 2+1 whose Cauchy surfaces are planes or spheres. This holds for every choice of clocks and densities. A group of observers that knows only a part of the order can miss a relation, and a missing comparison is no proof that no influence was possible.
+**What the order of a run could exclude.** Assume that the recorded relations are exactly the causal relations among the entries. This is an additional premise, because a withheld payment can influence a later entry and leaves none itself. If 15 entries then have exactly the relations of $I(K_5)$, as in the [next section](#fifteen-entries-that-fit-into-no-plane-and-no-sphere), Theorem 3(i) excludes every reconstruction by a globally hyperbolic spacetime of dimension 2+1 whose Cauchy surfaces are planes or spheres. This holds for every choice of clocks and densities. A group of observers that knows only a part of the order can miss a relation, and a missing comparison is no proof that no influence was possible.
 
-**What the contact graph decides beforehand.** Recorded influence moves along contacts between registers. On the bounded Level 202 patch the contact graph of the registers is planar, and the argument of Lemma 6 shows that $I(K_5)$ cannot occur. Its absence there says nothing about a dimension of spacetime. On a complete sphere of any level the contact graph lies on a closed surface of genus five, and the incidence order of six disjoint copies of $K_5$ cannot occur. Both statements follow from [Proposition 4](PROOFS.md#books-on-a-contact-graph).
+**What the contact graph decides beforehand.** Recorded influence moves along contacts between registers. On the bounded Level 202 patch the contact graph of the registers is planar, and the argument of Lemma 6 shows that $I(K_5)$ cannot occur. Its absence there says nothing about a dimension of spacetime. On a complete sphere of any level the contact graph lies on a closed surface of genus five, and the incidence order of six disjoint copies of $K_5$ cannot occur. At Levels 0 to 3 one copy occurs in the runs of the next section. The two exclusions follow from [Proposition 4](PROOFS.md#books-on-a-contact-graph).
 
 **What is needed before a geometry can be called measured.** The order leaves all durations and distances free. At least two kinds of readings have to be added.
 
@@ -127,15 +127,58 @@ No measurement on the law enters this note. One statement uses the contact graph
 
 A count of events can replace a volume only under a premise on their density. The note [Can the recorded order supply a time scale?](../community/ORDER.md) tests independent uniform sampling on complete spheres of the law at two levels for two static models of space, and finds that no duration makes both of its counts typical.
 
+## Fifteen entries that fit into no plane and no sphere
+
+**What the registers record.** Each home has two registers, one in each of two lanes, and each register keeps its own book. The lanes alternate. In one *half service* the registers of one lane pay and those of the other lane receive. The number of a half service is an index of the computation, and no register records it. In the runs below, all on complete spheres, the recorded order contains fifteen entries with exactly the 20 relations of $I(K_5)$.
+
+**An example.** Level 0 is the smallest complete sphere and has 20 homes. Take the default opening with the seed 1486, which selects the first door of each register, and the ordinary priority. Let $A_1,\dots,A_5$ be the first entries of the registers 0, 2, 4, 6 and 8. They are payments issued at the five homes around one corner. For each two of them there is a receipt that follows these two and none of the other three.
+
+| Follows exactly | Register | Entry of its book | Receipt from |
+|---|---|---|---|
+| $A_1,A_2$ | 14 | 5 | 13 |
+| $A_1,A_3$ | 18 | 5 | 17 |
+| $A_1,A_4$ | 3 | 2 | 6 |
+| $A_1,A_5$ | 5 | 2 | 8 |
+| $A_2,A_3$ | 1 | 2 | 4 |
+| $A_2,A_4$ | 22 | 5 | 21 |
+| $A_2,A_5$ | 7 | 2 | 8 |
+| $A_3,A_4$ | 9 | 2 | 6 |
+| $A_3,A_5$ | 26 | 5 | 25 |
+| $A_4,A_5$ | 32 | 5 | 25 |
+
+The fifteen entries and all entries before them are 78 entries in 20 books. Whoever compares the beginnings of these 20 books finds the 20 relations and no other relation among the fifteen.
+
+**Level 0, by proof.** Let every working register start with at least four units, as in the default opening. For every placement of the sources, every choice of the first doors and every priority of the receivers, the entries of the first two half services contain such a fifteen ([Proposition 5](PROOFS.md#one-copy-at-level-0)). The reason is that every working register then pays one unit through each of its three doors at its first visit. So at Level 0 the contacts and the grants decide the result before the run.
+
+**Levels 1 to 3, by evaluation.** Such entries also occur in the following runs with the default placement and default grants.
+
+| Complete sphere | Seed and priority | Entries lie in the first |
+|---|---|---|
+| Level 1, 80 homes | 1486, ordinary and reversed | 5 half services |
+| Level 2, 320 homes | 1486, ordinary | 9 half services |
+| Level 2, 320 homes | 1477, ordinary | 10 half services |
+| Level 3, 1,280 homes | 1486, ordinary | 21 half services |
+
+The [program](occurrence.py) lists the entries. Later entries do not change the relations among earlier ones, so the finding holds for the settled run as well. A proof for every level is missing.
+
+**What this excludes.** Assume that the recorded relations among the fifteen entries are exactly the causal relations among them. Then Theorem 3(i) applies. No globally hyperbolic spacetime of dimension 2+1 whose space is a plane or a sphere, or any other open part of a sphere, contains the entries of these runs with their relations. This holds for every choice of clocks and densities.
+
+A weaker premise is enough. Suppose that every recorded influence is a causal relation, and that an influence passes over at most one contact in each half service. In the law [a receiver uses only its own state and what its neighbours paid or withheld in that service](../../LOCAL_HISTORY.md). For all listed runs, and for Proposition 5, the fifteen entries keep exactly their 20 relations if every influence that is possible in this sense is counted. So a withheld payment adds no relation among them. This second premise uses the numbers of the half services, which the books do not contain.
+
+**What this leaves open.** The result does not choose between 2+1 and 3+1 dimensions. The flat spacetimes of Theorem 1(i) contain the whole order of each run in both dimensions, and by Theorem 3(iii) so does a flat spacetime of dimension 2+1 on every connected surface of infinite genus. The result contains no duration and no distance. The pattern comes from the way the registers are connected. By Proposition 4(i) it can occur only because their contact graph is not planar. It is no measurement of the dimension of space by clocks, ranges or signals.
+
+**Registers as separate observers.** The result concerns registers that count as separate observers, as in the [rule](../../RULE.md), which gives a home two independent registers. Suppose that the two books of each home are joined into one, in any way that creates no cycle. Then all contacts join neighbouring homes. The homes tile a sphere, so this contact graph is planar, and by [Proposition 4(i)](PROOFS.md#books-on-a-contact-graph) no fifteen entries of any run on a complete sphere have exactly the relations of $I(K_5)$. In the example above the fifteen entries then have 25 relations, if in each half service the payments of a home precede its receipts.
+
 ## What is open
 
 1. Does every finite causal set have an embedding into a static, globally hyperbolic spacetime of dimension 3+1 that satisfies the dominant energy condition with $\Lambda=0$? Proposition 3 excludes the simplest form of the metric. For a metric $-dt^2+h$ this asks, for each finite causal set, for a complete manifold of dimension three with nonnegative Ricci curvature whose distances realize it. Such manifolds cannot approximate arbitrarily well the distances in a graph in which three edges meet, since their limits have no branching geodesics ([Deng 2025](https://doi.org/10.2140/gt.2025.29.1037)). The excess estimate of [Abresch and Gromoll (1990)](https://doi.org/10.1090/S0894-0347-1990-1030656-6) makes this quantitative.
 2. Does Theorem 1(ii) hold without the assumption on $P$ or $M$ in its second sentence?
 3. Which causal sets have embeddings with uniform density? The theorems here do not help with this question, because their embeddings ignore the density.
-4. Does $I(K_5)$ occur in the recorded order of a run of level-indexed repair on a complete sphere?
 
 ## Check
 
 Run `python3 -IBS check.py`. The [program](check.py) decides in exact arithmetic all 105 pairs of the 15 events of $I(K_5)$ on the hyperbolic surface. It does so by the bounds of Lemma 4 and Proposition 1 and computes no distances on the surface independently. It also tests the worked example, random orders, the gluing of orders, the bounds on distances, the crossings of $K_5$ in the plane, the curvature formulas and the contact graphs of the law. The patch needs the file of the Level 202 opening in the folder of the law, and the program says so if the file is missing. Three controls must fail: the times $s_p$ without the correction, the upper bound of Lemma 4 with $\ell_3/100$ in place of $\ell_3$, and the cosmological constant $\Lambda=-5$ for $n=3$. The program does not test Theorem 1(ii), Lemma 5, the infinite part of the constructions or the topology in Theorem 3.
+
+Run `python3 -IBS occurrence.py`. The [program](occurrence.py) settles complete spheres of Level 0 and Level 1 with the unchanged Python reference of the law, which needs numpy, and builds the order from the signed books alone. It decides all 210 ordered pairs of each list of fifteen entries, for the entries of Proposition 5 on ten openings of Level 0 and for the listed runs of Levels 0 to 3. At Levels 2 and 3 it evaluates the first half services with a second, plain version of the service, which gives the same books as the reference at Levels 0 and 1. With `--settle-2` the reference also settles Level 2. Three controls must fail: one receipt taken one entry earlier, the same positions in the run with reversed priority, and one book per home.
 
 The proofs were checked by independent readings with AI tools. Review by people is still to come.
