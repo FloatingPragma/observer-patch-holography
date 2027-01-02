@@ -68,6 +68,11 @@ def test_feedback_and_geometry():
         run_path(str(FORKS / "comparison" / script))["check"]()
 
 
+def test_two_local_frames():
+    for script in ("frames.py", "colours.py", "memory.py"):
+        run_path(str(FORKS / "comparison" / script))["check"]()
+
+
 def test_transfer_and_sequential_reports():
     for script in ("cross.py", "next.py", "history.py"):
         run_path(str(FORKS / "comparison" / script))["check"]()
