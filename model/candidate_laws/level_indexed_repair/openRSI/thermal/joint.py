@@ -4,22 +4,23 @@ from fractions import Fraction as Q
 from itertools import product
 
 
-def hard(q):
+def hard(q, probes=1):
     # Signed residues of possible cycles. The largest selected power wins.
-    n, N = q + 1, 2 ** (q + 1)
-    nodes = [2**j for j in range(q)]
+    edges = q * probes
+    n, N = q + 1, 2 ** (edges + 1)
+    nodes = [2**j for j in range(edges)]
     assert sum(nodes) < N // 2 and all(sum(nodes[:i]) < v for i, v in enumerate(nodes))
-    if q <= 9:
+    if edges <= 9:
         assert all(
             sum(v * s for v, s in zip(nodes, signs, strict=True)) % N
-            for signs in product((-1, 0, 1), repeat=q)
+            for signs in product((-1, 0, 1), repeat=edges)
             if any(signs)
         )
     D = (N // 2) ** (q - 1)
-    delta = Q(1, 16 * q * n * D * N)
+    delta = Q(1, 16 * edges * n * D * N)
     eps = (delta / 4) ** (2 * q) / (16 * q * D)
     cap = eps * (4 / delta) ** (2 * q)
-    assert q * delta < Q(6, N)
+    assert edges * delta < Q(6, N)
     assert D * (eps + (q - 1) * delta + cap) < Q(1, q)
     # A q-edge forest cannot fit into q vertices.
     assert n > q and 2 * eps < 1
@@ -90,6 +91,8 @@ def cross():
 def check():
     for q in (*range(1, 15), 38):
         hard(q)
+    for q, probes in ((1, 256), (2, 4), (3, 3), (7, 5)):
+        hard(q, probes)
     kernel()
     cross()
     print("Complex phases, reverse cross terms, bandwidth and forest controls passed.")

@@ -20,6 +20,8 @@
 
 **Must 40 know the relative durations at 10?** [A uniform lottery over eight flips](phase_marks/SAMPLING.md) suffices for a conditional energy test with uniform stops within each flip. A second lottery handles timing biases under interval-mean energy ceilings.
 
+**How many levels fit a shorter observation interval?** [The thermal comparison](thermal/CROSSOVER.md) gives a sharp change near twice the logarithm of the sample count. At the transition [the error budget](thermal/RESOLUTION.md) affects even the leading fraction.
+
 **How much can a repeat measurement add?** [One Hamiltonian for many probes](thermal/JOINT.md) gives an exact finite test for PC-008733. At 10 all pair correlations on a 20-position cycle need only seven levels. [An immediate repeat and a delayed retest](thermal/REPEAT.md) can certify twenty.
 
 **Can observers date events just by who paid them?** [Two opposed orders](phase_marks/CATCH_UP.md) constrain the clocks even with unequal flights. [A registration delay](phase_marks/REGISTRATION.md) defeats a proposed time bound if only flights repeat. Two units at 10 give a separate test of the time bound.

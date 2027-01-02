@@ -1,5 +1,7 @@
 # How much memory does a thermal record require?
 
+**What if the observation window shrinks?** For n dates [the minimum dimension](CROSSOVER.md) goes from about half of n to n plus one as the ratio of inverse temperature to duration increases through a specific window. [The exact limit](CRITICAL.md) and [its dependence on precision](RESOLUTION.md) describe that window. Run `python3 -IBS crossover.py` and `python3 -IBS critical.py`.
+
 **Several probes or a later retest?** [A joint criterion](JOINT.md) gives an exact fit on equally spaced dates and a sharp scalar worst case for complex correlations. [Repeat measurements at 10](REPEAT.md) distinguish two descriptions that fit every score pair. Run `python3 -IBS joint.py` and `python3 -IBS repeat.py` here.
 
 **2a · [Physics Commons PC-008733](https://openrsi.foundation/openrsi-physics/commons/p/PC-008733/) · finite partial results.** An observer measures the two quadratures of one stationary autocorrelation on a finite set of dates. A proposed closed thermal description has a time-independent Hamiltonian H in dimension d, a Gibbs preparation $\rho=e^{-\beta H}/Z$ at fixed $0<\beta<\infty$ and one Hermitian observable A. Subtract the mean and divide by the standard deviation. Then

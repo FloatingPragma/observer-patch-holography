@@ -38,7 +38,7 @@ Write $R=\exp(\beta(E_{\max}-E_{\min}))$. In the energy basis the squared norms 
 $$
  \bar K\preceq R K,\qquad K\preceq R\bar K .
 $$
-For a measured matrix M within operator norm $\epsilon$ of K and any fixed unit vector c,
+For a measured Hermitian matrix M within operator norm $\epsilon$ of K and any fixed unit vector c,
 $$
  R(c^*Mc+\epsilon)\ \ge\ c^*\bar M c-\epsilon .
 $$
@@ -62,7 +62,7 @@ $$
 $$
 The ground row gives M. The other rows give precisely the conjugated reverse term. It is positive semidefinite, block Toeplitz and has norm at most $e^{-2\pi Ls}\|M\|$. Its kernel contains the conjugate of the kernel of M. This proves the approximation statement with $M=K$. For any real combination with column v, the squared operator norm is $\|v\|^2/p_0$ and the variance is at least $\|v\|^2$. Since $p_0\ge1/(1+r e^{-2\pi Ls})$, the simultaneous range assertion follows.
 
-**3. Remove the error exactly.** Suppose test 3 holds. Work in the real vector space of Hermitian block Toeplitz matrices annihilating $\ker K$. A sufficiently small closed ball there about K is positive on its range and has the same kernel throughout. Use a ball within the continuity neighborhood of step 1. The reverse term belongs to this same space by test 3. For sufficiently large L the continuous map
+**3. Remove the error exactly.** Suppose test 3 holds. Work in the real vector space of Hermitian block Toeplitz matrices annihilating $\ker K$. A sufficiently small closed ball there about K is positive on its range and has the same kernel throughout. Every sublist of Gram columns keeps its rank because the kernel is fixed. Use a ball within the continuity neighborhood of step 1. The reverse term belongs to this same space by test 3. For sufficiently large L the continuous map
 $$
  M\longmapsto K-E_L(M)
 $$
@@ -76,7 +76,7 @@ $$
 $$
 By factoring out $\sqrt M$, P is positive semidefinite of rank $mn-1$ with kernel spanned by $y=M^{-1}d$. Its columns on the first $n-1$ dates are independent. Otherwise y would have last block zero. Shifting y one block later to z then gives $z^*Mz=y^*My$ by the block structure and $z^*My=z^*d=y^*d=y^*My$. Positive definiteness implies $z=y$, impossible for a nonzero column shifted with zero fill.
 
-Apply step 1 to P in a continuously varying basis of its range, obtained by orthonormalizing a fixed independent column sublist. The shift's domain has constant dimension by the preceding paragraph. Supply $a dd^*$ by adding to probe b a diagonal part $\sqrt a\,d_{0b}$ times the same centered diagonal operator of unit thermal variance. Two levels of positive probability suffice. Cross terms with the other entries vanish. The result is M plus the continuous, uniformly small reverse term of P. Apply step 3 in the **original** full space of Hermitian block Toeplitz matrices. No kernel condition on P is needed. There are $mn-1$ excited levels and one ground. The diagonal operator need not have small norm.
+Apply step 1 to P in a continuously varying basis of its range, obtained by orthonormalizing a fixed independent column sublist. The shift's domain has constant dimension by the preceding paragraph. Supply $a dd^*$ by adding to probe b a diagonal part $\sqrt a\,d_{0b}$ times the same centered diagonal operator of unit thermal variance. Two levels of positive probability suffice. Cross terms with the other entries vanish because those entries connect only the ground and excited subspaces. The result is M plus the continuous, uniformly small reverse term of P. Apply step 3 in the **original** full space of Hermitian block Toeplitz matrices. No kernel condition on P is needed. There are $mn-1$ excited levels and one ground. The diagonal operator need not have small norm.
 
 ## A sharp scalar lower bound with tolerance
 
@@ -93,7 +93,12 @@ of $1/q$.
 
 Select one unordered energy edge per arc, orienting it to give a phase there. No edge serves twice. Any simple cycle requires a signed sum of distinct powers of two to vanish modulo N up to angular error at most $q\delta$. The largest power dominates the sum of all smaller ones. The absolute sum is below N and a nonzero residue is at least $2\pi/N$ away, larger than the error. Hence the q edges form a forest and require at least $q+1=n$ vertices. Mix the boundary record with a fraction in $(0,\epsilon_*/2]$ of the identity. These **positive definite** examples need n levels even with an additional error $\epsilon_*/2$. For n = 1 a single nonzero centered observable requires two levels.
 
-Using disjoint powers of two for m independent scalar blocks gives a lower bound $m(n-1)+1$ for a common Hamiltonian. Replace q by $m(n-1)$ in N and take the smallest required tolerance for the individual blocks, using their actual node separations. The same forest argument uses all selected edges. The exact worst case for multiple probes is left open.
+Using disjoint powers of two for m independent scalar blocks gives a lower bound $m(n-1)+1$ for a common Hamiltonian. For $n\ge2$ write $q=n-1$ and $Q=mq$. Take
+$$
+ N=2^{Q+1},\quad D=(N/2)^{q-1},\quad
+ \delta=1/(16QnDN),\quad \epsilon_*=(\delta/4)^{2q}/(16qD).
+$$
+Each block gets q of the Q distinct powers. Its polynomial bounds use q and the common separation $4/N$. The angular errors around a cycle add across **all** blocks. Now $Q\delta<2\pi/N$ as required. The block diagonal target mixes each block with the identity as above. The exact worst case for multiple probes is left open.
 
 For one probe, the identity record and the [cold lower bound](VISIBILITY.md#the-finite-comparison-at-177-dates) give the stated $n+1$ worst case at visibility above one half. The threshold there uses the full span of the n dates. These are bounds on dimension for specified readings. Neither a horizon area nor a temperature is inferred from them.
 
