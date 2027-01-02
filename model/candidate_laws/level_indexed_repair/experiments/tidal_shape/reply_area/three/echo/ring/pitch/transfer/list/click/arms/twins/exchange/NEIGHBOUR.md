@@ -1,6 +1,6 @@
 # A report at 38 predicts five later counts at 23
 
-**2a and 2b · Level-indexed repair v0.1, bounded Level 202, seed 1486.** Observer 38 takes the same 242 payment steps in every active trial. Registering with neighbour 21 leaves the whole journal the same. With neighbour 23, a report predicts another **36 receipts later** and five counts that 23 can check. This matters because two ways of preparing those identical payments put a proposed duration ratio on opposite sides of **6/13**.
+**2a and 2b · Level-indexed repair v0.1, bounded Level 202, seed 1486.** Observer 38 takes the same 242 payment steps in every active trial. Registering with neighbour 21 leaves the whole journal the same. With neighbour 23 and an active probe at 8, a report predicts another **36 receipts later** and five counts that 23 can check. This matters because two ways of preparing those identical payments put a proposed duration ratio on opposite sides of **6/13**.
 
 [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=which-neighbour) · [Reader and acquisition](neighbour.py) · [Reports and new signed books](neighbour.json.gz) · [Original preparation](QUESTION.md)
 
@@ -18,7 +18,7 @@ For example, 38 reads **61 on receipt 30**. The next excess will be **133 on rec
 | $2m+81$ | 141 | 92 |
 | $2m+89$ | 149 | 98 |
 
-For any other $m$ add $4(m-30)/3$ to each predicted count. No worker's grant date enters the reader.
+For any other $m$ add $4(m-30)/3$ to each predicted count. No worker's grant date enters the reader. The probe setting matters. With no purchase at 8, the fourth count increases by one. With wait 59 the second decreases by one. Observer 38 cannot tell those cases apart at the first excess. The [registered controls and nine-schedule test](PHASE_CLOCK.md) give the first distinguishing reports and a bound that allows unequal cycles at 38.
 
 ## The same history can require two different ratios
 
@@ -58,7 +58,7 @@ At $e=0.001$ this still exceeds 0.81 turns in every active trial. This stronger 
 ## What changed in the experiment
 
 * On 112 existing active settings we compared three registrations on copies. The original monitors are 40 and 19. The others are 38 with 21 or with 23. All eight signed books agree across registrations. The reader stores 38's reports and a digest of each expanded journal including the opening. With the original monitors or with 21, each registration gives a single digest on the whole panel.
-* The first 112 settings suggested the excess rule. These shifts reuse a repeating payment pattern. They are related tests of the rule across schedules. We predicted the excesses, five later counts and paired ratio split before running **96 new settings** at shifts 2, 6, 7, 11, 10 and 14. Both routes, commands, priorities and probe choices passed. The 128 paired comparisons include 64 on the original shifts and 64 on the new ones, with overlaps. The three forecast new shift pairs account for 48. The additional 6→10 comparison also passed. All registrations were repeated in both traversals.
+* The first 112 settings suggested the excess rule. These shifts reuse a repeating payment pattern. They are related tests of the rule across schedules. We predicted the excesses, five later counts and paired ratio split before running **96 new settings** at shifts 2, 6, 7, 11, 10 and 14. Both routes, commands, priorities and probe choices passed. The 128 within-panel comparisons include 64 on the original shifts and 64 on the new ones, with overlaps. The three forecast new shift pairs account for 48. The additional 6→10 comparison also passed. Including 11→15 across panels gives 144 comparisons on these shifts. The follow-up checks every available pair, with the same formula. All registrations were repeated in both traversals.
 * Without the unit at 8, the middle count 92 becomes 93 in all 56 original controls. The strict separation disappears. The single-history differences become 8, 7 and 8.
 * **A narrower repair to the timing assignment.** Hold the worker shift fixed and change only the probe from 68 to 69. In the direct hold at shift zero, ordinary priority, [the previous assignment](EIGHT.md) gives 21 different durations between identical entries 131 and 133, five versus thirteen at $d=1$. In the revised test 19 dates a third reply on three successive turns eight units later. Relay 8 does likewise when paying 19, counting incoming tickets. After issuing through doors 1, 2, 0 together, 8 also delays issues through doors 1 and 2 in the next intake by eight. Each uses its own past. For both tested delays the six other books and every dated contact from them to 8 or back now match across each of 104 probe pairs. Thus one can reuse the same four worker date assignments within each pair. Changing the worker shift still gives the contradiction above.
 

@@ -1,6 +1,6 @@
 # One more receipt changes the question that 19 can answer
 
-**2a and 2b · Level-indexed repair v0.1, bounded Level 202, seed 1486.** Observer 19 can tell which of two routes the initial unit took. Changing a relative phase leaves **19's entire local book** unchanged for either route when relay 8 waits 69 receipts. With a wait of 68, the same observer reads both the route and the phase change. Both probes cost one unit. The route reading agrees on each individual trial, so the comparison needs no fair source.
+**2a and 2b · Level-indexed repair v0.1, bounded Level 202, seed 1486.** Observer 19 can tell which of two routes the initial unit took. Changing a relative phase leaves **19's entire local book** unchanged for either route when relay 8 waits 69 receipts. With a wait of 68, 19 reads the phase at receipt 44 and the route at 49 in the example. Together they identify the command. Both probes cost one unit. The route reading agrees on each individual trial, so the comparison needs no fair source.
 
 [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=one-more-receipt) · [First runs](question.json.gz) · [Follow-up and controls](follow_question.json.gz) · [Acquisition and checks](question.py)
 
@@ -22,7 +22,7 @@ With wait 68, a gap of two and an increase of one mean **direct, switch**. Compa
 
 ## What changed at the source?
 
-Use the [switch opening](SWITCH.md#a-trial-with-no-change-of-starting-doors) 01100010 in order 19, 8, 21, 38, 23, 10, 3, 40. Each has one unit except 10, initially empty. Add a single unit at 10 or at 3. In the second case 3 pays 10. Give 19 another 600 units, then give 40 another 600 after 19's first three issues.
+Use the [switch opening](SWITCH.md#a-trial-with-no-change-of-starting-doors) 01100010 in order 19, 8, 21, 38, 23, 10, 3, 40. Each has one unit except 10, initially empty. Add a single unit at 10 or at 3. In the second case 3 pays 10. That payment counts as 10's first receipt. Give 19 another 600 units, then give 40 another 600 after 19's first three issues.
 
 Read the gap on 10's own receipts from paying 23 to paying 3. Each destination recurs after three receipts in the four intervals checked. A gap of three means alignment modulo the cycle, a gap of one means a shift of one third. On receipt 18 the last complete gap is one for the direct route and three for the other.
 
@@ -52,7 +52,7 @@ With wait 68, conditioning on the extra gap can change the odds. Given the comma
 
 The first schedule came from inspecting a simplified calculation. Shift the workers' purchase thresholds and the second gap check by 3s receipts, keeping the initial gap check at 18. We forecast that the relay threshold shifts by 6s, sponsor receipt numbers and reports by 2s, and turn numbers by 4s. Stopped capacity then falls by 10s. The first 48 native trials used explicit relay thresholds 131 + 6s and 132 + 6s for s = 0, 4, 13. The prediction preceded the shifted runs.
 
-We then identified the three groups at 8. Using that local trigger reproduced all 48 trials. Predictions using the trigger also passed on new shifts 1, 5, 9 and 15. In total **112 active histories, 112 controls and 448 stopped purchases** passed under both service traversals and both receipt priorities. Replays of the first 48 are counted once. These are related schedules at one opening.
+We then identified the three groups at 8. Using that local trigger reproduced all 48 trials. Predictions using the trigger also passed on new shifts 1, 5, 9 and 15. In total **112 active histories, 112 controls and 448 stopped purchases** passed under both service traversals and both receipt priorities. Replays of the first 48 are counted once. These are related schedules at one opening. The [recount](phase_clock.py) finds 84 distinct sets of eight payment books among the 112 active settings, 36 among the first 48, and 196 among all 224. When 10's gap is three, both probe thresholds fall in the same intake. [Reading 38 with 23](PHASE_CLOCK.md) gives a phase test even with no probe at 8.
 
 * **No purchase at 8.** All four complete books at 19 agree through 160 turns at each schedule and priority.
 * **Wait 59.** The early date ceases to distinguish the phase. The next report singles out the direct hold, leaving three possible full books.

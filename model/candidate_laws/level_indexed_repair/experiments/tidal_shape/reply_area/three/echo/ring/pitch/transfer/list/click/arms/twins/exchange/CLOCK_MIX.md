@@ -1,6 +1,6 @@
 # Can one clock per observer explain both directions?
 
-**2a and 2b · Bounded Level 202, seed 1486.** Let 19 and 40 choose independently how much to count each kind of payment. Each keeps the same clock when sending and receiving. On **all 256 histories** the range of total delivery times in at least one comparison exceeds **1% of the receiver's interval** from its first to last notice. This is a lower bound for these clocks. Waiting can explain the variation with fixed flight times.
+**2a and 2b · Bounded Level 202, seed 1486.** Let 19 and 40 choose independently how much to count each kind of payment. Each keeps the same clock when sending and receiving. On **all 256 histories** the range of total delivery times in at least one comparison exceeds **1% of the receiver's interval** from its first to last notice. This is a lower bound for these clocks. The timing comparison allows fixed flight times with variable waits or uneven turns. The records alone do not separate these.
 
 [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=two-weights) · [Exact checks](clock_mix.py) · [Issue windows](MIDDLE.md) · [Preparation](LIMIT.md) · [Books](limit.json.gz)
 
@@ -41,10 +41,10 @@ Consequently the larger discrepancy is at least
 
     max((2/33) L, 1/79 − (49/3160) L) ≥ 80/7937 > 1/100.
 
-Choosing clocks anew on reversal would lose this conclusion. The thresholds and directions were selected retrospectively. This excludes a constant total delay with fixed additive clocks on the tested histories. Clocks whose increments depend on earlier records remain possible.
+Choosing clocks anew on reversal would lose this conclusion. The thresholds and directions were selected retrospectively. This excludes a constant total delay with fixed additive clocks on the tested histories. Counting receipts alone, with the actual reported count, passes in one direction per trial on thresholds 70 through 110. Clocks whose increments depend on earlier records remain possible.
 
 ## If receipts can fall anywhere between issues
 
-There is a separate check on the [four thresholds](MIDDLE.md#which-reports-matter). Suppose only successive working issues are equally spaced on each sponsor's clock. The unknown position of each receipt between two such issues can move the delay range by at most the spread of those positions. With strict order this spread is less than one turn on a finite book. The original one-turn bound therefore still excludes constant delivery, with no uniform positive margin from strict order alone. If **every** issue is equally spaced, the receipt lies between issue three and the next issue one. The spread is at most one third of a turn, leaving at least two thirds of a receiver turn.
+There is a separate check on the [four thresholds](MIDDLE.md#which-reports-matter). Suppose only successive working issues are equally spaced on each sponsor's clock. The unknown position of each receipt between two such issues can move the delay range by at most the spread of those positions. With strict order this spread is less than one turn on a finite book. The original one-turn bound therefore still excludes constant delivery, with no uniform positive margin from strict order alone. With actual reports, 96 histories have a two-turn lower bound on a triple before allowing this freedom, leaving more than one turn in those histories. See the [recount](phase_clock.py). If **every** issue is equally spaced, the receipt lies between issue three and the next issue one. The spread is at most one third of a turn, leaving at least two thirds of a receiver turn.
 
 Run `python3 -IBS clock_mix.py` and `python3 -IBS middle.py` here.

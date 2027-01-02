@@ -15,7 +15,7 @@ NEW = (2, 6, 7, 11, 10, 14)
 DIGEST = "0b0a4637caec97cedfd98050216aa54e94bf93246344067e0a7abcd729669546"
 
 
-def acquire():
+def acquire(cases=None):
     A = run_path(str(HERE / "acquire.py"))["A"]
     settings = {
         (p, h): A["R"]["SWAP"](A["R"]["A"]["apparatus"](p), *pair)
@@ -51,7 +51,7 @@ def acquire():
         pay = {y: 600}
 
         previous = {}
-        pulse = None
+        pulse = None if n else 0
         for i in range(2, 321):
             fund(r, pay, limit=1, reverse=rev)
             pay = {}
@@ -83,7 +83,7 @@ def acquire():
         assert all(r.funding_log[int(idx[u]), j] == (g,) for u, j, g in log)
         pages = list(r.journal(int(idx[38])))
         assert not any("grantsSincePrevious" in e for e in pages)
-        assert len(pages) == 243
+        assert len(pages) == 1 + len(bytes.fromhex(raw[3]))
         return (
             log,
             raw,
@@ -98,9 +98,11 @@ def acquire():
     from itertools import product
 
     old = Q["records"]()
-    for k in [k for k in old if k[-1] in (131, 132)] + list(
-        product((False, True), NEW, (0, 1), (0, 1), (131, 132))
-    ):
+    if cases is None:
+        cases = [k for k in old if k[-1] in (131, 132)] + list(
+            product((False, True), NEW, (0, 1), (0, 1), (131, 132))
+        )
+    for k in cases:
         row = old.get(k, k)
         results = []
         expected = None
