@@ -116,6 +116,7 @@ def capture():
             )
             rows = []
             first_cuts = None
+            extensions = []
             for first, other in ((F, G), (G, F)):
                 b = reserve(base, Counter(fill) + Counter([F, G, F, G]))
                 blocks = []
@@ -145,6 +146,26 @@ def capture():
                         [b.words(u).tobytes().hex() for u in (A, B, R)],
                     ]
                 )
+                # Keep the archived cut. Test a common pair of launches on a copy.
+                c = reserve(b, [F, G])
+                first_path = pulse(c, F, back)
+                second_path = pulse(c, G, back)
+                assert [len(first_path[0]), len(second_path[0])] == [484, 1893]
+                assert [i for i, v in enumerate(second_path[0]) if v == R][:2] == [
+                    8,
+                    80,
+                ]
+                assert second_path[0][81] == A
+                assert not c.remaining
+                extensions.append(
+                    (
+                        first_path,
+                        second_path,
+                        c.words(A).tobytes(),
+                        c.words(B).tobytes(),
+                    )
+                )
+            assert extensions[0] == extensions[1]
             assert rows[0][0] == rows[1][0] and rows[0][2][:2] == rows[1][2][:2]
             if back:
                 assert result[-1] == [rev, rows]

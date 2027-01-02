@@ -735,6 +735,7 @@ def run():
         "../openRSI/thermal/shells/triad_cycles.py",
         "../openRSI/thermal/shells/brackets.py",
         "../openRSI/thermal/shells/load.py",
+        "../openRSI/thermal/shells/one_payment.py",
         "../openRSI/thermal/shells/intervening.py",
         "../openRSI/thermal/shells/reversal.py",
         "../openRSI/thermal/shells/work_transfer.py",

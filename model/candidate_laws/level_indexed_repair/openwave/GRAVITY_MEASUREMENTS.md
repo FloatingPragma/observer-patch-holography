@@ -1,5 +1,7 @@
 # Measuring fall, clock rates and pulse directions
 
+[One extra payment](../openRSI/thermal/shells/ONE_PAYMENT.md) during preparation changes which return to 1723 follows the first visit to 1473. The same stored unit pays the same job after both trials. The two probes have identical directed totals but the first return after that visit changes from receipt five to four and comes from a different neighbour. Pooling nearby receipts can reverse the ratio of two intervals even when 1723 receives identical information.
+
 On the 1477 patch [50 boundary weights](../openRSI/thermal/shells/MOMENTS.md) recover the total funding and its harmonic moments. They [predict all 6,281 exterior totals and four payment chains](../openRSI/thermal/shells/PREDICT.md). On a [supplied array of 265 empty loads](../openRSI/thermal/shells/WORK_LOAD.md), the same measurement predicts all 187 successful jobs, their recipients and four subsequent paths. Missing jobs on the smaller array equal payments to collection. The conserved quantity counts grants. Its relation to physical source energy is open.
 
 [1348 and 1128](../openRSI/thermal/shells/REVERSALS.md) keep identical local histories through two episodes. The interval order reverses. Even a fixed rate per trial fails if their full histories determine their own durations. A report by 1235 distinguishes the paths. On separate [843 probes](../openRSI/thermal/shells/INTERVENING.md), including waits between probes changes which short clock tables are possible.

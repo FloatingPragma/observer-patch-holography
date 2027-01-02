@@ -127,6 +127,21 @@ def check():
     after = rotation(law, links, sink, hand, books)
     initial = {u: (hand[u] + sum(row[:3])) % 3 for u, row in books.items()}
     classify(links, initial)
+    # What can a new launch disclose after both episodes?
+    common = initial.copy()
+    for home in (F, G):
+        walk(links, common, home)
+    visits = Counter(
+        walk(links, common.copy(), h).count(R) for h in links if h not in READERS
+    )
+    assert visits == {0: 6404, 1: 19}
+    first_path = walk(links, common, F)
+    second_path = walk(links, common, G)
+    assert len(first_path) == 484 and len(second_path) == 1893
+    assert not set(first_path).intersection(READERS)
+    assert contacts(second_path, R) == [8, 80, 98, 128, 1516, 1534, 1564]
+    assert contacts(second_path, A) == [73, 79, 81, 1509, 1515, 1517]
+    assert contacts(second_path, B) == [9, 95, 97, 129, 1531, 1533, 1565]
     for rev, (flag, arms) in zip((False, True), json.loads(raw), strict=True):
         assert rev == flag
         left, right = arms

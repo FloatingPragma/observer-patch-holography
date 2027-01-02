@@ -73,6 +73,12 @@ Choose nonnegative integer turns k with $3k_u-\sum_{v\sim u} k_v$ covering both 
 
 The proposed total from the first pair and this purchase is 399,618 issues. Adding k full turns at each worker to the original joint purchase satisfies every balance, leaves the next doors unchanged and passes the [last-door forest check](RADIAL.md#audit). Earlier payments remain legal with later funding available in advance. The native acquisition confirms the counts, at both intake priorities and in both traversal orders. This construction restores the doors while retaining all intervening measurements.
 
+### What happens on later visits to 1235?
+
+At the final clearance the native comparison checks the bytes of all quantities which can affect ordinary service. They agree, including the next lane, hands, balances, signed counts, labels, pages and both propagated marks. The [ordinary rule](../../../service.c) appends to the signed books and the front histories without reading their old entries. Under common grants and common service choices the next issuers, recipients and carried data therefore agree. Induction gives the same future postings at A and B for every such continuation within the implementation's capacity. There is **no first differing receipt**. The old distinction at 1235 can still be read on comparison or used to select a different intervention.
+
+Of 6,423 possible first single launches excluding A, B and 1235, exactly 19 visit 1235 once. All others miss it. For a repeat visit launch at 1140 and then 1021 on both copies, clearing between them. The first path misses all three. The second visits 1235 at positions 8 and 80, reaches A at 81 on A's local receipt 11,451 and visits 1235 five more times. The native continuation on both copies checks both paths, incoming pages and the complete A and B books for both priorities and traversals.
+
 **Scope.** The result tests descriptions that treat every paid contact on these chains as strictly causal and reconstruct durations from the two local histories alone. A route-dependent comparison, further shared information, a changing geometry or a restricted class of physical signals can evade it. A direction selected by 1235 does not establish gravitational bending. Interpreting the changed comparison as a gravitational redshift would need a source control that separates it from this change of launch order.
 
 Run **python3 -IBS reversal.py** here. Run **python -B acquire_reversal.py** in the simulator environment to repeat the native acquisitions.
