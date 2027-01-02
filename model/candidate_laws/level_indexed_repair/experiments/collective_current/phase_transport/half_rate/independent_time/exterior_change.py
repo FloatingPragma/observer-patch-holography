@@ -101,15 +101,16 @@ HELD = (1, 2, 3, 14, 54)
 EDITS = [(v, step) for v in (64786, 65161, 65173) for step in (-1, 1)]
 
 
-def acquire(offers=False, held=False):
+def acquire(offers=False, held=False, *, tester=blind, choices=()):
     run = run_path(str(HERE / "passive_run.py"))
     from continuation import reserve, advance_reserved
     import numpy as np
 
     out = []
-    for lev, rev in MOUNTS[:1] if held else MOUNTS:
+    mounts = MOUNTS[:2] if choices else MOUNTS
+    for lev, rev in MOUNTS[:1] if held else mounts:
         base, nodes, units, shifts, _ = run["prepare"](lev, rev)
-        for pr in (0,) if held else (0, 1):
+        for pr in (0,) if held or choices else (0, 1):
             chart, names, roster = panel(lev, pr)
             idx = {w: nodes[names[w]] for w in roster}
             y, g, j, k, t, b = (
@@ -119,7 +120,7 @@ def acquire(offers=False, held=False):
             def books(bank):
                 return [bank.words(idx[w]).tobytes().hex() for w in roster]
 
-            for case in HELD if held else (1, 2, 3):
+            for case in HELD if held else (choices or (1, 2, 3)):
                 amounts, doors = run["openings"]()[case]
                 hot = run["FULL"]["launch"](
                     base,
@@ -138,6 +139,8 @@ def acquire(offers=False, held=False):
                     (t, 1, ("turn",)),
                     (t, -1, ("back",)),
                 ]
+                if choices:
+                    changes = [(t, 0, ("base",))]
                 if held:
                     changes = [
                         (nodes[names[v]], step, (n,))
@@ -190,12 +193,22 @@ def acquire(offers=False, held=False):
                             if offers:
                                 advance_reserved(trial, grants, limit=0)
                                 peers = [nodes[w] for w in chart[names[U]][0]]
-                                samples = blind(
-                                    trial, idx[U], peers, rev, run["LAB"]["PAY"]
+                                samples = tester(
+                                    trial,
+                                    idx[U],
+                                    peers,
+                                    rev,
+                                    run["LAB"]["PAY"],
+                                    *([nodes] if choices else []),
                                 )
-                                out.append([lev, rev, pr, case, setting, occ, samples])
-                                continue
-                            advance_reserved(trial, grants, limit=56, reverse=rev)
+                                if not choices:
+                                    out.append(
+                                        [lev, rev, pr, case, setting, occ, samples]
+                                    )
+                                    continue
+                            advance_reserved(
+                                trial, {} if choices else grants, limit=56, reverse=rev
+                            )
                             assert not trial.remaining and not trial.settled
                             out.append(
                                 [
@@ -209,6 +222,7 @@ def acquire(offers=False, held=False):
                                     price,
                                     test,
                                     books(trial),
+                                    *([samples] if choices else []),
                                 ]
                             )
                 print(lev, rev, pr, case, len(out), flush=True)
