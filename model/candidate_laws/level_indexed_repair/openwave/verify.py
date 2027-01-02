@@ -20,6 +20,7 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "free_persistence/headline.py"), "--check"], check=True)
+    subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/collision.py")], check=True)
     for script in (
         "../openRSI/complexity_five/two.py",
         "../openRSI/complexity_five/tick.py",
