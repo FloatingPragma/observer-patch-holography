@@ -220,3 +220,9 @@ def test_isolated_exterior():
     base = Path(__file__).parent / "experiments/cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/environment/isolated"
     run_path(str(base / "exchange.py"))["check"](base.parent)
     run_path(str(base / "read.py"))["check"]()
+
+
+def test_bearing_track():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "bearing.py"))["check"]()
+    run_path(str(base / "track.py"))["check"]()
