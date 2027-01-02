@@ -5,6 +5,7 @@ from itertools import groupby
 from runpy import run_path
 from hashlib import sha256
 import json
+import sys
 from gzip import decompress
 
 HERE = Path(__file__).resolve().parent
@@ -17,7 +18,37 @@ def answers(front):
     return ((delta - 3) ** 2 == 1, delta > 3)
 
 
-def acquire():
+def intake(bank, pay, h, v, rev, sites, record):
+    """Inspect the mounted issue separately from the following ordinary visit."""
+    from copy import deepcopy
+
+    level, _, _, flip, _, marks, hcut, wcut, local, trials = record
+    assert bank.front[1, : int(bank.credit[h])].tolist() == marks
+    assert bank.words(h).tobytes().hex() == hcut
+    assert bank.words(v).tobytes().hex() == wcut
+    early = deepcopy(bank)
+    ticket = pay(early, h)
+    assert ticket and len(early.words(v)) == 14
+    assert len(early.words(h)) == 15
+    assert early.words(v)[13] == ticket[3]
+    assert len(bank.words(v)) == 13
+    for run in (bank, early):
+        run.advance(limit=1, reverse=rev)
+        assert len(run.words(v)) == 15
+        assert run.words(h)[14] == ticket[2]
+    ordinary = bank.words(v).tobytes()
+    mounted = early.words(v).tobytes()
+    assert bytes.fromhex(local[2]).startswith(ordinary)
+    assert ordinary[13] < ordinary[14]
+    assert mounted[13] == ticket[3] and set(mounted[13:]) == set(ordinary[13:])
+    changed = {i for i in sites if bank.words(i).tobytes() != early.words(i).tobytes()}
+    assert changed == ({v} if flip == (level == 202) else set())
+    for action, ww, hh in trials:
+        assert bytes.fromhex(ww).startswith(mounted if action else ordinary)
+        assert bytes.fromhex(hh).startswith(bank.words(h).tobytes())
+
+
+def acquire(cuts=False):
     from copy import deepcopy
 
     lab = P["LAB"]
@@ -25,6 +56,7 @@ def acquire():
     mount = run_path(str(HERE.parents[4] / "openRSI/commands/mark_native.py"))["mount"]
     pay = runner["SP"]["ACQ"]["PAY"]
     rows = []
+    records = iter(load()) if cuts else None
     tables = list(lab["designs"](6))
     for level, rev in ((202, False), (202, True), (5, False)):
         _, _, rings, chart, sites = lab["layout"](level)
@@ -47,6 +79,12 @@ def acquire():
                     while bank.credit[h] < 8:
                         assert not bank.settled
                         bank.advance(limit=1, reverse=rev)
+                    if cuts:
+                        record = next(records)
+                        assert record[:5] == [level, rev, j, flip, setting]
+                        intake(bank, pay, h, v, rev, at.values(), record)
+                        rows.append(True)
+                        continue
                     stop = int(bank.credit[h])
                     received = bank.front[1, :stop].tolist()
                     before = bank.words(v).tobytes().hex()
@@ -86,6 +124,9 @@ def acquire():
                         ]
                     )
             print(level, rev, j, len(rows), flush=True)
+    if cuts:
+        assert len(rows) == 72 and next(records, None) is None
+        return
     return json.dumps(rows, separators=(",", ":")).encode()
 
 
@@ -198,4 +239,7 @@ def check():
 
 
 if __name__ == "__main__":
-    P["replay"]("phase_power.py", FILE, DIGEST, acquire, check)
+    if sys.argv[1:] == ["--intake"] and __debug__:
+        acquire(cuts=True)
+    else:
+        P["replay"]("phase_power.py", FILE, DIGEST, acquire, check)
