@@ -53,6 +53,30 @@ Conversely any Q in that interval and $x=t_k+A$ satisfy the three endpoint inequ
 
 **Independent control.** A flat comparison has $A=L-z$ and $B_\pm=L+z$. The signed offset cancels. At $L=P/6$ the only period is $Q=2P/3$. With a transverse pair and 8 halfway between, direct light and immediate forwarding attain the three equalities. At smaller separation there is room for waits. No other book entries are assumed in this control.
 
+## If neither observer has a regular receipt clock
+
+**The three chains need just one ratio from 21.** Keep the supported plane and the same matched events. Require local elapsed proper intervals in stable units. Allow every interval to differ. At 19 let $a=t_k-t_{k-1}$ and $b=t_{k+1}-t_k$ be positive. Here b denotes an interval. At 21 form
+$$
+ \rho=\frac{s_m-s_{m-2}}{s_{m+1}-s_m}>0.
+$$
+No conversion of 21’s unit is needed. Let w be its unknown last interval expressed in 19’s units. The same elimination gives
+$$
+ (a+A+B_-)/\rho\le w\le b-A-B_+ .
+$$
+This interval contains a positive w exactly when
+$$
+ (1+\rho)A+B_-+\rho B_+\le\rho b-a .
+$$
+For sufficiency on the three projected paths take $x=t_k+A$ again. With $F_*$ an upper bound through $t_{k+1}$, this requires
+$$
+ \boxed{\frac{2L}{F_*}\ \le\ \frac{\rho b-a}{1+\rho}.}
+$$
+A nonpositive right side rules out any positive separation. On a flat blank the inequality is exact for these paths. If the unit conversion is measured independently, test the measured w as well. Regular receipts are the special case $\rho=2,\ a=b=P$.
+
+**A change small enough to matter.** Set $a=b=P$, $L=167P/1000$ and $F=1$. The exact threshold is $\rho=667/333$. Take $w=333P/500$ and each preceding gap at 21 equal to $667P/1000$. With a transverse pair, 8 at the midpoint and no delay the three comparisons hold with equality. These gaps lie within a fraction $1/1333$ of a common period $1333P/2000$. Smaller relative deviations at 21 cannot reach the threshold, because gaps within $\epsilon$ of a common period in relative terms obey $\rho\le 2(1+\epsilon)/(1-\epsilon)$. This example tests the three paths only. The other entries can impose further restrictions.
+
+**A check with measurement errors.** At 19 an early radar duration R and a bound D on the total extra delay in its units give $2L\ge R-D$ in the early laboratory. For positive intervals the right side of the boxed test increases with $\rho,b$ and decreases with a. Thus use the smallest R and a, the largest D, $\rho,b$ and an independent upper limit on $F_*$. Violation even at those endpoints excludes the comparison. If the intervals overlap, retain the compatible accounts. The marked payments by themselves give none of these uncertainty bounds.
+
 ## A lower bound from the early receipts
 
 Write $q(t)=\log F(U(t))$. For nondecreasing F all three costs end by $t_{k+1}$ in a feasible comparison. They are at least the required changes in u divided by $F(U(t_{k+1}))$. Thus
@@ -79,5 +103,12 @@ $$
  \boxed{\max(0,\log(6L/P))\le E\le 2/(H^2-1).}
 $$
 The upper bounds range from $1/3120$ to $2/1935$. Even using the weakest bound and $e^x\le1/(1-x)$ gives $L/P<167/1000$. For uncertain calibration compare the full feasible intervals. A disjoint source measurement or a range outside this band excludes the joint reconstruction. Passing the inequalities does not establish the remaining clock, geometry or source premises.
+
+With **unequal** durations let $S=t_{N-1}-t_k>b$, $J=(t_2-t_1)+(t_N-t_{N-1})$. Keep the same flat start and positive contraction assumptions. Convexity gives $q(t)\ge E(t-t_k)/b$ after $t_{k+1}$, so the integral is at least $E(S^2-b^2)/b$ and at most J. For $\rho b>a$ the combined check becomes
+$$
+ \boxed{\max\!\left(0,\log\frac{2L(1+\rho)}{\rho b-a}\right)
+ \le E\le \frac{bJ}{S^2-b^2}.}
+$$
+Use the measured $t_k,t_{k+1}$ in the source integral, with balance allowance $\delta b^2/4$ for constant error. Every duration in this formula belongs to 19. The sole input from 21 is its local ratio. These inequalities allow one to reject a proposed physical calibration without asserting a universal rate per repair.
 
 Run **python3 -IBS corridor.py** to check the causal chains and the rational bounds. The example ratio is a proposed discriminating measurement. In particular a mark at 19 later in the history cannot on its own date an earlier physical exposure.

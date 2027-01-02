@@ -65,6 +65,31 @@ def changed_grants():
     print("12 grant settings, 6 selected at the original receipt numbers")
 
 
+def variable():
+    """Feasibility on three projected chains using one duration ratio at 21."""
+    def limits(a, b, rho, fwd, before, after):
+        return (a+fwd+before)/rho, b-fwd-after
+
+    length, rho, eps = Q(167, 1000), Q(667, 333), Q(1, 1333)
+    assert rho == 2*(1+eps)/(1-eps)
+    unit = Q(1333, 2000)
+    w = unit*(1-eps)
+    assert w == Q(333, 500) and 2*unit*(1+eps) == rho*w
+    for z in (-length, -length/2, Q(0), length/2, length):
+        fwd, rev = length-z, length+z
+        assert limits(1, 1, rho, fwd, rev, rev) == (w, w)
+        x = fwd
+        assert x-rho*w == -1-rev and x+w == 1-rev
+        lo, hi = limits(1, 1, Q(2), fwd, rev, rev)
+        assert lo > hi
+    # An unknown common change of the time unit preserves feasibility.
+    for rate in (Q(1, 5), Q(1), Q(99, 7)):
+        for a in (Q(7, 8), Q(1), Q(9, 8)):
+            for ratio in (Q(2), rho, Q(21, 10)):
+                lo, hi = limits(a*rate, rate, ratio, length*rate, length*rate, length*rate)
+                assert (lo <= hi) == (2*length <= (ratio-a)/(1+ratio))
+
+
 def check():
     t, c, u = [BASE[k] for k in "TCU"]
     panels = (t["records"](), c["records"](), u["records"](t), MENU["PANEL"]["records"]())
@@ -95,6 +120,9 @@ def check():
             h = n-1-k
             upper = Q(2, h*h-1)
             bounds.add(upper)
+            for duration in (Q(3, 7), Q(1), Q(14, 5)):
+                span, edges = h*duration, 2*duration
+                assert duration*edges/(span**2-duration**2) == upper
             # exp(x) <= 1/(1-x). Exclude the proposed range even at the
             # upper endpoint, without any floating point comparisons.
             assert 0 < upper < 1 and Q(1, 6)/(1-upper) < Q(167, 1000)
@@ -118,6 +146,7 @@ def check():
     print("992 settings, 496 three-path comparisons, 96 with all five")
     print("Bounds on log F from", min(bounds), "to", max(bounds))
     changed_grants()
+    variable()
 
 
 if __name__ == "__main__":

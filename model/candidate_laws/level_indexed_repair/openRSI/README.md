@@ -8,6 +8,8 @@
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 
+**Does the range bound need regular ticks?** [One ratio of three local gaps at 21](clock/returns/CORRIDOR.md#if-neither-observer-has-a-regular-receipt-clock) suffices with the intervals measured at 19. A relative variation of 1/1333 in the example at 21 changes the flat comparison.
+
 **How early must an exposure affect the range?** [Three ordered transfers](clock/returns/CORRIDOR.md) on 496 settings of 1486 bound the early separation in units of the receipt period at 19. With regular supported clocks and a free relay under the stated positive plane assumptions, even a ratio of 0.167 is too large.
 
 **How far does agreement on the first trip extend?** [Repeated releases](next_trip/LATER.md) on 1522 reveal the withheld payment at 228 by job eleven on all 44 pairs. In four cases 226 can tell by a payer’s identity through the third job.
