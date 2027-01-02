@@ -742,6 +742,7 @@ def run():
         "../openRSI/thermal/shells/one_vote.py",
         "../openRSI/thermal/shells/common_rates.py",
         "../openRSI/thermal/shells/relative_gain.py",
+        "../openRSI/thermal/shells/reissue_times.py",
         "../openRSI/thermal/shells/credit_balls.py",
         "../openRSI/thermal/shells/laps.py",
         "../openRSI/thermal/shells/brackets.py",
