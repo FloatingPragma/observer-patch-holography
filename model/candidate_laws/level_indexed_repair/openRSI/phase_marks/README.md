@@ -3,6 +3,7 @@
 **2 January 2027 · Bounded Level 202, seed 1486.** Two experiments use the same [repair law](../../SPEC.md) and opening with different choices of purchases. Keep the two sets of trials separate.
 
 * **2a and 2b.** [Random stops within eight flips](SAMPLING.md) retain an energy test with arbitrarily fast control. It requires a matched unread parity measurement and a calibrated sampling rule. Run `python3 -IBS sampling.py`.
+* **2a and 2b.** [One grant at 10](BALANCE_METER.md) lets two neighbours read its balance without its funding record. The assay uses ordinary service and was tested at all 48 collector postings. Run `python3 -IBS balance_meter.py` here.
 * **2a and 2b.** [Two phase comparisons](PARITY_WORK.md) test which part of the drive at 10 can constrain a release at 19. They allow arbitrarily rapid switching. The signed books predict the relative response under the proposed quantum detector.
 * **2a and 2b.** [One parity bit](RESETS.md) gives a smaller release test if every receipt can reset the apparatus. A sharp cost for a bounded number of switches quantifies the need to account for outside controls. Run `python3 -IBS resets.py`.
 * **2a and 2b.** [A release at 19](FALL.md) tests one clock at 40 and the energy needed for the answers at 10. The prediction uses seven separate exchanges, two optical tests and the same source under a static spherical comparison. Run `python3 -IBS fall.py`.

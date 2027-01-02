@@ -8,6 +8,8 @@
 
 **Must 40 know the relative durations at 10?** [A uniform lottery over eight flips](phase_marks/SAMPLING.md) suffices for a conditional energy test with uniform stops within each flip. A second lottery handles timing biases under interval-mean energy ceilings.
 
+**Can 3 and 23 measure the proposed source?** [The balance at 10](phase_marks/BALANCE_METER.md) follows from the two relay records on a stopped copy plus a one-unit probe. Delaying grants can change all sixteen endpoint answers while preserving every payment.
+
 **Does a controller outside the source drive all eight flips?** [Compare two opposite phases](phase_marks/PARITY_WORK.md) at 10. Five transitions toward odd and three toward even predict a four-to-one response. A second energy comparison would bound the enclosed contribution even with arbitrarily many switches.
 
 **What survives fresh control on every receipt?** [Eight parity changes at 10](phase_marks/RESETS.md) still constrain a release at 19 under short passive intervals and the same optical tests. Unrestricted hidden switching can remove the mean-energy bound.
