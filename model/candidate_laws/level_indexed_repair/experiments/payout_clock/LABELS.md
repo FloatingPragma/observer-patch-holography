@@ -65,6 +65,10 @@ In all 107 continuing cases even the path between the first and
 last visits to the two observers changes. Their joint receipt
 order stays the same. This tests a changed preparation with the
 same launchers. It supplies no independent sample of launchers.
+Avoiding both neighbourhoods leaves the first door at 5616
+unchanged. The same proof of the bit therefore still applies
+whenever the payer triples survive. This is a limited test of
+the later order and survival of the triples.
 
 The native service checked both traversal orders, both receipt
 priorities and the mute control on all three panels. The replay

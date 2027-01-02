@@ -98,7 +98,10 @@ $$
 D_X\,a_2 b_3 > (b_1+b_2)(a_3+a_4).
 $$
 
-On Y exchange A and B in this test. For a stationary comparison
+The fifth gap at A encloses gaps four and five at B. Thus
+the same bound holds with $a_5$ replacing $a_2$ and $b_4+b_5$
+replacing $b_1+b_2$. On Y exchange A and B in both tests.
+For a stationary comparison
 $D_X=1$. The other five angles then predict a lower bound for
 the withheld $a_2$ on X. With errors take lower limits in the
 two sums and upper limits for $b_3$ and the allowed $D_X$.
@@ -168,6 +171,11 @@ fourth pair, with the opposite order at the third. This uses
 a comparison of the earlier paths. It is not a forecast of the
 existence of a fourth pair or an independent validation of a new
 rule.
+
+All 155 joint orders are prefixes of one of two repeating
+words. The first six letters are either `AABBBA` or `BBAAAB`.
+Repeat that block up to the number of receipts actually received.
+This describes the observed order on the panel only.
 
 A [follow-up with a native label](LABELS.md) brings the earlier
 distinction to A on its very first receipt.

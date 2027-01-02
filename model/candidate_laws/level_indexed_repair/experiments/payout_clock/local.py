@@ -81,6 +81,7 @@ def sharp(joint):
         high = 2 + 2 * delta
         assert a == [1, high, 1, 1, high] and b == [1, 1, high, 1, 1]
         assert a[1] * b[2] > (b[0] + b[1]) * (a[2] + a[3])
+        assert a[4] * b[2] > (b[3] + b[4]) * (a[2] + a[3])
         assert (high**2 - 1) / (high**2 + 1) > Q(3, 5)
 
 
@@ -97,9 +98,11 @@ def panel(books, paths, local, a, b, x):
             later = "A" if i[3] < j[3] else "B"
             assert (i[0] < j[0]) == (i[3] < j[3]) != (i[2] < j[2])
         early[first, later] += 1
+        joint = "".join("A" if v == a else "B" for v in path[1:] if v in (a, b))
+        repeat = "AABBBA" if i[0] < j[0] else "BBAAAB"
+        assert all(v == repeat[t % 6] for t, v in enumerate(joint))
         if source in local or any(books[source].get(u) != books[x].get(u) for u in local):
             continue
-        joint = "".join("A" if v == a else "B" for v in path[1:] if v in (a, b))
         complete[first, joint] += 1
     assert complete == {(5535, "AABBBAAABBBA"): 4, (5515, "BBAAABBBAAAB"): 24}
     for _, joint in complete:

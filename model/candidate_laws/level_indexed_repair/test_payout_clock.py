@@ -93,3 +93,23 @@ def test_native_label_at_the_first_receipt():
     assert labels["check"]() == {
         (True, True): 51, (True, False): 13, (False, True): 56, (False, False): 35,
     }
+
+
+def test_added_payment_and_balance_windows():
+    fork = run_path(str(HERE / "fork.py"))
+    assert fork["check"]() == {(5357, 5368): 155, (5521, 5160): 100, (5521, 5526): 55}
+    balance = run_path(str(HERE / "balance.py"))
+    assert balance["check"]() == {-1: 10, 0: 2, 1: 18}
+
+
+def test_two_receivers_on_the_same_trips():
+    nested = run_path(str(HERE / "nested.py"))
+    assert nested["check"]() == {
+        (4452, -1): 3, (4452, 1): 2, (4468, -1): 18, (4468, 0): 3, (4468, 1): 18,
+    }
+    read = nested["read_four"]
+    priority = [4363, 4455, 4477]
+    assert read([0, 1, 3, 4], (4363, 4455), priority) == 0
+    assert read([0, 1, 3, 2], (4363, 4455), priority) == -1
+    with pytest.raises(AssertionError):
+        read([0, 1, 4, 3], (4363, 4455), priority)

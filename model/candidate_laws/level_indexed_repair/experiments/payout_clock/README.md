@@ -16,6 +16,20 @@ law remains open.
 [Clock bounds](CONVERSION.md) · [Detector proof](SPECTRUM.md) ·
 [Four identical books](TWINS.md) · [Finite memory](MEMORY.md) · [Two endpoint clocks](RATES.md)
 
+## What can two receivers calibrate?
+
+On the complete Level 4 sphere [4452 compares two trips](NESTED.md).
+At 4468 the same two trips form part of a longer route. Ten
+readings fix an additive scale that predicts 44 others. Each
+receiver reads just four postings. A balance means both returns
+arrive before the next issue. Different physical durations can
+still give that reading.
+
+The [first comparison](FORK.md) changes the release at the
+receiver's first receipt. A [balance control](BALANCE.md) tests
+which detours offset each other. The two-receiver test uses only
+ordinary openings with no external payment during repair.
+
 ## How much of the neighbourhood must the clocks read?
 
 On separate [single pulses](LOCAL.md) on the complete Level 4
