@@ -49,3 +49,34 @@ using only the first three payer names at A and B and that first
 report. Check whether all inputs precede the events to be predicted.
 Neither test supplies a delivery channel for a new message or a
 physical time standard.
+
+## Can a native label bring the missing information?
+
+This follow-up comes **after** the completed comparison. On Level 4
+use the same 155 selected launchers. Their first three payers at
+5357 (A) and 5521 (B) agreed, with the earlier first receipt also
+earlier at the fourth whenever both fourths existed. These orders
+are already known. Require the exact same two payer triples for
+the following conditional predictions.
+
+1. Use placement 3431, the first placement with label five at 5616
+   that preserves the working contacts. Compare with the fifth
+   label muted on the same opening. Use both priorities and
+   traversals. Predict unchanged payments. Station 5616 first pays
+   B, so the first receipt at A should carry label five exactly
+   when B was earlier. In that case predict B earlier at the fourth
+   pair, otherwise A. The prediction is conditional on both arriving.
+   Use the bit without the grant identity or dates. Compare with
+   placement 340 at 5358, the first payer of A. Its first outgoing
+   door points elsewhere, so check the reverse detector at B for
+   premature labels.
+2. On separate copies of placement 3431 buy and clear a single
+   unit at 5470 before each launch. This 20-payment preparation
+   was chosen as a shortest initial pulse missing both two-contact
+   regions but meeting every one of the 155 original routes. No
+   resulting second pulse was used in the choice. Forecast the
+   same first and fourth ordering test on trials that retain the
+   two payer triples. Count losses of the triples, missing fourths
+   and wrong signs. Compare the earlier and later orders even when
+   the measured paths change. A successful timing forecast for the
+   interval fractions also needs the third order to reverse.
