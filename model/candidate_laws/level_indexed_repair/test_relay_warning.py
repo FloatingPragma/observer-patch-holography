@@ -13,6 +13,7 @@ def test_three_observers():
     root = Path(__file__).parent / "openRSI"
     for reader in (
         "phase_marks/six_readings.py",
+        "phase_marks/twelve.py",
         "phase_marks/ten.py",
         "phase_marks/eight.py",
         "thermal/shells/split.py",
@@ -20,6 +21,10 @@ def test_three_observers():
         "thermal/shells/ingress.py",
         "thermal/shells/reports.py",
         "thermal/shells/next_pair.py",
+        "thermal/shells/fourth_wait.py",
+        "thermal/shells/extra_ten.py",
+        "thermal/shells/ten_delays.py",
+        "thermal/shells/common_window.py",
         "thermal/shells/committed.py",
         "thermal/shells/revisit.py",
         "thermal/shells/sharing.py",

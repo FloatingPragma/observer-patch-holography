@@ -2,6 +2,7 @@
 
 **2 January 2027 · Bounded Level 202, seed 1486.** Two experiments use the same [repair law](../../SPEC.md) and opening with different choices of purchases. Keep the two sets of trials separate.
 
+* **2a.** [Eleven and twelve different answers](TWELVE.md) at arbitrary dates give the sharp minimum for [a common test across purchases](../thermal/shells/COMMON_WINDOW.md).
 * **2a.** [Nine and ten certain answers](TEN.md) give sharp costs at arbitrary dates and an exclusion interval for unequal gaps. [Completed updates at 23](../thermal/shells/REVISIT.md) give the test with ten.
 * **2a.** [Eight distinct readings at arbitrary dates](EIGHT.md) force a sharp energy cost and a positive excess for unequal intervals. This applies to 23 on 1486 and separately to W on 5007 under the stated detector conditions.
 * **What W can read before asking.** [Two recent signed entries](SIDE.md) already determine the six early answers on bid 3. [One later unit](../../openwave/anchor_test/full_opening/release/late/README.md) at donor 0 switches the company bit at 89 on all 25 starts. Run `python3 -IBS side.py`.

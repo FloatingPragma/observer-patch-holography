@@ -1,0 +1,82 @@
+# One more unit at 10 permits six constant delays
+
+**2a and 2b · OW-26 and OW-27 · bounded Level 202 opening 1486.** On the [simultaneous purchases](extra_ten.py), observers 19 and 40 can keep **all their signed entries, carried marks and even assigned dates** while a change at 23 takes the least sum of three delay widths from $3\tau$ to zero. Here $\tau>0$ is a lower bound on the gaps between receipts at 23. The dates are a feasibility certificate. The [native books](extra_ten.json.gz) give no elapsed times.
+
+One more clock comparison can still exclude six constant delays in the changed trial. **For all six to be constant, the longest receipt gap at 23 must be at least $3/2$ times the shortest under ordinary priority and at least twice the shortest under reversed priority.** Both factors are sharp. The proof below gives the exact cost in delay variation for tighter clocks.
+
+## What changes at 23
+
+Use command one at first clearance, thresholds 113 and 118, zero route and shift. Give 21 and 38 equal grants $N=40,60,80,\ldots$ together. Compare the original purchase with the same purchase plus one unit at 10 in that same admission. Hold receipt priority fixed for the comparison. Run to clearance.
+
+Start counts at the purchase cut. Write $u_i$ for **receipt** $i$ at $u$. A posting counts either an issue or a receipt. Match issues to receipts in order on each directed link across the eight books. Use the [fresh advances](TRIADS.md#which-events-are-compared) for observers 19, 23 and 40. Write $u_i\to v_j$ if receipt $j$ first raises the greatest $u$ receipt in the past of $v$ to exactly $i$. For the ordered pair $u,v$ use delays $d_{u,v}=t_v(j)-t_u(i)$ on those advances, including all handling. Let $W_{u,v}$ be the range, maximum minus minimum. Use strictly increasing local dates obeying every matched payment, with fixed affine translations to one clock's units. The three widths used in [the release test](TWO_FALLS.md) sum to
+
+```math
+ S=W_{19,40}+W_{19,23}+W_{23,40}.
+```
+
+For each tuple $(i,k,m,j)$ below the books give all three advances $19_i\to40_j$, $19_i\to23_k$, $23_m\to40_j$.
+
+| Purchase | First comparison | Second comparison | Is posting 12 at 23 a receipt? |
+|---|---|---|---|
+| Original | $(2,10,10,4)$ | $(5,17,20,7)$ | No |
+| Extra unit | $(2,8,10,4)$ | $(5,17,19,7)$ | Yes |
+
+Both priorities give this table. The direct delay minus the other two equals $t_{23}(m)-t_{23}(k)$. Its change between comparisons has magnitude at most $S$. In the original the first difference vanishes and the second covers at least $3\tau$. With the extra unit each span covers two gaps. They can now be equal, as the following assignments show. The sign of one posting at 23 distinguishes the two purchases even if the priority is unknown.
+
+## One assignment with the same dates at both ends
+
+Take $\tau=1$ and multiply all dates by $\tau$ for any other floor. Use the first seven dates $0,3,5,6,7,8,9$ at 23 in both purchases. By receipt seven, 23 knows the sign of posting 12. From receipt eight onwards choose its row using that sign. At the endpoints use the same rows from the first receipt. Repeat each displayed row, adding 26 per repetition. Both priorities use the same dates.
+
+| Observer | First dates of the repeating part |
+|---|---|
+| 19 | 4, 10, 15, 16, 23, 26 |
+| 40 | 2, 8, 11, 15, 20, 25 |
+| 23 original | 10, 11, 12, 16, 18, 19, 20, 21, 22, 24, 25, 26, 27, 29, 31, 32, 33, 34 |
+| 23 with extra unit | 11, 12, 13, 16, 17, 18, 21, 22, 23, 24, 25, 26, 29, 31, 32, 33, 34, 35 |
+
+The [integer replay](ten_delays.py) gives these sets of total delays over **all** fresh advances through clearance.
+
+| Purchase | $19\to23$ | $19\to40$ | $23\to19$ | $23\to40$ | $40\to19$ | $40\to23$ ordinary / reversed |
+|---|---|---|---|---|---|---|
+| Original | 1, 2 | 5 | 5 | 1, 2, 3 | 8 | 3 / 1 |
+| Extra unit | 1 | 5 | 5 | 2 | 8 | 3 / 1 |
+
+All comparable dated receipts are in strict order. Indeed any earlier receipt from another book in the past is dominated by the latest one, which made a fresh advance here or earlier. All dates are integers, so comparable receipts differ by at least one. To include issues at the three observers, date consecutive issues a quarter unit apart starting a quarter after the preceding receipt. Each starts with no surplus and gets no direct grant. An intake has at most three receipts, one per neighbour at most, and the next paying visit clears it. Thus at most three issues occur before the next receipt. A comparison leaving an issue and reaching another book first passes through a receipt. The small additions preserve strict order. The remaining five books can be inserted in topological order between assigned dates. This gives identical dates even for the **issues** at 19 and 40 across the two purchases.
+
+## If 23 can bound its clock variation
+
+Consider only the purchase with the extra unit. In addition to the floor $\tau$, suppose every consecutive receipt gap at 23 is at most $U\ge\tau$. Let $L$ be the sum of **all six** widths and write $[x]_+=\max(0,x)$. Then
+
+```math
+ \min L =
+ \begin{cases}
+ [3\tau-2U]_+ + [5\tau-4U]_+ & \text{ordinary},\\[2pt]
+ {[2\tau-U]_+} & \text{reversed}.
+ \end{cases}
+```
+
+**Ordinary.** Two round trips through 40 are $23_1\to40_1\to23_3$ and $23_{10}\to40_4\to23_{13}$. The first lasts at most $2U$, the second at least $3\tau$. This forces the first term on $W_{23,40}+W_{40,23}$. Two other round trips are $23_3\to19_2\to23_8$ and $23_{13}\to19_5\to23_{17}$. These cover five and four gaps. This forces the second term on the disjoint sum $W_{23,19}+W_{19,23}$.
+
+**Reversed.** Compare $40_1\to19_2$ with $40_1\to23_2$ and $23_3\to19_2$. Repeat for $40_4\to19_5$, $40_4\to23_{11}$ and $23_{13}\to19_5$. Direct minus the other two gives one gap in the first comparison and two in the second. This forces the displayed term on $W_{40,19}+W_{40,23}+W_{23,19}$.
+
+**Attainment.** Set $\tau=4$. In each row of the replay use periodic lists of dates starting at the first receipt, with six entries at 19 and 40 and eighteen at 23. The table names the exact lists in [ten_delays.py](ten_delays.py).
+
+| Priority | $U$ | List | Duration per repetition | Only nonzero widths |
+|---|---:|---|---:|---|
+| Ordinary | 4 | UNIFORM | 72 | $W_{23,19}=4$, $W_{40,23}=4$ |
+| Ordinary | 5 | FIVE | 80 | $W_{23,40}=2$ |
+| Ordinary | 6 | SIX | 80 | None |
+| Reversed | 4 | UNIFORM | 72 | $W_{23,19}=4$ |
+| Reversed | 8 | EIGHT | 80 | None |
+
+Take convex combinations of corresponding dates between neighbouring rows of the same priority. Order remains strict, the upper gap bound interpolates, and each width is a maximum of linear differences, hence convex. The lower bound is linear on each such segment, proving equality throughout. Use the final row of each priority for larger ceilings and rescale for other floors. In particular $S=0$ is possible even for a uniform clock at 23. That clock excludes six constants through the **other** directions.
+
+## Why every larger purchase follows
+
+Run `python3 -IBS ten_delays.py` here. For both priorities and both preparations it compares every signed book and both raw carried mark streams with the 20 [native trials](extra_ten.json.gz) at 40 through 120 in steps of 20. The replay adds the extra unit to 10's available balance before resuming the [payment rule](warning.py). The [mark reconstruction](triads.py) checks the two endpoint series against the matched payments.
+
+For each preparation compare $N=40$ after 39 half-services and $N=60$ after 65. The donors pay in full through these cuts. The balances, next doors and next side agree. All payments have arrived. At every worker both carried marks rise by six. The latest known indices for 19, 23 and 40 increase by 6, 18 and 6, respectively. All are positive at the first cut and every retained index for 23 is already at least eight. Thus all retained dates move by one common period in each assignment. The same is true for every later index.
+
+Raising both purchases by the same amount changes only the unspent donor balances through those cuts. Hence the remaining service at $N+20$ after 65 repeats that at $N$ after 39. Maxima and increments commute with the index shifts, so every later fresh advance has unchanged delay, including those using a receipt from before the cut. The prefix through 65 is covered by the 60-unit check. Both endpoints have 18 postings at the earlier cut and 30 at the later one in both preparations, so equality of their entries and marks through clearance also propagates. Iteration proves the result for the integer rule, subject to storage limits for direct trials.
+
+The assignments give compatible times on the stated records. Measuring or deriving which gaps the observers actually use remains open. A bound inferred from only the two endpoint books cannot substitute for the third observer's record in the release test.

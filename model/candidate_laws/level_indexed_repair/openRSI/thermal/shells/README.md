@@ -26,6 +26,8 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 
 [A finite energy ceiling at 19](REPORTS.md) gives exact delay tolerances for needing four, three or one possible reports at 40. [The six readings at 23](INGRESS.md) add 42 signed entries to the first reading’s past. Their single incoming payment comes from 23 itself.
 
+[An extra unit at 10](EXTRA_TEN.md) changes the [six delay widths](TEN_DELAYS.md) available on identical endpoint books. [Twelve readings](COMMON_WINDOW.md) give a test that survives this change. On the original purchase [observer 10](FOURTH_WAIT.md) can independently constrain a long wait at 23.
+
 [Completed updates](COMMITTED.md) at 23 require no intermediate stop within an intake. [The next pair](REVISIT.md) tests the detector at arbitrary dates. With [equal steps](SHARING.md) the last update changes the required dimension across eight preparations.
 
 [Eight dates at 23](EIGHT_DATES.md) give two tests of how long the readings take, one on 19’s receipt clock and one on 40’s. [Answer errors](NOISY_PAIRS.md) weaken the cost at a known deadline. [One additional grant](EXTERNAL.md) changes the seventh answer under ordinary priority, with the same history at 23 through the sixth.

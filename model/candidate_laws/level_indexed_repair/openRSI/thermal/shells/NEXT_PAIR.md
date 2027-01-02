@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-26 and OW-27 · bounded Level 202 opening 1486.** Ask observer 23 for the current and previous signed entries. A passive detector at either [six-reading minimum](TRIADS.md) fails when asked for two more pairs. This holds at **any** later dates for the two questions. If the first six answers are certain at the lower minimum, neither new answer can occur. At the higher minimum the two new success probabilities add to at most one.
 
-These are tests on copies of the same uninterrupted preparation stopped at different points. We do not perform eight successive interventions on one copy. The two further readings are already in the [archive](warning.json.gz). This is a retrospective exclusion of a calibration.
+These are tests on copies of the same uninterrupted preparation stopped at different points. We do not perform eight successive interventions on one copy. The [archive](warning.json.gz) contains one uninterrupted book per trial. Its entries supply the answers retrospectively. No physical stop, detector or elapsed time was recorded.
 
 ## What 23 records
 
@@ -64,6 +64,8 @@ Add $kp\Delta$ times an integer at each dated event. Use $\lfloor(i+1)/3\rfloor$
 ```
 
 Use the last two sequences in increasing order. The additions never decrease along a causal comparison. Each delay into 40 increases by the same amount and every other delay is unchanged. All widths stay fixed. The addition is constant from 33 through 38, rises at 39 and stays there at 40. The [integer check](next_pair.py) verifies these properties for grants 40 through 120 in steps of 20. In the [recurrence](TRIADS.md#how-to-check-all-grants), every index retained across the two cuts increases its addition by four. The repeating part of the posting list shifts by 72 for four further jumps, and the receipt indices by 12. Thus the same insertion and translation proof applies to every larger balanced grant.
+
+There is a timing consequence outside this window. With the width from 23 to 40 bounded, a sufficiently long wait at 39 requires a longer span at 23 from posting 19 to posting 22 (21 in reversed priority). Including observer 10 also forces a growing delay width from 23 to 10. A bound on that width gives an [explicit increase in the cost](FOURTH_WAIT.md).
 
 ## Could the first six answers forget the priority?
 
