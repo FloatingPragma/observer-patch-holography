@@ -103,6 +103,27 @@ can be applied at **both** senders with those endpoint inputs. Their
 earlier three-station results stand. A grant-specific offset or
 further local history would change the test.
 
+## Can a reset between grants explain this failure?
+
+The fourth pair above comes from the third purchase. The proof
+requires fixed offsets through two clearances. For a test with no
+such assumption use the [additional control](CROSS_PLAN.md#additional-control-on-the-two-sender-clocks).
+Its [single grant](line.json.gz) pays 16 times at each end. At
+issues 4, 13 and 16 the two senders again agree on the latest
+counts with the same lags two and three. The pairs are $(2,1)$,
+$(11,10)$ and $(14,13)$. W precedes U at the extremes. U precedes
+W in the middle. Both priorities and both traversals agree. Since
+
+$$
+4(11,10)=(2,1)+3(14,13),
+$$
+
+no affine difference of dates on these inputs works even within
+this purchase. A nonlinear rule need not preserve this average.
+Run `python -IB acquire.py --line` to check the native record with
+decompressed SHA-256
+`41f6a57a1b52e46b5360b2c40ff9d8caa768cc08dd70bdb5045b2aa251c9691a`.
+
 ## What extra report suffices?
 
 A receipt certifies the corresponding issue. An interior path can
@@ -162,6 +183,29 @@ tracing on both preparations and the five earlier purchases.
 These numerical fractions depend on the ordering convention. The
 **reversal** follows from the records and stationary conversion
 alone. A proper clock still needs independent calibration.
+
+## One direction also suffices
+
+For ordering alone, keep just the forward reports from 8 towards
+23. Write $S=X+Y$ and date an endpoint receipt by $16S$ as before
+up to a change of unit. On either issue use
+
+$$
+16S+4(I-X)+
+\begin{cases}
+0 &\text{at W},\\
+j-Y &\text{at U}_j.
+\end{cases}
+$$
+
+Now 23 needs the latest W report and its own ordinal. At 8 the
+local W ordinal suffices alongside the two marks. The remainder
+above $16S$ lies between one and fifteen. At unchanged S each
+new W increases I, outweighing even the largest final term three.
+A subsequent U increases I or uses a larger final term. The reader
+checks the order after dropping every reverse tag, including on the
+single grant. These are two different conventions that preserve
+the same endpoint intervals up to scale.
 
 Run `python -IBS cross.py` here. With the native service repeat
 `python -IB acquire.py --cross`. The SHA-256 after decompression is

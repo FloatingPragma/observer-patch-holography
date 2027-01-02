@@ -18,7 +18,7 @@ STREAM = {edge: 0 for edge in FORWARD} | {(v, u): 1 for u, v in FORWARD}
 ISSUES = {(8, 19): 0, (23, 40): 1}
 
 
-def carry(books, opening):
+def carry(books, opening, *, forward_only=False):
     """Read each book in order with one FIFO per contact. No global date."""
     marks = {u: [a - 121, b - 122] for u, (a, b) in zip(A["D"], opening[1], strict=True)}
     issues = {u: [0, 0] for u in books}
@@ -53,7 +53,7 @@ def carry(books, opening):
                     ij[ISSUES[edge]] += 1
                     readings[u, pos[u]] = (*xy, *ij)
                 tag = None
-                if edge in STREAM:
+                if edge in (FORWARD if forward_only else STREAM):
                     k = STREAM[edge]
                     tag = ij[k] - xy[k]
                     assert 0 <= tag <= 3, (edge, xy, ij)
@@ -76,7 +76,8 @@ def trace(words, raw, rev, opening):
     prior = P["ancestors"](graph, order, *chains)
     local = carry(books, opening)
     assert local == carry(dict(reversed(books.items())), opening)
-    dates = {}
+    reduced = carry(books, opening, forward_only=True)
+    dates, one_way = {}, {}
     for k, (sent, received, marks, start) in enumerate(((W, X, raw[0], 122), (U, Y, raw[1], 121))):
         for n, (e, f, m) in enumerate(zip(sent, received, marks, strict=True), 1):
             x, y, i, j = prior[e]
@@ -88,23 +89,36 @@ def trace(words, raw, rev, opening):
             assert 0 <= i - x <= 3 and 0 <= j - y <= 3
             dates[e] = 6 * (x + y) + i + j
             dates[f] = 7 * (n + m - start)
+            # Omit the reverse reports. On W only its own index matters.
+            assert reduced[e][:3] == (x, y, i)
+            if k:
+                assert reduced[e][3] == j
+            one_way[e] = 16 * (x + y) + 4 * (i - x) + (j - y if k else 0)
+            one_way[f] = 16 * (n + m - start)
     assert P["RATES"]["possible"](graph, order, dates)
+    assert P["RATES"]["possible"](graph, order, one_way)
     return books, prior, W, U, dates
 
 
-def affine(prior, W, U):
+def affine(prior, W, U, *, single=False):
     # At both issues the senders see the same pair of counts.
     pairs = [(2, 1), (14, 10), (20, 13), (41, 25)]
+    if single:
+        pairs = [(2, 1), (11, 10), (14, 13)]
     for x, y in pairs:
         i, j = x + 2, y + 3
         w, u = W[i - 1], U[j - 1]
         assert prior[w][:2] == prior[u][:2] == [x, y]
-        if x == 20:
+        if x == (11 if single else 20):
             assert prior[w][3] >= j
         else:
             assert prior[u][2] >= i
-    for a, b, c, d in zip(*pairs):
-        assert a + 4 * b + 2 * d == 7 * c
+    if single:
+        for a, b, c in zip(*pairs):
+            assert a + 3 * c == 4 * b
+    else:
+        for a, b, c, d in zip(*pairs):
+            assert a + 4 * b + 2 * d == 7 * c
 
 
 def fraction(dates, chain):
@@ -113,19 +127,26 @@ def fraction(dates, chain):
 
 
 def check():
-    targets = run_path(str(HERE / "acquire.py"))["CROSS"]
+    plans = run_path(str(HERE / "acquire.py"))
+    targets = plans["CROSS"]
     data = decompress((HERE / "cross.json.gz").read_bytes())
     assert sha256(data).hexdigest() == DIGEST
     earlier = decompress((HERE / "paths.json.gz").read_bytes())
     assert sha256(earlier).hexdigest() == P["DIGEST"]
+    line = decompress((HERE / "line.json.gz").read_bytes())
+    assert sha256(line).hexdigest() == "41f6a57a1b52e46b5360b2c40ff9d8caa768cc08dd70bdb5045b2aa251c9691a"
     results = []
-    for row, base, old in zip(json.loads(data), P["SOURCE"]["read"](), json.loads(earlier), strict=True):
-        assert row[:2] == base[:2] == old[:2]
+    for row, base, old, extra in zip(json.loads(data), P["SOURCE"]["read"](),
+                                     json.loads(earlier), json.loads(line), strict=True):
+        assert row[:2] == base[:2] == old[:2] == extra[:2]
         key, opening, *cases = row
         assert key == [bool(results), 0, 0, 1, 113, 118]
         words, raw = P["replay"](key, opening, old[2:])
         _, prior, W, U, _ = trace(words, raw, key[0], opening)
         affine(prior, W, U)
+        words, raw = P["replay"](key, opening, extra[2:], plans["LINE"], [(16, 16)])
+        _, prior, W, U, _ = trace(words, raw, key[0], opening)
+        affine(prior, W, U, single=True)
         assert len(cases) == len(targets) == 6
         trials, ratios = [], []
         for offset in (0, 3):
