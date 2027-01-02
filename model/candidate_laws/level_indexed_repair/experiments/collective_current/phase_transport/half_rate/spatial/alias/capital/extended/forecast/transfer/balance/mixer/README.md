@@ -4,6 +4,8 @@
 
 [First forecast](PLAN.md) · [Revised forecast](DELAY_PLAN.md) · [Payment routes](route/README.md) · [Earlier information](past/README.md) · [One-grant comparisons](../alternatives/README.md)
 
+[Intervening receipt and local triggers](between/README.md) · [Sender clock](witness/README.md) · [Three work tests](output/README.md) · [Free transfer to T](free_wave/README.md) · [A common wave and price fit](../../../../../../priced/README.md)
+
 ## The comparison at equal work
 
 Use the [three rings](../../../../../../FIT.md). A first launch (f) and an opposite launch (o) give the same repeating four signs shifted by two marks. With the middle ring launched twice (b), take either **fbf and obo** or **fbo and obf**, equally often. The outside signs agree in the first pair and differ in the second. The laboratory supplies these equal weights.

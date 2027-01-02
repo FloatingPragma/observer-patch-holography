@@ -4,6 +4,8 @@
 
 [Exact replay](fit.py) · [Three reader records](../../independent_time/README.md) · [Constraints on missed cycles](README.md)
 
+[A second fit](priced/README.md) matches both job totals on the eight first/opposite preparations and gives a different quarter prediction on ofo and fof. Its speed can be tested against the limiting work ruler.
+
 ## What is being fitted?
 
 On the first bounded Level 202 placement, observers 65266, 65180 and 64128 report whether the companion paid alongside their primary or intervening payer. Score presence as $+1$, absence as $-1$. Take all 64 combinations of four local preparations and both scans. Each observer reports twelve signs. Use its first two signs $u,v$ to set

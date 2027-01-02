@@ -4096,7 +4096,7 @@ b885cb33d15086ce5f8075c9d664531db492822c89ac670c904138dcd329ea33  ../experiments
 1bd1234ed0968c1c4ec69772bab1bfc59b18cbf0b52144cc5ec46e470d43ddf0  ../experiments/collective_current/lattice_comparison/rim/positive/clock/read.py
 5183c11ba9c72dd5ec196e27108d2a3f95e891ab8d25ca4a75845f9abcdab1a4  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/README.md
 a52023b5e7e571a136b89babb7377c46bbfae5b9247e1b7e2ac8db38720b4176  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/read.py
-4191cc4917d57bde5efe3083668157cbdf325b8960e6de79307879072a401aca  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/FIT.md
+e3f62a0af3d5386db12d5274039672625fb4f55393b5f63a8df66733bb1a41bf  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/FIT.md
 ea642657c8e6b5b82595199066922a9ba3ad647ad39be79de6b7c17e042928d8  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/fit.py
 bd8ec51e5264d92e2fba13ec203e5533487b2fbd236977f12dc536afc2d2f41b  ../openRSI/thermal/shells/DOUBLE.md
 8dbb56258238d8ac2415090896b185a07552fc03ae61671a12892be764d34fac  ../openRSI/thermal/shells/double.py
@@ -4297,7 +4297,7 @@ ed4b0224a22693de1261e199b7dec8a07ae9d9c69a90adc1f56d2a2f8bd260f3  ../experiments
 16ca3cd41e036c45e3f6295b52b7a5acf908f9b1c67eb6dd97c1803b4e4b8e25  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/euclidean/read.py
 800aabe283a4a35e06a8c4b0ff3c04fa70b8e255b7b8178836750350db13a2a0  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/PLAN.md
 675470324818f18565570c0e9dd72fe184a74c5a8d7e24bc1d23cfcc0403fbc9  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/DELAY_PLAN.md
-bfe11e8c94299f67fa408de609ce9692b595082cae88631eca534636cd407b44  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/README.md
+9dfb55272faed54b38d5cc998d8741aee260f3f51de64233274502bee30853ea  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/README.md
 5ff6d6ebb7b607f82bb6fdb45454db806ff2e05392c95f8ade6bc2418cc733ae  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/read.py
 df406e07a7787229a79e48e41b6a3f95b62a807868535ff376305b923c587c14  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/ordinal.py
 4949e20a32275f1e15fd09353ceefd03e2051d8d1095106bef68a1a3d89a7530  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/acquire.py
@@ -4325,3 +4325,18 @@ dad45e4290d0ff965584819b2cc12dc4ea471238f14d91c1add6771f285f95ed  ../openRSI/the
 c787ea57ee73936d3ba42a50e40daee2833835e553dcc5acd5d039a4acefe108  ../openRSI/thermal/shells/RESERVE_PLAN.md
 582b26c562c5d663033efaaf20eb30a4e081ba12fb5a088c6c0d6a6a8a3477da  ../openRSI/thermal/shells/phase.json.gz
 9ded79c6378b4a47d4f370aa92166bac7d335053d9f6e42433cec6e6da323021  ../openRSI/thermal/shells/reserve.json.gz
+750e59b73b32373349c6e145e49ed17ea9427cc20777a6e3d993c052846b91c0  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/between/PLAN.md
+afa14409b5a5b6572f448704a14991d20fba11d4dd49e47c449cb881578ba64a  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/between/acquire.py
+0977cd61b706fc66e7f3d8c56561f77095ff74220f848b47ec11eb1da2fa84c7  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/between/between.json.gz
+66199c25660efa4f6ad52c0f766a0e0f3390b79c73b561e09f47e081e4fb3d10  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/between/README.md
+c3148125490e363fbe3583bf18b59111c0dc0f09ff7ff4a46658abdb28490357  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/between/read.py
+f91dd1cf2e5d0dfc68f011fdd651d0c6a327ee7a95545ce5cb1d73138333649b  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/output/README.md
+914d0c02e78f98884388fb7c144686472bc0230ad8a3e1a0c10aed4ddc7a90b9  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/output/read.py
+cd436bcd7b04e4eb610d1a29addfb916f9e257910e02c5df9b87a6b6a790d4a3  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/output/native.py
+49bfac1ccec130b31431f685f5b6f1163c4d2a0179f12f6e14dab0d4e59ca62b  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/output/purchases.json
+44b1a5c545b0fd01cda4a2ef0068832c4bd94532969331393b486582bd30b747  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/witness/README.md
+6fd7ff619f42b73ad4aa6ed76e13ecbf20ac33d32fb960373dbb52d8b24e0fc5  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/witness/read.py
+88012256bb99135b3412f09919f44540ad32e65a150a57e8f7b516adea6e4b06  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/free_wave/README.md
+07e5818bee3005bc9f48c06cbc8912a438900cfd0130927955fa0ad39f5820b5  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/free_wave/read.py
+5bf007180215ca67e51c766f23621ffdf85753587ba54b94fa9938c4108042b9  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/priced/read.py
+32fa4c6427f62e9baa1e7b0c2425e08af7a2543c252e83e5f30f1aff0ae4565d  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/priced/README.md
