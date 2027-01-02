@@ -66,3 +66,7 @@ def test_held_return_and_clock_bounds():
 
 def test_repeated_source_dates():
     run_path(str(LAW / "openRSI/thermal/rate_transfer.py"))["check"]()
+
+
+def test_delivery_window():
+    run_path(str(LAW / "openRSI/thermal/delivery_window.py"))["check"]()

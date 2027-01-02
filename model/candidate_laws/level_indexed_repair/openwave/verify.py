@@ -426,6 +426,7 @@ def run():
         "../openRSI/thermal/receipt_return.py",
         "../openRSI/thermal/period_clock.py",
         "../openRSI/thermal/rate_transfer.py",
+        "../openRSI/thermal/delivery_window.py",
         "../openRSI/thermal/sharp.py",
         "../openRSI/thermal/bursts.py",
         "../openRSI/thermal/anytime.py",

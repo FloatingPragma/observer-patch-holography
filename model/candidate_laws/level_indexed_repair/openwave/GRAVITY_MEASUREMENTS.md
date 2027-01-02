@@ -1,5 +1,7 @@
 # Measuring fall, clock rates and pulse directions
 
+[Two dispatches at 23](../openRSI/thermal/DELIVERY.md) fall inside 63 receipt gaps at 19. Their deliveries to 40 span 142 gaps. In a serial timing comparison even precise receipt dates admit equal delays when dispatch times are free.
+
 [Two clocks on a repeated source](../openRSI/thermal/RATE_TRANSFER.md) admit dates within 4% of one nominal tick with a shared mean ratio. Joint and staggered funding have equal totals but disagree on whether constant periods work.
 
 [Measuring work from receipt counts](../openRSI/thermal/PROFILE.md) on 1486 recovers hidden central funding. [A joint exit](../openRSI/thermal/RETURN.md) predicts which receipt brings a return. [Clock variation](../openRSI/thermal/PERIOD_CLOCK.md) is forced by three payments. Mass and physical duration remain uncalibrated.
