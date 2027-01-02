@@ -126,6 +126,16 @@ def test_transfer_gravity_clocks():
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
 
+def test_radial_response_and_offset_controls():
+    for name in (
+        "radial.py",
+        "harmonic.py",
+        "prefix_offsets.py",
+        "relay_fraction.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
 def test_local_work_and_pulse_transfer():
     for name in (
         "local_bill.py",

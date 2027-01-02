@@ -1,6 +1,8 @@
 # Measuring fall, clock rates and pulse directions
 
-[Two spending tests](../openRSI/thermal/shells/GRANT_PAIR.md) tell 19 and 40 whether only 3 and 10 funded a complete purchase. [A delayed choice](../openRSI/thermal/shells/LOCAL_BILL.md) preserves 14 earlier reports while the final counts imply stationary rates differing by a factor of 10/3. Applying both rates to that same earlier interval requires a change in delivery delay of at least 7/13 of the received span in one case.
+[A radial test](../openRSI/thermal/shells/RADIAL.md) on the 1477 patch measures an inverse-square shear of signed payments. A local direction test passes 3,570 single-source comparisons but reverses at two of five receivers with two sources. A [harmonic reconstruction](../openRSI/thermal/shells/HARMONIC.md) survives that control and predicts ratios of initial fall, clock shift and bending. The third coordinate and optical rule are hypotheses. Neither measured shear nor a single step establishes acceleration.
+
+On the separate 1486 opening [two spending tests](../openRSI/thermal/shells/GRANT_PAIR.md) identify exclusive funding at 3 and 10. [Two local fractions](../openRSI/thermal/shells/RELAY_FRACTION.md) give opposite predictions for source energy. [A delayed choice](../openRSI/thermal/shells/LOCAL_BILL.md) preserves earlier reports. [77 exchanges](../openRSI/thermal/shells/PREFIX_OFFSETS.md) reject two proposed clock offsets if matching prefixes transfer their intervals and local repeats with 402 postings of memory take equal time.
 
 [Two paths](../openRSI/thermal/shells/BILL_PULSES.md) predict another 37 reports on a longer purchase. Four late transfers break the fit. [Order alone](../openRSI/thermal/shells/CROSS_DATES.md) allows any positive endpoint ratio on eight preparations. On a separate test the [proposed physical clock windows](../openRSI/thermal/shells/TEN_TURNS.md) force a discrepancy of over ten turns at one of two local stops.
 
