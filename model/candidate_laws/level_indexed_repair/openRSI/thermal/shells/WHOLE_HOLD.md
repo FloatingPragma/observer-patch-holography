@@ -26,7 +26,7 @@ $$
  e\ge \frac{2\sqrt{147}-\sqrt{150}-\sqrt{144}}{2\sqrt{147}+\sqrt{150}+\sqrt{144}}>26\times10^{-6}.
 $$
 
-A clock with memory of earlier marks or an extra interval at a cut may escape this test.
+An identical extra interval at each cut preserves the midpoint. A correction that varies unevenly across the three rows can break it. [Six earlier advances](SIX_BITS.md) suffice to fit even the absolute square-root periods with a fixed table that sets the gap before the next receipt. Five earlier advances and phase alone cannot. The midpoint tests the duration rule and does not identify a power of the count.
 
 ## A prediction for equal numbers of purchases
 

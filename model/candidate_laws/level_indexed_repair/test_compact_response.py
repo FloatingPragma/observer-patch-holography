@@ -126,6 +126,10 @@ def test_transfer_gravity_clocks():
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
 
+def test_clock_memory():
+    run_path(str(LAW / "openRSI/thermal/shells/six_bits.py"))["check"]()
+
+
 def test_relay_dates_and_release():
     for name in ("relay_dates.py", "two_sights.py"):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()

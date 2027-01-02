@@ -649,6 +649,7 @@ def run():
         "../openRSI/thermal/shells/whole_hold.py",
         "../openRSI/thermal/shells/relay_dates.py",
         "../openRSI/thermal/shells/two_sights.py",
+        "../openRSI/thermal/shells/six_bits.py",
         "../openRSI/thermal/shells/work_transfer.py",
         "../openRSI/thermal/shells/twin_rates.py",
         "../openRSI/thermal/shells/door_entropy.py",
