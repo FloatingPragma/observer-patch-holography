@@ -46,6 +46,8 @@ Require only the clocks of 19 and 40. On each matched stationary interval requir
 L/R=k(\phi_{19}-2M)/(\phi_{40}-2M).
 ```
 
+The counts here cover complete purchases. In the static comparison a body released from rest initially accelerates toward a lower local clock rate. With equal gains, positive spherical mass and negligible cosmological term, the slower end lies inward. A higher count near a supply would therefore give no evidence for an attraction toward that supply. Unknown gains and a free cosmological term leave the radial order open.
+
 The data vary, so the two values of $\phi$ must differ. This fractional linear map is injective. Each doubled pair therefore gives the same M and the same initial release at a given station. The five new ratios are all distinct, so they require five different masses despite identical net fractions.
 
 **Four releases at one station.** Use fixed local units. Release from rest and measure the [inward fractional areal acceleration](AMPLITUDE.md#what-to-withhold) $J=M/r^3-\lambda$, also obtainable as $hA$ from the local gradient h and inward radar acceleration A. The forecast said “release” without specifying the instrument. The following prediction uses J. Take Y in order 0, 260, 780, 1040. Because J is affine in M, the ratio of differences below equals the same expression on $L/R$. This follows immediately by subtracting two values of the fractional linear map, whose denominators cancel in the ratio.

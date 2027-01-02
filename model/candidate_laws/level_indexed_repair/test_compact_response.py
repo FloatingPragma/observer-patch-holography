@@ -296,3 +296,14 @@ def test_pilot_and_job_readings():
         "stored_order.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_passive_returns_and_coast_calibration():
+    for name in (
+        "passive_origin.py",
+        "coast_ratio.py",
+        "twin_return.py",
+        "two_books.py",
+        "coast_bound.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()

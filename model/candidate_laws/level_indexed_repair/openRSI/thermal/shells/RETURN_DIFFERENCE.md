@@ -40,11 +40,11 @@ $$
  M_8-M_4=2L,\qquad M_{10}-M_8=L .
 $$
 
-Only differences are fixed. Applying this result to the untreated first gaps requires unchanged start handling, duration through 3434 and receiver calibration on removing the reference. The [wait control](LOOP_WAITS.md) shows what the untreated contacts alone allow.
+Only differences are fixed. Applying this result to the untreated first gaps requires unchanged start handling, duration through 3434 and receiver calibration on removing the reference. Under reversed priority the twenty pairs leave the main reply first at 19. For the untreated comparisons the relevant prefixes at 3251 and along each main path agree through the last action needed at each station. A duration fixed by these signed prefixes suffices for the transfer. Six is an active intermediate setting, with no untreated gap to transfer. The [wait control](LOOP_WAITS.md) shows what the untreated contacts alone allow.
 
 **Resolution.** Bound the total error in each of the four paired equations by $a$ and the interaction of the two changes by $b$. Adding the end equations and subtracting both middle ones bounds each second difference by $4a+b$. With $D_j=M_{j+2}-M_j$, the discrepancy $|(M_8-M_4)-2(M_{10}-M_8)|=|(D_4-D_6)+2(D_6-D_8)|$ is at most $12a+3b$. The records supply no independent numerical bound on either error.
 
-**Control.** Let the main and immediate reference lists both be 2, 3, 4, 6 in order. Make either change alone give the next entry and both give the entry after that, extending the list by 7. All orders and pairs still fit. At setting 6 the two single increases of one combine to give three. The two increases between the untreated classes are now equal. Thus even moving the purchase and combining the delays cannot prove additivity from order alone.
+**Control.** Let the main and immediate reference lists both be 2, 3, 4, 6 in order. Make either change alone give the next entry and both give the entry after that, extending the list by 7. All orders and pairs still fit. At setting 6 the two single increases of one combine to give three. The two increases between the untreated classes are now equal. Thus even moving the purchase and combining the delays cannot prove additivity from order alone. Any strictly increasing conversion of the arrival dates preserves every order and pair. More comparisons of that kind cannot test the sum.
 
 **Matched input.** If the calibration also transfers by route across the delivered panel, the [two matched lotteries](DONOR_PRICE.md) predict a difference of about **2.639764 L** in mean first interval. Relative to route 10 each route 4 saves three lags and each route 8 saves one. The [exact calculation](donor_price.py) subtracts the weighted sums. This last comparison needs a common scale. Neither a physical light delay nor the response to a mass follows from the timing experiment alone.
 
@@ -54,12 +54,12 @@ Only differences are fixed. Applying this result to the untreated first gaps req
 
 Take the timing result above, including transfer to the untreated first gaps, and the [additive history hypothesis](LOOP_WAITS.md#a-prediction-even-with-ordered-histories) on those unaltered chains. The [replay](return_difference.py) checks the required nesting again on placement 496677, both priorities, all 135 delivered donors and blank. It keeps the payloads in each ordered signed prefix. Thus, in common comparison units before applying local gains, the witness's first interval equals 3251's total plus a fixed offset, its second interval is fixed, and 3251's second interval agrees between 10 and 8.
 
-Write $\lambda=X_{10}-X_8$ and $r=(Y_8-Y_4)/(Y_{10}-Y_8)$. Normalize the common second interval at 3251 on 10 and 8 to one. The increases proved above give first interval $X_8-2\lambda$ on 4. By nesting, the change in total from 4 to 8 is $r$ times the change from 8 to 10, hence $r\lambda$. Subtracting gives
+Write $\lambda=X_{10}-X_8$ and $r=(Y_8-Y_4)/(Y_{10}-Y_8)$. Normalize the common second interval at 3251 on 10 and 8 to one. The increases derived under the timing assumptions above give first interval $X_8-2\lambda$ on 4. By nesting, the change in total from 4 to 8 is $r$ times the change from 8 to 10, hence $r\lambda$. Subtracting gives
 
 $$
  X_4=\frac{X_8-2\lambda}{1+(2-r)\lambda}.
 $$
 
-The test requires $X_{10}>X_8$, $Y_{10}>Y_8$ and positive numerator and denominator. If errors leave the witness difference consistent with zero, the division is unresolved. Both witnesses must give the same prediction. Unit prices per transfer illustrate the arithmetic with $r=4$, $\lambda=1/31$, giving $X_4=2/29$ or first fraction $2/31$. Those counts are a check of the formula. Independent duration readings are still missing.
+The test requires $X_{10}>X_8$, $Y_{10}>Y_8$ and positive numerator and denominator. If errors leave the witness difference consistent with zero, the division is unresolved. Keep the launching worker fixed for 10 and 8. Agreement of the two witness predictions follows already from nesting. It cannot check the two-to-one increase. Unit prices per transfer illustrate the arithmetic with $r=4$, $\lambda=1/31$, giving $X_4=2/29$ or first fraction $2/31$. Those counts are a check of the formula. Independent duration readings are still missing.
 
 Run `python3 -IBS return_difference.py` here. With law dependencies, `python3 -IB acquire_pair_mark.py --difference` and `python3 -IB acquire_pair_mark.py --cycle` repeat the acquisitions and compare their archives.

@@ -16,7 +16,7 @@ The pilot alone at budget 216 uses 213 working stations. It delivers no such rep
 | 3633 | 19, 23, 54 | 17, 52, 55 | 16, 55, 57 |
 | 1350 or 1852 | 19, 21, 50 | 17, 48, 51 | 16, 51, 53 |
 
-The [earlier formula](RETURN_DIFFERENCE.md#a-prediction-between-observers-without-a-shared-clock-unit) uses the first gap divided by the second. The first two rows at 3251 give 5/31 and 4/31. The change ratio from either witness is 4. The formula predicts $(4/31-2/31)/(1-2/31)=2/29$. The third row gives $(21-19)/(50-21)=2/29$. The single pulse routes were already known when we made the forecast. The independent measurement here is the payment count on a second contact at 6046.
+The [earlier formula](RETURN_DIFFERENCE.md#a-prediction-between-observers-without-a-shared-clock-unit) uses the first gap divided by the second. The first two rows at 3251 give 5/31 and 4/31. The change ratio from either witness is 4. The formula predicts $(4/31-2/31)/(1-2/31)=2/29$. The third row gives $(21-19)/(50-21)=2/29$. The single pulse routes were already known when we made the forecast. The new reading is the payment count on a second contact at 6046. Both witness predictions agree by nesting alone. This tests the forecast on the pilot's counts within the same service. It supplies no independent physical calibration.
 
 ## Which assumptions can we discharge?
 

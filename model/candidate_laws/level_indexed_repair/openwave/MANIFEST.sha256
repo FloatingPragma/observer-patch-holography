@@ -3996,7 +3996,7 @@ b74c083dc3a5baffe91c130d8b7c6d09b4c994e56b83c65c5263c0ac4e90fc89  ../experiments
 35e489f104d834cb99d6fde094c94a600a015e82106d1d91139e056f1f9c5134  ../openRSI/thermal/rate_transfer.py
 4dc8b7358987ade11f71b8ea7ee9d80aa84b5dbe5ac743add1a0787f458ea358  ../openRSI/thermal/acquire_split_rates.py
 a66c0690eddd0a380a69e12bb584e84ea52a4d0c38715bee3eb79c39e58c0eda  ../openRSI/thermal/split_rates.json.gz
-1d41863486a56f2c8847cc1ab6a7f1f0b9c362b496738fe13f795cbe04963072  ../test_compact_response.py
+8aaba2744e2ea9712a3461d13c5b4ff58db4860001be4d0cecb6b216da47f207  ../test_compact_response.py
 5770596cc53c92fb048cc5594d7d2cac611a1bd0d4e62f65fd2d8a4dc8ab029e  free_persistence/batches/README.md
 f2912b4fa3d9b58fdcc0b5cb7fc7610f12cc06ac9bebaa5e41740443a7be8fb7  free_persistence/batches/PLAN.md
 76d91f2eb02d58f7e64454f6cedca02ef52b5d33f61713e7f4391bfb517d76b2  free_persistence/batches/read.py
@@ -4164,7 +4164,7 @@ aa6e56ceaeef1b42183446ac6885c8d921213c793a22501b8c49bc213f22c2d8  ../openRSI/the
 27b227fe40d5be5f9526f6c544fc588ee0b6201bbe5a8586afe33fb0cc93e28e  ../openRSI/thermal/shells/RENEW.md
 0fffe750523ec2fd301f91ed524a6c74303fb8f42e73522b21586b72fc6ec6fd  ../openRSI/thermal/shells/renew.py
 f18e19dfa39c60a902fceabd5db69d36e00bdfd508b5ab6c7e911337439fb178  ../openRSI/thermal/shells/WIDE_PLAN.md
-52cc73e2a1c094eaa6095cd6df4ad7b77fc5965caaf059a3c8a6b16c1a116f29  ../openRSI/thermal/shells/WIDE.md
+2f07ebb0205f35afbab479d7460e81f02ca42c63b32f081bf3454c4fe430c71b  ../openRSI/thermal/shells/WIDE.md
 a8f81afbb10beacb612be379eaddb03500a10337e4e0e147ffd1f8d1a5a8bbb7  ../openRSI/thermal/shells/wide.json.gz
 4053b889a5833dd7e246b991001f20c985649d4ffba01c3fef7d4b3382dc366c  ../openRSI/thermal/shells/wide.py
 30ec9126c11a2bd4129592d3ea58d46a9f2605a9d1f102c8ffbd5d29633d2ceb  ../openRSI/thermal/shells/SEVEN_PLAN.md
@@ -5150,7 +5150,7 @@ e74842cdab270255f00a814da336bf3c84733392db11ef602768f2c9a1051e6a  anchor_test/fu
 9be81f0323a48753500b392658422998da6f9380d93f9bd0038513cde6f40a47  ../openRSI/thermal/shells/work_faces.py
 f35bb0bc8b26a33db67a027ba99de074a65b0be39546c2219280a2144fb245db  ../openRSI/thermal/shells/ECHO_SWEEP.md
 3ff98c22bdfac300c9ae195b98090a0f1345ad7de7785eb4bf192661f13b49dd  ../openRSI/thermal/shells/echo_sweep.py
-4e50e082f57542210fa7afcd7dd5766d47eaed0358266620fc6c7842741d3892  ../openRSI/thermal/shells/PULSE_RETURN.md
+776b0ca4095462da7ade78431d5561cdbb05b8b9b083da0f0a34a385225f8209  ../openRSI/thermal/shells/PULSE_RETURN.md
 db454448049f8741d15e8c8cf17cb3a964fe4494a9f87b5fdb2e40a7d3012370  ../openRSI/thermal/shells/pulse_return.py
 3a9e5534bc32d397da86b86e01b507515fed20d884fa2b3001248408515ab8fc  ../openRSI/thermal/shells/acquire_pulse_return.py
 115234b88126d8740f3c8dc5b7523e2a8fa60ffd0d593cace727638a28b52f8d  ../openRSI/thermal/shells/pulse_return.json.gz
@@ -5218,11 +5218,11 @@ fbe516b5ded1666e2525434a35ce80a2e46578eb1bb1656631b34182abbadeee  ../openRSI/the
 6c9efad39ed9d005ff814deb36761c617c2b26788e5ece5df5766103e2227fbf  ../openRSI/thermal/shells/RETURN_DIFFERENCE_PLAN.md
 bb0cb295bb41afd8f7da49ab24cfa8294b1b5d446a2671090c9b9d0309a2a25d  ../openRSI/thermal/shells/SECOND_PAYMENT_PLAN.md
 e699dc469b7ddc4c6920c62c258c4c45c4361471d4d8b7330b19a0319f921a3b  ../openRSI/thermal/shells/DONOR_PRICE.md
-53c1a78e5a1cd372a0b6a9942dbcb2da98562c8b0997e6ec177f85d7958dcaac  ../openRSI/thermal/shells/LOOP_WAITS.md
+04a2ca3cbff14fea3f89a5709aaa26bad547bd7292c615300a18e4fe46798228  ../openRSI/thermal/shells/LOOP_WAITS.md
 936d212bf96aa1978e7bf705d5186cc459a4c6d6f17bc7e42103a2a16b451a27  ../openRSI/thermal/shells/LOOP_WORK.md
 36826af333f510cb7078a37d25973118b3184ef7ef01905871c856eb6b29d029  ../openRSI/thermal/shells/PAIR_MARK.md
-12da75072d350848a727dc03e42e063bbbfe342a0b9d39e55d939491afa7f32c  ../openRSI/thermal/shells/RETURN_DIFFERENCE.md
-d6e274807b923b0e8755317938e9b529063e11a9567afdd962d42f512fa48f7a  ../openRSI/thermal/shells/SECOND_PAYMENT.md
+7badb0542171c57d22c9eab65735360dc2216d307bdaee678761e5f7a847bb24  ../openRSI/thermal/shells/RETURN_DIFFERENCE.md
+b729e881a011a87dfefd93764e89d8e98f4ab0ecdcc0048731fd9ab8f94556bf  ../openRSI/thermal/shells/SECOND_PAYMENT.md
 e9738d36ecc9a66fd5127e1ad9d58f680780186f0f61c11371a6e06197ce98c5  ../openRSI/thermal/shells/acquire_pair_mark.py
 a875da341c793b9840feb68dcaf2c3090802b5addc41b6fc914464f5ad7b46ec  ../openRSI/thermal/shells/acquire_second_payment.py
 0c2435303d5752d037c0464f77d161b74b488844a1721df8d4edbb230c23eae0  ../openRSI/thermal/shells/donor_price.py
@@ -5238,7 +5238,7 @@ df61aa3c24aa037c200ba3fed1537ca009d3a7b014b2cdf6b74a67ea06d3ccfb  ../openRSI/the
 ce0dbf0d6f88fa8c4215513e61f5c45df3df41470a4b0795bc9e84780c358c52  ../openRSI/thermal/shells/PILOT_REPORT_PLAN.md
 988ac75a03efb157505ffd2289d05dcb99dcad79fa500eb1d3c35f9aca5b9892  ../openRSI/thermal/shells/AXIS_REPORT_PLAN.md
 3eaf7c4b4ee69fc2db549d58769cc47c6aad8a598f5b4a819724f071c3acdb04  ../openRSI/thermal/shells/STORED_ORDER_PLAN.md
-e6e5568143107d9746f5aa44f9e23666d5484abbb8e4d73e00e7ff63c757711d  ../openRSI/thermal/shells/PILOT_REPORT.md
+9fc53d489541dce8b33632d3ba384cc0fb8e625b9a49cca05d863690b4fca57d  ../openRSI/thermal/shells/PILOT_REPORT.md
 61e5f74e71403d35976fd2ea920d69bcd37fd2f7e89b8473fca3434a52a850d8  ../openRSI/thermal/shells/AXIS_REPORT.md
 54432b556ef1cf8ff14816ce3862cfbf82928fa9855f377d79159f3b2dbfb1d5  ../openRSI/thermal/shells/STORED_ORDER.md
 984111e958bb91e5221c9459bd8f92e6ea770f5b7ff2d25ae5c21f358751d3f1  ../openRSI/thermal/shells/BALLAST.md
@@ -5254,3 +5254,16 @@ f9df8d25398c3ec7807416a96d65dbc84e9df7c4c4b4d871c1ae3bfb736eca29  ../openRSI/the
 5ee082b060de232b2638d8cada0784f805b5728bd3507d5a945ebf38a8d43b9c  ../openRSI/thermal/shells/pilot_report.py
 4a26c08d8f852424cc0d6c38ec1b6cbd6fb4fcac9b0cd938a7bacf84c831fc59  ../openRSI/thermal/shells/axis_report.py
 370e73ccbee9f9778ae5960f9ff02d9d2dc8c5716543dadaf51052598f15b9ee  ../openRSI/thermal/shells/stored_order.py
+f3c5d7b574a7058526d82cf0b2a90243d413770a8f8e49d4599f9097540ee0ec  ../openRSI/thermal/shells/TWIN_RETURN_PLAN.md
+8067c5d0fbe3797135b95a38cf1be817931059820fed72a8d7f4bf22ec840fc6  ../openRSI/thermal/shells/TWIN_RETURN.md
+00f78c227da762d32fd455aa08630414e75215ac4958fe390bd5cef40dbe69cf  ../openRSI/thermal/shells/TWO_BOOKS.md
+99ab378b424e8b02b30b4ff87c71b0b0e54601d5f1054dd059f5cd37a3d3b9db  ../openRSI/thermal/shells/COAST_RATIO.md
+d0c1650bdd92eb0d0baf43e8f88ee5cbf4b82c24269a952dd7e6dc4a8a436ee4  ../openRSI/thermal/shells/COAST_BOUND.md
+1bafc9c45d21db8037d8256e402958860886c20204fb0372112d8982d34b5984  ../openRSI/thermal/shells/PASSIVE_ORIGIN.md
+506d783824b4a639cf2ca402b484560357129a82eba81f436e882d8177e5bf4a  ../openRSI/thermal/shells/acquire_twin_return.py
+8cf45845b1447ba2e5cca85fa6ad16ee222147e0f2263301b1a6bdc662eeaca7  ../openRSI/thermal/shells/twin_return.json.bz2
+c2d0453795a0a947bb5e244d48931603f6a0562df82a7bbd723d27b2384e1965  ../openRSI/thermal/shells/passive_origin.py
+20ff773d0ff4e9619c3b67af74fc39b5b528fb931f4d133ac55afd428d834213  ../openRSI/thermal/shells/coast_ratio.py
+c913527fda847c37231cac3a478ff689193044b7b22c07b53d30054a1127516e  ../openRSI/thermal/shells/twin_return.py
+1c5f8381c7df5fdf50325b5f4fe28b7cce1b02f7d55405a22ad0a4dcf06eea0e  ../openRSI/thermal/shells/two_books.py
+a99f5fd76c0b863e146705710b02f3a92a8a0c596a6ae44e28f06fdfc5790a00  ../openRSI/thermal/shells/coast_bound.py

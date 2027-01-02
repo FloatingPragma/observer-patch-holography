@@ -1,6 +1,6 @@
 # Did the reply arrive before the next pulse report?
 
-**2a and 2b · OW-26 and OW-27.** On complete Level 0, observer 11 sends a recognizable pulse to 18. Observer 18 can buy a reply that reaches 11 **before the next direct report**. With one unit less it reaches 11 **after** that report. The next report itself tells 18 which happened. A third observer, 0, detects the difference from two payments on a separate contact.
+**2a and 2b · OW-26 and OW-27.** On complete Level 0, observer 11 sends a recognizable pulse to 18. Observer 18 can buy a reply that reaches 11 **before the next direct report**. With one unit less it reaches 11 **after** that report. With the start known, 18 can tell which happened by comparing two successive reports. A third observer, 0, distinguishes these controlled preparations on a separate contact. Its readings alone do not identify the order.
 
 [Original records](pulse_return.json.gz) · [Native acquisition](acquire_pulse_return.py) · [Independent replay](pulse_return.py) · [Microscopic pulse and job prices](../../../openwave/anchor_test/full_opening/exits/rhythm/frequency/exchange/README.md)
 
@@ -8,7 +8,7 @@
 
 Use the same opening 1744, placement 1 and stock four as the microscopic test. Clear 37 alone or clear each of 33 and 37, or 34 and 37, separately in either order. Give 264 or 426 units to 1 at launch and 264 to 0 when its new receipt count reaches two. Count local issues and receipts separately from launch. Match payments at both ends by direction and ordinal.
 
-On payment 51 from 11 to 18, observer 18 sees a jump of five in the reported credit of 11, to 155. This is the microscopic B pulse. At the end of this intake, the laboratory gives 18 zero, one or two units. A control gives it two instead at the intake containing payment 52. No grant advances the receipt clock. Use fresh copies for the four choices.
+On payment 51 from 11 to 18, observer 18 sees a jump of five in the reported credit of 11, to 155. This identifies the microscopic B pulse on these starts. The reply below means the next payment back through that door. Its ordering need not depend on the jump. At the end of this intake, the laboratory gives 18 zero, one or two units. A control gives it two instead at the intake containing payment 52. No grant advances the receipt clock. Use fresh copies for the four choices.
 
 | Local comparison | Two now | Three controls |
 |---|---:|---:|
@@ -35,7 +35,7 @@ $$
 
 On all controls $N$ is sent and received before the reply is sent. This strict change of order survives arbitrary waiting times compatible with the books. On the fast return the entire round trip fits inside the interval between two consecutive payments from 11 to 18. With reversed receipt priority it even fits inside one receipt interval at 11.
 
-Between sending $P$ and $N$, 11 receives once from 0 and, only on the fast return, once from 18. Its credit therefore advances by one or two. The normal direct report at 18 carries this count. No extra acknowledgement field was added. Observer 0 can check the difference on its own signed book without reading either pulse detector. Its two incoming payments arrive three or six of its own issues apart.
+Between sending $P$ and $N$, 11 receives once from 0 and, only on the fast return, once from 18. Its credit therefore advances by one or two. The acquisition samples 18's latest known credit of 11 at each of payments 51 and 52. Their difference gives this count. No extra acknowledgement field was added. Observer 0 can check the difference on its own signed book without reading either pulse detector. Its two incoming payments arrive three or six of its own issues apart.
 
 ## Can the total delivery lag be constant?
 

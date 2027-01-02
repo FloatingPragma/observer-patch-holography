@@ -14,7 +14,7 @@ Use the [1477 low preparation and 209 donors](CROSSING_RETURN.md). On the 135 de
 
 ## What survives waiting?
 
-Compare all 126 L–M pairs. Allow any positive contribution indexed by sender, destination and the sender's signed counts by contact through the incoming receipt. Add any nonnegative wait indexed by sender, incoming payer and the ordinal of this receipt **from that payer**. These allow different handling across preparations. For both terms separately the signed books give identical second-gap lists up to permutation. In each first gap L contains every M term plus two. Hence all three ratios strictly increase. At 3253 the extra contact with 3436 in L occurred during preparation in M. The counts match again at issue to 3074, although the latest payer differs.
+Compare all 126 L–M pairs. Allow any positive contribution indexed by sender, destination and the sender's signed counts by contact through the incoming receipt. These counts omit marker labels. Add any nonnegative wait indexed by sender, incoming payer and the ordinal of this receipt **from that payer**. These allow different handling across preparations. For both terms separately the signed books give identical second-gap lists up to permutation. In each first gap L contains every M term plus two. Hence all three ratios strictly increase. At 3253 the extra contact with 3436 in L occurred during preparation in M. The counts match again at issue to 3074, although the latest payer differs.
 
 Allow instead a price per turn (payer, sender, destination). Cancelling common terms leaves three turns in L against one in M.
 
