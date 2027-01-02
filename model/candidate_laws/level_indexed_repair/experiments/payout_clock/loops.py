@@ -83,12 +83,28 @@ def ratios(p, m):
     assert 4947 not in p[2:29]
 
 
+def owned(p):
+    """Count first receipts once per station on the whole release."""
+    seen = set()
+    twice = [0]
+    for i, u in enumerate(p[1:], 1):
+        fresh = u not in seen
+        seen.add(u)
+        twice.append(2*(i-len(seen)))
+        assert twice[i]-twice[i-1] == (0 if fresh else 2)
+    if p[0] == 5172:
+        spans = [(1, 47), (47, 59), (2, 46), (46, 60)]
+        assert [twice[j]-twice[i] for i, j in spans] == [52, 14, 50, 18]
+    return len(seen), len(p)-1-len(seen)
+
+
 def check():
     raw = decompress(PATHS.read_bytes())
     assert sha256(raw).hexdigest() == DIGEST
     paths = json.loads(raw)
     assert len(paths) == len({p[0] for p in paths}) == 520
     assert sum(map(len, paths)) == 229132
+    assert tuple(map(sum, zip(*(owned(p) for p in paths)))) == (96427, 132185)
     for p in paths:
         m = residuals(p)
         assert pair_fits(p, m)

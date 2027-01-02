@@ -148,3 +148,8 @@ def test_common_clock_limits_beyond_trees():
 def test_six_repeated_routes_constrain_visit_prices():
     prices = run_path(str(HERE / "prices.py"))
     assert prices["check"]() == (43, Q(11, 7), Q(28, 43), Q(21, 29))
+
+
+def test_one_switch_with_an_unknown_delay():
+    ring = run_path(str(HERE / "ring.py"))
+    assert ring["check"]() == ((Q(277, 19916), Q(53, 4979)), Q(1, 383), Q(4, 761))

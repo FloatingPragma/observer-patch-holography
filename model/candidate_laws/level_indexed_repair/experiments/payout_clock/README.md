@@ -48,14 +48,22 @@ five stations' readings unchanged while all three outcomes
 occur at 4468. Including the clock at 4405 predicts those
 changes on the same releases.
 
-That interval rule [fails away from the trees](LOOPS.md).
+Restarting those counts on each gap [fails away from the trees](LOOPS.md).
 On 520 single releases on a separate bounded Level 202
 opening, 5170 and 4720 can always place their clocks in
 order. On **each** release another pair contradicts that
 assignment in common units. Even free relative calibration
 fails for 4947 and 4726 on release 5172.
 
-On the same bounded opening, [six repeated routes](PRICES.md)
+Keeping each payee's count instead survives the order test
+for every positive first and repeat price. Back on complete
+Level 4, [one switch at 4466](RING.md) separates those prices.
+If the same prices and switch delay apply on short and long
+routes, and the answer varies monotonically with their sum
+within each pair, the repeat price must be within 0.53% of
+the first. The comparison uses four postings at 4468.
+
+Back on bounded Level 202, [six repeated routes](PRICES.md)
 give a different prediction. Under equal times on each pair of
 repeated legs, pricing visits by their multiplicity leaves only
 a common charge per gap besides the unit. One measured ratio
@@ -211,6 +219,18 @@ python -IBS memory.py
 python -IBS rates.py
 python -IBS paths.py
 python -IBS cross.py
+python -IBS local.py
+python -IBS labels.py
+python -IBS fork.py
+python -IBS balance.py
+python -IBS nested.py
+python -IBS mark.py
+python -IBS seven.py
+python -IBS midway.py
+python -IBS gaps.py
+python -IBS loops.py
+python -IBS prices.py
+python -IBS ring.py
 ```
 
 [Acquisition](acquire.py) uses the [same service and opening](../../openRSI/thermal/shells/EXTRA_TEN.md)

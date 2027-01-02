@@ -105,6 +105,31 @@ open interval. Separate checks at $t=1$ test translations
 of 5170 against 4720 and find a contrary pair of direct
 transfers somewhere on each release.
 
+## Who restarts the counts?
+
+Let **each payee** keep its own count throughout a release.
+A receipt completes an interval if that payee has already
+received, even if a different observer started a new gap.
+Through position i write $V_i$ for the number of different
+payees at positions 1 through i. Twice the number of
+completed intervals is $2(i-V_i)$. This gives dates
+
+$$
+d_i=i+t(i-2V_i).
+$$
+
+A first receipt advances the date by $1-t$ and a later
+one by $1+t$. Thus **every** chain preserves strict order
+for $-1<t<1$. At $t=1$ first receipts can tie. The
+archive has 96,427 first receipts including the initial
+one on each release, and 132,185 later receipts. Twice the
+completed counts on the four spans above are 52, 14, 50
+and 18. The two ratios now have the required order.
+
+The narrow limits above concern restarting the interior
+counts at each gap. Order on a single chain cannot
+distinguish positive increments on that chain.
+
 ## What to time independently
 
 Suppose each directed contact has a fixed positive cost and
