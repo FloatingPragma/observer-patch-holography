@@ -122,7 +122,9 @@ def measured(word, rev, j):
     i = 2 * j - 1
     assert all(248 <= x <= 253 for x in w)
     assert w[i] < 251 and w[i + 1] < 251 and w[i + 2] >= 251
-    return any(slots[x - 251] == 4947 for x in w[i + 2 : i + 4] if x >= 251)
+    stop = next(k for k in range(i + 2, len(w)) if w[k] < 251)
+    assert 1 <= stop - (i + 2) <= 2
+    return any(slots[x - 251] == 4947 for x in w[i + 2 : stop])
 
 
 def bit(h, initial, rev, j):
