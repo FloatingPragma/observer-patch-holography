@@ -4,6 +4,10 @@
 
 **Can the clock comparison change at fixed cost (OW-03/27)?** [Observer 18](anchor_test/full_opening/exits/rhythm/second_flow/README.md) predicts the counts of 38 workers on repeating blocks. [Moving the same funding](anchor_test/full_opening/exits/rhythm/second_flow/FUEL.md) changes both clock readings between marked payments while preserving every directed total. A separate [loop test](anchor_test/full_opening/exits/lattice/repeat/README.md) shows how a choice of detector can give any of 64 exact frequency fits on six patterns and fail on every transfer.
 
+**How far does the work calibration transfer (OW-02/03/30)?** [One launch](anchor_test/full_opening/exits/rhythm/frequency/released/README.md) gives the predicted pulse rate on seven starts. Reordering one at fixed work halves the rate. On a separate preparation [the measured shift reverses](anchor_test/full_opening/exits/lattice/spatial_test/RETURN_PHASE.md) when the donor changes, but the square fails the positivity test for a Euclidean spectrum.
+
+**Does a qubit describe both observers (OW-03)?** With one extra unit at 4720, [5170's first payer](anchor_test/full_opening/exits/rhythm/second_choice/REMOTE.md) gives different rates on two pools where the qubit requires equality.
+
 **Can one observer forecast six receipts elsewhere (OW-03/26/27)?** [4511's record](anchor_test/full_opening/exits/rhythm/second_choice/RELAY.md) predicts their order or absence in all 467 eligible releases. On 21 matching inputs it separates two proposed clock readings at 4300. The ordering of those ratios depends on the clock family in 68 of 80 pairs.
 
 **Can three observers predict the paid answers (OW-03/26/27)?** [Four intervals at 4720](anchor_test/full_opening/exits/rhythm/second_choice/THREE_CLOCKS.md) suffice on eleven matched releases even with 3% error per interval. The comparison uses pooled records. Two fits that agree on these answers predict opposite interval orderings on 3142.
