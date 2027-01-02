@@ -315,6 +315,7 @@ def main():
     run("commands/mix.py")  # Also checks orders_read.py
     run("commands/late.py")
     run("commands/marks.py")
+    run("commands/readers.py")
     run("community/forks/comparison/colours.py")
     run("community/forks/comparison/memory.py")
     run("community/forks/comparison/calls.py")

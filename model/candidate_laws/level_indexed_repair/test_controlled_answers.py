@@ -25,3 +25,7 @@ def test_late_questions():
 
 def test_peer_mark_at_c():
     run_path(str(HERE / "marks.py"))["check"]()
+
+
+def test_two_controller_readings():
+    run_path(str(HERE / "readers.py"))["check"]()
