@@ -94,3 +94,8 @@ def test_relative_source_clocks():
         "shells/headline.py",
     ):
         run_path(str(LAW / "openRSI/thermal" / name))["check"]()
+
+
+def test_two_station_gravity():
+    for name in ("fronts.py", "grant.py"):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()

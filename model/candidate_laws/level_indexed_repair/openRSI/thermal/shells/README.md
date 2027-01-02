@@ -60,6 +60,8 @@ Distinct slopes imply $L\ne0$. The last equation forces $B_*$ and L to have the 
 
 ## Two accounts of the same clocks
 
+**Follow-up.** [Two measured histories](FRONTS.md) exclude the square-root interpretation for a clock reading only the unmarked signed book. They also [constrain the scales in these examples](RELEASE.md#controls-and-limits). Read radii and masses in length units L and D in time units T. Both examples require L/T much smaller than one.
+
 To exhibit the ambiguity use $\lambda=0$ only as a control. Put $u=z+2$ and divide the four counts at 19, 40, the 38/10 pair and the 21/3 pair by 36, 276, 648 and 808 respectively. This fixes the same gains in both examples. The squared durations now read $1+b_i u$ with $b_i$ equal to $5/3,-5/23,5/81,-5/101$. For either $c=2$ or $3$ choose a common length unit and set
 
 $$

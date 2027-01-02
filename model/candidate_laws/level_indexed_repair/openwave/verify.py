@@ -475,6 +475,8 @@ def run():
         "../openRSI/thermal/pulses/covariance.py",
         "../openRSI/thermal/pulses/reversal.py",
         "../openRSI/thermal/shells/headline.py",
+        "../openRSI/thermal/shells/fronts.py",
+        "../openRSI/thermal/shells/grant.py",
         "../openRSI/thermal/two_signals/headline.py",
         "../openRSI/thermal/whole_pair.py",
         "../openRSI/thermal/sharp.py",
