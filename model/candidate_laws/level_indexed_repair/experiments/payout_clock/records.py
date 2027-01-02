@@ -123,7 +123,7 @@ def check():
         assert len(triple) == 3 and triple[0] == triple[1] == triple[2]
         assert len(triple[0][1]) == 1546
         for record in local:
-            # Extra check for the date proofs, including four entries
+            # Extra check for the date proofs, including four launches
             # beyond the predeclared repeat and the two-unit control.
             assert record.steps[2:COUNT] == (record.steps[2:8] * R)[:COUNT - 2]
         families.append(tuple(local))
