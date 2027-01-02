@@ -16,6 +16,8 @@
 
 **Which payer comes next?** At 90, [a periodic fit predicts 63 but the next payer is 125](steady/PAYERS.md). Each pair still fits. On the complete sphere, ten registrations at 27 bound how much the delays of regular signals must vary.
 
+**What if only 40 can time the messages?** On the two 93-receipt prefixes [40 can compute the interval of stationary rate contrasts](thermal/shells/ENVELOPE.md) compatible with both books. A failing comparison can be reported with four dates.
+
 **Which clock readings would distinguish direct delivery from a relay?** For receipts at 19 and 40 the [first eight each](thermal/shells/PILOTS.md) exclude immediate stationary flights at the proposed contrast. Allowing waits gives a different test on [40's own round trips](thermal/shells/ACKNOWLEDGEMENTS.md). At the extreme purchases [both candidate clocks](thermal/shells/ROLES.md) admit causal schedules.
 
 **Can the receivers find the next exposure unaided (PC-010417)?** [One bit per local receipt](thermal/shells/CUTS.md) at 8 or at 23 predicted the remaining payments to 19 or 40 respectively. Both readers recovered 44 native triples without notices. Even both end books together can miss a distinction that each intermediate observer sees.

@@ -2,6 +2,8 @@
 
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
+**How much can 40 learn without timing reports from 19 (OW-26 and OW-27)?** [An exact interval test](../openRSI/thermal/shells/ENVELOPE.md) fits all 93 receipts each or identifies the conflicting dates. It also strengthens the conditional release prediction to over 119.32 for the acceleration change times proper duration.
+
 **Can 40 test the proposed rate contrast on its own clock (OW-26 and OW-27)?** With transferable local readings at 312 and 728, the first 31 [round trips](../openRSI/thermal/shells/ACKNOWLEDGEMENTS.md) must vary by a factor over 38.58. [Eight receipts each](../openRSI/thermal/shells/PILOTS.md) already exclude fixed direct flights. At 0 and 1040 [causal schedules with waits](../openRSI/thermal/shells/ROLES.md) retain two distinct calibrations.
 
 **Who supplies the clock boundaries (OW-26 and OW-27)?** On 1486 [two independent readers](../openRSI/thermal/shells/CUTS.md) recover the purchases while at least 17 payments to the adjacent station still lie ahead. The two end stations can then locate the cuts for the release test. Which durations agree with independent pulse spacings remains open.
