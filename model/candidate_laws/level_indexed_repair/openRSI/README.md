@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**What can 19 predict before the last grant?** [Two receipts of 19](thermal/RELEASE_19.md) enclose opposite decisions at 8 in separate trials. A comparison of the drive on two preparations bounds the action even with time-dependent controls. A local release prediction follows under the stated energy and geometry hypotheses.
+
 **Which payer comes next?** At 90, [a periodic fit predicts 63 but the next payer is 125](steady/PAYERS.md). Each pair still fits. On the complete sphere, ten registrations at 27 bound how much the delays of regular signals must vary.
 
 **Can three clocks fail together when any two agree?** [Yes, and the joint failure can grow with the record](steady/README.md). Three observers know only the common order of their N events. Each two of the three lists can be dated as evenly as one likes. For all three together some orders force one observer to have an interval about √N times as long as another one of its own. So a common date conversion has to be tested on at least three observers together. Conditional theorem on total orders. The known [triple at 19, 21 and 3](clock/returns/THREE_RATES.md) is a related example with smallest ratio one.

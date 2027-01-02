@@ -4,6 +4,8 @@
 
 [Signed books](../phase_marks/delay_trials.json.gz) · [Acquisition](../phase_marks/acquire_delay.py) · [Replay](source_windows.py) · [Another reversal](../phase_marks/CATCH_UP.md)
 
+**Earlier decision.** [19's receipts 8 and 10](RELEASE_19.md) bracket the answer at 8 in each arm before the delayed admission. A local test with a different set of ruler and pressure measurements dispenses with the common grant operation and the optical pilot.
+
 ## The three reports
 
 Use reversed priority, zero shift, route and command, thresholds 113 and 118. After first clearance fund 10 with 66. Start each signed count after that clearance. After 10[114] give 36 further units there. In E give the last unit in that same admission. In L wait for clearance before giving it. Thus the two recorded programs are 37 then zero and 36 then one. Both end at clearance.

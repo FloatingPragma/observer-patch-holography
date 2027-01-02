@@ -400,6 +400,7 @@ def main():
     run("phase_marks/shared.py")
     run("thermal/crossover.py")
     run("thermal/pulses/admissions.py")
+    run("thermal/release_19.py")
     run("thermal/source_windows.py")
     run("thermal/critical.py")
     run("thermal/joint.py")
