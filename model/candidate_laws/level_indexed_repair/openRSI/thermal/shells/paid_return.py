@@ -14,13 +14,14 @@ R = run_path(str(HERE / "relay_pair.py"))
 N = run_path(str(HERE / "nested_gaps.py"))
 
 
-def replay(links, initial, sink, slots, home, when, n):
+def replay(links, initial, sink, slots, home, when, n, delay=False):
     # Surpluses occupy one side at a time, including after the extra grant.
     active = {home: 1}
     doors = {}
     words = defaultdict(list)
     receipts = 0
     paid = False
+    wait = 0
     while active or not paid:
         if not active:
             assert when == 0
@@ -41,10 +42,20 @@ def replay(links, initial, sink, slots, home, when, n):
         for v, payers in incoming.items():
             words[v].extend(sorted(3 + slots[v].index(u) for u in payers))
         receipts += active.get(B, 0)
+        if wait:
+            wait -= 1
+            if not wait:
+                active[B] = active.get(B, 0) + n
         if when and receipts == when and not paid:
             assert active == {B: 1}
-            active[B] += n
+            if delay:
+                # B first serves the original unit alone. The grant at
+                # that issue can join payments on B's next service.
+                wait = 2
+            else:
+                active[B] += n
             paid = True
+    assert wait == 0
     return dict(words)
 
 
@@ -94,6 +105,38 @@ def check():
             assert sum(k % 8 < 3 for k in w[cut : cut + n + bool(j)]) == n + bool(j)
             tape[h, j, n] = w
         readout(tape, old, paths, matched, slots[B], yes, rev)
+        for j, panel, q in ((2, paths, 4), (4, matched, 5)):
+            changes = []
+            diff = []
+            shift = Counter()
+            for h in panel:
+                n = 2 if j == 2 and N["pay"](paths[h], B)[0] == 4505 else 1
+                initial_book = [k % 8 for k in tape[h, j, n]]
+                later = replay(links, initial, sink, slots, h, j, n, delay=True)[B]
+                a, b = [
+                    tuple(slots[B][k - 3] for k in w if k >= 3)[q - 1]
+                    for w in (initial_book, later)
+                ]
+                # The first issue and all earlier entries are untouched.
+                assert initial_book[: 2 * j] == later[: 2 * j]
+                if j == 2:
+                    for w in (initial_book, later):
+                        first, _, _, fourth = tuple(
+                            slots[B][k - 3] for k in w if k >= 3
+                        )[:4]
+                        adjacent = first == 4505 and min(w[6], w[7]) >= 3
+                        assert (fourth == 4505 or adjacent) == (h in yes)
+                if initial_book != later:
+                    diff.append(h)
+                if a != b:
+                    changes.append(h)
+                shift[a, b] += 1
+            if j == 2:
+                assert sorted(diff) == [4298, 4513, 4716, 4941, 4947, 5162, 5393]
+                assert sorted(changes) == ([4298, 4513] if rev else [4716, 4947])
+            else:
+                assert diff == [4501] and not changes
+            print("Delayed admission", j, shift, changes, len(diff))
         print("Reverse priority", rev, "paid histories", len(tape))
 
 
@@ -106,6 +149,23 @@ def readout(tape, old, paths, matched, slots, yes, rev):
         limit = min(len(a), len(b))
         return a[:limit] == b[:limit]
 
+    # The first two reporter marks can already identify nine Y cases
+    # before the grant. On the other 19 even complete deliveries agree.
+    marks = Counter(
+        (tuple(old[h][B][1][0][2:4]), N["order"](paths[h])) for h in matched
+    )
+    assert marks == {
+        ((2192, 1874), N["Y"]): 4,
+        ((2187, 1868), N["Y"]): 5,
+        ((2196, 1876), N["X"]): 5,
+        ((2196, 1876), N["Y"]): 14,
+    }
+    assert all(
+        old[h][u] == old[3142][u]
+        for h in matched
+        if old[h][B][1][0][2:4] == [2196, 1876]
+        for u in (N["A"], B)
+    )
     fourth = Counter()
     for h in paths:
         first = pay(tape[h, 2, 1])[0]

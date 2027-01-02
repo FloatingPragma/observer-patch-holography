@@ -189,7 +189,8 @@ def four(g, rows, bits, same):
                 assert 27 * q >= 37 * p
 
     pairs = json.loads((HERE / "three_intervals.json").read_text())
-    assert len(pairs) == 34
+    assert len(pairs) == 202
+    predictions = []
     all_triples = set(combinations(sorted(same), 3))
     covered = set()
     for row in pairs:
@@ -202,8 +203,24 @@ def four(g, rows, bits, same):
         check_fit(a, b)
         equal = {h for h in same if total(cb, h, 0) == total(b, h, 0)}
         assert not test.keys() <= equal
+        predictions.append({h: total(cb, h, 0) for h in equal})
         covered.update(combinations(sorted(equal), 3))
     assert len(covered) == 969 and covered == all_triples
+    # Normalize the first answer to one. For every possible third choice
+    # all convex mixtures of the tied pairs still fit, at fixed gain 28/25.
+    checked = 0
+    for x, y in combinations(sorted(same), 2):
+        ratios = [(Q(d[y], d[x]), d) for d in predictions if x in d and y in d]
+        spans = []
+        for z in same - {x, y}:
+            agreed = [q for q, d in ratios if z in d]
+            spans.append((min(agreed), max(agreed)))
+        left = max(lo for lo, hi in spans)
+        right = min(hi for lo, hi in spans)
+        assert 0 < left <= right and len(spans) == 17
+        checked += 1
+    assert checked == 171
+    print("Adaptive second choices with a tied continuation for every third", checked)
     assert 1 - Q(9, 10000) > Q(1999, 2000) ** 2
     print(
         "Four fixed P readings distinguish the clocks at relative errors below 1/2000."
