@@ -4,6 +4,8 @@
 
 [Plan published before acquisition](https://github.com/FloatingPragma/observer-patch-holography/blob/8dfd819ae915502be1832546721ffee15fdfed08/model/candidate_laws/level_indexed_repair/openwave/anchor_test/full_opening/release/PLAN.md) · [Native books](books.json.gz) · [Acquisition](acquire.py) · [Independent reader](read.py)
 
+[Who pays alongside W?](CONTROL.md) On twelve bids the whole repeating word at W agrees. Observer 13 can still distinguish three joint answers at 22 and 28 from one early intake. The comparison uses no grant after release.
+
 ## The comparison W can make
 
 Use the [three winning purchases](../README.md) after paying 25. Clear the bid at 21, 22 or 32. On each preparation release 96 units at 0 and 96 at 1 together. Repeat with 102 at each. Count new receipts at W (worker 35). Call a payment from 22 **a**, one from 28 **b**. An issue by W ends an uninterrupted intake. Use ordinary intake priority for the following table.

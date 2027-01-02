@@ -38,6 +38,7 @@ def run():
         "anchor_test/full_opening/cycles.py",
         "../experiments/collective_current/lattice_comparison/read.py",
         "../experiments/collective_current/lattice_comparison/harmonics/modes.py",
+        "anchor_test/full_opening/release/control.py",
         "anchor_test/full_opening/echo.py",
         "../experiments/collective_current/phase_transport/half_rate/independent_time/sign_test.py",
         "two_receipts/read.py",
