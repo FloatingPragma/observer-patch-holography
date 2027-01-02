@@ -605,6 +605,7 @@ def main():
     run("persistent/unequal.py")
     run("steady/payers.py")
     run("steady/check.py")
+    run("correction/check.py")
     run("switch/selection.py")
     run("switch/drift.py")
     run("switch/common.py")
