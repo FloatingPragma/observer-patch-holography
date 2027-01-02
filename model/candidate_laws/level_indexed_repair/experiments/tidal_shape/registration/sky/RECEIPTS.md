@@ -10,6 +10,8 @@ $$
 
 This is about 0.664 to 0.669. The clocks’ origins cancel. The orders are measured. The proper periods and the common phase comparison are hypotheses. In particular these are receipt counts at 19, a different calibration from [equally spaced triples](../../../../openRSI/clock/returns/DEADLINES.md). No period in seconds follows.
 
+[Adding observer 3](JOINT.md) changes the test. In 124 settings every pair admits constant receipt periods but the three together cannot. Even if 3 moves freely, two comparisons on its own clock constrain the next four intervals.
+
 ## Which entries force the bounds?
 
 Count positive entries separately on each observer’s signed book. Match issues to receipts by occurrence on each directed link. At a payer use the last receipt before the issue, allowing arbitrary handling and transit. Each row gives a causal chain, all indices starting at one.

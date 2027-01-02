@@ -246,3 +246,13 @@ def test_changed_grant_clock():
 def test_unknown_launch_speed():
     base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
     run_path(str(base / "velocity.py"))["check"]()
+
+
+def test_three_clock_joint():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "joint.py"))["check"]()
+
+
+def test_prompt_normal_release():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "normal.py"))["check"]()
