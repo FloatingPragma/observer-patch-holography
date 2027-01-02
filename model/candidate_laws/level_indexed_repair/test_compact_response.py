@@ -273,3 +273,15 @@ def test_held_jobs_and_returns():
         "exposure_pair.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_local_return_comparisons():
+    for name in (
+        "loop_work.py",
+        "donor_price.py",
+        "loop_waits.py",
+        "second_payment.py",
+        "pair_mark.py",
+        "return_difference.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
