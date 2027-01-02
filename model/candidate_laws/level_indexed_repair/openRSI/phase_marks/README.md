@@ -2,6 +2,7 @@
 
 **2 January 2027 · Bounded Level 202, seed 1486.** Two experiments use the same [repair law](../../SPEC.md) and opening with different choices of purchases. Keep the two sets of trials separate.
 
+* **2a.** [Eight distinct readings at arbitrary dates](EIGHT.md) force a sharp energy cost and a positive excess for unequal intervals. This applies to 23 on 1486 and separately to W on 5007 under the stated detector conditions.
 * **What W can read before asking.** [Two recent signed entries](SIDE.md) already determine the six early answers on bid 3. [One later unit](../../openwave/anchor_test/full_opening/release/late/README.md) at donor 0 switches the company bit at 89 on all 25 starts. Run `python3 -IBS side.py`.
 * **Whole Level 0 opening 5007, 2a and 2b.** [Seven orthogonal dates](SEVEN.md) force a stronger bound at W. [Two sets of reset comparisons](RESET_COST.md) would separate the cost of the early question from the cost with later answers included. The [third visit at 37](SPLIT.md) tests this distinction on bid 3. Run `python3 -IBS seven.py`, `python3 -IBS reset_cost.py` and `python3 -IBS split.py`.
 * **Separate test on whole Level 0 opening 5007, 2a and 2b.** [Six clock intervals](SIX_GAPS.md) between readings of W cost at least 5πℏ in mean excitation times duration for the closed autonomous interpretation. The [late intake](../../openwave/anchor_test/full_opening/release/early/README.md) rules out exact return at the sixth interval.
