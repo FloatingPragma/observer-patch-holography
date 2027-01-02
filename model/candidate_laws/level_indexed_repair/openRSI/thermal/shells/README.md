@@ -4,6 +4,10 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[Receipt 7](CONTRAST_SWITCH.md) between 6 and 8 on 40 predicts a launch comparison and, for two proposed clocks, **zero versus full interference** using the same gate events. [Two stopped copies](FOUR_LEVELS.md) per setting require less energy width if restarted. [A full word](DARK_HOLDS.md) needs many more levels. The proper durations and passive clock remain to be measured.
+
+[Nine complete blocks](PRICE_RANK.md) force a relative error above 0.25% for nonnegative prices by phase and mark advance under a square-root target. [Two delivery paths](TWO_LINKS.md) impose a minimum variation of delay. [Changing the command](PAYOUT_LAG.md) gives a separate test of reciprocal delays at payout completion.
+
 [One comparison of receipts](ONE_BOUNDARY.md) tests the clock at a clearance. A direct reply from 8 must take over 1.5 times the outward duration on the proposed rate and pricing rules. The signed paths suffice for this last prediction.
 
 [Two preparations](MARK_PRICES.md) bound a clock that adds separate prices for a door and a mark advance. [A joint price](JOINT_PRICES.md) evades this test but [four preparations](POOLED.md) constrain even that choice when clearance orders transfer. A competing clock passes the order check. [Six scans](SIX_SCANS.md) would distinguish its predicted fringe from two alternatives in one example. [Two transitions](DETUNING.md) control one field shift. [Eight ordinary contrasts](CONTRAST_ONLY.md) test a triple with an irrational hold fraction.
