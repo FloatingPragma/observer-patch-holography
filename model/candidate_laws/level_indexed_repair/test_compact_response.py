@@ -212,3 +212,15 @@ def test_local_gravity_comparisons():
         "door_entropy.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_outside_work_and_mean_gravity():
+    for name in (
+        "trace_moment.py",
+        "held_recoil.py",
+        "direct_gaps.py",
+        "aperture.py",
+        "third_grant.py",
+        "mean_field.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
