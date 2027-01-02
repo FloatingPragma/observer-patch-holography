@@ -19,3 +19,7 @@ def test_two_receivers():
 def test_two_releases():
     for reader in ("headline", "double", "optics"):
         run_path(str(THERMAL / "shells" / (reader + ".py")), run_name="__main__")
+
+
+def test_unmarked_exposures():
+    run_path(str(THERMAL / "shells/cuts.py"))["check"]()

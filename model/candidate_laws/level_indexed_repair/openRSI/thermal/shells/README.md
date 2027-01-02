@@ -4,6 +4,8 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[One payer bit at 8 or 23](CUTS.md) suffices to recognize the blocks on an unmarked record, with a prediction for at least 17 more payments at the adjacent end. The same reading rejects a change of schedule.
+
 [Two releases and two light signals](OPTICS.md) give a rejection test without choosing the inner station. [Complementary exposures](DOUBLE.md) put the third clock on one observer and give predictions from one balanced calibration.
 
 ## What the observers actually measured

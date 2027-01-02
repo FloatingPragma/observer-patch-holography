@@ -7,7 +7,7 @@
 | Minus | 104 and 936 | 19 | 40 | 108 | 204 |
 | Plus | 936 and 104 | 40 | 19 | 108 | 204 |
 
-Observers 8 and 23 identify the purchases from [their own payers](README.md#what-the-observers-actually-measured). Keep the same command, priority, placement convention and service mode across mixes. The same ratios hold for [complementary pairs](DOUBLE.md) with twice the end counts. Choose one protocol and keep it.
+Observers 8 and 23 identify the purchases from [their own payers](README.md#what-the-observers-actually-measured). Either observer can [identify the boundaries](CUTS.md) from an agreed start on the specified service menu. Keep the same command, priority, placement convention and service mode across mixes. The same ratios hold for [complementary pairs](DOUBLE.md) with twice the end counts. Choose one protocol and keep it.
 
 ## The prediction
 
