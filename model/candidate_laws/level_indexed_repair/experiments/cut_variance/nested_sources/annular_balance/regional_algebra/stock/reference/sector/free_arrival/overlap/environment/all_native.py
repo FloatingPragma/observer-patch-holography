@@ -12,7 +12,7 @@ load = R["load"]
 PRE = R["PRE"]
 
 
-def acquire():
+def acquire(seeds=PRE["SEEDS"], on_warm=None):
     law = run_path(str(R["CUT"] / "acquire.py"))
     geo = load(R["CUT"] / "books-202-1500.json.gz")
     sites = {int(h): v for h, v in geo["sites"].items()}
@@ -24,13 +24,15 @@ def acquire():
     enrolled = load(R["FRESH"] / "books.json.gz")
     controls = load(HERE / "native.json.gz")
     data = {}
-    for seed in PRE["SEEDS"]:
+    for seed in seeds:
         warm = law["Settlement"](
             law["prepare"](202, seed=seed, stock=4, reverse_priority=True)
         ).advance()
-        assert warm.settled and PRE["ledger"](warm) == load(
-            HERE.parent / f"prior-{seed}.json.gz"
-        )
+        assert warm.settled
+        if on_warm is None:
+            assert PRE["ledger"](warm) == load(HERE.parent / f"prior-{seed}.json.gz")
+        else:
+            on_warm(seed, warm, sorted(sites), enrolled[str(seed)]["warm"])
         reserve = law["reserve"](warm, [0, 3, 9, 4, 6, *funders])
         cases = {}
         for key in R["KEYS"]:
