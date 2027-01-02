@@ -104,7 +104,13 @@ def branch(K, parent, nodes, rev, layout, funding):
     before = start
     # Keep the complete post-cut pages. Service boundaries allow the
     # intervention to be audited without serving as elapsed time.
-    for i in range(20):
+    goal = 32 if sum(funding) == 1 else 20
+    for i in range(goal):
+        if i == 20:
+            # Allocate a further bounded continuation. The pending services,
+            # balances, ordinals and complete preceding books stay in place.
+            b = K["fork"](b)
+            _, args = mounting(K, b)
         assert K["native"]().advance(*args, rev, 1) == 0
         end = b.credit + b.debit
         assert b.stock.min() >= 0 and int(b.stock.sum()) == total
@@ -164,6 +170,10 @@ def chunk(rows):
 
 
 def main():
+    assert (
+        sha256((HERE / "LATER_PLAN.md").read_bytes()).hexdigest()
+        == "ce0aa9482843f18db51527275d77a065f90999cd1c605aedfb68c9c9103963f7"
+    )
     rows = openings()
     out = []
     with ProcessPoolExecutor(max_workers=4) as pool:
@@ -171,15 +181,26 @@ def main():
             out.extend(r)
             if len(out) % 64 == 0:
                 print("appointments", len(out), flush=True)
-    raw = json.dumps(out, sort_keys=True, separators=(",", ":")).encode()
-    if sys.argv[1:]:
-        with FILE.open("xb") as f:
-            f.write(compress(raw, compresslevel=6, mtime=0))
-    assert decompress(FILE.read_bytes()) == raw
-    print(sha256(raw).hexdigest())
+    more = []
+    for level, rev, t, k, readings in out:
+        tails = []
+        for j in (1, 2):
+            history = readings[j][0]
+            tails.append(history[20:])
+            del history[20:]
+        more.append((level, rev, t, k, tails))
+    for path, content in ((FILE, out), (HERE / "later.json.gz", more)):
+        raw = json.dumps(content, sort_keys=True, separators=(",", ":")).encode()
+        if sys.argv[1:] and path != FILE:
+            with path.open("xb") as f:
+                f.write(compress(raw, compresslevel=6, mtime=0))
+        assert decompress(path.read_bytes()) == raw
+        print(path.name, sha256(raw).hexdigest())
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. --record creates an absent archive.")
+    if not __debug__ or sys.argv[1:] not in ([], ["--record-later"]):
+        raise SystemExit(
+            "Enable assertions. --record-later creates the follow-up only."
+        )
     main()

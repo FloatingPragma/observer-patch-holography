@@ -24,6 +24,13 @@ def run():
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/collision.py")], check=True)
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/restoration.py")], check=True)
     for script in (
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/clock.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/timing.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/crossing/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/current/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/lags/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/tempo/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/read.py",
