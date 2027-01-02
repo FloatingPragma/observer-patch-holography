@@ -83,6 +83,7 @@ def test_reported_examples():
 
 def test_fixed_delivery_spread():
     run_path(str(HERE / "intervals.py"))["verify"]()
+    run_path(str(HERE / "direct.py"))["verify"]()
 
 
 def test_transfer_and_forecasts():
@@ -100,4 +101,5 @@ def test_transfer_and_forecasts():
         "outside": 201374794, "inside": 200440811, "ties": 1205411,
         "samples": 126968, "arrived": 126830, "absent": 138, "exact": 0,
         "miss": 119699, "late": 5301,
+        "resolved": 128006, "remaining": 1077405, "limit": 5, "tight_exact": 0,
     }

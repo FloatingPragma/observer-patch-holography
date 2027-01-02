@@ -97,6 +97,9 @@ def verify(rec, prepare, settlement, swap):
     app = replace(app, stock=stock)
     watched = [0, *sorted(map(int, app.near[0]))]
     assert watched == rec["observers"]
+    assert len(set(watched)) == 4 and all(app.active[u] for u in watched)
+    for u in watched[1:]:
+        assert list(app.near[u]).count(0) == 1
     assert [list(app.priority[0]).index(i) for i in watched[1:]] == rec["rank"]
     assert json.loads(json.dumps([app.address(h) for h in watched])) == rec["addresses"]
     base = settlement(app).advance()

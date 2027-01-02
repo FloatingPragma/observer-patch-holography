@@ -148,6 +148,13 @@ has its exact latest B credit fixed by the band alone. At first contact
 the predicted range $p\le c\le p+12+s$ holds for 126,830 arrivals.
 Another 138 B receipts never reach the corresponding C.
 
+**Follow-up on those records.** A can send a credit mark only after
+the whole intake. The [sharper bound](PROOF.md) therefore uses
+$c\ge p+8$ for inclusion, independent of the slot. This resolves
+128,006 more comparisons and leaves 1,077,405 undecided. No exact
+latest credit follows from the narrower band either. The first arrival
+has $c\le p+12$, with equality five times.
+
 Taking every $p\le c$ as a hit overstates the latest credit 119,699
 times. Adding what 0 knew at credit $c$ gives a stronger lower bound.
 It falls short 5,301 times. News can reach C by another path.

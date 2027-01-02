@@ -85,34 +85,44 @@ The bound uses the units of the proposed dates.
 
 ## A deadline in actual credits
 
-Take an ordinary settling opening with A on the first sending lane,
-four units at A, positive stock elsewhere and no further grants.
-A and B are reciprocal working neighbours with one contact each way.
-Each intake contains at most one payment per slot. Each working station
-pays at least the size of its last intake at the next dispatch, since
-it kept one unit and takes at most three. A pays three initially and
-then exactly its intake. Its dispatch after credit $i$ ends at issue
-$i+3$ whenever that intake ends at $i$.
+Use ordinary settling service with at least one unit at each working
+station. Each working neighbour of A has a single contact with A in
+each direction. Every intake has at most one payment per slot. Each
+station pays at least the size of its last intake at the next dispatch,
+since it kept one unit and takes at most three. The experiments use four
+units at A on the first sending lane and no subsequent grants. The proof
+only needs the intake and dispatch conditions above, cyclic doors,
+same half-service delivery and the ordinary propagation of marks.
 
-Consider B receipt $j$ reporting $p$. Issues $p+4$ through $p+9$ from
-A all carry at least $p+1$. Two are to B by the cyclic rule. Write
-$k,k+3$ for their issue numbers. Both receipts must follow $j$, even
-if the first belongs to the same intake. By the B dispatch after the
-second, B has issued at least three payments carrying $j$, counting
-the one due to $j$ itself. At least one pays A directly.
+Consider B receipt $j$ reporting $p$. Number A's issues starting with
+its first dispatch carrying a credit above $p$. If there is none, A
+ends at $p$ since any further receipt would cause a dispatch. Otherwise
+each dispatch through numbered issue $h$ has credit at most $p+h$.
+Indeed A's count before the intake that began this numbering was at
+most $p$, and each subsequent intake is covered by the issues following
+it. This counts complete dispatches only.
 
-* If the second issue never occurs, $m+3<k+3\le p+9$, so $m\le p+5$.
+Among the first six such issues two are to B by the cyclic rule.
+If both occur, write $k,k+3$ for their issue numbers. Both receipts
+must follow $j$, even if the first belongs to the same intake. By the
+B dispatch after the second, B has issued at least three payments
+carrying $j$, counting the one due to $j$ itself. At least one pays A
+directly.
+
+* If the second issue never occurs, A makes at most five numbered
+  issues, so $m\le p+5$.
 * If A learns $j$ before the dispatch containing $k+3$, its previous
-  dispatch ended by issue $p+8$, at credit at most $p+5$. Even a full
+  dispatch ended by issue five, at credit at most $p+5$. Even a full
   subsequent intake gives $q\le p+8$.
 * Otherwise, between the two issues to B, A has taken no payment from
-  B. Every such payment would carry $j$. Thus the dispatch containing
-  $k+3$ has size at most two and ends by issue $p+10$, at credit at
-  most $p+7$. The direct reply must arrive in the next intake at the
-  latest. At most $s$ slots precede it, so $q\le p+8+s$.
+  B. Every such payment would carry $j$. Thus the intake before the
+  dispatch containing $k+3$ has size at most two. A's credit at that
+  dispatch is at most $p+5+2$, even if it pays extra units. The direct
+  reply must arrive in the next intake at the latest. At most $s$
+  slots precede it, so $q\le p+8+s$.
 
-Causality gives $q>p$ for a completed return. The missing case is
-possible only in the first branch. These arguments use service order
+Causality gives $q>p$ for a completed return. A missing return needs
+fewer than six numbered issues. These arguments use service order
 to prove implications for credits. No service duration enters.
 
 ## Two consequences
@@ -131,14 +141,21 @@ reporting A credit $c$. If B receipt $j$ is in that past, it brings
 $p$ with it. If $c\ge p+8+s$, a return exists and A has learned $j$
 by $c$. News passes on through every subsequent payment in the path.
 
-The mark at C increases by at most five in one receipt. A's first
-dispatch reaches C and carries zero. After any direct payment to C,
-at most three further issues reach the next direct payment, with at
-most two more in its dispatch. The increase in A credit between
-dispatch ends is the number of intervening issues including the later
-dispatch. Before processing that next payment, C can already learn
-the mark of that dispatch by another route at most. It cannot learn
-a later A credit before a payment carrying it has left A. This also
-covers a final partial cycle. Consequently the first C receipt reached
-by $j$ has $p\le c\le p+12+s$, by adding at most five to the last
-integer below $p+8+s$. Start from zero if it is C's first receipt.
+**Removing the slot from the forecast.** Every positive mark for A held
+elsewhere came from an A dispatch. The last A dispatch without news of
+$j$ has credit at most $p+7$ by the three cases above. In particular,
+a dispatch at $p+8$ cannot send a mark partway through the intake in
+which the return arrives. Thus $c\ge p+8$ suffices for inclusion even
+without knowing $s$.
+
+The mark at C increases by at most five in one receipt. In the tested
+opening A's first dispatch reaches C and carries zero. After any
+direct payment to C, at most three further issues reach the next direct
+payment, with at most two more in its dispatch. The increase in A
+credit between dispatch ends is bounded by the issues after the first
+dispatch through the second. Before processing that next payment, C
+cannot learn an A credit above the mark of that dispatch, since no
+later A dispatch has occurred. This also covers a final partial cycle.
+Consequently the first C receipt reached by $j$ has $p\le c\le p+12$,
+by adding at most five to the last integer below $p+8$. Start from
+zero if it is C's first receipt.

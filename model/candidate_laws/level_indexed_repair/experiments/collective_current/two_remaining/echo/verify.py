@@ -132,7 +132,11 @@ def third(rec):
         for z, (low, high), x in zip(c, bounds, front, strict=True):
             assert 0 <= z - prev <= 5 and low <= x <= high and x >= old
             via = a[z - 1] if z else 0
-            assert low <= via <= x
+            tighter = bisect_right(b, z - 8)
+            assert low <= tighter <= via <= x
+            result["resolved"] += tighter - low
+            result["remaining"] += high - tighter
+            result["tight_exact"] += tighter == high
             result["samples"] += 1
             result["exact"] += low == high
             result["late"] += via < x
@@ -142,6 +146,8 @@ def third(rec):
             result["inside"] += low
             for p in b[old:x]:
                 assert p <= z <= p + 12 + rank
+                assert z <= p + 12
+                result["limit"] += z == p + 12
                 result["arrived"] += 1
             old, prev = x, z
         result["absent"] += len(b) - old

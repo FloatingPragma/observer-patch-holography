@@ -135,3 +135,60 @@ This predicts a minimum variation in effective delivery when the cap
 is low enough. A wait before sending can contribute to that variation.
 A clock calibration, a measurement of travel time and any attribution
 to geometry require further comparisons.
+
+## Can direct payments transfer a rate?
+
+This separate check drops immediate disclosure. Take two other archived
+[preparations](../../../../openRSI/thermal/shells/MODULAR_PLAN.md) on 1486,
+with $X=115$ and $728$ at 3 and the balance of 1040 at 10. Compare
+within priority. Ask whether **actual issues and receipts on a single
+contact** can serve as repeated clock signals. This avoids assigning a
+handling time to a relay.
+
+The [reader](direct.py) matches the initial signed bytes at each
+station in purchase one, including the opposite marks at 19 and 40.
+None of the six stations below receives an opening grant. On these
+prefixes both issue and receipt of the first $k$ payments agree by
+directed ordinal. Either priority gives the same counts.
+
+| Contact | 8 to 19 | 8 to 21 | 21 to 38 | 38 to 23 | 23 to 40 |
+|---|---:|---:|---:|---:|---:|
+| $k$ | 34 | 34 | 17 | 17 | 36 |
+
+Test three hypotheses together.
+
+1. At each station, identical local prefixes give identical positive
+   elapsed intervals between the selected postings across preparations.
+2. In each preparation a stationary rate $F_u>0$ at each station u
+   relates its durations to one comparison unit throughout the block.
+   For a direct payment pair from u to v, equal flight delays would
+   convert a launch interval $L$ into an arrival interval $L F_v/F_u$.
+3. At the two endpoints, use the [proposed square-root rule](../../../../openRSI/thermal/shells/TRANSFER_PLAN.md)
+   with fixed gains on matched block durations. No such pricing rule
+   is needed at the intermediate stations.
+
+The 104 purchases give endpoint totals $(11364,21084)$ and
+$(18720,13728)$ at 19 and 40. Hence the ratio $F_{19}/F_{40}$ has to
+change by the factor
+
+$$\sqrt{\frac{18720\cdot21084}{13728\cdot11364}}=\sqrt{\frac{26355}{10417}}.$$
+
+The five local conversion factors multiply along the path from 19 to
+40, inverting the first. On **one fixed contact** the larger conversion
+must be at least $q=(26355/10417)^{1/10}$ times the smaller.
+
+Take any two of the first 17 payments on that contact. Their launch
+interval and their arrival interval each repeat by hypothesis 1.
+The converted launch intervals differ by a factor at least $q$.
+No common arrival interval can agree with both within a relative
+error smaller than $(q-1)/(q+1)>4.637\%$, measured against the converted
+launch interval. Among the 136 pairs, at least 68 therefore have
+a discrepancy above 4.637% on one preparation on that contact.
+
+This test uses no common time origin and allows the absolute flight
+delay to change between preparations. It restricts the combination
+of repeatable local clocks, stationary conversion and the endpoint
+price. Unrecorded local inputs, rates that change during a purchase
+or variable travel times can break the comparison. The signed books
+establish the matching. Treating these payments as light signals
+requires independent evidence.
