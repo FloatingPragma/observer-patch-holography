@@ -1,0 +1,9 @@
+# Three ways the apparent success can disappear
+
+**2a · OW-02** · [Inputs and measurements](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/openwave/anchor_test/README.md) · [Endpoint test](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/openwave/anchor_test/RESTORATION.md)
+
+1. Turn the ready door one step when two or more payments reach a vacant site together. The two traps still fill. W's blank and single prices remain 2, 1 and 1. Backward gives pair price 1, forward gives 2. Keep the same incoming order, then verify both controls again with priorities reversed.
+2. Give extra funding after the fixed probes. On either guarded rule, restoring the specified working holdings and doors while providing M's ticket forces worker 32674335 to fill 32674332. A working site that receives a unit keeps at least one. The target requires that site empty. A successful route to a different target would be a different test.
+3. Omit M's ticket. Both altered repairs can restore the target and send W's payment to 32674305. W hears only K. Thus accepting the same endpoint and downstream job without checking W's incoming records would admit false positives.
+
+The [ordinary signals](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/rest_pair/README.md) come from archived native runs. The modified rules are exact projected continuations from the same openings. The extra grant challenge ends with the first issue. It is separate from the proof that no further funding reaches the required target with both receipts.

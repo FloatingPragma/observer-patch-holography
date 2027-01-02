@@ -1,0 +1,47 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -18,6 +18,7 @@
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
+ | 🚧 [M10.5](tasks/m10_5_task_details.md) | Free persistence after settlement | Reproduce the single-job response at every launch site on level-indexed repair. Keep Interval Echo pinned pending a separate decision. | Task registration |
++| 🚧 [M10.6](tasks/m10_6_task_details.md) | Rest work of two captures | Reproduce the minimum price of one witnessed job and test separated-copy additivity under one calibration. | Task registration |
+
+ ## STATUS AT A GLANCE (2026-11-25)
+
+@@ -108,3 +109,5 @@
+ switch-off exactly. The backlog is empty: the next row is the authors' to create.
+
+ 2027-01-02. [M10.5](tasks/m10_5_task_details.md) proposed for reproduction on a different repair law. The column pin and scores remain unchanged.
++
++2027-01-02. [M10.6](tasks/m10_6_task_details.md) proposed for a separate reproduction of the anchored work measurement. The column pin and scores remain unchanged.
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md
+@@ -0,0 +1,25 @@
++# M10.6 · Can two resting captures pay for one job?
++
++Register a **reproduction** for [row 2](../../../../../MODELS.md#simplest-test-per-criterion). This task uses the separated-copy test in the [M10.2 review](../findings/m10_2_maintainer_review.md#L139). It requests no change of candidate or score. The column remains on Interval Echo. Any repin needs a separate pull request with neither a task nor a cell change.
++
++## What would count
++
++Require dynamics that hold localized preparations at rest, one calibration on A alone and a fallible test on B and the separated pair. The question is whether they can replace exactly one and two units of paid work respectively. The anchor defines 511 keV per unit saved by A. Never feed the single prices into the joint detector. The [candidate](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/SPEC.md) differs from the current pin. The [original apparatus](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/rest_pair/README.md) supplies two traps and guides. It does not identify an electron or measure inertia. Whether these captures and this rest-work comparison constitute the required physical reading is for separate review.
++
++## Fixed inputs
++
++Use the [published source](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/rest_pair/acquire.py), bounded Level 202 laboratory, widths 3 and 5, both priorities. Reproduce the reset and standard measurements on the authors' compute. Use the recorded flight, blank and both single preparations, including the specified changes to unused guides. No new seeds, masks, routes or readout settings. The [control reader](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/openwave/anchor_test/collision.py) and [restoration check](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/openwave/anchor_test/restoration.py) hold the digests of both archives.
++
++Release at neither donor, 32670726 only, 32674318 only and both. Require clearance without further input. The two intended vacant stations A and B are 32676894 and 32674330. The incoming paths are four and two payments. Give identical probes at 32676891 and 32674325. Clear. On copies bid zero, one and two grants at M (32674307), clear, then grant one at K (32674309) and clear. The local test is a receipt at W (32674310) from M then one from K, with W paying 32674305. Read receipts in local order beginning with the probes. A K-only receipt is a loss. Keep all bids.
++
++## Decision gates
++
++1. Ordinary service must hold the requested captures after release. A captured station has one receipt and no spontaneous payment. Retain direct load controls, distinguishable by their earlier books. A prepared vacancy alone earns no success.
++2. Require minimum bids in the stated order of 2, 1, 1, 0, integer exact at both priorities. A alone fixes the price. Require B to replace 511 keV and the pair to replace 1,022 keV of equivalent work. Check the [lower bound](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/openwave/anchor_test/JobPrice.lean) over all additional funding locations after fixed probes. Match the bound with actual successful tickets. A cheaper legal purchase refutes the minimum.
++3. After the first winning bid, fund each absent trap once and place the rest of two grants at M. Clear and require identical working holdings, ready doors and next lane as the corresponding blank. Require costs including probes and restoration of 7, 6, 6, 5. Conservation fixes the total conditional on reaching the endpoint. Total spending by itself gives no evidence. Do not equate the earlier histories.
++4. On the same openings turn a vacant receiver's hand backward or forward one door on at least two arrivals in a half-service. Require both single prices and the blank unchanged. The pair minimum must rise to one backward and two forward. Check the endpoint obstruction under nonnegative funding at [the named stations](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/openwave/anchor_test/RESTORATION.md). Deliberately omit the M receipt requirement. Both guarded controls must now mimic the endpoint and outgoing payment. Retain the two unguarded turn controls as well. This tests the role of the detector.
++5. Use the first attempt, keep all outputs, no retries for score. A missing arm, unreadable book, input mismatch, service bound hit or timeout is incomplete. An intact mismatch fails reproduction. Failure of rest, single-unit transfer or exact pair additivity falsifies that claim. A control passing the joint price at unchanged single prices invalidates this discrimination. Require exact agreement with the recorded arms and both offline checks together in under 60 seconds. No statistical extrapolation.
++
++## Prior knowledge and later review
++
++The original plan and prices appeared together. The outcomes, trap selection, common target and counterfactuals are known. These gates are for reproduction. A pass establishes the stated work comparison on this apparatus. It does not establish independent selection of the apparatus, electron identity or a physical conversion by an independent clock. After registration the authors would archive native outputs, control projections, deviations and environment and bring the result with a method note and a short headless check. No result decision is requested here.

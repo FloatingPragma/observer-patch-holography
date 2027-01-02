@@ -1,0 +1,65 @@
+{
+  "intermediate_roadmap_sha256": "7b53f52080a96786d48061d7372248e6257a543ff4751d07058c0992bcab4544",
+  "law": "model/candidate_laws/level_indexed_repair",
+  "plan": {
+    "anchor_A_keV": 511,
+    "bids": [
+      0,
+      1,
+      2
+    ],
+    "exact": true,
+    "held_out": [],
+    "level": 202,
+    "reverse_priority": [
+      false,
+      true
+    ],
+    "timeout_seconds": 60,
+    "widths": [
+      3,
+      5
+    ]
+  },
+  "prior_patch_sha256": "29a7db6c2ba1c56cd72de69bbf055019d70415a258f03c3ada70355bbeb33f52",
+  "sha256": {
+    "DETAILS.md": "e6c32d0d17f132d517a1bddfd71129d6b6e47f5ef4ae2e8de2f00c9dd1c3d15d",
+    "SPEC.md": "61e9be5e69ad04a6fd0ef4e7e42b651eb9f2761208de98cda3024229848e10f2",
+    "continuation.py": "4500d913554547771f548a73a3db68fc16ad8aa60598a212f8bbeb80d61d4d3b",
+    "engine.py": "5138e415eb8875f6f02ae1174147da73e5d1704fa7cde4d7b9dfc8a51fc15381",
+    "experiments/particle_identification/energy/rest_pair/PLAN.md": "f7a72edddceb9f3cd07da5c5198052422fc1be4f37001ff24a36c72e4ab1223c",
+    "experiments/particle_identification/energy/rest_pair/README.md": "bd2cb6b5c4a20fb4980a79b4df9c3da97ad9cc15d0a0e98677cdb847cdc053de",
+    "experiments/particle_identification/energy/rest_pair/RestWork.lean": "f8624134a1eb8451e5fa8df76c2b713fffeda1b0a26491f5bd0f77c506cd5915",
+    "experiments/particle_identification/energy/rest_pair/acquire.py": "a28e899e1c38390dbcb76bed3db29376705c504d8a57d8418260304b4e43a629",
+    "experiments/particle_identification/energy/rest_pair/endpoint.py": "e1ba02834181f395138a3431ac80338f007c928f1f427f83cefff4715da9a70e",
+    "experiments/particle_identification/energy/rest_pair/read.py": "76c14fca76bf155c08e8d27a7bfd1f0fcfb66e7eee57e564d1af5dca6491e349",
+    "experiments/particle_identification/energy/rest_pair/reset.json.gz": "cb170f463bffa0f9429ed1a53d110aa3652abfab226579c1f2c08eb6c5bc4f5c",
+    "experiments/particle_identification/energy/rest_pair/reset.py": "dd7877396c9c214c087f343513bb81eeeccc059bd5d0adca35ce79f4783f0565",
+    "experiments/particle_identification/energy/rest_pair/standard.json.gz": "f6428b81551b7ae4966f1ca4460cc723c652cc2c9ee42dec454a9a8384772550",
+    "experiments/particle_identification/energy/rest_pair/standard.py": "1864e01f4820eeacdc2c90131a7b0f9099cb9452e231749fc89f2837c5940042",
+    "opening.py": "c48e65b8c43c83f45eac165fcc804ad80ce0328efb5ec7df00cc091e415ed198",
+    "openwave/anchor_test/JobPrice.lean": "9c69a65fc78d78ce10d469ce3ebfb4ec62659adeaedac494885d4aabe0e6ee9b",
+    "openwave/anchor_test/README.md": "3f319a7e13bc2d43ac363288ad4e579ed13aa37e155f26deeffdb6fcafae4a66",
+    "openwave/anchor_test/RESTORATION.md": "6a7821bb8f7ae3020af1ca87215c51c469b7a18f3cd8174fb3a791501032bf2b",
+    "openwave/anchor_test/collision.py": "7939667933334bb16defdb8e631ea17608adbb41cf3555f81b6faeebf4545975",
+    "openwave/anchor_test/restoration.py": "45a42a62142f0bfd0ae16fecc9fdbc8d3e552c5ef5ef5134e6f08dc27b900806",
+    "payments.py": "e6512b80312c5e7e739ffdbdcd3d0b985e13539172cd2e6cbc2830ba44d8aa2d",
+    "ports.py": "52a95feb6fe977943c6be29a00391f2d0466eb3bd76e5dcf1b7a5ae91e0332b7",
+    "reference.py": "41eed5cd1a7036f1adc47a6e37cd1306b5929022ab60983185ea6246075d287d",
+    "requirements.txt": "a83a2a4ed7ab2e022b9b8a83cfa2b8cf52cc243006c597e8b96f90a8365590ac",
+    "rotor.c": "b35930f58c5713ea880e2a0dbfd7ceec28d7c02daf172d32820dbe50765e46ba",
+    "screen.py": "9af0c759ec5b0f0c66b99e3c7e288a2dda54fef8f0276452b9dda4c6a7429bed",
+    "service.c": "4b136a4e788e76ac72e79664a755012de8744975756a2f3d9a2d50ab08e6f7b6"
+  },
+  "source_commit": "90c78de09b4849237585fbd6484879d43efdcbb7",
+  "source_git_tree": "1e1012d3f2b125a160ccc16a6453e90118862838",
+  "status": "Proposed reproduction only. Previous counts, paths and controls known. No registration or award run.",
+  "terms_sha256": {
+    "CONTROLS.md": "74553950418302bc140fb9b03c1b0b3cf9e9898bdba5b0a0f1ddd6498f07fe5d",
+    "DESIGN.md": "6da9667d2b303c2fefcd2e1e981d42cde85fca1636cebd35fffeddae92a354da",
+    "OUTPUT.txt": "594462895dade02ee6f859aab25359713ac30b22ada0926d140548d57f583a7f",
+    "registration.patch": "46f638019e6328d9a09c1753fda56a995152bedecdcdc4d8ea71cec2acf3e836"
+  },
+  "upstream_commit": "3cb321c0dd9043a0a992f0fa19955de76ae9b6f5",
+  "upstream_roadmap_sha256": "075af8c2bddd184b64b08edbc43b2914ff37235daf16879131d9e34c2d18dd5c"
+}

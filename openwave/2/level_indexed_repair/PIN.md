@@ -1,0 +1,5 @@
+# Tested candidate
+
+[The official column](https://github.com/openwave-labs/openwave/blob/3cb321c0dd9043a0a992f0fa19955de76ae9b6f5/MODELS.md?plain=1#L437) remains on Interval Echo. No credit is transferred from that candidate. [Level-indexed repair at 90c78de09b4849237585fbd6484879d43efdcbb7](https://github.com/FloatingPragma/observer-patch-holography/blob/90c78de09b4849237585fbd6484879d43efdcbb7/model/candidate_laws/level_indexed_repair/SPEC.md) uses local service, grants and paired receipt books. It changes the law, memory and reading. A repin would require a standalone decision without a task or score change.
+
+The [OW-04 draft](../../4/level_indexed_repair/PIN.md) uses earlier evidence on this same service. The two revisions agree byte for byte on the specification, opening, screen, engine, payment, queue, port and service sources in the input manifests. The OW-02 evidence revision also includes the minimum-price proof and restoration control. Its roadmap patch follows the first proposal for numbering only. Recheck the roadmap if upstream changes before filing.
