@@ -122,16 +122,21 @@ def assess(rows, links, hand, sink, rev):
     assert all([tuple(key) for key, _ in panel] == MENU for panel in rows)
     results = {}
     local = {}
+    endpoint = {}
     observed = Counter()
     for key, records in zip(MENU, zip(*rows, strict=True), strict=True):
         panels = [F["unpack"](words) for _, words in records]
         results[key] = read(key, panels, links, hand, sink, rev)
         design(key, links, hand)
         local[key] = panels[1][I][:5]
+        endpoint[key] = panels[1][I], panels[1][O]
         bit, changed, _, report = results[key]
         observed[bit, report] += 1
     assert observed == {(True, True): 57, (False, True): 33, (True, False): 33, (False, False): 12}
     assert set(local.values()) == {bytes([5, 0, 3, 1, 4]), bytes([5, 0, 3, 1, 132])}
+    # A balanced probe and one strictly ahead have identical endpoint books.
+    for t, j, k in product((-1, 0), range(-1, 2), range(-2, 3)):
+        assert endpoint[t, j, k, t] == endpoint[t+1, j, k, t]
     # Retrospective protocol using the bit, with the same unknown preparation.
     queries = 0
     for i, j, k in product(range(-1, 2), range(-1, 2), range(-2, 3)):

@@ -64,6 +64,21 @@ def examples(short, long):
         verify_windows(long, lambda i: i, uneven, lambda k: k, 1/r, w, w/r)
 
 
+def sampling(scores):
+    """Fixed sampling intervals at both receivers, including near each limit."""
+    for t in (Q(0), Q(1, 7), Q(1, 6) - Q(1, 10**6)):
+        for t_x, t_y, g_x, g_y in (
+            (1+t, 1-t, (1-t)/(1+t), 1/(1-t)),
+            (1-t, 1+t, 1/(1-t), (1-t)/(1+t)),
+        ):
+            assert Q(25, 42) < g_y/g_x < Q(42, 25)
+            for (u, i, j, k), result in scores.items():
+                x, y = t_x*i, t_y*j
+                a, b = (x, y) if u == I else (Q(k), g_x*x+g_y*y)
+                assert abs(a-round(a)) < Q(1, 2) and abs(b-round(b)) < Q(1, 2)
+                assert sign(round(a) - round(b)) == result
+
+
 def check():
     f = N["F"]
     links, hand, _, excluded, _ = f["opening"]()
@@ -78,6 +93,7 @@ def check():
         for k in range(-6, 7):
             assert scores[O, i, j, k] == sign(k-i-j)
     examples(previous, scores)
+    sampling(scores)
     return Counter((u, score) for (u, *_), score in scores.items())
 
 

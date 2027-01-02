@@ -85,6 +85,12 @@ bound to get $4rY_3<6Y_3$. The inner sign at $(0,3)$ gives
 $Y_3>0$. Exchange X and Y and divide the outer scores and
 window by r to get the reciprocal bound.
 
+If each half-width is at most a fraction $\rho<1$ of its
+own smallest unbalanced magnitude, the first inequality
+strengthens to $rY_3\le Y_3+\rho(u+v)$. Together with
+$3(u+v)\le(3-r)Y_3$ it gives $r\le3(1+\rho)/(3+\rho)$
+and the reciprocal bound.
+
 **Sharpness.** For $1\le r<3/2$, put $w=3(r-1)/2$. Use
 
 $$
@@ -98,7 +104,10 @@ Indeed the three positive X scores are $1-(r-1)/2$,
 $2+(r-1)/2$ and $3+3(r-1)/2$. Outer errors from
 $r(k-i-j)$ have magnitude at most w, and $r-w>w$. Exchanging
 the roles covers $2/3<r<1$. Unequal gains can therefore
-produce every observed category.
+produce every observed category. Both smallest unbalanced
+magnitudes equal $(3-r)/2$, so both fractions equal
+$3(r-1)/(3-r)$. This attains the stated limit at known
+resolution.
 
 ## Why the first menu was less restrictive
 
@@ -118,9 +127,51 @@ magnitudes are $1-c$ and $d-1$. The smallest unbalanced
 magnitudes are c and one. Allowing the ratios to approach
 one gives the open interval $(1/4,4)$.
 
+## What if balance means a shared sampling interval?
+
+A different detector can put two close arrivals in adjacent
+intervals and two more distant arrivals together. Suppose
+each receiver samples both arms in consecutive unit intervals
+with a common phase fixed there across the menu. Round each
+score separately to its interval and compare the integer
+labels. Allow different units at the two receivers. This is
+another interpretation of the records. The law supplies
+intakes but assigns them no physical duration.
+
+In this model the same seven choices allow exactly
+$25/42<r<42/25$. To see this, write A and B for the ranges
+of X and Y in inner units. Each inner diagonal balance puts
+the two scores in the same interval. The corresponding
+interval labels strictly increase over the seven settings.
+If the extreme labels differ by $D\ge6$, then
+$A/B<(D+1)/(D-1)\le7/5$.
+
+At the outer receiver every composite occupies the same
+interval as its reference at $k=i+j$. For fixed j the
+seven composites occupy strictly increasing intervals.
+Hence $g_X A>5$ in outer units. The two opposite extreme
+pairs with zero sum share one interval, giving
+$g_Y B<g_X A+1$. Thus
+$r=(g_Y B/g_X A)(A/B)<(6/5)(7/5)$. Exchange X and Y
+for the lower bound.
+
+For $0\le t<1/6$ take intervals centred on integers and put
+
+$$
+X_i=(1+t)i,\quad Y_j=(1-t)j,\quad
+g_X=(1-t)/(1+t),\quad g_Y=1/(1-t),\quad T_k=k .
+$$
+
+The inner scores round to i and j. The outer composite
+$(1-t)i+j$ rounds to $i+j$. The ratio
+$(1+t)/(1-t)^2$ increases continuously from one to the
+excluded upper limit. Swapping the two arms covers the
+rest. Neither this conversion nor fixed difference windows
+are forced by the signed postings.
+
 ## What more settings could establish
 
-With indices from $-m$ to m and all sums tested, $Y_m\ge mu$
+Return to the fixed difference windows. With indices from $-m$ to m and all sums tested, $Y_m\ge mu$
 and $X_m\ge mv$. For the first bound, compare each pair of
 Y settings two apart with the intervening X. For the second,
 compare each pair of X settings two apart with the intervening

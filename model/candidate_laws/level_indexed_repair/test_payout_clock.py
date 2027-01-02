@@ -133,3 +133,8 @@ def test_unknown_balance_widths():
 def test_relay_limits_the_advance():
     midway = run_path(str(HERE / "midway.py"))
     assert midway["check"]() == (18, 6, 90, 75)
+
+
+def test_gaps_on_activated_clocks():
+    gaps = run_path(str(HERE / "gaps.py"))
+    assert gaps["check"]() == ({-1: 69, 0: 28, 1: 50}, {1: 9, 2: 10})

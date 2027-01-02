@@ -40,6 +40,14 @@ the same release as the endpoint. The probe changes 18 of 135
 endpoint answers. Two queries on matched copies avoid that
 change on this menu.
 
+The [local interval test](GAPS.md) needs no third payment.
+Four releases exclude every fixed linear price on the four
+counts tested. Counting the gaps between receipts at each
+station predicts all 147 returns. A deeper visit leaves
+five stations' readings unchanged while all three outcomes
+occur at 4468. Including the clock at 4405 predicts those
+changes on the same releases.
+
 ## How much of the neighbourhood must the clocks read?
 
 On separate [single pulses](LOCAL.md) on the complete Level 4

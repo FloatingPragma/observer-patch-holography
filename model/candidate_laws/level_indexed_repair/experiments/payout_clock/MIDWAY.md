@@ -101,11 +101,18 @@ combinations of i, j and k. The first five
 postings at 4452 have only two possible words, differing in
 one bit. One such window cannot identify all three i values.
 
+The upper bound on i matters. At $t=0$ the two books at 4452
+and 4468 through the archive cut are identical for $i=0$
+and $i=1$ at every one of the 15 choices of j and k.
+The same happens at $t=-1$ with $i=-1$ and $i=0$. One is
+a balance at 4448, the other a strictly early probe. The
+endpoint books alone cannot certify which happened.
+
 On all 90 late or balanced probes the replay removes the probe
 route and the disposal route and ignores the mask. The remaining
 directed postings through the first intake at 4468 exactly match
 the control. This scope matters. The extra issue turns 4468's
-hand, so the very next issue can use a different door. Muting
+hand, so the very next issue goes through 4427 in place of 4475. Muting
 the label removes the mark but preserves every contact within
 the recorded windows, including all 18 changes.
 
