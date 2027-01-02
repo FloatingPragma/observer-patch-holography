@@ -1,6 +1,6 @@
 # OW-27 research review
 
-**HOLD · local experiment only.** [OpenWave](https://github.com/openwave-labs/openwave/blob/3cb321c0dd9043a0a992f0fa19955de76ae9b6f5/MODELS.md#L465) lists the Interval Echo column at 🚧 on this row. The evidence here does not justify a positive filing on level-indexed repair. There is no proposed pin change, upstream registration or authorization to file. [Project criteria](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates)
+**HOLD · local experiment only.** [OpenWave](https://github.com/openwave-labs/openwave/blob/3cb321c0dd9043a0a992f0fa19955de76ae9b6f5/MODELS.md#L465) lists the Interval Echo column at 🚧 on this row. The evidence here does not justify a positive filing on level-indexed repair. There is no proposed pin change, upstream registration or authorization to file. [Project criteria](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates)
 
 | Question | Evidence and decision |
 |---|---|
