@@ -104,3 +104,7 @@ def test_long_passive_period():
 
 def test_five_counts_time_the_four_gaps():
     run_path(str(HERE / "quarters.py"))["check"]()
+
+
+def test_decode_the_cleared_reports_at_ten():
+    run_path(str(HERE / "doors.py"))["check"]()

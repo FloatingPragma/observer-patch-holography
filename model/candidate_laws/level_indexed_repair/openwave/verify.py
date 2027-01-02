@@ -337,6 +337,7 @@ def run():
         "../openRSI/phase_marks/energy.py",
         "../openRSI/phase_marks/period.py",
         "../openRSI/phase_marks/quarters.py",
+        "../openRSI/phase_marks/doors.py",
         "../openRSI/phase_marks/five.py",
         "../openRSI/phase_marks/flights.py",
         "../openRSI/phase_marks/order.py",

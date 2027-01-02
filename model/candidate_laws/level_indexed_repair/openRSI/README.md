@@ -10,6 +10,8 @@
 
 **When must a probe come back to 19?** A [normal launch](clock/returns/APEX.md) turns a partial field measurement into a return deadline on one clock. In a static comparison two angles at different speeds can also predict a clock ratio. All the surveyed planar links together can miss this response.
 
+**How much can 10 learn after clearance on 1486?** [One observer can recover all 2,080 joint reports](phase_marks/DOORS.md) on a single copy. The worst case takes eight first destinations or twelve binary receipt counts. After moving 104 grants the same reports recur, giving a control for a proposed static source.
+
 **Can job counts determine the clock at U?** [Five certain answers](phase_marks/QUARTERS.md) force four equal durations at the minimum mean energy of a passive quantum fit. An unequal spacing has a strict extra cost. The minimum predicts the probabilities between readings and a timing comparison with a pilot from P.
 
 **Which model gets U's next P reading right?** [The longer record](phase_marks/PERIOD.md) excludes every minimum passive fit to P5 through P15 on Level 202 when U reads 1 on occupied 54 at P16. Through the last repeated P comparison the exact joint minimum is 18 dimensions, or 19 with a one-grant mean difference. The S16 check needs a stronger timing assumption.
