@@ -12,7 +12,13 @@
 
 **When is the first tick most likely (PC-005056)?** For d states and use N, the [exact optimum](first_tick/peak/README.md) is known through twice d. Beyond that the peak is strictly below one quarter. The [full 100-bit records at 19](first_tick/peak/RECORDS.md) satisfy the conjectured comparison strictly for every memory size through 18. These results extend the [earlier submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/19571).
 
+**Can 8 fall freely and still pay back on time?** On 1486, 19's [two deadlines](clock/returns/DEADLINES.md) limit the time-weighted source at 19 on the positive plane branch. For equal proper periods P and a pulse completed by triple 152 the late slope must satisfy $bP<1/1080$. The 992 histories settle the payment order. Free motion, timing and source calibration remain to be checked.
+
 **How long can the detector have waited?** [Four payments](clock/returns/FOUR.md) between 21 and 38 put a sharp lower bound on the largest late wait given the predicted proper intervals. A [fifth](clock/returns/BRACKET.md#a-five-payment-version) strengthens the bound. An independent cap would [limit the contraction of a free echo](clock/returns/FOUR.md#predicting-a-free-echo). The signed orders alone admit changing the flight times.
+
+**Can two falling observers infer the pulse without bearings?** [Three early and six late transfers](clock/returns/OBLIQUE.md) fix the signed separation, range, slope and both unknown registration delays on the oblique plane. [Five late transfers](clock/returns/MATCH5.md) can suffice when intervals match. A change of both early delays can mimic a different slope.
+
+**Where can 21 and 38 read the same excess bit as 19?** [Each needs one incoming frame](clock/returns/PACKETS.md) on all 992 settings of 1486. At 38 the merged counters give 656 wrong answers. Repeated signed intervals constrain which clocks could time the proposed experiment.
 
 **What should a free observer measure after the pulse?** [Two returned signals](clock/returns/RADAR.md) give an interval ratio on one local clock. In the extended plane, the slope measured by 21 and 38 and the energy integral at 19 each predict this ratio under separate premises. The clock, field and free-motion readings remain to be established.
 
