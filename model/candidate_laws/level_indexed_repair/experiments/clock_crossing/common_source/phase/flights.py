@@ -132,6 +132,15 @@ def survey(data, prefix):
         assert set(map(int, rows)) == set(sites) - set(READERS)
         roster = {int(k): v for k, v in roster.items()}
         assert chart == {u: roster[u][0] for u in occupied}
+        if label == A:
+            # One delivered payment to a vacancy. A one-door reset error can
+            # reverse the inferred order even with a valid displacement code.
+            assert rows["109"][0] == {"109": "00", "80": "04"}
+            assert roster[109][0][0] == 80 and 80 not in chart
+            good = grid.reading({109: (0, 0)})
+            bad = grid.reading({109: (2, 0)})
+            assert grid.locate(good) == (109, None, 1)
+            assert grid.locate(bad) == (None, 109, -1)
         base = sum(t >= 3 for t in bytes.fromhex(prefix[label]["8"]))
         for name, (words, marks) in rows.items():
             root = int(name)
