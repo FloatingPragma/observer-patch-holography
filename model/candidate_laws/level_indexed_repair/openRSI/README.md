@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Which payer comes next?** At 90, [a periodic fit predicts 63 but the next payer is 125](steady/PAYERS.md). Each pair still fits. On the complete sphere, ten registrations at 27 bound how much the delays of regular signals must vary.
+
 **Can three clocks fail together when any two agree?** [Yes, and the joint failure can grow with the record](steady/README.md). Three observers know only the common order of their N events. Each two of the three lists can be dated as evenly as one likes. For all three together some orders force one observer to have an interval about √N times as long as another one of its own. So a common date conversion has to be tested on at least three observers together. Conditional theorem on total orders. The known [triple at 19, 21 and 3](clock/returns/THREE_RATES.md) is a related example with smallest ratio one.
 
 **How often must a relay succeed when it joins many sources (PC-011629)?** For n independent quantum sources and a relay that fails without information, [a success rate of at most 2^(−n/2)](community/STAR.md) leaves the full correlations explainable by independent classical sources whenever shared classical randomness explains them. A test with three conditions decides this for any number of sources with two settings and two outcomes at each outer laboratory. Conditional theorem. The sources and the relay are supplied.

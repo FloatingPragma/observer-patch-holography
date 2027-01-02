@@ -8,6 +8,8 @@ The forced unevenness can grow with the length of the record. Let three observer
 
 **For the teams.** Agreement of calibrations pair by pair does not guarantee a joint calibration. A test whether all lists can be dated at constant periods on one common clock has to use at least three observers together. If the order of all $N$ events of three observers is known and every pair passes, Theorem 3 says how large the joint failure can be: about $\sqrt N$ for large $N$. Passing for all triples can also be too little. For large $N$ there are orders of $N$ events of four observers in which any three can be dated at constant periods, and all four together need a ratio of order $\sqrt N$.
 
+**Tests on the reference law.** [Two observer books](PAYERS.md) give examples with exactly periodic pair fits and a positive joint obstruction. They also bound the delay variation needed to preserve regular dispatches. These are separate from the extremal theorems here.
+
 ## What the observers record and compare
 
 **The record.** There are $K$ observers. Each of them records events, and the $K$ observers agree on the order of all $N$ events. This is a total order: for any two events of any two observers it is known which one came first. We write it as a word $w=w_1w_2\cdots w_N$ over an alphabet of $K$ letters, with one letter for each observer and one position for each event. No duration, no signal delay and no rate is known.

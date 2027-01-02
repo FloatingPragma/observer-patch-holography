@@ -432,6 +432,7 @@ def run():
         "../openRSI/phase_marks/last.py",
         "../openRSI/phase_marks/shared.py",
         "../openRSI/thermal/crossover.py",
+        "../openRSI/steady/payers.py",
         "../openRSI/thermal/source_windows.py",
         "../openRSI/thermal/critical.py",
         "../openRSI/thermal/joint.py",
