@@ -128,6 +128,12 @@ def test_sponsor_recovery_and_proper_time():
     run_path(str(pulse / "read.py"))["check"]()
 
 
+def test_repeated_pilots_and_post_recoil_receipt():
+    work = next(p for p in RACE.parents if p.name == "work_chart")
+    base = work / "turnaround/interval_clocks/carried_source/exterior_balance"
+    run_path(str(base / "recoil/pilots/read.py"))["check"]()
+
+
 def test_price_mode_and_flight_cycles():
     panel = Path(__file__).parent / (
         "experiments/collective_current/phase_transport/half_rate/independent_time/flight"
