@@ -126,6 +126,11 @@ def test_transfer_gravity_clocks():
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
 
+def test_clock_rate_and_hold():
+    for name in ("rate_limits.py", "whole_hold.py"):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
 def test_ray_and_return_comparisons():
     for name in ("two_returns.py", "ray_choice.py"):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
