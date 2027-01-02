@@ -6,6 +6,8 @@ $$1.83290 < cT < 1.83300$$
 
 in work lengths for this choice of phase turns. Here $T$ is the interval between primary receipts and $c$ the speed parameter of the wave equation. **This is a prediction for an independent speed calibration.** No flight measurement went into it. Treating each finite survey as an exact length instead fails, even allowing arbitrary missed turns in the family below.
 
+**[Can this energy run the clock?](PASSIVE.md)** Under a fixed passive quantum detector the entire mean energy at rest must be at least 1.5 units. This rules out 1 as that total. The 3,5,7 alternative also fits both bills and the observations, with a different speed prediction.
+
 [Exact reader](read.py) · [Earlier fit](../FIT.md) · [Bills](../capital/extended/forecast/transfer/balance/ten/README.md) · [Clock comparison](../dates/README.md) · [Survey records](../../../work_ruler/collars/README.md)
 
 ## What the observers supply
