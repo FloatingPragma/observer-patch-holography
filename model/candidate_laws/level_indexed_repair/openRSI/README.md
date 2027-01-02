@@ -18,7 +18,9 @@
 
 **Must B wait for the whole service to end?** [Eager replies](commands/eager/README.md) on the V and P placement preserve all 1,152 later answers at U. B pays immediately on 108 previously silent releases. An order control changes U’s own signed record while retaining both answers.
 
-**Is one tick easiest at complexity five (PC-005056)?** [Yes, for every smaller memory](complexity_five/README.md). The bounds are 256/3125, 4/27, 1/4 and 1024/3125. A [three-level quantum predictor](complexity_five/PREDICTORS.md) beats the four-state classical ceiling on six answers at P and then favors the wrong seventh answer.
+**Does one tick attain the optimum at complexity five (PC-005056)?** [Ten words tie at three states](complexity_five/TIES.md). Moving [P’s start by one contact](five_states/RECORDS.md#one-contact-later-with-the-same-detector) takes the optimum from $1/4$ to below $1/5$ without changing complexity.
+
+**Does the tick attain all four bounds?** [Yes, for every smaller memory](complexity_five/README.md). The bounds are 256/3125, 4/27, 1/4 and 1024/3125. A [three-level quantum predictor](complexity_five/PREDICTORS.md) beats the four-state classical ceiling on six answers at P and then favors the wrong seventh answer.
 
 **Can the registered payments hide a delay?** [A change of delivery time](clock/returns/ECHO.md) can preserve all proper intervals in the books. Comparing first light with registration at 8 and 21 would distinguish the two specified accounts. [288 further settings](clock/returns/MENU.md) retain the required pair of sends, with a tighter bound on 21’s recovery in 128.
 

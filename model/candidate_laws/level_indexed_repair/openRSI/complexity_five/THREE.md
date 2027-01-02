@@ -25,7 +25,7 @@ $$
 M_i=p^2q_k(S)+\sum_{z\ne S}T_W(S,z)(q_j(z)+p q_k(z)).
 $$
 
-The first term is at most $p^2(1-a)$. The remaining sum is bounded by $a-p$ times the largest displayed score away from S. Maximize this affine bound over $p\le a\le1$. At $a=p$ it is at most $4/27$. Thus if $M_i>x$, some other state must have
+The first term is at most $p^2(1-a)$. The remaining sum is bounded by $a-p$ times the largest displayed score away from S. Maximize this affine bound over $p\le a\le1$. At $a=p$ it is at most $4/27$. At $a=1$ it equals $1-p$ times that largest score. Thus if $M_i>x$, some other state must have
 $$
 (1-p)(q_j+p q_k)>x .
 $$
@@ -49,7 +49,7 @@ The owners are ACACB through index 4. Denote the zero chances at A,B,C by $a,e,c
 $$
 m=M_1,\quad t=M_2,\quad u=M_3,\quad b=M_4,\quad U=u/(1-c),\quad W=q_4(A).
 $$
-Then $u\le U\le b\le e$ and $m+u\le1-c$, so $c<1/2$. Also $U>1/[4(1-c)]\ge c$. At all states $q_3(z)\le b(1-e_z)$. At C use the identity $q_3(C)=U(1-c)$. Hence for $L=\min(a,e)$ and $V=(1-L)/L$,
+Then $u\le U\le b\le e$ and $m+u\le1-c$, so $c<1/2$. Also $U>1/[4(1-c)]\ge c$. At all states $q_3(z)\le b(1-e_z)$. At A and B, $e_z\ge L=\min(a,e)$ implies $1-e_z\le (1-L)e_z/L$. At C use the identity $q_3(C)=U(1-c)$. Hence for $L=\min(a,e)$ and $V=(1-L)/L$,
 $$
 q_3(z)\le U(1-e_z)+(b-U)V e_z,\qquad
 q_2(z)+U q_4(z)\le U e_z+(b-U)V q_4(z),
@@ -61,7 +61,7 @@ m\le (1-c)U(1-U)(1+V)\le 1/(4a).
 $$
 This contradicts $M_0\le a m$. Assume henceforth $L=e$.
 
-**The return to A.** Let $p=T_{01}(A,A)$ and $S=P_A(01)=a-W$. Since $t\le pW+(S-p)b$, we have $p<b$ or else $t\le p(1-p)$. Expanding twice,
+**The return to A.** Let $p=T_{01}(A,A)$ and $S=P_A(01)=a-W$. Since $t\le pW+(S-p)b$, we have $p<b$ or else $t\le p(1-p)\le1/4$, contradicting $t>1/4$. Expanding twice,
 $$
 M_0=p^2W+\sum_{z\ne A} T_{01}(A,z)(q_2(z)+p q_4(z)).
 $$
@@ -80,7 +80,7 @@ Since $b/2\le\sqrt b/(1+\sqrt b)$, this implies $U>\sqrt b/(1+\sqrt b)$.
 $$
 1/4<p^2 W+(1-W-p)b(1-b+p).
 $$
-The right side decreases with $W$ since $p<b$. At $W=1-b$ it equals $b^2(1-b)+(2b-1)p(b-p)$, bounded by $4/27$ if $b\le1/2$ and by $b^2(3-2b)/4\le1/4$ otherwise. Thus $W<1-b$. Also $W<1/4$. Indeed at $W=1/4$ with $p\le3/4$, four times the right side is at most $p^2+(3/4-p)(1+p)^2=3/4+p/2-p^2/4-p^3\le1$. For $p>3/4$ use $W\le1-p$.
+The right side decreases with $W$ since its derivative is $p(p-b)-b(1-b)<0$ for $p<b<1$. At $W=1-b$ it equals $b^2(1-b)+(2b-1)p(b-p)$, bounded by $4/27$ if $b\le1/2$ and by $b^2(3-2b)/4\le1/4$ otherwise. Thus $W<1-b$. Also $W<1/4$. Indeed at $W=1/4$ with $p\le3/4$, four times the right side is at most $p^2+(3/4-p)(1+p)^2=3/4+p/2-p^2/4-p^3\le1$. For $p>3/4$ use $W\le1-p$.
 
 We conclude
 $$

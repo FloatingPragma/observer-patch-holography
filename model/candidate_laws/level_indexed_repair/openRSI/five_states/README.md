@@ -126,7 +126,7 @@ Here $\beta\le5/8$ by the [four-state endpoint argument](../four_states/README.m
 
 ## Finite enumeration
 
-Run `python3 -IBS screen.py` and `python3 -IBS audit.py` in this directory. The first script enumerates owner strings in order of first appearance, then assigns witnesses to collision pairs. The independent [audit](audit.py) generates eventually periodic output streams and partitions suffix indices into owner classes. Its search assigns shifted witnesses simultaneously. The two methods agree on all 44 words before the tests and on all 42 assignments of owners and collision witnesses afterwards.
+Run `python3 -IBS screen.py` and `python3 -IBS audit.py` in this directory. The first script enumerates owner strings in order of first appearance, then assigns witnesses to collision pairs. A state is excluded when strict lower bounds on two disjoint sets of suffix events add to at least one. The independent [audit](audit.py) generates eventually periodic output streams and partitions suffix indices into owner classes. Its search assigns shifted witnesses simultaneously. The two methods agree on all 44 words before the tests and on all 42 assignments of owners and collision witnesses afterwards.
 
 Projecting to the first six owners gives 13 owner strings on nine words. There are 17 choices including the witnesses. The digits in the last column give the witness states for the pairs $(i,j)$ in lexicographic order. A spare is a state owning none of the first six suffixes.
 
