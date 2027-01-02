@@ -30,6 +30,12 @@ If either side is constant, both are the same constant. Otherwise $y$ is affine 
 
 The bound is attained. Prefix the [three-reader construction](common_dates.py) (last row of the [relay table](RELAYS.md)) by a common dating of the opening with unit flight times. Its two tables then differ at just 4, 17 and 26 among the 36 ordinary readers. Hence the lower bound is three even with separate scales and origins and arbitrary handling during the test.
 
+## Which part of the hypothesis compares origins?
+
+Take the directions $u$ to $v$, back to $u$, then to $v$ again. Set $X_i=x_{i+1}-x_i$ and $Y_i=y_{i+1}-y_i$ for $i=1,2$. Comparing the two round trips amounts to comparing $X_1-Y_1$ and $Y_2-X_2$. Each is the sum of two flights after subtracting the turn at the replying end. They use only intervals. With positive flights we have $X_1>Y_1>0$ and $Y_2>X_2>0$. Thus $X_1Y_2-X_2Y_1>0$. If both sums scale by the same factor, the two linear equations already force both clock slopes to equal that factor. Reversing all directions interchanges the readers.
+
+The two intercepts are still free. Increasing the intercept at $v$ adds the same amount to each flight toward $v$ and subtracts it from each flight back. Both round trips stay unchanged. Fixing the outward share of one round trip fixes this difference of origins. That part of the hypothesis supplies synchronization. No ordinary receipt here measures the share. Two individual flight equations alone cannot in general determine both slopes and the relative intercept for a fixed multiplier. Three payments in only one direction also permit other fits, for example when all three flights have the same length and the two slopes change together. The lower bound on changed readers does not identify which readers changed.
+
 ## Errors on an actual clock
 
 Let the ratios of B to A flight durations on a link be $\lambda_i$. The two slopes lie between the smallest and largest $\lambda_i$. To see this, choose positive weights on $x_1,x_3$ summing to one with mean $x_2$. Subtract the middle equation from this weighted mean in $F_v(y_i)-F_u(x_i)=\lambda_i(y_i-x_i)$. The $F_u$ term cancels, leaving the slope of $F_v$ as an average of the $\lambda_i$ with weights proportional to the absolute flight times times the interpolation coefficients (one for the middle term). All weights have the same sign before normalization. Interchanging $x$ and $y$ gives the other slope.
@@ -41,6 +47,12 @@ $$
 $$
 
 where $t$ is the issue date of any of its three payments. Subtract the change on the flight and bound the two slope errors from the endpoints to $T$. The three terms have lengths equal to the flight duration and the two remaining times. Their sum is $2(T-t)$. On a path use the sum of the edge bounds. For endpoints $a,b$ with first dates $T<T'$ in A, reversing them in B requires that sum at $T$ to exceed $(1-\epsilon)(T'-T)$. This test needs a measured separation and a calibration bound.
+
+A sharper bound uses the actual spacing. The three pairs $(x_i,y_i)$ are noncollinear by alternation. Solve $\sum_i\mu_i=1$ and $\sum_i\mu_i x_i=\sum_i\mu_i y_i=T$. The coefficients can have either sign. Applying this affine combination to the three flight equations gives
+$$
+ F_v(T)-F_u(T)=\sum_i\mu_i(y_i-x_i)(\lambda_i-1).
+$$
+Hence a bound on this link is $\epsilon\sum_i|\mu_i(y_i-x_i)|$. For a single link, $0\le\epsilon<1$ and independent flight errors this is attained by choosing each error's sign to match its coefficient. The resulting affine equations have a unique solution up to a common origin, and the slope bounds ensure positive slopes. A choice attaining the bound need not respect other links or other tickets.
 
 ## How small a change can escape?
 
