@@ -106,5 +106,19 @@ def test_delivered_counts_and_held_out_fringe():
     run_path(str(THERMAL / "shells/fringe.py"))["check"]()
 
 
+def test_detuning_and_pulse_dates():
+    run_path(str(THERMAL / "shells/pulse_dates.py"))["check"]()
+    run_path(str(THERMAL / "shells/detuning.py"))["check"]()
+
+
+def test_price_and_contrast_predictions():
+    run_path(str(THERMAL / "shells/mark_prices.py"))["check"]()
+    run_path(str(THERMAL / "shells/joint_prices.py"))["check"]()
+    run_path(str(THERMAL / "shells/one_boundary.py"))["check"]()
+    run_path(str(THERMAL / "shells/pooled.py"))["check"]()
+    run_path(str(THERMAL / "shells/six_scans.py"))["check"]()
+    run_path(str(THERMAL / "shells/contrast_only.py"))["main"]()
+
+
 def test_three_reply_budget():
     run_path(str(THERMAL / "shells/minimal.py"), run_name="__main__")
