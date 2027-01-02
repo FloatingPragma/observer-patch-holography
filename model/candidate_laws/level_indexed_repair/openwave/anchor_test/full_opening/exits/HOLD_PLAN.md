@@ -1,0 +1,11 @@
+# Can two single trials predict which one-pulse jobs pay after an interruption?
+
+**2a · OW-02/04.** The first [survey](PLAN.md) has nine eligible pairs on eight openings, with 202 joint successes in 342 single-pulse tests. We have seen both grant orders, rival bids, the unprepared paths and the individual arms of that survey. No intervening flights have been tested here.
+
+For each eligible pair A,B, after preparation and **before** bidding, give one unit to each possible third launcher in turn on fresh copies and allow ordinary service to completion. Use every launcher whose unprepared path pays at least one working contact and never visits A or B. Count all exclusions. Predict complete equality of the intervening signed books across the four preparation arms, with at least one observer receiving a payment. An observer's receipt count supplies the clock. No duration is assigned to silence at A or B.
+
+Keep the interrupted openings. On separate copies allow a bid, then ask the same [joint job](PLAN.md#a-common-job-and-a-second-check) with a single test pulse, for every launcher. Use the first post-bid issue of A and B during this flight. Each must have a working recipient with a matching ticket. No further admission during flight.
+
+Predict the double result from the blank and at most one single on fresh copies, all with the same interruption. If neither site pays in the blank, predict failure. If one pays, it pays collection. On the copy prepared only there, does the other site now pay collection? Predict success **exactly then**. The passing jobs should cost two additional grants on the blank, one on either single, zero on the pair. Try the missing grants at the other site, one after another where necessary. Retain negative outcomes and cases where a formerly useful probe stops working. Require at least one successful case after an intervening flight and at least one changed prediction compared with no interruption. No fit to the response on a jointly prepared copy.
+
+For each opening use the original priority. Reversing priority changes no single-flight path. The external clock can record the interruption only where it receives a ticket. This is no flight-speed or inertial measurement.

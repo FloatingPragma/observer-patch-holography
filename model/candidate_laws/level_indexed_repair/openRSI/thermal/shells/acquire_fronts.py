@@ -16,7 +16,20 @@ KEYS = [(pr, 0, 0, c, 113, 118) for pr in (False, True) for c in (0, 1)]
 
 def capture(panel_name="fronts"):
     command = (
-        0 if panel_name in ("reserve", "phase", "cycles", "two_cuts", "tangent") else 1
+        0
+        if panel_name
+        in (
+            "reserve",
+            "phase",
+            "cycles",
+            "two_cuts",
+            "tangent",
+            "wide",
+            "seven",
+            "six_cuts",
+            "news",
+        )
+        else 1
     )
     keys = [k for k in KEYS if panel_name == "fronts" or k[3] == command]
     for name, digest in PLAN["sha256"].items():
@@ -26,7 +39,16 @@ def capture(panel_name="fronts"):
     rows = panel["records"]()
     initial = json.loads(decompress((SKY / "drives.json.gz").read_bytes()))
     saved = {tuple(r[:6]): (r, q[0]) for r, q in zip(rows, initial, strict=True)}
+    slots = run_path(str(HERE / "warning.py"))["SLOTS"]
     results = {}
+
+    if panel_name == "news":
+        data = decompress((HERE / "seven.json.gz").read_bytes())
+        assert (
+            sha256(data).hexdigest()
+            == "31b0d14ed05cb0bab051b933bf201244edfa2ca9f176263858deb1c32b4781ca"
+        )
+        archive = json.loads(data)
 
     def inspect(key, bank, idx, reverse):
         from continuation import advance_reserved, reserve
@@ -68,6 +90,120 @@ def capture(panel_name="fronts"):
                 record.append([new(trial, start), marks])
             assert not trial.remaining
             return record
+
+        def segment(trial, start, lo):
+            hi = credits(trial)
+            assert trial.settled and all(trial.stock[u] == 1 for u in loc)
+            marks = [
+                trial.front[1 - i, left:right].tolist()
+                for i, (left, right) in enumerate(zip(lo, hi, strict=True))
+            ]
+            return [new(trial, start), marks]
+
+        def send(trial, paid):
+            payer = int(idx[10])
+            triggers = {144 * 104: (23, 31), 147 * 104: (25, 31), 150 * 104: (25, 30)}
+            signal = reserve(trial, {payer: 23})
+            lo, start = credits(signal), positions(signal)
+            base = int(signal.debit[payer])
+            dates = []
+            advance_reserved(signal, {payer: 18}, limit=0, reverse=reverse)
+            for target, amount in zip(triggers[paid], (4, 1), strict=True):
+                for _ in range(100):
+                    if int(signal.debit[payer]) - base >= target:
+                        break
+                    advance_reserved(signal, limit=1, reverse=reverse)
+                assert int(signal.debit[payer]) - base == target
+                dates.append(
+                    positions(signal)[loc.index(payer)] - start[loc.index(payer)]
+                )
+                advance_reserved(signal, {payer: amount}, limit=0, reverse=reverse)
+            advance_reserved(signal, reverse=reverse)
+            assert not signal.remaining
+            return [dates, *segment(signal, start, lo)]
+
+        traces = []
+
+        def six_cuts(g):
+            sites = (3, 10, 8, 21, 38, 23)
+            batch = {int(idx[u]): b for u, b in zip(sites, g, strict=True) if b}
+            trial = reserve(bank, {u: 6 * b for u, b in batch.items()})
+            record = [list(g), credits(trial)]
+            u = int(idx[3])
+            for lap in range(6):
+                start, lo = positions(trial), credits(trial)
+                prefix = []
+                if not lap:
+                    base = int(trial.credit[u])
+                    advance_reserved(trial, batch, limit=0, reverse=reverse)
+                    for _ in range(40):
+                        advance_reserved(trial, limit=1, reverse=reverse)
+                        now = int(trial.credit[u]) - base
+                        if now > (prefix[-1][0] if prefix else 0):
+                            prefix.append(
+                                [
+                                    now,
+                                    int(trial.debit[u])
+                                    + int(trial.credit[u])
+                                    - start[loc.index(u)],
+                                    *trial.known[u, ::-1].tolist(),
+                                ]
+                            )
+                    advance_reserved(trial, reverse=reverse)
+                else:
+                    advance_reserved(trial, batch, reverse=reverse)
+                for v, b in batch.items():
+                    assert trial.funding_log[v, start[loc.index(v)]] == (b,)
+                record.append(
+                    [*segment(trial, start, lo), trial.known[u, ::-1].tolist(), prefix]
+                )
+            assert not trial.remaining
+            return record
+
+        def seven(g):
+            sites = (3, 10, 8, 21, 38, 23)
+            batch = {int(idx[u]): b for u, b in zip(sites, g, strict=True) if b}
+            trial = reserve(bank, {u: 104 * b for u, b in batch.items()})
+            record = [list(g), credits(trial)]
+            paid = 0
+            trace = []
+            for lap in range(104):
+                start, lo = positions(trial), credits(trial)
+                if panel_name == "news" and not lap:
+                    u = int(idx[3])
+                    base = int(trial.credit[u])
+                    advance_reserved(trial, batch, limit=0, reverse=reverse)
+                    for j in range(28):
+                        advance_reserved(trial, limit=1, reverse=reverse)
+                        now = int(trial.credit[u]) - base
+                        if now > (trace[-1][0] if trace else 0):
+                            trace.append(
+                                [
+                                    now,
+                                    int(trial.debit[u])
+                                    + int(trial.credit[u])
+                                    - start[loc.index(u)],
+                                    *trial.known[u, ::-1].tolist(),
+                                ]
+                            )
+                    assert trace[-1][0] == 28
+                    advance_reserved(trial, reverse=reverse)
+                else:
+                    advance_reserved(trial, batch, reverse=reverse)
+                for u, b in batch.items():
+                    assert trial.funding_log[u, start[loc.index(u)]] == (b,)
+                part = segment(trial, start, lo)
+                record.append(part)
+                paid += bytes.fromhex(part[0][loc.index(int(idx[10]))]).count(
+                    3 + slots[key[0], 10].index(23)
+                )
+            assert not trial.remaining
+            answer = send(trial, paid)
+            if panel_name == "news":
+                assert [record, answer] == archive[int(key[0])][len(traces) + 1]
+                traces.append(trace)
+                return trace
+            return record, answer
 
         def delayed(x, held, payment):
             donor, other = int(idx[3]), int(idx[10])
@@ -114,6 +250,36 @@ def capture(panel_name="fronts"):
             ]
         elif panel_name == "cycles":
             records = [exchange(3, x, 10, 1040 - x, 104) for x in (2, 3, 4, 317, 723)]
+        elif panel_name == "six_cuts":
+            records = [
+                six_cuts(g)
+                for g in (
+                    (520, 400, 97, 0, 0, 23),
+                    (520, 403, 95, 6, 1, 15),
+                    (520, 403, 96, 2, 5, 14),
+                    (520, 406, 93, 12, 2, 7),
+                    (520, 406, 94, 8, 6, 6),
+                    (520, 406, 95, 4, 10, 5),
+                    (520, 406, 96, 0, 14, 4),
+                    (520, 381, 96, 6, 3, 34),
+                    *((0, 0, y, 0, 0, 1040 - y) for y in range(0, 1041, 260)),
+                )
+            ]
+        elif panel_name in ("seven", "news"):
+            records = [
+                seven(g)
+                for g in (
+                    (520, 400, 97, 0, 0, 23),
+                    (520, 403, 95, 6, 1, 15),
+                    (520, 403, 96, 2, 5, 14),
+                    (520, 406, 93, 12, 2, 7),
+                    (520, 406, 94, 8, 6, 6),
+                    (520, 406, 95, 4, 10, 5),
+                    (520, 406, 96, 0, 14, 4),
+                )
+            ]
+        elif panel_name == "wide":
+            records = [exchange(8, y, 23, 1040 - y, 104) for y in range(0, 1041, 260)]
         elif panel_name == "tangent":
             grants = (
                 0,
@@ -202,6 +368,10 @@ if __name__ == "__main__":
         "--cycles",
         "--two_cuts",
         "--tangent",
+        "--wide",
+        "--six_cuts",
+        "--news",
+        "--seven",
     ):
         name = args.pop(0)[2:]
     if not __debug__ or args not in ([], ["--record"]):

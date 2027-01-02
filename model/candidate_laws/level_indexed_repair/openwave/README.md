@@ -1,5 +1,9 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can two stationary changes buy three receipts elsewhere (OW-02)?** [Worker 16](anchor_test/full_opening/exits/README.md) gives an exact 2,1,1,0 price table on one of 19 eligible pairs in the primary test and 33 of 665 in the wider survey. [Free interruptions](anchor_test/full_opening/exits/SURVEY.md) preserve the local response away from the two sites. The pilot failed a competing bid.
+
+**What can be inferred from the other observers (OW-01, 03, 29, 30)?** [One independent pair](charge/separation_audit/README.md) can propagate sharpness to five correlated pairs. [Three pulse crests](dispersion_check/README.md) keep their blank dates under fixed local delays. [One paid comparison](../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/comparison/README.md) loses a relative sign before either outer sign disappears.
+
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
 **Can an instrument at 23 constrain free motion at both ends (OW-26 and OW-27)?** A [two-station test](../openRSI/thermal/shells/TWO_FALLS.md) uses local changes in transverse separation and the compared clock rates. If a spherical source covers the instrument, the release at 19 predicts an independent reading at 40. Source coverage and physical measurements remain open.
@@ -19,6 +23,8 @@
 **Which clock comparison needs three observers (OW-26 and OW-27)?** In seven of eight balanced cases from 60 units per donor, [two paths through the same books](../openRSI/thermal/shells/TRIADS.md) force total delay variation. Timing the individual payments still admits one common travel time. An autonomous detector at 23 would face a higher energy cost at minimum variation. [A separate reading at 19](../openRSI/thermal/shells/TRIT.md) uses just the endpoint delays. Physical energy and geometry remain open.
 
 **Can an observer see a relay delay change in advance (OW-27 and OW-26)?** At 23 [two signs predict both endpoints](../openRSI/thermal/shells/WARNING.md) on balanced exposures of 40, 60, 80 and every further multiple of 20 per side. An intake after payment 90 on the 347 and 300 trial warns before 40 sees its first different mark on 92. This predicts receipt order. Elapsed time and gravity remain open.
+
+**Can 3 make the comparison during the first purchase (OW-26/27)?** [At receipt 28](../openRSI/thermal/shells/SEVEN.md) a delivered count selects one of three endpoint ratios even though all 156,832 signed postings agree. [Later records](../openRSI/thermal/shells/SIX_CUTS.md) recover the ratio even without known cuts under fixed repetition. [Moving the grants](../openRSI/thermal/shells/WIDE.md) rules out either old donor fraction alone as a universal source under the same stationary assumptions. [A launch and an unread clock](../openRSI/thermal/shells/FRINGE.md) would test those assumptions on the same preparations.
 
 **Where does a spending fraction predict both motion and light (OW-26 and OW-27)?** In a fixed spherical vacuum fit [the fraction at 3](../openRSI/thermal/shells/TANGENT.md) forces an initial turn away from the other sphere at 40 on 660. At 659 either direction remains possible. [Four intervals](../openRSI/thermal/shells/RENEW.md) exclude clocks based only on signed entries under the stationary rate assumption.
 
