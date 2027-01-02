@@ -108,7 +108,7 @@ def exterior(b, sites):
     return sha256(lengths.astype("<i8").tobytes() + tape.tobytes()).hexdigest()
 
 
-def shot(lab, opening, nodes, units, panel, reverse, program):
+def shot(lab, opening, nodes, units, panel, reverse, program, read_clock=None):
     bank = type(opening)(opening.a)
     sites = tuple(nodes[u] for u in units)
     u, c, b, h, v, d, w = sites
@@ -164,6 +164,8 @@ def shot(lab, opening, nodes, units, panel, reverse, program):
     for _ in range(23 - 4 - 4 * len(program)):
         release()
     check_funding(kernel, bank)
+    if read_clock is not None:
+        read_clock(bank)
     books = [bank.words(i).tobytes().hex() for i in audience]
     return [cuts, books, offers], exterior(bank, sites)
 

@@ -282,6 +282,7 @@ def run():
         "../openRSI/commands/order_limit.py",
         "../openRSI/commands/mix.py",
         "../openRSI/commands/late.py",
+        "../openRSI/commands/marks.py",
         "../openRSI/community/forks/comparison/colours.py",
         "../openRSI/community/forks/comparison/memory.py",
         "../openRSI/community/forks/comparison/calls.py",

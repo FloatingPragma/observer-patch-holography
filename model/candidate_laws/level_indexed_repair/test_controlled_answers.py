@@ -21,3 +21,7 @@ def test_native_records_and_permutations():
 
 def test_late_questions():
     run_path(str(HERE / "late.py"))["check"]()
+
+
+def test_peer_mark_at_c():
+    run_path(str(HERE / "marks.py"))["check"]()

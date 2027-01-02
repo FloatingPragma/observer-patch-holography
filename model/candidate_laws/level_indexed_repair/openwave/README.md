@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Which clock marks must agree (OW-03 and OW-27 calibration)?** [C predicts U's later answers](../openRSI/commands/MARKS.md) from a local order and a delivered V mark. Fixed dates for the matching C records and strictly increasing dates for V's departures require [different transit delays](../openRSI/commands/MARKS.md#what-difference-one-tick-makes). No proper duration has been measured here.
+
 **Can B tell when to act from its book alone?** In [108 immediate replies](../openRSI/commands/MIX.md#how-much-timing-the-gate-needs) B knows the decision but records no intake at the programmed release. This tests the local clock premise for OW-03. [Reversible answers](../openRSI/commands/RUN.md) on the same circuit retain a classical explanation. The laboratory supplies the release timing.
 
 **Do the payments carry momentum (OW-26 and OW-27 calibration)?** [Spending one available job](../openRSI/phase_marks/BEAM.md) at 23 removes one excess at 19. If the [matched contacts](../openRSI/phase_marks/KICKS.md) carry positive lightlike momentum, the combined signal impulse at one of six stations has magnitude at least half the sum of the two momentum magnitudes. [Three tidal readings at 10](../openRSI/phase_marks/KICKS.md#three-local-tidal-readings) would test the source. Stress, clocks and free motion remain open.

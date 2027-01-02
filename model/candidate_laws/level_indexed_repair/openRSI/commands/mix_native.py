@@ -18,7 +18,7 @@ WORDS = (
 ).split()
 
 
-def trial(lab, source, nodes, labels, reverse, word):
+def trial(lab, source, nodes, labels, reverse, word, read_clock=None):
     # No input label or forecast table is available to the controller.
     bank = type(source)(source.a)
     kernel = lab["K"]
@@ -73,6 +73,8 @@ def trial(lab, source, nodes, labels, reverse, word):
     for _ in range(19 - 4 * len(word)):
         free()
     OLD["check_funding"](kernel, bank)
+    if read_clock is not None:
+        read_clock(bank)
     books = [bank.words(i).tobytes().hex() for i in seats]
     return [cuts, books, offers], OLD["exterior"](bank, seats[:7])
 

@@ -21,6 +21,7 @@ check on fresh copies concerns interventions on those openings.
 [How much has to be remembered?](MEMORY.md) Even after all seven
 spending reports agree, U can need a receipt recorded elsewhere.
 
+[A clock mark at C](MARKS.md) predicts U's later answers on fresh copies.
 [A third command](MIX.md) generates all 24 permutations on these four
 reports. [Three questions](LATE.md) share the same prefix and have
 different classical and quantum predictions under a memory limit.
