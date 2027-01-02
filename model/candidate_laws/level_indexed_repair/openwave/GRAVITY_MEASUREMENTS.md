@@ -1,5 +1,7 @@
 # Measuring fall, clock rates and pulse directions
 
+[One ray through three stations](../experiments/tidal_shape/ONE_RAY.md) can replace three ring measurements and predict another ray, with finite error bounds. [Six moments](../experiments/tidal_shape/MOMENTS.md) test compact support without choosing the ball centres. Raw entropy fails on 1512 and 1521. [A separate variance test](../openRSI/thermal/GRANTS.md) matches all 2,040 new pairs on 1486 and excludes independent addition of the two counts.
+
 [Three spatial turns](../experiments/tidal_shape/RIGIDITY.md) and one transfer can test a whole spherical band under two signs. [Shift the centre](../experiments/tidal_shape/DISPLACED.md) to test the strength with two finite balls. On 256 histories, one extra order bit erases the apparent entropy contrast. The same calculation gives a separate bending prediction for the angle of the first hit on a surveyed ring.
 
 On any finite ordinary opening [a flat three-dimensional comparison](clock_crossing/STRAIGHT.md) preserves every signed payment and clock mark with equal straight flight times. It can admit other untested signals. [Observer 38](clock_crossing/ALLOWANCE.md) can acquire a receipt in a quiet gap on 1486, yet no one interior counter can cover all five gaps using extra grants with the endpoint totals fixed.

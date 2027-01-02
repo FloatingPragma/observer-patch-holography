@@ -44,6 +44,25 @@ Indeed the other term is proportional to the cosine of the angle to D. It integr
 
 With **opposite shifts** one may instead keep an arbitrary smooth interior first variation. Average the two contrasts. On the shared support their dipoles cancel pointwise, leaving the radial weight $L F_0$. Its integral uses only the angular mean of each perturbation. Average the spatial metric variation over rotations of the reference about O. The linearized scalar curvature commutes with this average by rotational invariance. The reference extrinsic curvature vanishes so the quadratic extrinsic terms have zero first variation. The averaged perturbation therefore gives exactly the required angular mean of $\delta G(n,n)$, agrees with the spherical exterior and is regular at the centre. Use this averaged spatial metric for the next calculation.
 
+### When a single shift is enough
+
+Even for an asymmetric interior, a **common spherical exterior about O** kills the geometric dipole by itself. Require a full centred sphere in that exterior enclosing the compact support and lying inside both balls, and the same identification of the exterior on an open collar. Let $p$ be the smooth variation of the spatial metric and $X=(\sin(hr)/h)u_i$, with r the distance from O and $u_i$ one component of the unit radial direction. In flat space take $X=r u_i$. On the time-symmetric reference slice $2\delta G(n,n)=D\mathrm{Scal}[p]$. Integrating twice by parts against X gives a boundary term and an interior pairing with
+$$
+ \nabla^2X-(\Delta X)g-X\,\mathrm{Ric}=0 .
+$$
+Indeed $\nabla^2X=-h^2 Xg$ and $\mathrm{Ric}=2h^2g$. The boundary term is
+$$
+ \int_{\partial B}\big[
+ X(\operatorname{div}p-d\operatorname{tr}p)(\nu)
+ -p(\nabla X,\nu)+(\operatorname{tr}p)\partial_\nu X
+ \big]\,dA
+$$
+with outward normal $\nu$. It vanishes since the collar is spherical and each term integrates a dipole. Subtracting a uniform scalar changes no dipole. Thus the single-shift calculation below holds for the geometry with no interior symmetry assumption. Rotational averaging gives its monopole as above. Even with different radii and centre placements, this branch retains just three of the [six possible moments](MOMENTS.md#six-moments-for-arbitrarily-placed-balls).
+
+This argument applies to the **geometric** response. For the energy inference from one shift, still check the corresponding matter dipole, for example by an independent centring measurement. Opposite shifts avoid that check. Agreement of the exterior along one sampled arc alone does not supply a spherical collar.
+
+### Strength from the monopole
+
 For the geometric part put $m(R)=R(1-F^2)/2$. The spatial curvature and Gauss identity on the static slice give $G(n,n)=2m'/R^2$. In the exterior $\delta m=M+lR^3/2$, so $\delta G(n,n)=3l$ there. The reference $G(n,n)$ is constant, so the first-order perturbation can be taken at fixed areal R. Subtract $3l$ everywhere. The residual is compact, with
 $$
  \int F_0(\delta G(n,n)-3l)\,dV

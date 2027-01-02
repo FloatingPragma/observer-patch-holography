@@ -25,6 +25,8 @@ for one more track. The [fixed link at 2035](three/PAYER.md)
 shows why the identity of those tracks matters even when the
 same inferred ratio repeats on larger spheres.
 
+[One direct ray](ONE_RAY.md) can replace three turns and give an interval for the fall at the middle station. [Six moments](MOMENTS.md) constrain how the responses to a compact source can vary across regions.
+
 [Three turns](RIGIDITY.md) test the exterior profile under radial and tangential null convergence. [Two equal balls](DISPLACED.md) test the strength and predict a tangential ray’s first hit. The record replay shows why the order of two receipts matters.
 
 This is a proposed measurement in an effective Lorentzian account.
