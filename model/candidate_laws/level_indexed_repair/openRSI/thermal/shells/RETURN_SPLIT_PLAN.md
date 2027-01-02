@@ -1,0 +1,9 @@
+# A split on one identical book
+
+**2a and 2b · OW-26 and OW-27.** Follow-up to the [3251 forecast](CROSSING_RETURN_PLAN.md). First acquisition uncompressed SHA-256 `c1c73e8ede60ee0ae9136d05d31d1104c435c198840f06cc7bfd5db6fae96b7c`. It determines the intervals below. Test the [microscopic team's timing premise](../../../openwave/anchor_test/full_opening/exits/rhythm/second_choice/echoes/README.md) on these same preparations with new paid returns.
+
+After the twenty common units and before the pulse at 2893, use separate copies with either no additional donor or one additional unit from 4230, 3633, 1350 or 1852. These cover every delivered route. On the untreated arm, 3251 receives at credits 18, 19 and 20. The two gaps traverse reciprocal contacts in pairs. The proposed duration of the first divided by the duration of the whole interval under one effective date per group and stationary directed durations should be 5/36 on blank and 4230, 4/35 on 3633, 2/31 on 1350 and 1852. A repeatable clock depending only on the identified local book and a scale per trial predicts a common fraction.
+
+For each preparation take every station with at least two contacts among the 36 used in the union of the two gaps. Use a fresh copy per centre and test. Supply three there, let all neighbours pay back by giving two each at their first intake. Also try just enough to reach the correct outgoing door. Expect all three replies before the centre's next issue, in opposite orders at the two priorities. When any neighbour needs a supplement, remove it at the first such neighbour in door order and keep the rest at minimum. Predict exactly two timely replies. Reverse traversal separately.
+
+The native test concerns the ordering premise. It supplies no equality of effective dates or independent split exposure.
