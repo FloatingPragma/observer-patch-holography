@@ -14,7 +14,7 @@
 
 **Can the two-state clock predict the next tick (OW-03)?** The [all-complexity theorem](../openRSI/two_states/README.md) constrains a device optimized for the first tick at 19. [In all 704 settings](../openRSI/two_states/CLOCK.md) the next observed 1 gets probability at most one tenth. The ongoing payments supply fresh inputs.
 
-**Which delays can preserve the proper clocks (OW-26 and OW-27)?** [Constant delays](../openRSI/clock/returns/STATIC.md) fail on the late returns in the proposed unit laboratory. The conclusion extends to [unknown optical lengths](../openRSI/clock/returns/UNEQUAL.md) with a fixed total response time and proper worker timers. The variable-delay alternative remains.
+**Which delays can preserve the proper clocks (OW-26 and OW-27)?** [Constant delays](../openRSI/clock/returns/STATIC.md) fail on the late returns in the proposed unit laboratory. The conclusion extends to [unknown optical lengths](../openRSI/clock/returns/UNEQUAL.md) with a fixed total response time and proper worker timers. A [ceiling on the optical time from 21 to 38](../openRSI/clock/returns/FLIGHT.md) follows if the changes in waiting are bounded. That tolerance remains unmeasured.
 
 **Which two arrivals test the flight calibration (OW-26 and OW-27)?** At 8 and 21 use [one send each way](../openRSI/clock/returns/ECHO.md), also identified on [288 threshold settings](../openRSI/clock/returns/MENU.md). With adjustable delivery times even proper intervals on every existing entry can agree. The missing reading is the local gap from first light to registration.
 
