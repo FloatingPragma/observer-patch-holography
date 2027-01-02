@@ -78,3 +78,25 @@ def test_bounded_panel_and_marked_returns():
         "complete": 66, "fresh": 162, "older": 6, "reports": 237,
         "gaps": 396, "changed ratios": 106, "groups": 14, "different gaps": 8,
     }
+
+
+@pytest.mark.parametrize(("name", "expected"), [
+    ("conversion", {"shots": 165, "covered": 396, "positive": 68, "crossing": 38, "free": 594}),
+    ("transfer", {"matched": 990, "vectors": 50, "releases": 69, "outside": 2, "new": 122,
+                  "wrong length": 2, "wrong credits": 2, "comparisons": 2484, "positive": 840}),
+    ("later", {"initial": 414, "later": 62, "outside": 58, "wrong length": 22,
+               "wrong credits": 108, "tried": 26, "abstain": 36, "ambiguous": 5}),
+    ("further", {"later": 163, "outside": 83, "wrong length": 82, "wrong credits": 2,
+                 "tried": 162, "abstain": 1}),
+    ("turns", ({"gaps": 476, "ties": 461, "three": 219, "registered": 2856},
+               {"gaps": 1153, "ties": 1118, "three": 543, "registered": 1153})),
+])
+def test_foreign_readings(name, expected):
+    assert run_path(str(HERE / f"{name}.py"))["check"]() == expected
+
+
+def test_reject_foreign_setting():
+    d = run_path(str(HERE / "turns.py"))["Decoder"]
+    decoder = d.__new__(d)
+    with pytest.raises(ValueError, match="Invalid panel"):
+        decoder.snapshot({92: (0, 1)}, 0)

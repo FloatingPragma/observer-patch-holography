@@ -10,6 +10,8 @@ The [combined purchase](survey/README.md) identifies every working link from one
 
 The [opposed grants](circulation/README.md) reverse the order of two receipts while 36 ordinary histories stay unchanged. The [fourteen-reader test](survey/RANK.md) distinguishes exact clock conversions from a detector that reports distance bands.
 
+The [last doors](phase/README.md) recover one worker’s incoming counts on complete Levels 0 and 1 while its own book is withheld. On bounded Level 202 [one additional reading at 21](phase/HIDDEN.md) separates six hidden counter changes on two registered panels. The [clock comparison](phase/PRICES.md) gives the conditions for converting three observers’ return ratios into relative prices.
+
 ## 2a · What 3 can measure without a later grant
 
 On placement 1, station 3 is at home 1, lane 1. Its doors lead to 6, 12 and 0, on lane 0 at homes 3, 6 and 0. Begin with one resident per worker. Give the listed stations an extra supply once. Let the law settle the entire sphere. Use the actual ordered issues and receipts on 3's book. Measure turns there by issues on door zero. A credit counts an incoming payment. At any worker the number spent means issues less receipts.

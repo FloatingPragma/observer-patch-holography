@@ -66,6 +66,29 @@ def price(terms, costs):
     return sum(a*b for a, b in zip(terms, costs, strict=True))
 
 
+def check_routes(raw):
+    """Check all six difference identities before assigning any prices."""
+    p, inner, rise, gain = {}, {}, {}, {}
+    for u, roles in ROLES.items():
+        first, later = [], []
+        for r in roles:
+            a, b = raw[u][r]
+            first.append(Counter(pairwise(a[-1])))
+            later.append(Counter(pairwise(b[-1])))
+        assert first[0] == first[1] == first[2]
+        p[u] = first[0]
+        inner[u] = later[0]
+        assert later[2] > later[1] > later[0]
+        rise[u] = later[1] - later[0]
+        gain[u] = later[2] - later[1]
+    f3, f21, f65, d = map(Counter, GROUPS[6:])
+    assert rise[3] == p[21] + inner[21] + f3 == gain[65]
+    assert rise[21] == p[65] + inner[65] + f21 + d == gain[3]
+    assert rise[65] == p[3] + inner[3] + f65 + d == gain[21] + d
+    assert tuple(p[u] for u in (21, 3, 65)) == tuple(map(Counter, GROUPS[:3]))
+    assert tuple(inner[u] for u in (21, 3, 65)) == tuple(map(Counter, GROUPS[3:6]))
+
+
 def calibrate(who=8):
     menu = F["load"](F["RACE"] / "rotation/launches.json.gz",
                      "8a170cc0169558e9b8ac793250f877b07ab849ce2d49ffbf9d254661a43c1534")
@@ -97,6 +120,7 @@ def calibrate(who=8):
 
     # Anchor both instruments with the first gap at 21. Check every group
     # directly, including groups containing more than one pair of directions.
+    check_routes(raw)
     assert sum(map(len, GROUPS)) == len(set.union(*GROUPS))
     costs = []
     for j in (0, 1):
