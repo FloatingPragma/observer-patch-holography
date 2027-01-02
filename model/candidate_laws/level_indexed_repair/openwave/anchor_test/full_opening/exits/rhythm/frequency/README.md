@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-02/03/30.** Observer 11 gets a recurring signal. Observer 18 recognizes the same payments without seeing 11's postings. On the seven preparations below, **one grant saved means one pulse, two saved means twice the frequency**. The blank stays quiet in the measured interval. On other preparations the same savings can give different frequencies.
 
-[Forecast before new acquisition](https://github.com/FloatingPragma/observer-patch-holography/blob/26c25218c6db7c20f6537794e442f1e030f83879/model/candidate_laws/level_indexed_repair/openwave/anchor_test/full_opening/exits/rhythm/frequency/PLAN.md) · [Native records](records.json.gz) · [Acquire](acquire.py) · [Replay](read.py) · [Finite check](proof.py) · [Signal paths](../clocks/README.md)
+[Where the changes do not add](second_line/README.md) · [Test the two pulses separately](gate/README.md) · [Forecast before new acquisition](https://github.com/FloatingPragma/observer-patch-holography/blob/26c25218c6db7c20f6537794e442f1e030f83879/model/candidate_laws/level_indexed_repair/openwave/anchor_test/full_opening/exits/rhythm/frequency/PLAN.md) · [Native records](records.json.gz) · [Acquire](acquire.py) · [Replay](read.py) · [Finite check](proof.py) · [Signal paths](../clocks/README.md)
 
 ## What 18 measures
 
@@ -77,7 +77,7 @@ This argument covers up to two grants at 34 and 37, before launch or at arbitrar
 
 ## What this means for OW-03 and OW-30
 
-These observers can use a common dimensionless calibration on this family. Set one work unit and one pulse per thirty postings at 11 or twelve issues at 18 on A. Then $f_{11}=q/30$ and $f_{18}=q/12$ in cycles per corresponding local unit. The same grant price predicts the frequency ratio, and the observers can match the actual transmissions. This leaves a substantive alternative. Two phase-shifted single signals can interleave to produce the doubled rate. The gain in frequency of these readings alone does not identify a new rest-energy eigenmode.
+These observers can use a common dimensionless calibration on this family. Set one work unit and one pulse per thirty postings at 11 or twelve issues at 18 on A. Then $f_{11}=q/30$ and $f_{18}=q/12$ in cycles per corresponding local unit. The same grant price predicts the frequency ratio, and the observers can match the actual transmissions. This leaves a substantive alternative. Two phase-shifted single signals can interleave to produce the doubled rate on this contact. [The same trials at 32](second_line/README.md) exclude adding the individual changes everywhere. The gain in frequency of these readings alone does not identify a new rest-energy eigenmode.
 
 Taking one grant as 511 keV and defining the clock unit by its Compton period would use the desired relation for calibration. Independent identification of a free matter frequency, a time and action calibration for $\hbar\omega=mc^2$, and a wavelength on that mode remain open. The [causal comparison](../clocks/README.md) also distinguishes the earliest possible paths from these delivered reports. There is no global elapsed time in this calculation.
 

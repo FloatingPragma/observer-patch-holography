@@ -1,0 +1,7 @@
+# Does the interaction follow the job or the preparation?
+
+**2a · OW-03/30.** A separate reader traced a change on 21 to 32 from the original releases. I checked the first 1744 window. A, B and both duplicates give two issues at 32 between consecutive receipts from 21. AB and BA give a repeating 1,2,3. The five primary job prices are also known on 519, as is the failure of an earlier joint phase table. The comparisons below reuse existing books. This plan fixes this reader's transfer test before counting the new gaps.
+
+* Hold the contact and the five primary prices. At 519 A is 33 and B is 34. If this is a price reading, predict gaps 2,2,2 on blank, A and B, and 1,2,3 up to cyclic order on AB and BA. Check both priorities on the later setting-two window. Measure duplicates separately.
+* Hold 1744 but move the preparations. On all 1,482 ordered starts of length one or two check whether a repeating 1,2,3 names every start already winning on the probe from 26 (three receipts each at 13 and 16) and only those. We expect both implications to fail. Count the errors, also on the subset with native release books.
+* Check the phase of the local response itself on the original pair. With $z$ a cube root of unity other than one, take $(g_0-2)+(g_1-2)z+(g_2-2)z^2$ from successive gaps. The prediction is zero on either single and squared modulus three on the pair. This concerns the order of contacts on 32's issue count. A signal that adds on the line from 11 to 18 need not add here.

@@ -8,7 +8,7 @@
 
 Start with empty comparison memory. At each completed intake containing a payment from 11, read the latest credit of 11. A pulse means the advance since the preceding sample was five, or the last two advances were four then three. Date each pulse by the number of issues at 18. Keep consecutive pulses separated by exactly six issues. No reference phase, expected launch date or selection of a steady stretch enters this test.
 
-* **Four pulses in a row suffice.** In either order of the pair, 18 pulses at 25, 37 and 44, then every six issues from 49 through 445, a run of 67. Every other start has at most three consecutive pulses with that spacing through clearance.
+* **Four pulses in a row suffice.** In either order of the pair, 18 pulses at 25, 37 and 44, then every six issues from 49 through 445, a run of 67. Thus the first four at 49, 55, 61 and 67 suffice by issue 67 on this opening. Every other start has at most three consecutive pulses with that spacing through clearance.
 * **Three can mislead.** Four starts give a run of three and miss the job. For example 25 then 16 gives pulses at 17, 24, 30, 36 and 48. The middle three would pass.
 * In the original steady window, a single interval of six issues between successive pulses already singles out the pair. The four-pulse threshold was found retrospectively by including the transients.
 

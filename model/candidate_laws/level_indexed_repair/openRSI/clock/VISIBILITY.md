@@ -1,6 +1,6 @@
 # What 25 clock preparations predict
 
-**2a · [PC-015017](https://openrsi.foundation/openrsi-physics/commons/p/PC-015017/) · Conditional calibration theorem.** Ada records the spatial fringe with the clock unread. Bo compares the same preparation in a reference with identical clock evolution on both arms. On any two clock levels, 25 pairs of contrast readings bound the error in their squared visibility relation on **every** pure preparation by five times the largest measured error. The factor is independent of the elapsed-time difference. For any non-scalar relative clock unitary, a quadratic number of settings in the clock dimension identifies both interference operators up to phase and adjoint in the exact limit, even for repeated eigenphases.
+**2a · [PC-015017](https://openrsi.foundation/openrsi-physics/commons/p/PC-015017/) · Conditional calibration theorem.** Ada records the spatial fringe with the clock unread. Bo compares the same preparation in a reference with identical clock evolution on both arms. On any two clock levels, 25 pairs of contrast readings bound the error in their squared visibility relation on **every** pure preparation by [3.323 times the largest measured error](POLES.md). The elementary proof below gives five. With the [two poles added](THIRTY.md) the factor is 2.66879839 on a pair of eigenvectors. Five extra settings including the poles give the latter bound on all mixtures in that plane. The factor is independent of the elapsed-time difference. For any non-scalar relative clock unitary, a quadratic number of settings in the clock dimension identifies both interference operators up to phase and adjoint in the exact limit, even for repeated eigenphases.
 
 [Qian's accepted result and Huang's review](https://openrsi.foundation/openrsi-physics/commons/r/PCR-15826/) give the earlier qubit converse and point out poor noise tolerance of its separate operator estimates. See [the original proof](https://github.com/QingyunQian/OpenProblemHunter/blob/ae714becfe3a21eb1970bd3345fb0b6c653f5ff4/problems/gravitation/PC-015017-clock-visibility-rigidity/submission/solution.md). We bound the observable relation directly, then address identification. The experimental question remains open.
 
@@ -18,6 +18,8 @@ $$
  \sqrt{(1+z_j)/2}\ p+\zeta^{j+5k}\sqrt{(1-z_j)/2}\ q,\qquad
  \zeta=e^{2\pi i/25}.
 $$
+**Using the bounds.** For simultaneous maximum errors the [sharper pure result](POLES.md) allows 3.323 in place of five in both estimates below. The weighted estimate retains its own constant. For a diagonal compression with unequal moduli the [27 and 30 setting tests](THIRTY.md) use 2.835.
+
 If $|R|\le\epsilon$ at these settings, **$|R|\le5\epsilon$ everywhere on their pure-state sphere**. A verified reference amplitude floor $v_*>0$ at the target bounds squared ratio error by $5\epsilon/v_*^2$. Include all measurement and preparation errors on a simultaneous confidence event. For example, absolute errors in the three squared readings $Q_A,Q_B,W$, clipped to $[0,1]$, add to the measured residual bound. A trace distance $t$ between planned and realized input changes each contraction's squared reading by at most $4t$.
 
 To prove the bound, consider the sphere of pure inputs in this plane. Each fringe is affine in the Bloch vector before taking its magnitude. $R$ has degree at most four. Give each node weight
@@ -26,7 +28,7 @@ $$
 $$
 These weights integrate $R^2$ exactly against normalized spherical area. In fact $W$ depends only on $z$, so $R$ has azimuthal order at most two. In its square the five equally spaced azimuths kill every nonconstant order. The average is a polynomial of degree at most eight in $z$, since surviving powers of $x+iy$ and $x-iy$ pair to $1-z^2$. Five-point Gauss–Legendre quadrature now applies. Thus $\|R\|_2^2=\sum w_{jk}R_{jk}^2\le\epsilon^2$. The restrictions of degree at most four polynomials to the sphere have dimension $1+3+5+7+9=25$ by spherical harmonics. The sum of squared values of an orthonormal basis is rotation invariant, hence equals its integral 25. Cauchy–Schwarz gives the claim.
 
-The reference floor can be certified on the same grid. If $|Q_B-r^2|\le\chi_0$ on the nodes, then $Q_B\ge r^2-3\chi_0$ everywhere by the same argument for degree two (dimension nine). For example, $r^2=0.81$, $\chi_0=0.01$ and $\epsilon=0.001$ certify squared ratio error below 0.0065 on that sphere.
+The reference floor can be certified on the same grid. If $|Q_B-r^2|\le\chi_0$ on the nodes, then $Q_B\ge r^2-3\chi_0$ everywhere by the same argument for degree two (dimension nine). For example, $r^2=0.81$, $\chi_0=0.01$ and $\epsilon=0.001$ certify squared ratio error below 0.0065 on that sphere. Using the [reference factor 1.99055120425](REFERENCE_FLOOR.md) and [3.323 for R](POLES.md) gives less than 0.00421 in this example.
 
 For a sharper budget use $5\sqrt{\sum w_{jk}\epsilon_{jk}^2}$. The optimal pointwise bound given only interval constraints and the linear polynomial space is also finite. Let $F$ be a column listing a real basis for the space of quadratics plus $W$ times quadratics on the sphere. Minimize $\sum|c_{jk}|\epsilon_{jk}$ subject to $\sum c_{jk}F(n_{jk})=F(n)$ for the requested direction $n$. Quadrature proves feasibility by injectivity. Linear programming duality gives exactly the largest possible absolute evaluation among those polynomials passing the intervals. Contractions can impose additional restrictions.
 
@@ -55,7 +57,7 @@ by evaluating the two diagonal amplitudes on a balanced superposition. Matching 
 
 ## How noise affects identification
 
-The factor five bounds the observed relation. Estimating a scalar reference from the ratio alone is harder. On an eigenpair write $W=1-s^2+s^2 z^2$, $s=|U_{ii}-U_{jj}|/2>0$, $K=5\epsilon$ and $r=|\operatorname{tr}B_{\rm pair}|/2$. Throughout that Bloch ball,
+The factor five bounds the observed relation. One may replace it throughout K by the [stronger uniform factor](POLES.md) on the same inputs. Estimating a scalar reference from the ratio alone is harder. On an eigenpair write $W=1-s^2+s^2 z^2$, $s=|U_{ii}-U_{jj}|/2>0$, $K=5\epsilon$ and $r=|\operatorname{tr}B_{\rm pair}|/2$. Throughout that Bloch ball,
 $$
  |Q_B-r^2|\le 20K/s^2,\qquad |Q_A-r^2 W|\le K+20K/s^2.
 $$
@@ -72,13 +74,13 @@ The latter is the spread of eigenvalues on each meridian plane. One plane contai
 
 If predicting coherent inputs spanning many levels, keep both absolute scans. Choose two eigenvectors maximizing $|\operatorname{Im}(\bar U_{ii}U_{jj})|$ as anchors. If this is zero choose two distinct eigenvalues. In addition to every direct pair, test $p=(e_i+\lambda e_j)/\sqrt2$ for **every** pair, $\lambda\in\{1,-1,i,-i\}$, against each anchor outside that pair. These compressions of $U$ remain diagonal. The enlarged design includes the exact test and takes at most $225\binom d2$ inputs.
 
-Choose one common scale $r$ for all planes. For $(M,V)=(A,U),(B,I)$ separately let $h_M$ be three times the largest error-inclusive $|Q_M-r^2Q_V|$ on the grid. With $L=2\sum_{i<j}|\rho_{ij}|\le d-1$,
+Choose one common scale $r$ for all planes. For $(M,V)=(A,U),(B,I)$ separately let $h_M$ be [1.99055120425 times](REFERENCE_FLOOR.md) the largest error-inclusive $|Q_M-r^2Q_V|$ on the grid. With $L=2\sum_{i<j}|\rho_{ij}|\le d-1$,
 $$
  |R(\rho)|\le (3+32L+2L^2)(h_A+h_B).
 $$
 This conservative bound uses the **measured** reference variation. It requires no small-gap inversion. Use the first bound for a single pure pair.
 
-Indeed $|Q_M-r^2Q_V|\le h_M=h$ on each tested sphere by the same quadrature with degree two and dimension nine. It extends to the ball by the kernel argument. Polarizing with the midpoint of any two densities in one plane bounds the discrepancy of real inner products of the two fringe amplitudes by $3h$. Write $m_l=M_{ll},v_l=V_{ll}$ and $X_\phi=(e^{i\phi}M_{ij}+e^{-i\phi}M_{ji})/2$. Comparing opposite balanced superpositions to their mixture gives $|X_\phi|^2\le2h$, since $V$ is diagonal. For either anchor $k$, subtract their polarized products with $e_k$, then divide by two. At $\phi=0,\pi/2$ this gives $|\operatorname{Re}(\bar m_k X_\phi)|\le3h$, hence at every angle at most $3\sqrt2h$. If $k=i,j$ the direct pair suffices.
+Indeed $|Q_M-r^2Q_V|\le h_M=h$ on each tested sphere by the [uniform bound for quadratics](SHARP_REFERENCE.md). The elementary quadrature argument gives three in place of 1.99055120425. It extends to the ball by the kernel argument. Polarizing with the midpoint of any two densities in one plane bounds the discrepancy of real inner products of the two fringe amplitudes by $3h$. Write $m_l=M_{ll},v_l=V_{ll}$ and $X_\phi=(e^{i\phi}M_{ij}+e^{-i\phi}M_{ji})/2$. Comparing opposite balanced superpositions to their mixture gives $|X_\phi|^2\le2h$, since $V$ is diagonal. For either anchor $k$, subtract their polarized products with $e_k$, then divide by two. At $\phi=0,\pi/2$ this gives $|\operatorname{Re}(\bar m_k X_\phi)|\le3h$, hence at every angle at most $3\sqrt2h$. If $k=i,j$ the direct pair suffices.
 
 Each $v_l$ is a real combination of the two anchor values with coefficients of modulus at most one by maximal determinant, or of one anchor in the collinear case. The same combination of the $m$ values misses $m_l$ by at most $\sqrt{27h}$ by expanding its squared norm and using the $3h$ diagonal Gram errors. Consequently $|\operatorname{Re}(\bar m_l X_\phi)|\le(6\sqrt2+\sqrt{54})h<16h$. In $\operatorname{tr}\rho M$ the diagonal part is a convex combination of $m_l$ and the rest is a sum of $X_\phi$ with total nonnegative coefficients $L$. Squaring gives the displayed coefficients for each comparison. Sum them since $W\le1$.
 

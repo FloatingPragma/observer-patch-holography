@@ -2,6 +2,8 @@
 
 **2a · [PC-015017](https://openrsi.foundation/openrsi-physics/commons/p/PC-015017/).** Ada and Bo use the [same 25 settings](VISIBILITY.md#records-and-test) with the internal clock unread, then take five more pairs of scans. They can bound the discrepancy on any mixture of pure preparations in the plane by **3.323 times** the largest discrepancy in the thirty comparisons. This uses the same factor as the [pure test](POLES.md). We make no claim of optimality for the larger design. The extension to [many levels](TWO_ANCHORS.md) uses absolute scans.
 
+**Improved bound on these same scans.** The [joint interpolation proof](THIRTY.md) gives 2.66879839 on an eigenpair or any diagonal compression with equal moduli. It gives 2.835 for general diagonal compression. The separate chord estimate below remains valid.
+
 ## What to add
 
 Keep the two fixed contractions A and B and the diagonal compression of the predicted U. Use $Q_M=|\operatorname{tr}(\rho M)|^2$, $W=Q_U$ and $R=Q_A-WQ_B$ as before. The extra settings use the two eigeninputs with classical probabilities $(1+z)/2,(1-z)/2$ at

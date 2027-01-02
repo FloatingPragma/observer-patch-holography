@@ -6,6 +6,8 @@ This tightens the factor five for **maximum** reading error. Keep the separate w
 
 [Exact replay](poles.py) · [Visibility assumptions and reference floor](VISIBILITY.md) · [Clock tests on recorded exchanges](../thermal/shells/CONTRAST_SWITCH.md)
 
+[With both poles measured](THIRTY.md) the factor falls to 2.66879839 on pairs of eigenvectors. Three further mixed inputs give the same bound throughout the ball.
+
 ## Reading and constant
 
 In the chosen plane let A and B be the two fixed interference contractions and U the predicted relative clock unitary with diagonal compression. For a pure input with Bloch direction n form
