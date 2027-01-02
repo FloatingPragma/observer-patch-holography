@@ -1,5 +1,7 @@
 # A common fit for the clock, two work bills and a three-dimensional ruler
 
+**Range of the fit.** The [longer free records](locality/README.md) break four-mark repetition at mark 34 or 36 at the centre under the same clock assumptions. The [measured returns](flight/README.md) exclude both proposed speeds if the work ruler and a common speed limit apply down to a single transfer. Using only the three surveyed endpoints leaves both speed brackets possible.
+
 **2a and 2b · OW-03 and OW-30.** One massive wave per preparation can reproduce the eight first/opposite patterns at three readers while assigning the same energy from either of two work measurements. A single [limiting ruler](../../../work_ruler/full_screen/README.md) then requires
 
 $$1.83290 < cT < 1.83300$$

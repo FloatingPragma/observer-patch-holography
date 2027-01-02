@@ -41,7 +41,8 @@ def extended_chart(src):
 def run(task):
     from inspect import getfile
 
-    (n, s, key, _, marks), full = task
+    (n, s, key, _, marks), full, *extension = task
+    starts = range(7, 19) if extension else range(1, len(marks) + 1)
     src = run_path(str(LAB["A"]["A"]["LAB"]["LAB"] / "acquire.py"))
     guard = extended_chart(src) if full else None
     _, _, rings, chart, addresses = LAB["Q"]["LAB"]["layout"](n)
@@ -58,7 +59,7 @@ def run(task):
     x, b, c, _, _, _, payer = LAB["sites"](rings, chart)
     targets = [nodes[v] for v in (x, b, c)]
     result = []
-    for k in range(1, len(marks) + 1):
+    for k in starts:
         for late in (0, 1):
             copy = library["reserve"](parent, targets)
 
@@ -96,7 +97,8 @@ def run(task):
 
 
 def main():
-    full = "--full" in sys.argv
+    late = "--late" in sys.argv
+    full = "--full" in sys.argv or late
     if full:
         assert (
             sha256((HERE / "FULL_PLAN.md").read_bytes()).hexdigest()
@@ -106,8 +108,16 @@ def main():
     archive = HERE / "full.json.gz" if full else FILE
     rows = [r for r in LAB["M"]["openings"]() if r[0] == 202 and r[2][1] == "b"]
     assert len(rows) == 8
+    tasks = [(r, full) for r in rows]
+    if late:
+        assert (
+            sha256((HERE / "LATE_PLAN.md").read_bytes()).hexdigest()
+            == "ec8d655a9a85f4e28aec8430d9c7f0e76a7d30b7931fba173b0ef8fd7e25a19f"
+        )
+        archive = HERE / "late.json.gz"
+        tasks = [(r, True, "late") for r in rows if not r[1]]
     with ProcessPoolExecutor(max_workers=4) as pool:
-        data = list(pool.map(run, [(r, full) for r in rows]))
+        data = list(pool.map(run, tasks))
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
     if "--record" in sys.argv:
         with archive.open("xb") as f:
@@ -124,6 +134,8 @@ if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in (
         [],
         ["--record"],
+        ["--late"],
+        ["--late", "--record"],
         ["--full"],
         ["--full", "--record"],
     ):

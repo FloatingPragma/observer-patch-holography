@@ -1,5 +1,7 @@
 # Can the proposed energy run the clock?
 
+**Range of the fit.** The [longer free records](locality/README.md) break four-mark repetition at mark 34 or 36 at the centre under the same clock assumptions. The [measured returns](flight/README.md) exclude both proposed speeds if the work ruler and a common speed limit apply down to a single transfer. Using only the three surveyed endpoints leaves both speed brackets possible.
+
 **2a · OW-03 and OW-30.** If the work conversion pays for the **entire passive instrument**, the [1,3,5 wave fit](README.md) fails at rest. A 3,5,7 fit passes all **576 sampled signs** and both total bills on the same eight first/opposite preparations and two bounded scans. It leaves two very different predictions between marks. The construction supplies a quantum instrument and uses the Born rule.
 
 [Exact replay](passive.py) · [Finite clock bound](../../../../../../../openRSI/phase_marks/PERIOD.md#a-finite-word-fixes-three-minima) · [What is measured](README.md#what-the-observers-supply)

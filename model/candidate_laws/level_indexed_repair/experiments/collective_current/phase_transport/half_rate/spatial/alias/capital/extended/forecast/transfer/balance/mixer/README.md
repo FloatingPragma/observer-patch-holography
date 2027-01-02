@@ -1,5 +1,7 @@
 # One observer can read the relation between two rhythms
 
+[A detector with no individual sign](comparison/README.md) reads the relation on eight starts of a quiet Level 202 sphere. On starts 9–13 it loses the distinction while both original readers still have their signs.
+
 **2a · OW-03, OW-30.** D records whether one neighbour paid in two successive groups. After two grants this tells D whether the outer signs agree, even when every individual free payment book has the same distribution and two work totals stay fixed. The revised forecast got all ten payer groups on **448 of 448 delayed trials**. The original forecast failed on half the simultaneous trials.
 
 [First forecast](PLAN.md) · [Revised forecast](DELAY_PLAN.md) · [Payment routes](route/README.md) · [Earlier information](past/README.md) · [One-grant comparisons](../alternatives/README.md)
