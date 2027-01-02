@@ -1,0 +1,7 @@
+# What can still be read after D’s last offer?
+
+**2a · Exploratory follow-up.** While the [repeat acquisition](PLAN.md) ran, the 2,184 earlier signed cuts gave 22 combinations of spendable amount and next door at U, C, D and X. I calculated the payments after J and searched for a short new sequence of offers that could still identify J’s answer. The following prediction was selected on those data before making the additional native offers.
+
+On the same copy immediately after J, hold everyone else and give U, C and X one opportunity each, in that order. Use only these three new replies. If C pays U and X pays 65155, expect that D last paid **C** when U paid S, **Y** when U paid C. Otherwise expect D’s refusal. Count all refusals. Giving only U and C a chance and predicting success whenever C pays U should give 21 false positives on the wider panel. Check whether **any** fixed word of at most two offers among these four workers separates success from refusal, even observing every recipient.
+
+Test the calculation on all 2,184 cuts. Ask for native J followed by UCX at the first occurrence of each of the 22 conditions, and separately on all twelve [selected stops](../SIDES.md). No earlier reading controls an offer. A single disagreement defeats exact recovery on the corresponding set. This tests whether some usable distinction remains after J. It does not require the same test to repeat or a single observer to have immediate access to all three books.
