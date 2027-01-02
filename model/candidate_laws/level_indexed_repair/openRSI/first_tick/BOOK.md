@@ -24,4 +24,6 @@ The full 100-bit record also requires the initial $0^{i-1}1$ with $i\ge20$. This
 
 The predictor may start with knowledge of the setting and phase. Each subsequent request is identical, with one time-independent output and transition rule and no further external input. A device receiving the actual traffic from 8 is outside that class. The 704 settings are deterministic tests. No likelihoods are multiplied across settings and no independent physical oscillator is established.
 
+[One predictor for all the records](DEVICE.md) needs 458 states for certainty with a fixed update and setting-dependent initialization. This comparison also covers a quantum predictor with the same limit on persistent memory.
+
 Run [sharp.py](sharp.py) here with `python3 -IBS sharp.py`. It reads the books through the [turn counter](../clock/threshold/read.py), checks the positions and complexities, verifies the quadratic bounds and compares the long-gap case split with deterministic complexity through length 13 and eight states. The [clock replay](../clock/threshold/README.md) also checks the underlying reports and fitted timing.

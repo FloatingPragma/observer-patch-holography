@@ -10,6 +10,12 @@
 
 **What does the seventh answer test (OW-03)?** In [36 windows](../openRSI/complexity_five/PREDICTORS.md) at P a supplied three-level predictor beats the [four-state classical bound](../openRSI/complexity_five/README.md) on the first six and then favors 0. P records 1. The predictor takes no further input while P receives fresh payments.
 
+**Can U keep its prediction with an earlier payment (OW-03)?** [The eager controller](../openRSI/commands/eager/README.md) uses two delivered marks on the installed lanes and keeps U’s 1,152 later answers. It requires a preset program. H and V can distinguish the schedules.
+
+**Can the two-state clock predict the next tick (OW-03)?** The [all-complexity theorem](../openRSI/two_states/README.md) constrains a device optimized for the first tick at 19. [In all 704 settings](../openRSI/two_states/CLOCK.md) the next observed 1 gets probability at most one tenth. The ongoing payments supply fresh inputs.
+
+**Which delays can preserve the proper clocks (OW-26 and OW-27)?** [Constant delays](../openRSI/clock/returns/STATIC.md) fail on the late returns in the proposed unit laboratory. The conclusion extends to [unknown optical lengths](../openRSI/clock/returns/UNEQUAL.md) with a fixed total response time and proper worker timers. The variable-delay alternative remains.
+
 **Which two arrivals test the flight calibration (OW-26 and OW-27)?** At 8 and 21 use [one send each way](../openRSI/clock/returns/ECHO.md), also identified on [288 threshold settings](../openRSI/clock/returns/MENU.md). With adjustable delivery times even proper intervals on every existing entry can agree. The missing reading is the local gap from first light to registration.
 
 **Does a funded burst measure a proper period?** [Returns through 8 and 21](../openRSI/clock/returns/README.md) constrain one interval at 19. [Comparing settings](../openRSI/clock/returns/MATCHED.md) permits changing relay times when the corresponding offsets transfer. [The order at 23](../openRSI/clock/returns/PLANE.md) tests the proposed plane with a proper clock at 40. With both sponsors on proper time, [one sponsor must arrive late](../openRSI/clock/returns/DIRECTIONS.md) for every direction in the proposed unit laboratory. Pilot control and a flat account remain possible.

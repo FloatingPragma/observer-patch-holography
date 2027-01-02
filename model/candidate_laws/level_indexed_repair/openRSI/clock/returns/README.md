@@ -4,7 +4,7 @@
 
 This rules out a proposed independent proper oscillator on 19 under the [positive plane pulse][fit] with the two relays still on their original timers. The books remain compatible with pilot control. A [separate test at 23](PLANE.md) addresses the case when the whole laboratory is affected.
 
-[First light versus registration](ECHO.md) · [Changing the thresholds](MENU.md) · [Two orders test every plane direction](DIRECTIONS.md) · [Changing relay times and the matched controls](MATCHED.md) · [Reader](read.py) · [Preparation and tag](../../phase_marks/FIVE.md) · [Earlier common-flight test](../burst/README.md) · [Thresholds on the same receipts](../threshold/README.md)
+[Fixed registration delays](STATIC.md) · [Unknown distances](UNEQUAL.md) · [First light versus registration](ECHO.md) · [Changing the thresholds](MENU.md) · [Two orders test every plane direction](DIRECTIONS.md) · [Changing relay times and the matched controls](MATCHED.md) · [Reader](read.py) · [Preparation and tag](../../phase_marks/FIVE.md) · [Earlier common-flight test](../burst/README.md) · [Thresholds on the same receipts](../threshold/README.md)
 
 ## Paid comparisons
 
