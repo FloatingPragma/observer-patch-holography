@@ -24,6 +24,15 @@ def run():
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/collision.py")], check=True)
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/restoration.py")], check=True)
     for script in (
+        "../experiments/collective_current/phase_transport/half_rate/independent_time/price_current/resting_pair/rim/probe/crossing/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/independent_time/price_current/resting_pair/rim/probe/repeat/repeat.py",
+        "../experiments/collective_current/phase_transport/half_rate/independent_time/price_current/resting_pair/rim/relay/causal/read.py",
+        "../experiments/collective_current/lattice_comparison/rim/positive/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/independent_time/price_current/resting_pair/rim/probe/crossing/control.py",
+        "../experiments/collective_current/phase_transport/half_rate/independent_time/price_current/resting_pair/rim/probe/crossing/transfer.py",
+        "../experiments/collective_current/lattice_comparison/rim/positive/clock/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/fit.py",
         "../experiments/collective_current/phase_transport/half_rate/independent_time/price_current/resting_pair/rim/relay/read.py",
         "../experiments/collective_current/phase_transport/half_rate/independent_time/price_current/resting_pair/rim/probe/read.py",
         "../experiments/collective_current/phase_transport/half_rate/independent_time/price_current/resting_pair/rim/probe/sides.py",
