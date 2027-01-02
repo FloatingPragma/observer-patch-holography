@@ -226,3 +226,8 @@ def test_bearing_track():
     base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
     run_path(str(base / "bearing.py"))["check"]()
     run_path(str(base / "track.py"))["check"]()
+
+
+def test_pulse_windows():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "focus.py"))["check"]()

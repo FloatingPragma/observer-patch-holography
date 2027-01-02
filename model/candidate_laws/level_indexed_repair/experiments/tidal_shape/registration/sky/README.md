@@ -4,6 +4,8 @@
 
 A needs a stable local clock and a calibrated sky. To find the axis without being told it, A needs a second moving direction as described below. The archive identifies neither these bearings nor the free motion and direct signals needed here. These tests concern a model of what A could record. The late interval in this construction is flat. Its readings alone would also admit ordinary inertial motion. Linking the change to the earlier source requires observations across the pulse.
 
+Two independent checks address that link. [A’s source readings](PULSE.md) bound the fitted date even if the pulse shape is unknown. When A is observer 8, [two return deadlines](LIMIT.md) impose a second bound on that date in units of the gap between two receipts on 8’s clock.
+
 ## What A fits
 
 Use the [null and bearing equations](BEARING.md#the-direction-as-seen-by-a) for two initially comoving free stations. In units with light speed one, write $L>0$ for their early transverse separation, $d$ for their signed longitudinal separation and $b>0$ for the late slope. First take $d\ne0$. A measures unit directions toward B. In the plane containing the longitudinal axis and B, write $k=\ell_x/(1+\ell_z)$ with positive transverse direction toward B. Let $\tau$ be A’s local reading and $T$ an unknown additive reference on that same clock. Define
