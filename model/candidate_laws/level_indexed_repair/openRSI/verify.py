@@ -377,6 +377,7 @@ def main():
     run("phase_marks/doors.py")
     run("phase_marks/many.py")
     run("phase_marks/fall.py")
+    run("phase_marks/leaf_distance.py")
     run("phase_marks/balance_meter.py")
     run("phase_marks/parity_work.py")
     run("phase_marks/resets.py")
@@ -457,6 +458,7 @@ def main():
     run("community/path/check.py")
     run("community/path/tally/check.py")
     if not args.offline:
+        run("phase_marks/acquire_distance.py")
         run("phase_marks/acquire_parity.py")
         run("phase_marks/acquire_balance.py")
         run("community/sphere/two_native.py")
