@@ -33,10 +33,10 @@ def peer_openings(anchor, peer):
                    stock=stock[idx], mask=np.zeros_like(a.mask), hand=a.hand[idx], active=a.active[idx])
     quiet = A["Settlement"](mesh).advance()
     for rev in (False, True):
-        start, _ = S["E"]["shot"](quiet, 5, 97, reverse=rev)
-        v = int(idx[18])
-        mid = A["reserve"](start, {9: 1, v: 1})
-        step(mid, [9], limit=0)
+        start, _ = S["E"]["shot"](quiet, int(idx[5]), 97, reverse=rev)
+        u, v = int(idx[9]), int(idx[18])
+        mid = A["reserve"](start, {u: 1, v: 1})
+        step(mid, [u], limit=0)
         while mid.credit[v] == start.credit[v]:
             assert not mid.settled
             step(mid, limit=1, reverse=rev)
@@ -44,7 +44,7 @@ def peer_openings(anchor, peer):
         opened, _ = S["E"]["shot"](mid, anchor, 1, reverse=rev)
         design = S["P"]["DESIGN"]
         for case in design["CASES"]:
-            funds = {u: n for u, n in zip((5, 12, 25, 35, 27), case, strict=True) if n}
+            funds = {int(idx[u]): n for u, n in zip((5, 12, 25, 35, 27), case, strict=True) if n}
             src, _, _ = S["E"]["spend"](opened, funds, rev)
             yield idx, rev, design["FLIGHTS"]["label"](case), src
 

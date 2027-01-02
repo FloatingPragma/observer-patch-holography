@@ -68,6 +68,13 @@ def test_feedback_and_geometry():
         run_path(str(FORKS / "comparison" / script))["check"]()
 
 
+def test_joint_ceilings_and_bearings():
+    folder = FORKS / "comparison"
+    run_path(str(folder / "dense.py"))["verify"]()
+    for script in ("local.py", "together.py", "optical.py"):
+        run_path(str(folder / script))["check"]()
+
+
 def test_two_local_frames():
     for script in ("frames.py", "colours.py", "memory.py"):
         run_path(str(FORKS / "comparison" / script))["check"]()
