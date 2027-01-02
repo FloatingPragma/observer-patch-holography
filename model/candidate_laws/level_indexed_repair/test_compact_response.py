@@ -1,0 +1,35 @@
+"""Regressions for the shared-source measurements and their finite controls."""
+
+from pathlib import Path
+from runpy import run_path
+
+LAW = Path(__file__).parent
+SHAPE = LAW / "experiments/tidal_shape"
+
+
+def test_covered_flip_cost():
+    m = run_path(str(LAW / "openRSI/phase_marks/coverage.py"))
+    m["matrices"]()
+    m["bound"]()
+
+
+def test_displaced_entrance_information():
+    run_path(str(SHAPE / "entrance.py"))["check"]()
+
+
+def test_compact_moments():
+    run_path(str(SHAPE / "moments.py"))["check"]()
+
+
+def test_oblique_sweep_resolution():
+    run_path(str(SHAPE / "one_ray.py"), run_name="__main__")
+
+
+def test_exterior_conditional_information():
+    run_path(str(SHAPE / "overlaps.py"))["check"]()
+
+
+def test_joint_grants(monkeypatch):
+    reader = str(LAW / "openRSI/thermal/grants.py")
+    monkeypatch.setattr("sys.argv", [reader])
+    run_path(reader, run_name="__main__")

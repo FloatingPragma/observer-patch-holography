@@ -1,5 +1,7 @@
 # Measuring fall, clock rates and pulse directions
 
+[What can a remote drive pay for?](../openRSI/phase_marks/COVERAGE.md) A test on the same eight flips needs one meter and an independent bound on the coupling. [Four first receipts](../experiments/tidal_shape/ENTRANCE.md) isolate the remaining order information after removing exterior entry lists on 1512.
+
 [One ray through three stations](../experiments/tidal_shape/ONE_RAY.md) can replace three ring measurements and predict another ray, with finite error bounds. [Six moments](../experiments/tidal_shape/MOMENTS.md) test compact support without choosing the ball centres. Raw entropy fails on 1512 and 1521. [A separate variance test](../openRSI/thermal/GRANTS.md) matches all 2,040 new pairs on 1486 and excludes independent addition of the two counts.
 
 [Three spatial turns](../experiments/tidal_shape/RIGIDITY.md) and one transfer can test a whole spherical band under two signs. [Shift the centre](../experiments/tidal_shape/DISPLACED.md) to test the strength with two finite balls. On 256 histories, one extra order bit erases the apparent entropy contrast. The same calculation gives a separate bending prediction for the angle of the first hit on a surveyed ring.
