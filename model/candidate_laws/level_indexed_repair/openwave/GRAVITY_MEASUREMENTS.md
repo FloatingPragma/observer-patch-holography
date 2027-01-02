@@ -2,7 +2,7 @@
 
 [Ten changes at 10](../openRSI/phase_marks/RESET_CLOCK.md) can be read from the sender alone. A control separates identical histories with different local costs. [Four echoes at one station](../experiments/tidal_shape/RADAR.md) can replace an angular survey under the one-ray hypotheses. Both interventions still need calibration.
 
-[Signed collector exits](../openRSI/thermal/CENTRAL.md) give four equal-variance uncorrelated contributions on 1486. Funding and measurement order matter. The shared choice of starting doors defeats independent addition for unsigned receipts.
+[Signed collector exits](../openRSI/thermal/CENTRAL.md) give four equal-variance uncorrelated contributions on 1486. [A continuous sequence](../openRSI/thermal/STREAM.md) removes the initial distribution. Moving one intervention keeps total funding and final doors fixed but breaks the covariance test.
 
 [What can a remote drive pay for?](../openRSI/phase_marks/COVERAGE.md) A test on the same eight flips needs one meter and an independent bound on the coupling. [Four first receipts](../experiments/tidal_shape/ENTRANCE.md) isolate the remaining order information after removing exterior entry lists on 1512.
 

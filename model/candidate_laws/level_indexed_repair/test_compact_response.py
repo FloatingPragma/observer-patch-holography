@@ -46,3 +46,7 @@ def test_sender_hold():
 
 def test_oblique_echoes():
     run_path(str(SHAPE / "radar.py"))["check"]()
+
+
+def test_steered_blocks():
+    run_path(str(LAW / "openRSI/thermal/stream.py"))["check"]()

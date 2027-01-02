@@ -398,6 +398,8 @@ def run():
         "../openRSI/thermal/grants.py",
         "../openRSI/thermal/imbalance.py",
         "../openRSI/thermal/central.py",
+        "../openRSI/thermal/stream.py",
+        "../openRSI/thermal/standalone.py",
         "../openRSI/thermal/sharp.py",
         "../openRSI/thermal/bursts.py",
         "../openRSI/thermal/anytime.py",
