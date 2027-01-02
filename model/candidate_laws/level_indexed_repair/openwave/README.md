@@ -14,6 +14,8 @@
 
 **What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The first cut](../openRSI/first_tick/peak/CUTS.md) and [the second cut](../openRSI/first_tick/peak/HIGH.md) bring the comparison to 616 of 909 word and memory pairs. The records themselves are driven by payments from 8.
 
+**Which two payments test the same time and direction prediction (OW-27)?** With [a calibrated range and exposure](../openRSI/clock/returns/MARGIN.md), 21 can predict [the interval between two returns](../openRSI/clock/returns/PAID_PAIR.md) on 19's clock without reading a time at 8. Direct light on the longer leg adds a bearing test. The calibrations remain open.
+
 **Can a range predict motion on a different link (OW-27)?** On 496 settings the [range to 21 and three replies from 8](../openRSI/clock/returns/MOTION.md) give 19 a lower bound on the accumulated acceleration of 8 without converting 8's clock. The periods, field and range remain to be calibrated.
 
 **How can an accelerometer test the clock (OW-27)?** For [equal time per signed entry](../openRSI/clock/returns/IMPULSE.md) at 19 and 8, causal order forces integrated proper acceleration above 99 at 8 in the stated plane with 19 supported. The unit conversion cancels. The archive supplies the comparisons, leaving proper time and acceleration unmeasured.

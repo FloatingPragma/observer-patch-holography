@@ -58,6 +58,8 @@ def run():
         "../openRSI/clock/returns/sight.py",
         "../openRSI/clock/returns/impulse.py",
         "../openRSI/clock/returns/motion.py",
+        "../openRSI/clock/returns/ratio.py",
+        "../openRSI/clock/returns/margin.py",
         "../openRSI/clock/returns/radar.py",
         "../openRSI/clock/returns/oblique.py",
         "../openRSI/clock/returns/corridor.py",

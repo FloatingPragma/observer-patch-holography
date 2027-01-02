@@ -28,6 +28,8 @@
 
 **When is the first tick most likely (PC-005056)?** For d states and use N, the [exact optimum](first_tick/peak/README.md) is known through twice d. Beyond that the peak is strictly below one quarter. The [full 100-bit records at 19](first_tick/peak/RECORDS.md) satisfy the conjectured comparison strictly for every memory size through 18. These results extend the [earlier submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/19571).
 
+**Can 21 predict the interval between two returns at 19?** [Two pairs of signed payments](clock/returns/PAID_PAIR.md) give a narrow joint clock and direction test. [One dating rule](clock/returns/MARGIN.md) realizes the sharp exposure threshold as a limit on all eight signed books with causal waits. [Unequal receipt intervals](clock/returns/RATIO.md) give a separate accelerometer bound.
+
 **Can 19 predict acceleration at 8 without knowing the period at 8?** [Three returns at 19](clock/returns/MOTION.md) give a quantitative test even for arbitrary launches and kicks. For 496 preparations the proposed range and receipt periods force integrated acceleration above 0.05131 under the stated field assumptions.
 
 **What would equal signed ticks predict for 8?** On 992 histories [a comparison of successive payments](clock/returns/IMPULSE.md) forces repeated proper acceleration in the nondecreasing plane with 19 supported. The product of the two clock spreads must reach 6, 9 or 12 to permit free motion, depending on the history. Variable waits alone cannot restore this calibration.

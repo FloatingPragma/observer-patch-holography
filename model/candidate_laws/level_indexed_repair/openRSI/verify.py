@@ -65,6 +65,8 @@ def main():
     run("clock/returns/sight.py")
     run("clock/returns/impulse.py")
     run("clock/returns/motion.py")
+    run("clock/returns/ratio.py")
+    run("clock/returns/margin.py")
     run("clock/returns/radar.py")
     run("clock/returns/oblique.py")
     run("clock/returns/corridor.py")
