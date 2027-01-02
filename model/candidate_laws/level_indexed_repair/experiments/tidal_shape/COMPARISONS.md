@@ -59,6 +59,8 @@ With two reference balances fixed, [each exterior payee](../source_cone_geometry
 
 ## OW-27 clocks and light
 
+[Two repeated returns at 23](registration/README.md) give a lower bound on the total change in proper waiting times needed to restore both proposed ties. This uses the transferred nominal half-period sums, earlier ties and the same handling branches on opening 1486. The books have yet to bound that variation from above.
+
 [6’s closing receipt](../cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/README.md) turns a missing return into a locally decidable answer on four bounded openings. The earlier issue books predict every free path by ordinary service. Inferring gravitational delay or deflection requires the separate physical comparison in this row.
 
 On 1477, 16’s [three early echoes](../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/turnaround/interval_clocks/carried_source/exterior_balance/three_readers/range/README.md) have identical recorded pasts across preparations. The later middle-to-first work ratio changes from √3 to 2. Taking these as initial ranges with prompt light and matched durations requires some relative speed of at least 2.34% of light speed (rounded).

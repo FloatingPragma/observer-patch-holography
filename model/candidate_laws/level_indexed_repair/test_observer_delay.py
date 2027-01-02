@@ -183,3 +183,8 @@ def test_independent_exterior_payment():
         "regional_algebra/stock/reference/sector/free_arrival/overlap/environment"
     )
     run_path(str(base / "read.py"))["check"]()
+
+
+def test_registration_error_floor():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration"
+    run_path(str(base / "bound.py"))["check"]()
