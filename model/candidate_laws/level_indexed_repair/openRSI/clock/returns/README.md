@@ -4,7 +4,7 @@
 
 This rules out a proposed independent proper oscillator on 19 under the [positive plane pulse][fit] with the two relays still on their original timers. The books remain compatible with pilot control. A [separate test at 23](PLANE.md) addresses the case when the whole laboratory is affected.
 
-[Two payment intervals and a direction](PAID_PAIR.md) · [Sharp exposure for eight books](MARGIN.md) · [An echo with uneven clocks](RATIO.md)
+[Three loops with local frequency units](LOOPLIGHT.md) · [Two payment intervals and a direction](PAID_PAIR.md) · [Sharp exposure for eight books](MARGIN.md) · [An echo with uneven clocks](RATIO.md)
 
 [Three returns without the clock at 8](MOTION.md) · [What 8's accelerometer would read](IMPULSE.md) · [Two identical registered calendars](STAR.md) · [Seven dated directions](SIGHT.md)
 

@@ -14,6 +14,8 @@
 
 **What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The equality test](../openRSI/first_tick/peak/HALF.md) resolves the quarter band, bringing the total to 610 strict cases, six exact ties and 293 open pairs. The records themselves are driven by payments from 8.
 
+**How can 19 check the exposure limit (OW-27)?** [Time a different round trip](../openRSI/clock/returns/LOOPLIGHT.md) and subtract the local hold at 8. The two first-light frequency ratios then bound the exposure even if 8 changes transmitters. Reserve a final round trip and the two payments from 21. First-light readings are open.
+
 **Which two payments test the same time and direction prediction (OW-27)?** With [a calibrated range and exposure](../openRSI/clock/returns/MARGIN.md), 21 can predict [the interval between two returns](../openRSI/clock/returns/PAID_PAIR.md) on 19's clock without reading a time at 8. Direct light on the longer leg adds a bearing test. The calibrations remain open.
 
 **Can a range predict motion on a different link (OW-27)?** On 496 settings the [range to 21 and three replies from 8](../openRSI/clock/returns/MOTION.md) give 19 a lower bound on the accumulated acceleration of 8 without converting 8's clock. The periods, field and range remain to be calibrated.
