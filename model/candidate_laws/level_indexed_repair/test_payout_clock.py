@@ -56,3 +56,15 @@ def test_small_tags_and_false_wraps():
             assert advance(10, 3, local, (local + d) % 32, 32) == max(0, d)
         for d in range(31):
             assert advance(40, 23, local, (local + d) % 32, 32) == d
+
+
+def test_two_prices_and_three_station_assignments():
+    rates = run_path(str(HERE / "rates.py"))
+    rows = rates["check"]()
+    assert rows == (
+        [(10, 7, 7, 5), (2338, 2335, 2335, 2333), (8538, 3148, 3148, 8531)],
+        [(5, 1, 7, 5), (2333, 2329, 2335, 2333), (8450, 3136, 3138, 8450)],
+    )
+    assert rates["bounds"](rows, Q(19, 20)) == (Q(45396, 45503), Q(132283, 137459))
+    assert rates["bounds"](rows, Q(77, 79)) == (Q(363168, 364025), Q(534446, 544525))
+    rates["transfer"]()

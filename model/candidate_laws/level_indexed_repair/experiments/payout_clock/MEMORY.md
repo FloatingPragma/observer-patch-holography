@@ -6,6 +6,7 @@ four signed books if 23 is to keep time with the proposed marked
 clock at 40. Here is a local way to carry the required count. Five
 bits per tag suffice on the specified network for arbitrary finite
 funding after the cut. Three bits worked on the first two panels and failed on the next.
+Four worked on all three but fail in an 18-unit purchase.
 The final law remains open.
 
 This is a lossless encoding of one comparison, proposed as an
@@ -18,8 +19,8 @@ payment or selects its date.
 
 Use the [payment rule](../../SPEC.md) on the eight stations after
 the first clearance. At the initial cut all have one reserved unit.
-Give one batch of nonnegative integer grants. Run without further
-intervention, drops or overflow. The working contacts form the two
+Give one batch of nonnegative integer grants. Use the law's strict alternation of the two
+sides. Run without further intervention, drops or overflow. The working contacts form the two
 paths below, sharing their first and last contacts. Missing doors
 end in collectors.
 
@@ -104,6 +105,34 @@ the advance lies between 0 and 30. This proves correctness by
 induction on deliveries, including for a short run that clears
 before a proposed future visit.
 
+## Carrying the raw mark without a common reset
+
+We can improve the bounds using both paths. In the argument for 40
+above, take $S_{t-4}\ge k+21$. After the payment for receipt $k+2$,
+there are at least 19 more payments to 19 by $t-4$. Between the
+first and last of these payments each path receives at least 18
+qualifying issues. By $t-2$ at least two reports per path have
+reached 23. Their four receipts guarantee at least four issues by
+$t-1$, hence a report to 40. This replaces 30 by 21 in the bound on
+an advance.
+
+On the contacts between 23 and either 10 or 38, both ends know at
+most $S_{t-3}$ through step $t$ by the shortest path from 19. Both
+know at least $S_{t-3}-12$ before the step. On the other interior
+contacts the earlier bounds already give at most eight difference.
+Thus twelve covers all interior comparisons.
+
+Start each residue instead at its own mark modulo 32. The opening
+values for 19's count are 121 at 19, 119 at 40 and 120 elsewhere.
+Relative to 121, clipping the full values at zero commutes with
+taking maxima and reproduces the reset version. Before clipping,
+each interior mark can fall at most one below its clipped value.
+An interior difference has magnitude at most 13. At 40 the incoming
+mark still cannot be stale and an advance is at most 23. The same
+five bits therefore deliver the **raw** advances too. This version
+uses the existing marks at the cut. It needs no instruction to
+erase them simultaneously.
+
 ## 2a · Readout and controls
 
 Run `python -IBS memory.py` here. On the [long purchases](README.md)
@@ -131,7 +160,7 @@ The only incoming contact to 40 is from 23, and no new receipt at
 23 interrupts a payout. The two clipped counts therefore agree at
 matched completions and receipts. Those are the inputs to the [marked dates](README.md) with the
 supplied reference. This comparison need not retain marks from
-before the cut. It does not reconstruct the raw opening numbers. The encoding predicts the information
+before the cut. Resetting loses the raw opening numbers. The encoding predicts the information
 available for a clock. It does not choose the price of an advance,
 supply a physical oscillator or measure proper time.
 
@@ -169,3 +198,25 @@ archive is
 `14879f9344fdf38cf41229c580b5cce5cd3ac6acbd947eacef7a64b868d7b745`.
 The [reader](memory.py) checks the predictions, the two independent
 counts and the full signed books against the payment recurrence.
+
+## An 18-unit counterexample to four bits
+
+The [short purchases](short.json.gz) test two cases suggested by
+an independent search. Both priorities give the following readings
+with the reset rule.
+
+* Give 8 nine units. At posting three, 38 hears five from 21 while
+  holding zero. Modulus eight treats this as stale.
+* Give 8 fourteen units and 10 four units. At posting nine, 23
+  hears eight from 10 while holding zero. Modulus sixteen rejects
+  a difference of exactly eight. The last payment to 40 already
+  went out at posting eight. This failure is local to the comparison
+  at 23 and does not change a reading at 40 in this trial.
+
+This rules out four bits for the stated update if every advance
+must be exact. A different choice of accepted differences on each
+contact remains open. Run `python -IB acquire.py --short` to replay
+the native service. The SHA-256 after decompression is
+`c21c9feede485603126a60f71ce211e1f7469c6818fd7488a0c2b3e539c2a773`.
+The [reader](memory.py) checks both ways of starting the five-bit
+registers on these four trials and on the earlier fifty.

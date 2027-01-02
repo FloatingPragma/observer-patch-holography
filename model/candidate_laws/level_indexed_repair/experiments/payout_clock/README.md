@@ -14,7 +14,7 @@ law remains open.
 
 [Forecast](PLAN.md) · [Native books](purchases.json.gz) · [Reader](records.py) ·
 [Clock bounds](CONVERSION.md) · [Detector proof](SPECTRUM.md) ·
-[Four identical books](TWINS.md) · [Finite memory](MEMORY.md)
+[Four identical books](TWINS.md) · [Finite memory](MEMORY.md) · [Two endpoint clocks](RATES.md)
 
 ## 2b · What the two observers agree on
 
@@ -86,6 +86,16 @@ An interval wholly between 0.18 and 23/39 excludes both proposals under
 these assumptions. Counting the assigned prices again cannot decide.
 A change of calibration across preparations would require a new test.
 
+## What if 19 and 40 both keep this clock?
+
+In [twelve further purchases](RATES.md) both prices fail with
+unequal funding if both endpoints use them with a stationary
+conversion. A fixed price common to both ends must be one on
+the unbounded family in that test. Even then two assignments
+agree at all endpoint receipts in O, X and Y at 5150 and 5153
+while giving $D=1/6$ and $7/9$ in O at 23. The [origin comparison](RATES.md#a-third-clock-can-still-disagree)
+shows what else an observer could measure.
+
 ## Does a longer signed history suffice?
 
 In [three further pairs](TWINS.md) a change of grants leaves four
@@ -118,6 +128,7 @@ python -IBS spectrum.py
 python -IBS relay.py
 python -IBS twins.py
 python -IBS memory.py
+python -IBS rates.py
 ```
 
 [Acquisition](acquire.py) uses the [same service and opening](../../openRSI/thermal/shells/EXTRA_TEN.md)

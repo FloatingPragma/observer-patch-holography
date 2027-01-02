@@ -20,7 +20,11 @@ TWINS = [batch for m in (30, 150, 210, 330) for batch in (
 
 WORKERS = (21, 38, 10, 3, 8, 19, 23, 40)
 SINGLE = [tuple(1463 if v == u else 0 for v in WORKERS) for u in WORKERS]
-PANELS = {"purchases": BATCHES, "twins": TWINS, "single": SINGLE}
+RATES = [(0, 0, 0, 0, left, 0, right, 0) for n in (1950, 3900)
+         for left, right in ((4 * n, n), (n, 4 * n), (5 * n // 2, 5 * n // 2))]
+SHORT = [(0, 0, 0, 0, 9, 0, 0, 0), (0, 0, 4, 0, 14, 0, 0, 0)]
+PANELS = {"purchases": BATCHES, "twins": TWINS, "single": SINGLE, "rates": RATES,
+          "short": SHORT}
 
 
 def capture(batches):
@@ -83,8 +87,8 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = ArgumentParser(description=__doc__)
     panels = parser.add_mutually_exclusive_group()
-    panels.add_argument("--twins", action="store_const", const="twins", dest="panel")
-    panels.add_argument("--single", action="store_const", const="single", dest="panel")
+    for name in ("twins", "single", "rates", "short"):
+        panels.add_argument("--" + name, action="store_const", const=name, dest="panel")
     parser.set_defaults(panel="purchases")
     parser.add_argument("--record", action="store_true")
     args = parser.parse_args()
