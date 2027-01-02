@@ -8,6 +8,8 @@
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 
+**What changes when 8 reverses service priority?** [The flat range limit](clock/returns/PRIORITY.md) doubles from 1/6 to 1/3 of a light period at 19. One stationary placement and the same two receipt clocks can approach 1/6 across all 992 settings. Rotating 19 leaves every observed link time unchanged. At 335/1000 the reversed histories also exclude free motion at 8 under the stated positive source and clock assumptions.
+
 **Does the range bound need regular ticks?** [One ratio of three local gaps at 21](clock/returns/CORRIDOR.md#if-neither-observer-has-a-regular-receipt-clock) suffices with the intervals measured at 19. A relative variation of 1/1333 in the example at 21 changes the flat comparison.
 
 **How early must an exposure affect the range?** [Three ordered transfers](clock/returns/CORRIDOR.md) on 496 settings of 1486 bound the early separation in units of the receipt period at 19. With regular supported clocks and a free relay under the stated positive plane assumptions, even a ratio of 0.167 is too large [at any initial velocity](clock/returns/CORRIDOR.md#does-the-speed-at-release-matter).

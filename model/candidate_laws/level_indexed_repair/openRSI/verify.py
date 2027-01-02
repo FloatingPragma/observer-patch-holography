@@ -68,6 +68,7 @@ def main():
     run("clock/returns/radar.py")
     run("clock/returns/oblique.py")
     run("clock/returns/corridor.py")
+    run("clock/returns/priority.py")
     run("clock/returns/match5.py")
     run("clock/returns/other5.py")
     run("clock/returns/packets.py")

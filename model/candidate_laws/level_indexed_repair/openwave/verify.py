@@ -61,6 +61,7 @@ def run():
         "../openRSI/clock/returns/radar.py",
         "../openRSI/clock/returns/oblique.py",
         "../openRSI/clock/returns/corridor.py",
+        "../openRSI/clock/returns/priority.py",
         "../openRSI/clock/returns/match5.py",
         "../openRSI/clock/returns/other5.py",
         "../openRSI/clock/returns/packets.py",

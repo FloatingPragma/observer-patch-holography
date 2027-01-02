@@ -72,3 +72,7 @@ def test_oblique_clocks_and_packet_readings():
 
 def test_three_paths_and_range():
     run_path(str(HERE.parent / "clock/returns/corridor.py"))["check"]()
+
+
+def test_priority_flat_range_and_source():
+    run_path(str(HERE.parent / "clock/returns/priority.py"))["check"]()
