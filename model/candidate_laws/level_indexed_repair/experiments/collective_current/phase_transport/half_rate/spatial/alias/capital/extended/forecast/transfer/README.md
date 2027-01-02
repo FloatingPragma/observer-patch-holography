@@ -26,6 +26,22 @@ it has that credit, and C then pays the reader. When already funded for
 two, B spends the additional grant at its third door. Both clocks retain
 their usual intervening then primary payers.
 
+**Can the reader spend the earlier payment?** Yes. In all 768 reader
+comparisons, between the two intakes the reader pays its primary payer
+once. It also pays C exactly when C paid at the earlier intake. C's own
+receipt confirms the return. Thus moving one payment forward lets the
+reader finish a second job before its next primary mark. When C pays
+late the reader receives that unit at the deadline instead. Across the
+two intakes the reader always receives three units including the two
+clock payments. This is a change in when a unit can be spent. The two
+copies need no common elapsed clock for this comparison.
+
+On the [untouched Level 202 releases](../../../../dates/README.md) the
+blank calibration dates this return to C at three quarters of a primary
+interval after the starting primary mark, for k from 1 through 5.
+The last of the six marks would require one more intake at C beyond the
+calibration window. No such date is assumed for the funded returns.
+
 The order in [the price test](../PLAN.md) is absent here. A local
 grant alone can change the timing of the reading its price forecasts.
 This identifies a controllable credit route. It establishes neither a

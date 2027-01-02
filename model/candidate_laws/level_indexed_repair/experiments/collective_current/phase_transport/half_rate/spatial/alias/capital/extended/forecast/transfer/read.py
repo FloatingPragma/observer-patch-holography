@@ -78,12 +78,19 @@ def audit():
                     # The reader can split the intakes by its own outgoing jobs.
                     for step in (first, third):
                         assert step[u] and max(step[u]) < 3
+                    # The reader spends the earlier payment before its next
+                    # primary intake. Check the independent return at C.
+                    assert contacts(chart, third, u, False) == (p,) + (c,)*bit
+                    assert contacts(chart, third, c, True).count(u) == bit
+                    assert len(second[u]) == len(third[u]) == 1+bit
+                    assert len(second[u])+len(fourth[u]) == 3
                     for step, clock, companion in ((second, s, bit), (fourth, p, 1-bit)):
                         assert step[u] and min(step[u]) >= 3
                         assert sorted(contacts(chart, step, u, True)) == sorted([clock]+[c]*companion)
                     label = "free" if grant is None else "funded" if grant == b else "opposite"
                     counts[label, y, bit, 1-bit] += 1
     assert next(runs, None) is None and sum(counts.values()) == 768
+    assert set(counts.values()) == {128} and len(counts) == 6
     return counts
 
 

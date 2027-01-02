@@ -112,6 +112,9 @@ def dates():
                     first = (source, i, relay, j) in edges
                     second = (relay, j, reader, j) in edges
                     assert first == second
+                    if k < 6:
+                        assert dates[relay,j+1] == 4*k-1
+                        assert ((reader,j,relay,j+1) in edges) == second
                     if first:
                         assert ((relay, j), 1) in graph[source, i]
                         via = ((reader, j), 1) in graph[relay, j]
