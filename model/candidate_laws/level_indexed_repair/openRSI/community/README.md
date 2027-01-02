@@ -61,7 +61,8 @@ The preparations differ. Only the three single-release comparisons at R, V and J
   With independent outer readings and shared locality, [one third](UNIVERSAL_PAIR.md) is sharp for two wings when the classical sources can adapt to the table. For any number of wings [the two measured frequencies](MARGINS.md) give an improved bound at unequal rates, asymptotically attained by [independent quantum pairs](COMMON_COMMAND.md).
   For complete tables with biased signs, [fixed response distributions](POSITIVE.md) suffice at one half per binary laboratory. A [rare report](RARE.md) separates the complete table from the full correlations at 28% success on three sources. The [sharp threshold for a family](RARE_LIMIT.md) gives examples for every larger star. A [finite test](BATCH.md) allows memory with two concealed permutations.
   With [three independent sources](THREE_SOURCES.md), [opposite parities](PARITY.md) and a quantum example bound the universal success threshold between 4/9 and 0.447051 for the specified full correlations, counting the failures as well.
-  [Unequal negative rates](ASYMMETRIC.md) lower the upper bound on universal two-source success to about 38.2%.
+  An [exact construction of independent priors](THIRD.md) and [two quantum pairs with a binary report](TWO_LIMIT.md) fix the universal guarantee for shared-local quantum targets at one third. The [ten-count comparison](RETAINED.md) gives a finite experiment with memory at half relay success.
+  [Unequal negative rates](ASYMMETRIC.md) yield a separate family approaching 38.2%.
   [Two sources with biased signs](FLAGS.md) give an exact threshold below half for the complete table.
   [Any number of sources](STAR.md) has an exact test for the full correlations and a bound on the success rate for quantum sources.
 

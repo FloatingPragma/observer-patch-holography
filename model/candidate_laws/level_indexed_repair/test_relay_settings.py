@@ -22,5 +22,10 @@ def test_biased_sources():
     run_path(str(HERE / "flags.py"), run_name="__main__")
 
 
+def test_two_label_limit():
+    for name in ("third.py", "two_limit.py", "retained.py"):
+        run_path(str(HERE / name))["check"]()
+
+
 def test_asymmetric():
     run_path(str(HERE / "asymmetric.py"))["check"]()

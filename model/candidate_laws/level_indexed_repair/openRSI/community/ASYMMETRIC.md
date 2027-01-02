@@ -8,11 +8,7 @@
 
 At half success the exclusion survives absolute errors of $0.00008$ on twelve event probabilities. This is a statement about probabilities. No sample size or confidence guarantee is assumed.
 
-Allow Charlie's negative rates to differ as well. A second family has thresholds tending to $(3-\sqrt5)/2\simeq0.381966$. With [the quarter bound](FLAGS.md#why-a-quarter-always-suffices), the infimum over shared-local quantum examples with two binary settings per wing therefore lies in
-
-```math
-\left[\frac14,\frac{3-\sqrt5}{2}\right].
-```
+Allow Charlie's negative rates to differ as well. A second family has thresholds tending to $(3-\sqrt5)/2\simeq0.381966$. The [one-third guarantee](UNIVERSAL_PAIR.md) and [a separate two-report quantum family](TWO_LIMIT.md) fix the infimum over all shared-local quantum examples with two binary settings per wing at one third.
 
 The two families use the [flag experiment](FLAGS.md) with different measurements. Every success report gives a product law for the two signs, so shared randomness reproduces the entire table. [Theorem 4](STAR.md#quantum-sources) applies to the full correlations. At half success it is the extra information in the individual signs alongside Bob's reports that excludes the independent classical sources.
 

@@ -2,7 +2,7 @@
 
 **2a · Conditional theorem for [PC-011629](https://openrsi.foundation/openrsi-physics/commons/p/PC-011629/).** Use [two settings and two signs at each wing](POSITIVE.md). Match Alice, Bob and Charlie’s books by identifiers fixed before selection. Settings are independent of each other and the sources. Bob has no setting. The target independently erases his report, keeping a separate failure label. A rival may select reports and failures using all source variables. Every joint probability counts. Suppose the full pre-erasure table admits shared randomness and its two outer signs are independent at every setting pair when the relay report is ignored. The independent classical simulator may choose its source distributions separately for each target.
 
-**Every such table admits independent classical sources at success $1/3$. This is sharp for the stated class.** The lower bound applies also to shared-local tables produced by independent quantum sources. The example proving sharpness uses unrestricted shared randomness. Combined with [the unequal-rate family](ASYMMETRIC.md), this puts the infimum for shared-local independent quantum examples in $[1/3,(3-\sqrt5)/2]$. Whether the quantum guarantee is higher remains open.
+**Every such table admits independent classical sources at success $1/3$. This is sharp for the stated class.** The lower bound applies also to shared-local tables produced by independent quantum sources. The example proving sharpness uses unrestricted shared randomness. The [two-report quantum family](TWO_LIMIT.md) approaches the same threshold from above. The [active constraint proof](THIRD.md) gives a second derivation and an exact solver for rational tables.
 
 ## An obstruction to a larger guarantee
 
