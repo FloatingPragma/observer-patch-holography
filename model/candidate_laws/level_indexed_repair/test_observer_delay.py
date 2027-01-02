@@ -236,3 +236,8 @@ def test_pulse_windows():
 def test_three_receipt_clocks():
     base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
     run_path(str(base / "dates.py"))["check"]()
+
+
+def test_changed_grant_clock():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "grant.py"))["check"]()
