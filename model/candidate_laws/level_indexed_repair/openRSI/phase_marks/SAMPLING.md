@@ -9,7 +9,7 @@ Under the [pilot, source and spherical conditions](FALL.md#the-physical-premises
 | Uniform in each interval | > 32.8 | ≥ 7,056 |
 | Density varies by at most a factor of four within each interval, with an instantaneous energy ceiling | > 29.3 | ≥ 5,644.8 |
 
-These tests use the signed records and uniform **choice of interval**, which differs from uniform sampling across their union. They require an independently calibrated way to sample interiors, repeatable endpoints, an energy comparison, optical readings and physical source coverage. A random choice of issue number does not implement the test.
+These tests use the signed records and uniform **choice of interval**, which differs from uniform sampling across their union. They require an independently calibrated way to sample interiors, repeatable endpoints, an energy comparison, optical readings and physical source coverage. A random choice of issue number does not implement the test. The service commits the whole visit. It supplies no intermediate stop at which to test a coherent change of parity.
 
 ## Which records?
 

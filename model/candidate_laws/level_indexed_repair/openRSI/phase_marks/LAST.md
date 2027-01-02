@@ -12,7 +12,7 @@
 | 184 | 41 | 2 | receive from 23 |
 | 185 | 41 | 1 | issue to 42 |
 
-All 144 funded histories have this ending. Test one history at a time with [one passive measurement](MANY.md#what-the-experiment-must-mean) on copies, no index, one autonomous generator and strictly increasing sample dates. Include every resource that generates the answers. Let $T=t_{185}-t_{179}$ in the chosen clock units, E the mean energy above the lower bound of that same generator. Allow arbitrary spacings.
+All 144 funded histories have this ending. They comprise [two distinct collections of signed records](PARITY_WORK.md), each repeated 72 times. Test one history at a time with [one passive measurement](MANY.md#what-the-experiment-must-mean) on copies, no index, one autonomous generator and strictly increasing sample dates. Include every resource that generates the answers. Let $T=t_{185}-t_{179}$ in the chosen clock units, E the mean energy above the lower bound of that same generator. Allow arbitrary spacings.
 
 | Available dimension | Cost $ET/(\pi\hbar)$ for the last seven contacts given the whole word | Fourier example, last two dates |
 |---:|---:|---|
@@ -29,7 +29,7 @@ Let $g_j=t_j-t_{j-1}$. Test just
 $$
  g_{180}=g_{184},\qquad g_{179}=g_{185}.
 $$
-These would follow if the duration ending at a contact depends only on the signed door. One comparison ends on receipts from 23, the other on issues to 42. They also allow irregular spacing elsewhere.
+These would follow if the duration ending at a contact depends only on the signed door. One comparison ends on receipts from 23, the other on issues to 42. Entries 178 and 179 are payments within a single visit. Entry 184 is an arrival and 185 is a payment on the next service at 10. The compared gaps therefore have different roles in the service. They also allow irregular spacing elsewhere.
 
 For either repeated label at $i,j$, the elapsed interval from i to j equals that from $i-1$ to $j-1$. The answers at the preceding pair differ. Certain different answers have orthogonal supports. Common unitary evolution for equal durations therefore gives orthogonal supports even for these two occurrences of the **same** answer. All 185 supports are mutually orthogonal. The last line of the table realizes the resulting minimum dimension.
 

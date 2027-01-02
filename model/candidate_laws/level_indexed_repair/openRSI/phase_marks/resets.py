@@ -1,4 +1,4 @@
-"""Bracket complete payments and price parity changes with one hidden switch."""
+"""Bracket complete payments and price parity changes with up to two hidden switches."""
 
 from collections import Counter
 from fractions import Fraction as Q
@@ -54,6 +54,9 @@ def books():
         assert pairs(w, path, 1, 1 + 3 * j) == ENDS[u]
         windows = [pairs(w, path, i, i + 3) for i in range(1, 3 * j, 3)]
         if u == 10:
+            assert w[10][176:179] == (-3, -23, -42)
+            assert w[10][183:185] == (23, -42)
+            assert w[10][175] > 0
             assert windows == [(21,), (48,), (75,), (98,), (117, 125), (148,), (175,)]
             assert pairs(w, path, 1, 10) == (21, 29, 32, 48, 56, 59, 75)
         else:
@@ -66,9 +69,8 @@ def books():
     print("Enclosures on each paid preparation", seen)
 
 
-def switched(cos2, lower):
-    """One supporting line at x=2.526. Rational Taylor enclosures."""
-    x = Q(1263, 500)
+def switched(cos2, lower, pieces=2, x=Q(1263, 500)):
+    """One supporting line per piece. Rational Taylor enclosures."""
 
     def bounds(k):
         terms = [(-1) ** i * x ** (2 * i + k) / factorial(2 * i + k) for i in range(14)]
@@ -79,18 +81,21 @@ def switched(cos2, lower):
     a, A = (s - x * C) / (1 - c), (S - x * c) / (1 - C)
     d, D = x * s / (1 - c) - 1, x * S / (1 - C) - 1
     assert 0 < a < A and -1 < d < D < 0
-    # 2(a_actual - norm * cos(theta/2)) > lower
-    assert a > lower / 2 and (a - lower / 2) ** 2 > (A * A + d * d) * cos2
+    # The angle per piece is the total endpoint angle divided by pieces.
+    gap = a - lower / pieces
+    assert gap > 0 and gap**2 > (A * A + d * d) * cos2
 
 
 def check():
     books()
     switched(Q(1, 2), Q(8325, 10000))
     switched(Q(51, 100), Q(8118, 10000))
+    switched(Q(3, 4), Q(5618, 10000), pieces=3, x=Q(24171, 10000))
     pi = F["LOW"]
     for price, loss, t10, g10, t3, g3 in [
         (pi / 2, Q(0), 428, 11083, 343, 3308),
         (Q(8325, 10000), Q(0), 311, 5874, 250, 1753),
+        (Q(5618, 10000), Q(0), 256, 3964, 205, 1183),
         (Q(8118, 10000), Q(3, 100), 289, 5728, 232, 1709),
     ]:
         c = F["optical"](loss)

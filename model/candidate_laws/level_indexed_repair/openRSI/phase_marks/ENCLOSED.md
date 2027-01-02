@@ -1,6 +1,6 @@
 # What a clock at 19 must see if 10 runs on a limited budget
 
-**2a and 2b · bounded Level 202, opening 1486 · OW-26 and OW-27 calibration.** In the 104 contrast, 40 can enclose **177 distinct answers at 10** between its receipts 1 and 22. On a closed passive quantum reading this requires $E_{40}T_{40}>167.66\pi\hbar$ even with unrestricted spacing. Observer 19 can test two ratios of intervals on the same histories. These are conditional predictions about one source.
+**2a and 2b · bounded Level 202, opening 1486 · OW-26 and OW-27 calibration.** In the 104 contrast, 40 can enclose **177 distinct answers at 10** between its receipts 1 and 22. These are entries 7 through 183 with all 103 additional units admitted at the outset. [Delaying grants](BALANCE_METER.md) can preserve all eight payment books while changing the balances. On a closed passive quantum reading this requires $E_{40}T_{40}>167.66\pi\hbar$ even with unrestricted spacing. Observer 19 can test two ratios of intervals on the same histories. These are conditional predictions about one source.
 
 [Earlier destination-only bound](../../experiments/tidal_shape/registration/sky/MASS.md) · [Unequal spacing proof](MANY.md) · [Two final answers](LAST.md) · [Replay](enclosed.py)
 

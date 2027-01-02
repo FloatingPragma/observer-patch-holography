@@ -1,6 +1,6 @@
 # What gravity could 40 predict if every receipt resets the source?
 
-**2a and 2b · OW-26/27 calibration · the same 1486 books as [seven crossings](FALL.md).** Only ask at 10 whether the balance is odd, and only after complete payments of three jobs. Permit a new preparation after **every receipt**. In eight intervals the answer must change with no receipt between the two readings. Under the optical, energy and detector tests below, a clock interval T at 40 predicts a minimum inward acceleration g on release at 19.
+**2a and 2b · OW-26/27 calibration · the same 1486 books as [seven crossings](FALL.md).** Only ask at 10 whether the balance is odd, and only after complete payments of three jobs. Permit a new preparation after **every receipt**. In eight intervals the answer must change with no receipt between the two readings. In each, 10 makes three payments, to 3, 23 and 42 in order. The third row allows a separate generator for each payment. Under the optical, energy and detector tests below, a clock interval T at 40 predicts a minimum inward acceleration g on release at 19.
 
 In units with light speed one set $\ell^2=G\hbar$. The entries are strict lower bounds, rounded down. The prediction is for the whole source. The two columns on the right use a different source and a shorter interval.
 
@@ -8,6 +8,7 @@ In units with light speed one set $\ell^2=G\hbar$. The entries are strict lower 
 |---|---:|---:|---:|---:|
 | One fixed generator, certain answers | 42.8 | 11,083 | 34.3 | 3,308 |
 | One change of generator, certain answers | 31.1 | 5,874 | 25.0 | 1,753 |
+| Up to three generators in succession, certain answers | 25.6 | 3,964 | 20.5 | 1,183 |
 | One change, error at most 0.0001 per endpoint and near-tangent pilot | 28.9 | 5,728 | 23.2 | 1,709 |
 
 The books establish the flips. No optical or acceleration measurement, physical time conversion, passive sampler or coverage of its energy is inferred from those books. Arbitrarily fast external switching can eliminate the energy bound even for a perfect bit.
@@ -65,7 +66,7 @@ $$
 $$
 To attain it take two real unit vectors with components $(\sqrt{1-\epsilon},\sqrt\epsilon)$ and the reverse in the measurement basis. Divide the shorter arc into r equal angles. For each piece use the two-level construction above, rotated to send the entering ray to the next one. Two ordered ray pairs with the same overlap magnitude are related by a unitary. This proves sharpness for the isolated bit task. Simultaneous saturation of the geometry and apparatus bounds is unnecessary.
 
-$L_1(0)=\pi/2$. At $x=2.526$, the supporting inequality gives $L_2(0)>0.8325$ and $L_2(10^{-4})>0.8118$. Conversely with r arbitrary use phase $\pi$ and excited weight $\sin^2(\pi/(4r))$ in each rotation. Total action is at most $\pi^3/(16r)$ for an exact flip. This explicit control illustrates [the obstruction for time-dependent generators](https://arxiv.org/abs/2303.09423). A controller outside the accounting can make a mean-energy inference fail.
+$L_1(0)=\pi/2$. At $x=2.526$, the supporting inequality gives $L_2(0)>0.8325$ and $L_2(10^{-4})>0.8118$. For three pieces and exact endpoints take $x=2.4171$ and $\cos^2(\pi/6)=3/4$. The same rational bounds give $L_3(0)>0.5618$. Conversely with r arbitrary use phase $\pi$ and excited weight $\sin^2(\pi/(4r))$ in each rotation. Total action is at most $\pi^3/(16r)$ for an exact flip. This explicit control illustrates [the obstruction for time-dependent generators](https://arxiv.org/abs/2303.09423). A controller outside the accounting can make a mean-energy inference fail.
 
 ## From one bit to the release
 
