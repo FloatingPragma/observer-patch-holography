@@ -59,6 +59,26 @@ def margin(a, b, h):
     return 3*h*h-4*(a*a+b*b)
 
 
+def within_band(u, v, group):
+    """Integer comparison of antipodal chord lengths at error 561/1000."""
+    dot = sum(x*y for x, y in zip(u, v, strict=True))
+    product_norms = sum(x*x for x in u)*sum(y*y for y in v)
+
+    def above(length):
+        # 4439^2 (1 + dot / sqrt(product_norms)) >= 2 length^2
+        left = 4439**2*dot
+        right = 2*length**2-4439**2
+        if left < 0 <= right:
+            return False
+        if right < 0 <= left:
+            return True
+        if left >= 0:
+            return left**2 >= right**2*product_norms
+        return left**2 <= right**2*product_norms
+
+    return above(1000*group-561) and not above(1000*group+561)
+
+
 def controls():
     # Opposite pairs on the selected circle. Independent of lane assignment.
     for offset in (0, 1):
@@ -95,4 +115,23 @@ def controls():
         gap = separation(i, j)
         error = dist(point(i), point(j))-gap
         assert isclose(error, -e if gap == 5 else e, abs_tol=1e-12)
+    # A three-dimensional Gram matrix must have a null vector of sum zero.
+    a = 2*Fraction(1556, 4444)**2-1
+    b = 2*Fraction(3556, 4444)**2-1
+    delta = 1+2*(a+b)
+    assert a < b and Fraction(2237, 1000)**2 > 5
+    assert 2-a-b+Fraction(2237, 1000)*(a-b) > 3*delta > 0
+    for step in (1, 3):
+        # The pairs with this separation form one cycle on the five opposites.
+        cycle = [(k*(5-step)) % 10 for k in range(5)]
+        assert len(set(cycle)) == 5
+        assert all(separation(cycle[i], cycle[i-1]+5) == step for i in range(5))
+    vectors = ((0, 0, 1000), (-556, 0, -831), (925, -248, 287),
+               (-945, 158, 287), (610, 248, -753))
+    for i, j in product(range(5), repeat=2):
+        assert within_band(vectors[i], vectors[j], separation(4*i, 4*j+5))
+    # A half-open bin starting at the reported integer admits a 4D fit.
+    short = Fraction(199, 100)
+    assert 1 < short < 2 and 9 < Fraction(75, 4)-short**2 < 16
+    assert Fraction(1, 8) < (short/5)**2 < Fraction(1, 4)
     return e

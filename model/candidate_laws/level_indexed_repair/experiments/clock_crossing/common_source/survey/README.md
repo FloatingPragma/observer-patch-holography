@@ -2,6 +2,8 @@
 
 **Level-indexed repair v0.1 · Complete Level 0 · 1, 2a and 2b.** The final law remains open. Each of 38 stations reported one turn count on a combined purchase. With the known deposits and reciprocal door rule those counts identified all 54 working links. Before the next purchase this gave a forecast for the first reports out and back. The measured returns distinguish a network that relays marks from several interpretations as direct travel. They leave proper time, spatial dimension, gravity and rest energy open.
 
+[Fourteen readers](RANK.md) test arbitrary increasing conversions of their group counts. [Two grant orders](../circulation/README.md) separate local payment memory from the reports that reveal who heard first.
+
 ## 1 · What the calibration identified
 
 Start with placement 1 and four units per worker. Station $u$ means home $\lfloor u/2\rfloor$, lane $u\bmod 2$, for $0\le u<38$. Let the [law](../../../../SPEC.md) clear the whole sphere. At clearance give 6,480 units each to 21, 32 and 22 together and let the same bank clear again. A turn is one issue per door. Check equal door counts locally. The controller supplies the deposits, cuts and named roster. The inverse sees no addresses, neighbours, time readings, incoming counts or later purchases.

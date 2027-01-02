@@ -37,11 +37,14 @@ def paths(data, opening):
     return flights
 
 
-def dates(data, samples, flights, equal, door=False):
+def dates(data, samples, flights, equal, door=False, second=False):
     """One per transfer. The control varies one forwarding delay at station 37."""
     bases, span = F["calibrate"](data, samples)
     programme = [(0, 72), (0, 24)] if equal else [(8, 80), (0, 32)]
-    if door:
+    if second:
+        assert door and equal
+        programme = [(0, 88), (8, 32)]
+    elif door:
         assert equal
         programme = [(8, 80), (0, 24)]
     tables = []
@@ -53,7 +56,10 @@ def dates(data, samples, flights, equal, door=False):
                 if j:
                     # Only forwarding within one single-grant flight.
                     special = u == 37 and trail[j+1:j+2] == [26]
-                    time += 9 if door and special else 1
+                    if second and u == 1 and trail[j+1:j+2] == [2]:
+                        time += 17
+                    else:
+                        time += 9 if door and special else 1
                 dates[u].append(time)
                 if j+1 < len(trail):
                     time += 1
@@ -126,13 +132,15 @@ def verify(data, raw):
         assigned = [F["apply"](u, word, tables, period, bits.get(u), helpers)
                     for u, word in enumerate(words)]
         F["audit"](data, words, assigned)
-    # Escape after inspection. One extra door delay, same delay on both arms.
-    tables, period = dates(data, samples, flights, True, door=True)
-    changed = {i for i, (x, y) in enumerate(zip(*tables, strict=True)) if x != y}
-    assert changed == F["DONORS"] | F["SECOND"]
-    assigned = [F["apply"](u, word, tables, period, bits.get(u), F["SECOND"])
-                for u, word in enumerate(words)]
-    F["audit"](data, words, assigned)
+    # Post hoc controls. Keep the two eight-unit gaps. Change just one
+    # forwarding delay, then a second one. The necessary trio swaps.
+    for second, trio in ((False, F["SECOND"]), (True, F["FIRST"])):
+        tables, period = dates(data, samples, flights, True, door=True, second=second)
+        changed = {i for i, (x, y) in enumerate(zip(*tables, strict=True)) if x != y}
+        assert changed == F["DONORS"] | trio
+        assigned = [F["apply"](u, word, tables, period, bits.get(u), trio)
+                    for u, word in enumerate(words)]
+        F["audit"](data, words, assigned)
     # Independent audit using matched contacts, without assigned dates.
     _, rebuilt = V["R"]["columns"](data, full)
     for (u, v), line in incoming.items():

@@ -1,6 +1,31 @@
 """Identify the phase subgroup at consecutive receipt group closes."""
 
 
+from itertools import groupby, pairwise
+
+
+def balance(word):
+    """Check maximal issue runs from the book on a cleared purchase."""
+    surplus = sum(1 if b % 8 < 3 else -1 for b in word)
+    bursts = 0
+    for outgoing, run in groupby(word, key=lambda b: b % 8 < 3):
+        n = sum(1 for _ in run)
+        if outgoing:
+            assert n == min(3, surplus)
+            bursts += 1
+            surplus -= n
+        else:
+            surplus += n
+    assert surplus == 0
+    steps = [(b-a, d-c) for (a, c), (b, d) in pairwise(closes(word))]
+    changes = 0
+    for (a, b), (c, d) in pairwise(steps):
+        if (a*d-b*c) % 3:
+            assert a % 3 or c % 3
+            changes += 1
+    return bursts, changes
+
+
 def closes(word):
     issued = received = 0
     endpoints = []

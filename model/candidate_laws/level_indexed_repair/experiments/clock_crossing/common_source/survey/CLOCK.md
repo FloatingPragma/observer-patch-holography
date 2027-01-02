@@ -22,6 +22,12 @@ Both must be multiples of the same rate vector. Their determinant is 2 modulo 3,
 
 [The reader](dials.py) found some consecutive triple with this property in every one of the 912 station windows across 24 pulses. The second check reads the door of the next payment directly and counts receipts modulo three. It subtracts the starting phase and tests all nine possible generators of a line modulo three. Collinear integer vectors are integral multiples of a common primitive direction unless both vanish, so their reductions must lie in one such subgroup. The two tests agree. The windows are dependent and the search over triples was retrospective.
 
+## Why the hands separate
+
+Start after clearance and let $G$ be the grant, recoverable here as final issues minus final receipts for that pulse. After $I$ issues and $C$ receipts the surplus above the resident is $G+C-I$. Hence the relative sector $I-C$ modulo three reads the grant minus the remaining surplus modulo three. On these words each of 59,658 maximal runs of issues has length equal to the smaller of three and the surplus just before it. This is a check on these records. A maximal run of payments need not identify one service visit in general.
+
+Of the consecutive triples, 17,986 have a nonzero determinant modulo three. Each requires at least one issue increment that is not a multiple of three. At 33 the shorter issue run occurs as the surplus runs down. The readings give a local explanation by balance without invoking a slowing clock.
+
 ## Scope of the test
 
 The observed hands are counters triggered by different events. Their trigger rules explain all entries exactly. A clock reader might use only one hand or a different comparison altogether. The result excludes the simultaneous exact free phases above. It gives no preferred clock, no measurement of a gravitational change in rate and no positive bound on phase error with unlimited missed turns.

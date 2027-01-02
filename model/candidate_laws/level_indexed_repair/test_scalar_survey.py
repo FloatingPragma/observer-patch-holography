@@ -16,6 +16,22 @@ def test_native_survey():
     SURVEY["check"]()
 
 
+def test_payment_balance_at_the_phase_changes():
+    totals = [0, 0]
+    for name in ("signals", "pressure", "pairs", "ring"):
+        runs = SURVEY["read"](name)
+        if name == "pressure":
+            runs = [r for pair in runs for r in pair]
+        if name in ("pairs", "ring"):
+            runs = [r["run"] for r in runs]
+        for run in runs:
+            for pulse in run["pulses"]:
+                for w in SURVEY["A"]["tape"](pulse):
+                    counts = SURVEY["D"]["balance"](w)
+                    totals = [a+b for a, b in zip(totals, counts, strict=True)]
+    assert totals == [59658, 17986]
+
+
 def test_no_hidden_addresses():
     c = SURVEY["read"]("calibration")[0]
     turns = SURVEY["turns"](SURVEY["A"]["tape"](c["purchase"]))
