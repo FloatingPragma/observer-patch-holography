@@ -510,6 +510,8 @@ def run():
         "../openRSI/thermal/shells/transit.py",
         "../openRSI/thermal/shells/coast.py",
         "../openRSI/thermal/shells/scan.py",
+        "../openRSI/thermal/shells/exchanges.py",
+        "../openRSI/thermal/shells/bearings.py",
         "../openRSI/thermal/pulses/admissions.py",
         "../openRSI/thermal/pulses/meter.py",
         "../openRSI/thermal/real_cost.py",

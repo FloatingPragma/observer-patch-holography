@@ -4,6 +4,8 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[The direct payments between 21 and 38](EXCHANGES.md) need a delay spread above 162 on the common clock interpretation. A [separate light train](BEARINGS.md) compares clock ratios with bearing ratios at the same two stations and at 8, 21 and 3.
+
 [Eight clocks across eleven purchases](SCAN.md) predict a factor 7/6 for pulse spacing from 21 to 38 and raise the sharp minimum speed of the 312 and 728 crossings to about 0.76527. Adding just the 208 and 832 clocks already excludes two successful crossings at 0.6.
 
 [Coasting between 19 and 40](TRANSIT.md) tests a release, a bearing and a delay against a flat accelerating control. The [sharp lower speed](COAST.md) for two crossings is about 0.57716 times light speed on the proposed contrast. [One bit from an independent clock](HALFTURNS.md) would test the duration of the 93-receipt prefix.

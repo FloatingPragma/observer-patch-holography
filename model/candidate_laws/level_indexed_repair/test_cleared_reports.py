@@ -51,3 +51,11 @@ def test_minimum_probe_speed():
 
 def test_same_launches_across_purchases():
     run_path(str(THERMAL / "shells/scan.py"))["check"]()
+
+
+def test_exchange_spread_on_two_direct_books():
+    run_path(str(THERMAL / "shells/exchanges.py"))["check"]()
+
+
+def test_bearings_across_eight_clocks():
+    run_path(str(THERMAL / "shells/bearings.py"))["main"]()

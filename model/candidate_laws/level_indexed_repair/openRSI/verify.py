@@ -422,6 +422,8 @@ def main():
     run("thermal/shells/transit.py")
     run("thermal/shells/coast.py")
     run("thermal/shells/scan.py")
+    run("thermal/shells/exchanges.py")
+    run("thermal/shells/bearings.py")
     run("thermal/pulses/admissions.py")
     run("thermal/pacing.py")
     run("thermal/past_93.py")
