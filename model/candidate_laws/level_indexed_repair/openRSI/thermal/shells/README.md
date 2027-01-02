@@ -30,6 +30,10 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 
 [A finite energy ceiling at 19](REPORTS.md) gives exact delay tolerances for needing four, three or one possible reports at 40. [The six readings at 23](INGRESS.md) add 42 signed entries to the first reading’s past. Their single incoming payment comes from 23 itself.
 
+[Four local answers](LOCAL_PAST.md) and [a predicted intervention](LOCAL_PROBE_PLAN.md) give a [direct comparison at three further observers](LOCAL_PROBE.md). A [frequency comparison](SOURCE_LINE.md) on the original purchases has a [four-reading version with errors](FOUR_CYCLES.md).
+
+[Two work contrasts](DELAYED_TURN.md) test a material generator on its own. [An unread sign](OUTSIDE.md) gives the sharp price with a measured outside coupling limit. On the autonomous task [two late answers](LATE_PAIR.md) can cost less when their separation grows.
+
 [Four intervals](INTERVAL_ACTION.md) each give an action test on one station's clock. [An outside drive](DRIVEN_SIGN.md) can mimic the answers with arbitrarily little counted excitation. With fewer stops [the cost of a late answer](LINEAR_WAIT.md) has a sharp leading coefficient.
 
 [An extra unit at 10](EXTRA_TEN.md) changes the [six delay widths](TEN_DELAYS.md) available on identical endpoint books. [Twelve readings](COMMON_WINDOW.md) give a test that survives this change. On the original purchase [observer 10](FOURTH_WAIT.md) can independently constrain a long wait at 23.
