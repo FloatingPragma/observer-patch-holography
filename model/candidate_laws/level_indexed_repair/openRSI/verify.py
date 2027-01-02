@@ -378,6 +378,7 @@ def main():
     run("phase_marks/many.py")
     run("phase_marks/enclosed.py")
     run("phase_marks/last.py")
+    run("phase_marks/shared.py")
     run("phase_marks/echo.py")
     run("phase_marks/history.py")
     run("phase_marks/payday.py")

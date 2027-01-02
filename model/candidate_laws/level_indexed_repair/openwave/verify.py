@@ -353,6 +353,7 @@ def run():
         "../openRSI/phase_marks/many.py",
         "../openRSI/phase_marks/enclosed.py",
         "../openRSI/phase_marks/last.py",
+        "../openRSI/phase_marks/shared.py",
         "../openRSI/phase_marks/echo.py",
         "../openRSI/phase_marks/history.py",
         "../openRSI/phase_marks/payday.py",

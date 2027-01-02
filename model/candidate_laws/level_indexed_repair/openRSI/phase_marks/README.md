@@ -2,6 +2,8 @@
 
 **2 January 2027 · Bounded Level 202, seed 1486.** Two experiments use the same [repair law](../../SPEC.md) and opening with different choices of purchases. Keep the two sets of trials separate.
 
+* **2a and 2b.** [One detector for both priority orders at 10](SHARED.md) takes 199 to 370 dimensions depending on clock comparisons. Keeping every internal flight duration and all dates at 19 and 40 still permits three different final gap patterns.
+
 * **2a and 2b.** [What 40 encloses at 10](ENCLOSED.md) includes 177 distinct balance and peer readings. [A bound without equal gaps](MANY.md) gives a conditional lower limit on the excitation and predicts two interval ratios at 19 under a proposed budget. The [last two answers](LAST.md) separately test finite memory with two short clock comparisons at 10.
 
 * **2a.** [How many levels does a message need?](LEVELS.md) Keep two bits, replace one by its original count, then include the next count too. On 288 settings the minimum quantum dimensions under one fixed measurement are 3, 4 and 4. An independent shared seed changes the first two answers. Unrestricted classical records can replace the quantum message in this reporting task. This limits the inference for [PC-005650](https://openrsi.foundation/openrsi-physics/commons/p/PC-005650/).
