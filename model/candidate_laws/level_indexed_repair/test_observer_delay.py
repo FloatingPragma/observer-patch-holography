@@ -261,3 +261,8 @@ def test_prompt_normal_release():
 def test_closed_voltage_response():
     base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
     run_path(str(base / "voltage.py"))["check"]()
+
+
+def test_enclosed_destinations():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "triple.py"))["check"]()

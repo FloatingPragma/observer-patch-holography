@@ -107,3 +107,5 @@ The [free return deadline](../../../../openRSI/clock/returns/APEX.md#a-reading-o
 **Controls on the implication.** On $|z|\le1/4$ take $\sqrt\kappa V=x/2$, $a=\cos z$, $N=\cosh z$. The required totals are $\kappa\rho+\Lambda=2-\tan^2 z$ and $B=1-\tan^2 z$. They exceed $1/(8N^2a^2)$ and zero respectively, with residual stresses allowed. Keep V but take $N=a=1$. The density bound fails and there is no fall or clock shift. Keep $a=\cos z$ and set $N=1$. The density bound holds but $B=-\tan^2 z$ fails the second bound away from the plane. Again both readings vanish. These examples test the implication, with sources assigned by balance.
 
 The experiment measures a reciprocal transfer response. Establishing a voltage or an independent stress bound for those same observers, the physical geometry, the coupling and the balance remains open. The local inequality alone gives no radial inverse-square law or astronomical bending angle.
+
+[The same books](MASS.md) give a separate energy test using the changes at 10 and 3 that observers 19 and 40 can enclose between two receipts.
