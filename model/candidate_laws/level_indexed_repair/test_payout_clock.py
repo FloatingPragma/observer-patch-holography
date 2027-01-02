@@ -158,5 +158,10 @@ def test_one_switch_with_an_unknown_delay():
 def test_three_observers_share_the_middle_of_their_trips():
     turns = run_path(str(HERE / "turns.py"))
     assert turns["check"]() == (43, 9, Q(1, 82))
-    # First issue, return to payer, then a turn through both other doors.
-    assert turns["flags"]([1, 2, 1, 3, 1, 4])[::2] == [0, 0, 1]
+    # At worker 1 the last departure uses neither its payer nor its first door.
+    assert turns["flags"]([1, 2, 1, 3, 1, 4]) == [0, 0, 0, 0, 1]
+
+
+def test_four_ratios_identify_five_step_prices_up_to_scale():
+    calibration = run_path(str(HERE / "calibration.py"))
+    assert calibration["check"]() == (5985, 4167, (Q(1053, 190), (3142, 3321, 3508, 4093)))

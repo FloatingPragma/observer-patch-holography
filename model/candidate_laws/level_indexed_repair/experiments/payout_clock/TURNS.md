@@ -122,6 +122,11 @@ charge in that test both move together. The curves meet
 only at $r=71/37,\ s=22/31$. Hence a resolved shift on
 one release gives opposite directions to test on the other.
 
+A [four-reading calibration](CALIBRATION.md) permits
+different charges for all five ways these three neighbours
+can coincide. It gives a prediction at 4720 from ratios at
+4300 without choosing k or a price per return.
+
 ## A separate bound on complete Level 4
 
 Use the [two sizes at 4468](RING.md) and their monotone
@@ -133,6 +138,14 @@ switch delay h requires $|h+mk|<2$ for m equal to 224,
 Choosing $h=-164k$ proves sufficiency. This bound applies
 to the proposed scores on that apparatus. Applying it
 to Level 202 would require an additional transfer premise.
+
+A second cost can hide the effect. Each tree has one
+more immediate return to the payer than charged turns.
+The loops have no immediate return and one charged turn.
+Adding u per immediate return replaces $mk+h$ by
+$m(k+u)+h+2u$. The same experiment now bounds $k+u$.
+For example $k=1/5$, $u=-1/5$ and $h=2/5$ give the
+original answers at both sizes.
 
 Run `python -IBS turns.py` here. The replay uses the
 original [single releases](LOOPS.md), [packets](PRICES.md)

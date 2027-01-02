@@ -25,6 +25,12 @@ one observer's change predicts the order at the others.
 Charging for a turn changes a prediction even when the
 counts of every directed contact stay fixed.
 
+For a clock that uses only which of three doors agree,
+[four independent ratios at 4300](CALIBRATION.md) would
+fix the relative durations of 3,414 recorded gaps at
+4300, 5170 and 4720. The archive supplies the events.
+It lacks those four independent timing measurements.
+
 On the complete Level 4 sphere [4452 compares two trips](NESTED.md).
 At 4468 the same two trips form part of a longer route. Ten
 readings fix an additive scale that predicts 44 others. Each
@@ -239,6 +245,7 @@ python -IBS loops.py
 python -IBS prices.py
 python -IBS ring.py
 python -IBS turns.py
+python -IBS calibration.py
 ```
 
 [Acquisition](acquire.py) uses the [same service and opening](../../openRSI/thermal/shells/EXTRA_TEN.md)

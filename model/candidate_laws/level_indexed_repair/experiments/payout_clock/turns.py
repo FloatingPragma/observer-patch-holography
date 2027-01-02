@@ -57,7 +57,14 @@ def level_four():
     delta = []
     for _, routes in groups:
         assert all(sum(flags(routes["loop", j])) == 1 for j in (0, 1))
-        delta.extend(sum(flags(routes["tree", j]))-1 for j in (0, 1))
+        for key, route in routes.items():
+            backs = sum(u == w for u, w in zip(route, route[2:]))
+            if key[0] == "tree":
+                turns = sum(flags(route))
+                assert backs == turns+1
+                delta.append(turns-1)
+            else:
+                assert not backs
     assert delta == [224, 328, 0, 1]
     return Q(4, max(delta)-min(delta))
 
