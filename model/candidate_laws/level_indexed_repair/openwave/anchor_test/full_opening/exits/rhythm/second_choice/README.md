@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-03, second measurement.** Let 4720 choose when to spend one unit after its first new receipt. Two preparations give exactly the same distribution of **entire signed contact books at 4720** on the early test. The later test distinguishes them perfectly. In a two-dimensional quantum description they differ by a relative phase of π. A classical description using two bits also fits. With two units 4720 can read both bits on one copy. That larger set of observations rules out the qubit as a complete description of this experiment.
 
-[Dimension proof and wider preparation control](DIMENSION.md) · [Native contacts](contacts.json.gz) · [Check the records](read.py) · [The two original tests](../../../../../../openRSI/thermal/shells/PAID_RETURN.md) · [Matching the untouched inputs](../../../../../../openRSI/thermal/shells/NESTED_GAPS.md)
+[Predicting the paid answers from three observers’ records](THREE_CLOCKS.md) · [Dimension proof and wider preparation control](DIMENSION.md) · [Native contacts](contacts.json.gz) · [Check the records](read.py) · [The two original tests](../../../../../../openRSI/thermal/shells/PAID_RETURN.md) · [Matching the untouched inputs](../../../../../../openRSI/thermal/shells/NESTED_GAPS.md)
 
 ## A choice during a single release
 

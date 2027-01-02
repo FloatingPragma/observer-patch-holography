@@ -235,3 +235,13 @@ def test_first_signs_transfer_and_release():
         "neighbour_clocks.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_work_areas_and_pulse_returns():
+    for name in (
+        "work_faces.py",
+        "job_count.py",
+        "pulse_return.py",
+        "echo_sweep.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
