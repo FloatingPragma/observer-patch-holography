@@ -136,6 +136,8 @@
 
 **Can booking time be bounded locally?** The [serial device test](relay_work/SERIAL.md) gives the exact range of intake times at 38 compatible with a static line under two timing comparisons. A separate transmitter for collector payments changes the result.
 
+**Can 33 transfer one entropy calibration?** [Two variations at A](community/forks/comparison/CAP.md) fix one gain. Under the stated bound, all four work comparisons agree. Requiring all four to attain the same ceiling fails for every gain.
+
 **Can five distances and a return frequency predict a sixth distance?** At 33 two angles fit. [The entropy increase from A2 to D2](community/forks/comparison/DIRECT.md) excludes the obtuse angle at D if the two settings share the stated volume and entropy bound. [Four midpoint tests](community/forks/comparison/SIXTH.md) resolve all eight pooled work comparisons. The physical boundary remains open.
 
 **Can 33 and 38 rotate their contact readings into one another?** [A conditional mark count](community/forks/comparison/FRAMES.md) excludes a three-dimensional mixed area calibration even after changing the timing to restore every work prediction. [Two identical emitter records](community/forks/comparison/COLOURS.md) test a separate optical interpretation. [The cost of repeated predictions](community/forks/comparison/MEMORY.md) gives a sharp autonomous memory bound, with and without access to 33's own clock. These are calibration tests. The physical meanings of a direction, a phase and a duration remain open.

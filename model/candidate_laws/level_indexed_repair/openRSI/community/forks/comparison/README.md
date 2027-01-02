@@ -14,6 +14,8 @@
 
 [Local funding at 33](CALLS.md) gives four matching comparisons with equal counts. It also gives a two-sided change of entropy at fixed work and fixed triple frequency. [A timing bound](NESTED.md) and [a missing angle](HULL.md) test whether the work lengths can serve as physical ranges.
 
+[One gain determined at A](CAP.md) passes the three other area bounds. Requiring equality in all four is impossible even with a different choice of angle at each setting. Run `python3 -IBS cap.py` for the exact bounds.
+
 [One entropy comparison](DIRECT.md) forces an acute angle at 33 between 96 and 0 at D2 if the fixed-volume entropy and surface bound is attained at A2 and applies to D2. [Two pooling tests](SIXTH.md) predict the same choice of angle on the mask surveys. The held work comparisons agree. The physical ruler and boundary remain open.
 
 [Law](../../../../SPEC.md) · [Original purchases](../PRICE.md) · [Signed books](../price.gz) · [Three new placements](acquire.py) · [Exact reader](read.py)

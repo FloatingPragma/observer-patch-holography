@@ -241,6 +241,7 @@ def run():
         "../openRSI/community/forks/comparison/masks.py",
         "../openRSI/community/forks/comparison/advance.py",
         "../openRSI/community/forks/comparison/sixth.py",
+        "../openRSI/community/forks/comparison/cap.py",
         "../openRSI/community/forks/comparison/direct.py",
         "../openRSI/community/forks/comparison/frames.py",
         "../openRSI/community/forks/comparison/colours.py",

@@ -273,6 +273,7 @@ def main():
     run("community/forks/comparison/history.py")
     run("community/forks/comparison/nested.py")
     run("community/forks/comparison/hull.py")
+    run("community/forks/comparison/cap.py")
     run("community/forks/comparison/direct.py")
     run("community/forks/comparison/sixth.py")
     run("community/forks/price.py")
