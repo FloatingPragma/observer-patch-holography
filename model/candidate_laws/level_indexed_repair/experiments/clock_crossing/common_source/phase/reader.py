@@ -95,15 +95,22 @@ class Reader:
         key = self.subtract(self.signature(grants), observation[0])
         return self.pairs[key]
 
-    def count(self, observation, grants, outstanding, reader=None):
-        """Total issues, or tickets addressed to one specified receiver."""
-        _, remainder, debits, credits = observation
+    def turns(self, observation, grants, outstanding, reader):
+        _, _, debits, credits = observation
         row = self.length if reader is None else self.green[reader]
         num = (totals(row, grants)+totals(row, credits)
                -totals(row, outstanding)-totals(row, debits))
         q, residual = divmod(num, self.scale)
-        if residual or q < 0:
-            raise ValueError("Inconsistent terminal data")
+        if residual:
+            raise ValueError("Nonintegral turn count")
+        return q
+
+    def count(self, observation, grants, outstanding, reader=None):
+        """Total issues, or tickets addressed to one specified receiver."""
+        q = self.turns(observation, grants, outstanding, reader)
+        if q < 0:
+            raise ValueError("Negative turn count")
+        _, remainder, debits, _ = observation
         if reader is None:
             return 3*q+len(debits)
         return 3*q+remainder.get(reader, 0)+outstanding.count(reader)-grants.count(reader)
@@ -131,18 +138,22 @@ class Reader:
             raise ValueError("Two launch sites and a missing receiver required")
         last = list(reports)
         solutions = []
+        rejected = 0
         wanted = self.signature(grants)
         for door in range(3):
             last[u] = door
             obs = self.observe(last)
             active = self.pairs.get(self.subtract(wanted, obs[0]), ())
             if u in active:
+                if self.turns(obs, grants, active, u) < 0:
+                    rejected += 1
+                    continue
                 row = {v: self.tickets(obs, grants, active, v, u)
                        for v in self.chart[u] if v < self.n}
                 solutions.append(row)
         if not solutions or not all(row == solutions[0] for row in solutions):
             raise ValueError("No common incoming counts")
-        return solutions[0], len(solutions)
+        return solutions[0], len(solutions), rejected
 
     def hidden(self, reports, source, receiver):
         """Withhold even the new door at the receiving station."""

@@ -1,6 +1,6 @@
 # Can the other workers recover a missing receipt count?
 
-**Level-indexed repair v0.1 · 1, 2a and 2b · Complete Levels 0 and 1.** The final law remains open. After two simultaneous grants, withhold one worker's book including its last payment door. At **97,306** receipts the last doors of the other workers and the two launch addresses gave the exact number of receipts from each payer. In 2,885 cases more than one door at the missing worker fit. The incoming counts still agreed.
+**Level-indexed repair v0.1 · 1, 2a and 2b · Complete Levels 0 and 1.** The final law remains open. After two simultaneous grants, withhold one worker's book including its last payment door. At **97,306** receipts the last doors of the other workers and the two launch addresses gave the exact number of receipts from each payer. In 2,821 cases more than one door at the missing worker passed the balance test. The incoming counts still agreed.
 
 The laboratory identifies the receiving worker and selects the past of the receipt. The reader gets neither the index of the receipt nor a time from the service. This is a reconstruction on matched books. An isolated worker has no such panel. A [second test](POOLED.md) uses differences between two reports, even with their order hidden. [Three local ratios per observer](PRICES.md) test a conversion from counts to proposed durations.
 
@@ -22,7 +22,9 @@ Taking the same three rows of $Jb$ modulo one gives the difference between the s
 
 ## 2a · Why the receiver can hide its own door
 
-Select the least past ending at a receipt at $u$. Its last event leaves a unit there. All issues to $u$ inside this past have reached it. Earlier intakes have already arrived. Within the final intake a second payment addressed to $u$ cannot be a predecessor of the receipt by way of another worker. A newly received payment can be forwarded only in a later service. A given payer uses each direction at most once in the service. The [replay](verify.py) also checks the absence of pending tickets to $u$ directly at each cut.
+Select the least past ending at a receipt at $u$. Its last event leaves a unit there. Every issue to $u$ in this past has arrived, for any number of grants under the service rule. Each book respects exchange order. Issues are booked at the receiving end in their own exchange, in order on each directed contact. An incoming payment can be forwarded only in a later exchange.
+
+Suppose a ticket to $u$ in the past were still pending. Follow a causal path from its issue to the selected receipt. The first step off the payer's book must use a later issue, since the pending receipt is outside the past. If that issue also pays $u$, contact order puts the pending receipt first. If it pays another worker, reaching $u$ requires at least one later exchange. The pending ticket would already have arrived. This argument would fail if an indirect reply could overtake the direct payment. The [replay](verify.py) checks for pending tickets at the selected receiving cuts.
 
 With one grant and both endpoints supplied, trying the three last doors at $u$ gives one solution. An extra step to $v$ shifts the residue by $h(u)-h(v)\ne0$, even across the end of a turn. With two grants a second door may fit. Order the two choices so the second advances one step from the first, paying $v$. Let the other outstanding sites in the two fits be $x$ and $x'$, allowing collection. Subtraction gives
 
@@ -30,7 +32,7 @@ $$
  h(x)-h(x')=h(u)-h(v).
 $$
 
-Thus $x=u$ and $x'=v$. With $e_v=0$ at collection, the change in $g-y$ is $e_u-e_v$. This is precisely the change in $b$, less a full column correction in $b$ if the step wraps. Only $q_u$ can change. Every ticket **into** $u$ is therefore fixed. This proves the common credit reading even when the missing door stays ambiguous.
+Thus $x=u$ and $x'=v$. With $e_v=0$ at collection, the change in $g-y$ is $e_u-e_v$. This is precisely the change in $b$, less a full column correction in $b$ if the step wraps. Only $q_u$ can change. Every ticket **into** $u$ is therefore fixed. Discard a proposed door whenever its implied $q_u$ is negative. The remaining fits are algebraic possibilities. Realizing a fit by a complete service is a separate question. This proves the common credit reading even when the missing door stays ambiguous.
 
 ## 2b · Measurements, controls and limits
 
@@ -43,11 +45,11 @@ The [first plan](PLAN.md) preceded the openings with seeds 63457 and 63458. The 
 | Returns hiding the launch identity | 128 | 604 |
 | First and last cuts on the earlier pairs, counting a shared cut once | 68,434 | 20,848 |
 | Fresh two-grant receipts with receiver withheld | 2,034 | 95,272 |
-| Fresh cuts with several possible doors | 135 | 2,750 |
+| Fresh cuts with several possible doors | 128 | 2,693 |
 | Adjacent intervals checked on the fresh pairs | 1,220 | 76,278 |
 | Changes of payer at equal credit across priorities | 10 | 224 |
 
-There were no count discrepancies. These are exhaustive comparisons **within** the listed runs and share many payments. Across the two priorities the 48,653 paired positions include 117 with different panels of last doors. Three grants at 0 and one at each of its neighbours give identical final doors. The former adds one complete turn at 0 and one receipt at each neighbour. Thus unknown grants of size three can defeat even the full panel.
+The initial residue check left 2,885 fresh cuts with several fits. Requiring a nonnegative number of turns at the receiver removed seven candidates on Level 0 and 57 on Level 1. All recovered incoming counts stayed unchanged. There were no count discrepancies. These are exhaustive comparisons **within** the listed runs and share many payments. Across the two priorities the 48,653 paired positions include 117 with different panels of last doors. Three grants at 0 and one at each of its neighbours give identical final doors. The former adds one complete turn at 0 and one receipt at each neighbour. Thus unknown grants of size three can defeat even the full panel.
 
 On each single release, price the first directed working contact twice on every crossing and all others once. The same panel recovers its multiplicity. Relative to unit costs this changes 718 ratios of consecutive return intervals. Nothing in this count experiment fixes the physical cost or gives a rest energy. A surviving surplus has yet to meet the particle tests. No OpenWave standing changes.
 

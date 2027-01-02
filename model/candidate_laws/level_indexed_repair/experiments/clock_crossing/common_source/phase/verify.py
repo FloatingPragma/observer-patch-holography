@@ -121,8 +121,9 @@ def two(d, words, r, grants, incoming, counts):
             assert pending[u] == 0
             assert r.count(obs, grants, result, u) == credit
             ends[u] = None
-            predicted, fits = r.incoming(ends, grants, u)
+            predicted, fits, rejected = r.incoming(ends, grants, u)
             assert Counter(predicted) == Counter(v for _, v, _ in row[:credit])
+            counts["negative"] += rejected
             counts["multiple"] += int(fits > 1)
             counts["pair cuts"] += 1
             counts["in flight"] += sum(pending.values())

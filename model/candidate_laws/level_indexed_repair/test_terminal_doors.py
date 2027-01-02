@@ -22,7 +22,8 @@ def test_whole_sphere(level, flip):
         "repeated": (388, 5180)[level],
         "return": (64, 302)[level],
         "changed ratios": (45, 314)[level],
-        "multiple": ((1601, 1605), (110, 108))[level][flip],
+        "negative": ((301, 308), (24, 24))[level][flip],
+        "multiple": ((1300, 1297), (86, 84))[level][flip],
         "pair cuts": (34217, 10424)[level],
         "in flight": ((15914, 15895), (8334, 8333))[level][flip],
         "double": (123, 4)[level],
@@ -33,7 +34,8 @@ def test_whole_sphere(level, flip):
 def test_withhold_current_door(level):
     assert W["score"](level) == {
         "receipts": (2034, 95272)[level],
-        "ties": (135, 2750)[level],
+        "negative": (7, 57)[level],
+        "ties": (128, 2693)[level],
         "intervals": (1220, 76278)[level],
         "changed payer": (10, 224)[level],
         "changed panel": (5, 112)[level],

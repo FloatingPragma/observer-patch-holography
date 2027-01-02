@@ -21,7 +21,7 @@ def measure(d, reader, trial, stats):
             latest, active, due = B["frontier"](d, words, cuts, buyers, reader.initial)
             assert due[u] == 0 and u in active
             latest[u] = None
-            answer, fits = reader.incoming(latest, buyers, u)
+            answer, fits, rejected = reader.incoming(latest, buyers, u)
             total = sum(answer.values())
             assert total == credit
             assert Counter(answer) == Counter(v for _, v, _ in row[:credit])
@@ -30,6 +30,7 @@ def measure(d, reader, trial, stats):
                 stats["intervals"] += 1
             earlier = total
             stats["receipts"] += 1
+            stats["negative"] += rejected
             stats["ties"] += int(fits > 1)
             observations.append((payer, latest))
     return spent, heard, observations
