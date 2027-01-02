@@ -8,9 +8,13 @@ We grade what follows for observers on the specified law and preparation. The si
 
 [Earlier assessments](https://github.com/FloatingPragma/observer-patch-holography/blob/13d72470bccaf452463bdc3d49bafbf734ababb6/model/candidate_laws/level_indexed_repair/SCORECARD.md) · [Experiment comparisons](openwave/README.md) · [Specification](SPEC.md)
 
+**OPH research premise**
+
+**Unification is impossible for the observers.** In OPH there is no pre-existing spacetime container for observers to describe. Observers reconstruct two effective descriptions from their shared records. Quantum field theory must fit their microscopic observations. General relativity in 3+1 dimensions must fit their macroscopic observations. Wherever both descriptions apply, observers must agree on the predictions for the same measurements after accounting for their perspectives, information and units.
+
 ## Calibrations demonstrated on the reference law
 
-The [historical quotient](../../../paper/reality_as_consensus_protocol.tex#L1321-L1363) identifies copies of shared records and orders them by witnessed dependencies. For the physical comparison, each observer keeps its own clock. We accept multiple calibrations when translations of the same events, preparations and instruments give the same observable predictions, including joint and sequential probabilities. Direct and relayed translations must agree. The results below test parts of this requirement on stated domains. A common 3+1D description with quantum fields and gravity remains open.
+The [historical quotient](../../../paper/reality_as_consensus_protocol.tex#L1321-L1363) identifies copies of shared records and orders them by witnessed dependencies. For the physical comparison, each observer keeps its own clock. We accept multiple calibrations when translations of the same events, preparations and instruments give the same observable predictions, including joint and sequential probabilities. Direct and relayed translations must agree. The results below test parts of this requirement on stated domains. The open test is whether quantum fields fit microscopic observations and general relativity fits macroscopic observations in 3+1 dimensions, with agreement on shared readings.
 
 The [worked observer comparison](experiments/common_readings/README.md) applies the clock, work ruler, tracer and shared-entropy readings to the same flight and tests the source interpretation.
 
