@@ -88,7 +88,49 @@ def cross():
         assert gram(bad) != wanted
 
 
+def constants():
+    from itertools import combinations, count
+
+    # Two dates, scalar lag i*t. Subtraction leaves one nonconstant
+    # direction even if one channel is duplicated exactly.
+    for t in (Q(0), Q(1, 2), Q(9, 10)):
+        # 1^* M^-1 1 = 2 / (1 - t^2)
+        a = (1 - t**2) / 2
+        assert (1 - a) ** 2 == a**2 + t**2
+        assert -a != 1 - a
+        for copies in (1, 3):
+            # Duplicate channels via the normalized constant vector.
+            g = 2 * copies * a
+            assert g / (2 * copies) == a
+            assert g * (1 - a) > 0
+
+    for m in range(1, 35):
+        b = next(k for k in count(1) if k * (k - 1) // 2 >= m // 2)
+        d = m + b  # n = 2
+        assert d - 1 >= m and d <= 2 * m
+        if m in (4, 8):
+            assert d == {4: 7, 8: 12}[m]
+        # A geometric Gibbs progression on whole turns. All diagonal
+        # variances can be supplied by d-1 centered directions.
+        weights = [Q(1, 16**j) for j in range(b)]
+        pairs = list(combinations(range(b), 2))[: m // 2]
+        assert len(set(pairs)) == m // 2
+        if m >= 4:
+            assert pairs[0][0] == pairs[1][0]
+        for j, (u, v) in enumerate(pairs):
+            p, q = weights[u], weights[v]
+            lam = Q(1 + j % 4, 5)
+            scale = lam / (p - q)
+            rest = 1 - (p + q) * scale
+            assert rest > 0 and (p - q) * scale == lam
+            # Dropping the thermal return would corrupt both entries.
+            assert p * scale > lam and p * scale + rest < 1
+    # A close pair cannot supply a plane of arbitrarily high skew.
+    assert Q(4, 5) * (3 + 1) / (3 - 1) > 1
+
+
 def check():
+    constants()
     for q in (*range(1, 15), 38):
         hard(q)
     for q, probes in ((1, 256), (2, 4), (3, 3), (7, 5)):

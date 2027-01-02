@@ -2,9 +2,11 @@
 
 **What if the observation window shrinks?** For n dates [the minimum dimension](CROSSOVER.md) goes from about half of n to n plus one as the ratio of inverse temperature to duration increases through a specific window. [The exact limit](CRITICAL.md) and [its dependence on precision](RESOLUTION.md) describe that window. Run `python3 -IBS crossover.py` and `python3 -IBS critical.py`.
 
+**One unit, three reports.** [At 8, 3 and 10](ONE_UNIT.md) the timing of a single deposit reverses the next answer while all of 40's signed entries agree. A common final test gives a conditional prediction for two releases at 19. The replay below checks the three reports.
+
 **From 10 to 40 and 19.** [Four intervals on a second clock](SOURCE_WINDOWS.md) test a small thermal description on the paired payment books. A work comparison removes the dimension assumption. Run `python3 -IBS source_windows.py`.
 
-**Several probes or a later retest?** [A joint criterion](JOINT.md) gives an exact fit on equally spaced dates and a sharp scalar worst case for complex correlations. [Repeat measurements at 10](REPEAT.md) distinguish two descriptions that fit every score pair. Run `python3 -IBS joint.py` and `python3 -IBS repeat.py` here.
+**Several probes or a later retest?** [A joint criterion](JOINT.md) gives an exact fit on equally spaced dates and sharp worst cases for one probe or independent blocks. [Sharing whole turns](JOINT.md#sharing-the-constant-part-across-probes) reduces the upper bound even with cross correlations. [Repeat measurements at 10](REPEAT.md) distinguish two descriptions that fit every score pair. Run `python3 -IBS joint.py` and `python3 -IBS repeat.py` here.
 
 **2a · [Physics Commons PC-008733](https://openrsi.foundation/openrsi-physics/commons/p/PC-008733/) · finite partial results.** An observer measures the two quadratures of one stationary autocorrelation on a finite set of dates. A proposed closed thermal description has a time-independent Hamiltonian H in dimension d, a Gibbs preparation $\rho=e^{-\beta H}/Z$ at fixed $0<\beta<\infty$ and one Hermitian observable A. Subtract the mean and divide by the standard deviation. Then
 
