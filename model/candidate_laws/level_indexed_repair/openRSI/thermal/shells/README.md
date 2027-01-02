@@ -4,6 +4,10 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[Four observers with separate clocks](SEPARATE.md) leave exactly two offsets for increasing responses on complete turns. At 3, counting 386 receipts on three purchases rules out a fifth such clock. On seven other purchases [one of six contrasts](SIX_FRINGES.md) must almost vanish under independent frequency bounds. [Two returns](RETURN_SECTORS.md) test whether free clocks can copy the native dial.
+
+[On a ninth preparation](THIRTEEN.md) observer 19 hears 853 where twelve preceding advance bits at 40 allow at most 852. Thirteen suffice in a retrospective fit on all nine.
+
 [An eighth purchase](TRANSFER_EIGHT.md) breaks two fitted clocks at 40's receipts 142 and 151. [Refitting the sixteen prices](REFIT_EIGHT.md) gives incompatible bounds on the period. [One extra case](ONE_MORE_PRICE.md) restores the eight fits and changes the prediction for receipt 7. [Four clearances](OPPOSITE_CUTS.md) on another grant reverse the order of two durations with equal marginal counts.
 
 [Six sector readings](FREE_SECTOR.md) test a three-level clock against a sharp price threshold. [Two local fringes](RECIPROCAL.md) require no shared transition or station gain. At 23 a [half-frequency pilot](HALF_GAP.md) would distinguish an exact midpoint from a class of two-energy explanations on command one. [Ten events](DOUBLE_WINDOW.md) show when 40 could have received a payment before 23 finished paying.
