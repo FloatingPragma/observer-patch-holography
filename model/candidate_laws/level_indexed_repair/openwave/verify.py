@@ -384,6 +384,8 @@ def run():
         "../openRSI/thermal/visibility.py",
         "../openRSI/thermal/books.py",
         "../openRSI/thermal/grants.py",
+        "../openRSI/thermal/imbalance.py",
+        "../openRSI/thermal/central.py",
         "../openRSI/thermal/sharp.py",
         "../openRSI/thermal/bursts.py",
         "../openRSI/thermal/anytime.py",

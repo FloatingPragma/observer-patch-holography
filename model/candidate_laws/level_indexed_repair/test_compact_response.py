@@ -33,3 +33,8 @@ def test_joint_grants(monkeypatch):
     reader = str(LAW / "openRSI/thermal/grants.py")
     monkeypatch.setattr("sys.argv", [reader])
     run_path(reader, run_name="__main__")
+
+
+def test_central_work():
+    for f in ("imbalance.py", "central.py"):
+        run_path(str(LAW / "openRSI/thermal" / f))["check"]()
