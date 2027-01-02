@@ -100,3 +100,7 @@ def test_normal_source_return_and_angles():
 
 def test_long_passive_period():
     run_path(str(HERE / "period.py"))["check"]()
+
+
+def test_five_counts_time_the_four_gaps():
+    run_path(str(HERE / "quarters.py"))["check"]()

@@ -368,6 +368,7 @@ def main():
     run("phase_marks/levels.py")
     run("phase_marks/energy.py")
     run("phase_marks/period.py")
+    run("phase_marks/quarters.py")
     run("phase_marks/five.py")
     run("phase_marks/flights.py")
     run("phase_marks/order.py")
