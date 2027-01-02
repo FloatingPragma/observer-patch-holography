@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How well can four states predict a clock (PC-005056)?** [For every finite binary word](four_states/README.md) requiring more than four states for certainty, the four-state maximum is at most $4/11<1/e$. After P uses seven answers to learn the phase, the [next 57](four_states/RECORDS.md) have probability at most 1/1296 under that model. Four states can predict the other branch exactly.
+
 **Can a detector assign a later mark to an earlier receipt?** [Two early zeros at 9 and 12](sorkin/README.md) exclude both later inputs of a common positive three-receipt response. [PC-012616](sorkin/PULSES.md) distinguishes a change caused by Gaussian sampling from a negative probability caused by removing the sampling.
 
 **Which changes of drive are invisible at the endpoints?** [One bit from N](switch/PAIRING.md) with the leaf address detects both hidden changes. Through three receipts the complete local word and the address together recover the command. [PC-000416](response/README.md) gives a separate precision theorem for calibrated quantum detectors.
