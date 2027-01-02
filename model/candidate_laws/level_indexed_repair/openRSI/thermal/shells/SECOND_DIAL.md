@@ -4,6 +4,8 @@
 
 This resolves an ambiguity in interpreting a free-clock fit. Under the [echo dates](FIVE_RINGS.md) and a common reset on ordinary launches, the least number of sampled frequencies needed to give both local sectors and the answers is **55** for either of the first two instruments and **39** for the third. One fixed 55-position clock fits all three when its detector knows the setting. An elementary rule using payment records also gets every answer.
 
+**Scope.** The numbers on this page concern the original 89 cuts. Following the private change to every additional receipt gives [seven new questions and a failed transfer at 36 round trips](ONE_MORE.md).
+
 [First plan](SECOND_DIAL_PLAN.md) · [Closing issue plan](CLOSING_ISSUE_PLAN.md) · [First archive](second_dial.json.gz) · [Closing issues](closing_issue.json.gz) · [Three preparations](relay_dial.json.gz) · [Exact replay](second_dial.py)
 
 ## How to record a negative answer

@@ -32,6 +32,7 @@ CLOCKS = HERE / "openwave/anchor_test/full_opening/exits/rhythm/clocks"
         HERE / "openRSI/thermal/shells/reciprocal_sectors.py",
         HERE / "openRSI/thermal/shells/five_rings.py",
         HERE / "openRSI/thermal/shells/second_dial.py",
+        HERE / "openRSI/thermal/shells/one_more.py",
         HERE / "openRSI/thermal/shells/three_stations.py",
         HERE / "openRSI/thermal/shells/equal_stops.py",
         HERE / "openRSI/thermal/shells/sector_pairs.py",

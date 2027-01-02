@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**What does the first payer tell the observer?** On [seven new receipt stops](thermal/shells/ONE_MORE.md) the sector and a return comparison defeat a common clock reset. Resetting by first payer instead fits all the joint readings in minimum dimension 43 for constant duration per through payment.
+
 **Can a local sector test determine fringe contrast (PC-015017)?** At 6118 [two stops at the same credit](thermal/shells/FIVE_RINGS.md) separate candidate clocks. [A private change at 6369](thermal/shells/SECOND_DIAL.md) changes 13 answers on identical prior local records. Inferring two zero contrasts requires that the clock alone answer the prepared instrument at the echo dates. The fringe measurement remains open.
 
 **Can a second transition protect the clock comparison (PC-015017)?** With [four simultaneous probes](thermal/shells/TRACE_CLOCK.md) the phase survives arbitrary common mixing of two excited levels with a fixed trace. Three binary detections can give identical results for opposite phases. An uncontrolled scalar shift still imitates a gravitational delay.

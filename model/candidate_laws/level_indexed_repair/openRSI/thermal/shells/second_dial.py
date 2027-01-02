@@ -86,10 +86,12 @@ def replay_closed(links, start, p, cut, v, extra, rev, withhold=False):
         sides[u] = (d + 1) % 3
         return links[u][d]
 
+    funded = False
     for u, w in zip(p[:cut], p[1 : cut + 1], strict=True):
         assert issue(u) == w
         receive(w, u)
-        if u == B:
+        if u == B and not funded:
+            funded = True
             for _ in range(extra):
                 assert issue(u) not in links
 

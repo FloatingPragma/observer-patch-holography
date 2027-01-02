@@ -770,6 +770,7 @@ def run():
         "../openRSI/thermal/shells/reciprocal_sectors.py",
         "../openRSI/thermal/shells/five_rings.py",
         "../openRSI/thermal/shells/second_dial.py",
+        "../openRSI/thermal/shells/one_more.py",
         "../openRSI/thermal/shells/three_stations.py",
         "../openRSI/thermal/shells/equal_stops.py",
         "../openRSI/thermal/shells/sector_pairs.py",
