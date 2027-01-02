@@ -56,7 +56,7 @@ def closure(chart, roles, pages, k):
     return money, need
 
 
-def acquire(close=False, late=False):
+def acquire(close=False, late=False, continuation=None):
     from copy import deepcopy
     from dataclasses import replace
     import ctypes
@@ -188,6 +188,11 @@ def acquire(close=False, late=False):
                         t = pay(bank, nodes[q])
                         tickets.append(list(map(int, t)) if t else None)
                     emitted.append(tickets)
+                if continuation is not None:
+                    assert late and not close
+                    result = continuation(bank, nodes, chart, roles, rev, sale, pages)
+                    rows.append([level, rev, priority, plan, result, emitted])
+                    continue
                 trials = []
                 for k in range(9, 13) if late else range(5, 10 if level == 202 else 7):
                     code = 3 + chart[u][1].index(p)

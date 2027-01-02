@@ -40,6 +40,6 @@ The processing patches keep their collars of 28 and 32. Vary only the radius of 
 * **Radius 26.** The predicted recovery occurs. All 16 delayed trials match the final price too. Extending the prepared region supplies additional initial activity. No grant is added during free evolution.
 * **Radius 23.** We predicted an earlier breakdown at $P_{11}$. This fails. The prices are the same as for 25 throughout these comparisons.
 
-Thus the earlier phase pattern alone cannot certify the remaining work at the next stop. A single observer clock and local work comparison fit these measurements over a bounded window. There is no independent timing in seconds or universal assignment of a particle's energy here.
+Thus the earlier phase pattern alone cannot certify the remaining work at the next stop. [Moving one grant at V](ADVANCE_PRICE.md) tests why D needs that extra grant while keeping U's record unchanged through the stop. A single observer clock and local work comparison fit these measurements over a bounded window. There is no independent timing in seconds or universal assignment of a particle's energy here.
 
 Run `python3 -IBS late_capture.py` here, or `python3 -IB late_capture.py --repeat` for the native repetitions.
