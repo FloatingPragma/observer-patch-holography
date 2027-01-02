@@ -1,0 +1,11 @@
+# Can 10 tell 3 which interval to use?
+
+**2a and 2b · OW-26 and OW-27 · prediction before native follow-up.** Use [both further grants](TRANSFER_PLAN.md) in opening 1486. At clearance after purchase 104, 3 has the same signed history on both. Its neighbour 10 can distinguish them. Each full turn of 23 sends one payment each to 40 and 10. At 10 retain whether the block total from 23 exceeds $147\times104$. It should give yes on the first, no on the second. This reads only 10's own receipts.
+
+Give 10 an additional **39 units**. On yes admit all 39 at once. On no admit one, then 38 at the first service boundary after 10's first new issue. The grant controller and the agreed code are supplied apparatus. No extra signal, payload or change to the service. Test both patterns on both books, together with a 38-unit control and a 40-unit follow-up using the same split rule. Start each follow-up at the original settled cut. Keep both priorities and reverse the traversal. Preserve the previous records.
+
+From a reduced replay, at 39 we predict **posting 40 of the new signed book at 3** is a receipt on yes and an issue on no. The same should hold at 40 units. With 38 the two entire new signed books at 3 should coincide. Compare the totals and test every smaller positive budget for this particular code. At equal budget the report should depend only on the admission pattern. Reversing the code should reverse the reading.
+
+After decoding the added report, combine 3's own count from 8 with 10's reported choice (150 or 144 per purchase). Withhold 19 and 40. Require exact agreement with the endpoint counts and the [required squared duration](TRANSFER_PLAN.md), including its ratio of 188/183. This uses a two-setting menu. The report can arrive after the interval whose duration is reconstructed. It cannot set an earlier clock reading.
+
+For any complete turns with no grants at 19 or 40, those two neighbour counts should determine the squared durations at all eight stations if the original stationary comparison extends. The excess over receipts at 3 should be one eighth of grants at 21, plus three eighths at 38, plus all at 23. On the separate [wide test](WIDE_PLAN.md) it should be the full grant to 23. Check the balance identities independently of the timing interpretation.
