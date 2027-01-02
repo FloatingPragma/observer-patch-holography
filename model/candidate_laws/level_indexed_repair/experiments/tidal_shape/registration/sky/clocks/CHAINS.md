@@ -36,6 +36,28 @@ discarding a pair when another at that ending issue was at least as large
 in both entries. The proof needs only the displayed witnesses. No claim
 of optimality or independent forecasting follows from their selection.
 
+## What changes with split funding?
+
+In all 102 unmarked trials, 19 and 40 alternate one receipt and one issue,
+starting with a receipt and ending with an issue. The controller buys six
+times. In the split control each purchase gives 52 units each to 3 and 10.
+In A and B it gives 104 to one of them in the specified order.
+
+For **all 34 split controls**, assigning equal periods to issues at 19 and
+40 works. The reader takes the midpoint of the feasible phase interval
+in each trial and extends the dates strictly to all eight books.
+For **all 68 ordered trials** even separate positive constant periods
+and origins fail, by the [bracket test](README.md).
+Here 40's issues are compared with 19's issues, retaining only
+two-sided brackets. Each trial is tested on its own. No calendar has to
+repeat between trials.
+
+Thus a service driven by arrivals remains a serious alternative. The
+controller can wait between cleared purchases without writing a duration
+in either book. These records cannot give the two end instruments an
+independent energy or elapsed time. The following comparison allows
+irregular issue gaps throughout.
+
 ## Proper time without a shared rate
 
 Use the [autonomous detector assumptions](../../../../../openwave/clock_crossing/ACTION.md)

@@ -24,6 +24,26 @@ CHAINS = {
 }
 
 
+def check_funding(reader, graph, arm):
+    """Compare issue clocks separately within every unmarked preparation."""
+    for u in (19, 40):
+        book = graph.books[u]
+        assert len(book) % 2 == 0
+        assert all((v > 0) == (i % 2 == 0) for i, v in enumerate(book))
+    a, b = (graph.nodes[u][1::2] for u in (19, 40))
+    windows = graph.windows(a)
+    if arm == "null":
+        lo, hi = reader["phase"](a, b, windows)
+        assert lo < hi
+        # Half-integral midpoint of the feasible offset range.
+        dates = {i: 2 * j for j, i in enumerate(a)}
+        dates.update({i: 2 * j + lo + hi for j, i in enumerate(b)})
+        graph.extend(dates)
+    else:
+        enclosed = [windows[i] for i in b if windows[i][0] >= 0 and windows[i][1] < len(a)]
+        assert reader["incompatible"](enclosed)
+
+
 def costs(graph, home, ranges, n):
     """Price in quarters of C. Include the order from and to the outer endpoints."""
     marks = {u: [i for i, v in zip(graph.nodes[u], graph.books[u], strict=True) if v < 0]
@@ -46,17 +66,22 @@ def check():
     data = decompress((CROSS / "words.json.gz").read_bytes())
     assert sha256(data).hexdigest() == DIGEST
     selected = {}
+    seen = set()
     for priority, n, marked, arm, chunks in json.loads(data):
-        if marked or (n, arm) not in CHAINS:
+        if marked:
             continue
         key = priority, n, arm
-        assert key not in selected and len(chunks) == 6
+        assert key not in seen and len(chunks) == 6
+        seen.add(key)
         # Keep distinct collector doors for the detector, pool them only for order.
         raw = ["".join(parts) for parts in zip(*chunks, strict=True)]
         for u in (19, 40):
             labels = [x for x in bytes.fromhex(raw[reader["IDS"].index(u)]) if x < 3]
             assert all(len(set(labels[i:i + 3])) == 3 for i in range(len(labels) - 2))
         graph = reader["Order"](reader["decode"](priority, raw))
+        check_funding(reader, graph, arm)
+        if (n, arm) not in CHAINS:
+            continue
         (a, b), (c, d) = [costs(graph, u, CHAINS[n, arm][u], n) for u in (19, 40)]
         selected[key] = (a, b, c, d)
         assert selected[key] == ((248, 232, 240, 244) if n == 2 else (240, 248, 224, 259))
@@ -64,6 +89,7 @@ def check():
         assert 440 > max(a, d)
         assert (threshold - a) * (threshold - d) < b * c
         assert 100 * b * c > (147 if n == 2 else 153) * (440 - a) * (440 - d)
+    assert seen == set(product((False, True), range(17), ("A", "B", "null")))
     assert set(selected) == {(pr, n, arm) for pr, (n, arm) in product((False, True), CHAINS)}
 
 
