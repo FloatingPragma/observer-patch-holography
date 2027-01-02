@@ -86,6 +86,15 @@ def observe(rev, words):
     n = {u: incoming(books, rev, u).total() for u in D}
     actual = n[19], n[40], n[38], n[38] + n[10], n[21] + n[3]
     assert actual == predicted
+    # Alternative forecasts with the total price known. Check at every site.
+    report = incoming(books, rev, 8)
+    half = 312 + report[19]
+    delta = Q(report[21] - report[3], 2)
+    assert (half + delta, half - delta) == (n[38], n[10])
+    assert 3 * (n[38] + n[10]) == 8 * n[19] + 6 * n[40]
+    for relay, leaf, others in ((8, 19, (21, 3)), (23, 40, (38, 10))):
+        assert n[relay] == 3 * n[leaf]
+        assert all(incoming(books, rev, u)[relay] == n[leaf] for u in others)
     assert [len(books[u]) - 2 * n[u] for u in DONORS] == [x - h, h, y - k, k]
     return [x, y, h, k], actual
 
@@ -161,6 +170,29 @@ def models():
         assert (masses[1] - masses[0]) / (masses[2] - masses[1]) > Q(17, 9)
 
 
+def alternatives():
+    # The sign of M matters to the absolute lapse bound. These calibrations
+    # have different gains but the same three normalized count functions.
+    for sign, radii in (
+        (1, [Q(52, 3), Q(52, 23), Q(364, 81)]),
+        (-1, [Q(144, 23), Q(64, 3), Q(768, 101)]),
+    ):
+        base = 1 - sign
+        seen = []
+        for num in range(-4, 5):
+            z = Q(num, 5)
+            d2 = 1 + sign * z / 2
+            mass = base + sign * z / d2
+            if sign == -1:
+                assert mass > 0 and radii[0] < radii[1]
+            for r, slope in zip(radii, (Q(5, 13), -Q(5, 13), Q(5, 91)), strict=True):
+                f2 = 1 - 2 * mass / r
+                assert f2 > 0 and d2 * f2 == (1 - 2 * base / r) * (1 + slope * z)
+                seen.append(f2)
+        if sign == 1:
+            assert min(seen) == Q(45, 91) > Q(81, 289)
+
+
 def check():
     old = R["read"](
         HERE.parent / "pulses/records.json.gz",
@@ -176,6 +208,8 @@ def check():
         == [[rev, 0, 0, cmd, 113, 118] for rev, cmd in product((False, True), (0, 1))]
     )
     total = 0
+    tapes = set()
+    totals = set()
     for original, (key, *rows) in zip(old, new, strict=True):
         rev, cmd = key[0], key[3]
         data = {}
@@ -185,6 +219,7 @@ def check():
             assert labels == [x, 1040 - x, 0, 0] and list(S["START"][cmd]) == hands
             assert data.setdefault((x, 0, 0), readings) == readings
         assert [r[0] for r in rows] == list(exposures())
+        assert all(a[2] == b[2] for a, b in zip(rows[::2], rows[1::2], strict=True))
         # Infer the starting lane separately for each preparation.
         lanes = {False, True}
         for params, hands, words in rows:
@@ -197,6 +232,8 @@ def check():
             labels, readings = observe(rev, words)
             assert labels == params[:4]
             x, y, h, k = labels
+            tapes.add(tuple(words))
+            totals.add(tuple(R["counts"](words)))
             assert data.setdefault((x, h, k), readings) == readings
             total += 1
         # Independent columns 19 and 40. The formula verified in observe
@@ -211,6 +248,8 @@ def check():
         print("priority, command, compatible starting lane", rev, cmd, sorted(lanes))
     print("fresh cases", total)
     assert total == 192
+    assert (len(tapes), len(totals)) == (96, 24)
+    alternatives()
     for name, matrix in [
         ("fixed receipt", minor(data, [(v, 0, 0) for v in (104, 520, 936)], 2)),
         ("shifted individual", minor(data, control, last=2)),

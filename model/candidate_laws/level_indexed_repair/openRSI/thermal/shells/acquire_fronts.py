@@ -14,7 +14,8 @@ SKY = LAW / "experiments/tidal_shape/registration/sky"
 KEYS = [(pr, 0, 0, c, 113, 118) for pr in (False, True) for c in (0, 1)]
 
 
-def capture():
+def capture(panel_name="fronts"):
+    keys = [k for k in KEYS if panel_name == "fronts" or k[3] == 1]
     for name, digest in PLAN["sha256"].items():
         assert sha256((LAW / name).read_bytes()).hexdigest() == digest, name
     lib = run_path(str(SKY / "drives.py"))
@@ -65,9 +66,15 @@ def capture():
             assert not trial.remaining
             return record
 
-        records = [exchange(3, x, 10, 1040 - x, 3) for x in range(0, 1041, 104)]
-        if key[3] == 1:
-            records.extend(exchange(21, 936, b, 104, 1) for b in (10, 38))
+        if panel_name in ("both", "two"):
+            n = 3120 if panel_name == "both" else 1820
+            records = [exchange(a, n, b, n, 1) for a in (3, 21) for b in (10, 38)]
+            if panel_name == "two":
+                records.append(exchange(3, n, 10, 780, 1))
+        else:
+            records = [exchange(3, x, 10, 1040 - x, 3) for x in range(0, 1041, 104)]
+            if key[3] == 1:
+                records.extend(exchange(21, 936, b, 104, 1) for b in (10, 38))
         if reverse:
             assert records == results[key]
         else:
@@ -75,19 +82,23 @@ def capture():
             print(key, "captured", flush=True)
 
     for row in lib["T"]["acquire"](
-        jobs=KEYS, orders=panel["orders"], stop_at=panel["stop"], after=inspect
+        jobs=keys, orders=panel["orders"], stop_at=panel["stop"], after=inspect
     ):
         assert row == saved[tuple(row[:6])][0]
-    return [[key, *results[key]] for key in KEYS]
+    return [[key, *results[key]] for key in keys]
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+    args = sys.argv[1:]
+    name = "fronts"
+    if args and args[0] in ("--both", "--two"):
+        name = args.pop(0)[2:]
+    if not __debug__ or args not in ([], ["--record"]):
         raise SystemExit("Use assertions. --record creates an absent file only.")
-    raw = json.dumps(capture(), separators=(",", ":")).encode()
+    raw = json.dumps(capture(name), separators=(",", ":")).encode()
     print(len(raw), sha256(raw).hexdigest(), flush=True)
-    target = HERE / "fronts.json.gz"
-    if sys.argv[1:]:
+    target = HERE / (name + ".json.gz")
+    if args:
         with target.open("xb") as f:
             f.write(compress(raw, mtime=0))
     assert decompress(target.read_bytes()) == raw
