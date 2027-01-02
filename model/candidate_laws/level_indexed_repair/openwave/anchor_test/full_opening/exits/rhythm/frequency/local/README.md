@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-03 and OW-30.** On complete Level 0 opening 1744, observer 32 can join an ongoing signal, identify either source or both, and predict when 18 will see its next pulse. The same reading predicts the price of a later job. Observer 25 can make the prediction with every incoming clock report covered. These are local readings of a prepared, finitely funded rhythm. Its identification with a particle at rest remains open.
 
-[Fixed test](#what-does-a-local-intervention-change) · [Delayed sources](#how-does-32-find-a-signal-that-the-order-test-misses) · [Proof of repetition](#how-long-does-it-last) · [Acquisition](acquire.py) · [Replay](read.py) · [Six receipts and the covered reports](start.py)
+[Source controls](transfer/README.md) · [Change the price after the last pulse](transfer/BALANCE.md) · [Fixed test](#what-does-a-local-intervention-change) · [Delayed sources](#how-does-32-find-a-signal-that-the-order-test-misses) · [Proof of repetition](#how-long-does-it-last) · [Acquisition](acquire.py) · [Replay](read.py) · [Six receipts and the covered reports](start.py)
 
 ## Reading without the launch date
 
