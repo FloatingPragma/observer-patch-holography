@@ -8,6 +8,8 @@
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 
+**Can those reports reach 226 and 389 without spoiling the trip?** [Three fixed reporters](next_trip/POST.md) deliver two bits by receipts six and seven. With the previous interior description these suffice on all 640 settings. [Four full turns](next_trip/BOUNDS.md) cover even the wider orders of service. Withholding one payment at 707 changes six of 44 answers.
+
 **Who needs to report before the next trip?** [A choice of listeners on opening 1522](next_trip/README.md) gives exactly 606 distinguishable descriptions for the depth-eight history and the next trip at 226 and 389. Of 640 preparations, 596 need no extra report. In the other 44 a single positive receipt report suffices.
 
 **When is the first tick most likely (PC-005056)?** For d states and use N, the [exact optimum](first_tick/peak/README.md) is known through twice d. Beyond that the peak is strictly below one quarter. The [full 100-bit records at 19](first_tick/peak/RECORDS.md) satisfy the conjectured comparison strictly for every memory size through 18. These results extend the [earlier submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/19571).

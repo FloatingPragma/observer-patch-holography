@@ -63,6 +63,12 @@ def main():
     run("clock/returns/other5.py")
     run("clock/returns/packets.py")
     run("next_trip/reports.py")
+    run("next_trip/post.py")
+    run("next_trip/bounds.py")
+    run("next_trip/delivery.py")
+    if not args.offline:
+        run("next_trip/mail.py")
+        run("next_trip/mail.py", "--short")
     if not args.offline:
         run("first_tick/direct.py")
         run("phase_marks/sponsors.py", "--journals")

@@ -7,3 +7,9 @@ from runpy import run_path
 def test_adaptive_trip_reports():
     read = Path(__file__).resolve().parent / "openRSI/next_trip/reports.py"
     assert run_path(str(read))["check"]()["hit"] == 44
+
+
+def test_reporting_purchases():
+    here = Path(__file__).resolve().parent / "openRSI/next_trip"
+    for name in ("post.py", "bounds.py", "delivery.py"):
+        run_path(str(here / name), run_name="__main__")
