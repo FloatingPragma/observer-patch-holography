@@ -1,0 +1,9 @@
+# Forecast for the first exit experiment
+
+**2a and 2b · OW-26 and OW-27.** Does a count made by the workers select the same sign for the source as a grant list? Use the [1477 purchase](WORK_LOAD.md) and the three radius 13 disks in [the exterior assay](THIRD_GRANT.md). Compare with first contact outside each disk on separate copies. No pull or lensing data enter.
+
+* After low clears, 1739 and 1574 should send one extra unit to 1350 in 21 and 50 receipts respectively, without leaving any disk. A private unit at either 1350 or 1852 pays nothing at this stage. Compare with buying in one batch where available.
+* For each of those four launch stations take 256 fresh one-unit trials per disk. Start the first with low's final door positions, then carry only the paid door advances from trial to trial. Begin each copy with every worker full except for one empty layer immediately outside the disk. Count all receipts including the first one in that layer. Compare means for the disk at 1116 minus the one at 1580. Predict negative for 1739 and positive for 1350, negative for 1852, no finite sign call for 1574. Repeat both priorities and both traversals. No retuning after a miss.
+* A contact calculation before acquisition predicts limiting differences near −35.20, 0, +12.87 and −12.87 for 1739, 1574, 1350 and 1852. A second convention requires equal prices at equal contact radii, including the outer layer. Its differences should be −36, 0, +12 and −12. Check which convention is required by a boundary that stops paying. Test whether one common factor could explain both the odd and even contrasts.
+
+The contact graph informed the predictions. These are prospective checks of native records on supplied apparatus, with no statistical independence claim. The counts combine local receipts. They do not measure anyone's elapsed time.
