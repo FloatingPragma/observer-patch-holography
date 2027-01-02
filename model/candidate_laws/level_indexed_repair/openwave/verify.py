@@ -41,6 +41,7 @@ def run():
         "anchor_test/full_opening/exits/rhythm/second_choice/dimensions.py",
         "anchor_test/full_opening/exits/rhythm/second_choice/three_clocks.py",
         "anchor_test/full_opening/exits/rhythm/second_choice/relay.py",
+        "anchor_test/full_opening/exits/lattice/spatial_test/meter_transfer.py",
         "anchor_test/full_opening/exits/lattice/spatial_test/price.py",
         "anchor_test/full_opening/exits/lattice/spatial_test/price_turn.py",
         "anchor_test/full_opening/exits/lattice/spatial_test/silent.py",

@@ -4,6 +4,8 @@
 
 **Can the clock comparison change at fixed cost (OW-03/27)?** [Observer 18](anchor_test/full_opening/exits/rhythm/second_flow/README.md) predicts the counts of 38 workers on repeating blocks. [Moving the same funding](anchor_test/full_opening/exits/rhythm/second_flow/FUEL.md) changes both clock readings between marked payments while preserving every directed total. A separate [loop test](anchor_test/full_opening/exits/lattice/repeat/README.md) shows how a choice of detector can give any of 64 exact frequency fits on six patterns and fail on every transfer.
 
+**Can one local reading predict two later measurements (OW-02/03/30)?** [A test before the pilot](anchor_test/full_opening/exits/lattice/spatial_test/SHORT_METER.md) fixes the rhythm at 11 and the later purchase at 13 and 16 on the same trial. The order distinguishes results that even identical pilot rhythms leave open.
+
 **What can observer 11 buy after taking a reading (OW-02/03)?** [One report](anchor_test/full_opening/exits/lattice/spatial_test/PRICE.md) predicts the final price difference on 856 starts. [A second test](anchor_test/full_opening/exits/lattice/spatial_test/PRICE_TURN.md) resolves ten ambiguities on a larger menu. A proof shows why the later purchase still works on the same copy. [A separate panel](anchor_test/full_opening/exits/lattice/spatial_test/SILENT.md) forecasts seven pilot gaps without observing 11 or its neighbours.
 
 **Can 11 measure an offset with each arrival rate fixed (OW-03/30)?** [One extra unit](anchor_test/full_opening/exits/lattice/spatial_test/PHASE_TURN.md) changes how often both neighbours pay together. The [joint correlations](anchor_test/full_opening/exits/lattice/spatial_test/PILOT_LATTICE.md) reject a positive Euclidean decay spectrum on this clock.
