@@ -174,12 +174,20 @@ def cycle(opening, rev, a, b):
     assert high.words[40] == (bytes((3, 2, 3, 0, 3, 1)) * 6)[: len(high.words[40])]
     assert len(high.words[40]) == len(low.words[40]) + 24
     # Through this cut, a larger grant at either source cannot change the prefix.
-    for x, y in product(range(48, 61), repeat=2):
+    for x, y in product(range(47, 61), repeat=2):
         r = Replay(opening, rev, a, x, b, y).run(head + period)
         for i in (a, b):
             if r.funds[i] == 60:
                 assert r.full[i]
-        forecast(r, word, 4)
+        # At the lower edge some small pairs need the tail of clearance.
+        # With a capped donor, check everything by the original cut.
+        if min(x, y) == 47 and max(x, y) < 60:
+            r.finish()
+        if (a, b, y) == (21, 38, 47):
+            forecast(r, word, 3)
+            assert r.local()[0][13] == 10
+        else:
+            forecast(r, word, 4)
     if (a, b) == (3, 10):
         assert not high.warning(6) and high.local()[0][10] == 10
 

@@ -121,5 +121,6 @@ def test_transfer_gravity_clocks():
         "startup.py",
         "bypass.py",
         "one_station.py",
+        "sweep.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()

@@ -2,11 +2,11 @@
 
 **2a and 2b · OW-26 · bounded Level 202 opening 1486.** No single fixed list of payment quotas can price the mass required by the [square-root clock and static spherical comparison](README.md). This holds for either sign of conversion, any additive zero and even a local price corrected for redshift.
 
-[Signed books](records.json.gz) · [Replay](cost.py) · [Three-worker minimum theorem](../../../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/README.md#minimum-for-every-workload)
+[Signed books](records.json.gz) · [Replay](cost.py)
 
 ## A job the observers already know
 
-Use the 96 joint admissions, zero shift and route, thresholds 113 and 118, treating each command and priority separately. Workers start at clearance with one unspendable unit each. Observers 8 and 23 recover the new funds from their receipts. At fixed placement two workers get X and $1040-X$.
+Use the 96 joint admissions, zero shift and route, thresholds 113 and 118, treating each command and priority separately. All eight workers issue payments in every complete job. The [three-worker minimum theorem](../../../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/README.md#minimum-for-every-workload) is background only. The proof below covers any number of workers, including the separate two-sender control. Workers start at clearance with one unspendable unit each. Observers 8 and 23 recover the new funds from their receipts. At fixed placement two workers get X and $1040-X$.
 
 Fix the number of issues per worker. Keep ordinary doors, allow any affordable order and any extra grants to the workers, and stop at the quotas with leftover credit allowed. Price the **minimum additional grants**. The purchase order is a proposed experiment. The actual books supply the quotas, payments and opening funds.
 

@@ -28,7 +28,20 @@ $$
 
 The [reader](route.py) checks both indices at $i=11,14,\ldots,152$ using no later mark as input. Both intake priorities and all three successive exposures agree. The last launch at 155 has no complete echo in the exposure.
 
+**Why so many hits?** In the [balanced recurrence](WARNING.md), let $h$ and $b$ be the previous and current late-return bits. From launch 5 onward, the formula predicts $k=i+4-h$ and the endpoint marks give $k=i+3+b$. It works exactly when the bit flips. The repeating 0101 pattern at 3 and 10 accounts for the streak.
+
 ## What breaks the rule?
+
+**Placement.** Change the payers in the [3,120 per payer records](both.json.gz). Check the [same 300 launches](BOTH_PLAN.md) from 5 through 902 per priority. The first column follows the marks by any path. The next two require the exact relay sequence above. Both priorities give these counts.
+
+| Payers | Correct by endpoint marks | Correct on fixed route | No exact echo on fixed route |
+|---|---:|---:|---:|
+| 3 and 10 | 300 | 300 | 0 |
+| 3 and 38 | 300 | 300 | 0 |
+| 21 and 10 | 150 | 75 | 75 |
+| 21 and 38 | 0 | 0 | 300 |
+
+At 21 and 38 every endpoint return disagrees with the formula. None completes the specified route with fresh marks on both legs.
 
 * **Same handling.** Probes 2 and 8 have identical signed entries from the beginning of each incoming group through the onward issue, including the matched receipt's position. In route order the complete payer groups are (8), (3,19), (8,10), (3,23), (10) outward and (23), (10,40), (3,23), (10), (3) back at ordinary priority. Reverse each pair at reversed priority. Their durations differ by $3c$ for every positive c. The formula predicts the first return at 6. It arrives at 5.
 * **Funding.** Put $X=104,208,\ldots,936$ at 3 and the rest of 1,040 at 10. The same initial mismatch holds in all 54 comparisons. At $X=312$ the absolute marks at 19 receipts 2, 5, 8, 11 are $(123,126,126,132)$, then the same list plus 180 and plus 360. No clipping enters. Counting consecutive price-5 echoes from launch 5 until any miss or incomplete echo gives respectively **8, 19, 30, 40, 50, 40, 29, 19, 8**. At $X=104$ launch 29 returns at 32 with price 4.

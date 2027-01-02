@@ -6,6 +6,8 @@ On command zero, if neighbouring pure windows AA and BB retain the proposed rate
 
 ## What to compare at 40
 
+Each half buys 520 units, then clears. A and B fund workers 3 and 10 with (52, 468) and (468, 52) respectively. The second history repeats PPQQ. P gives 156 to 3 and 364 to 10. Q gives 316 to 3, 48 to 21 and 156 to 10.
+
 For each half let T run from receipt 1 through the last, counting anew at the [decoded cut](WINDOWS.md#what-was-measured). Use both priorities separately. The [replay](overlap.py) matches directed transfers by ordinal on all eight books. Each table entry gives the first inner interval at 40 and, after m pairs of enclosures, the deepest interval of positive width.
 
 | Command | Half | Last | First inner | m | Deepest |

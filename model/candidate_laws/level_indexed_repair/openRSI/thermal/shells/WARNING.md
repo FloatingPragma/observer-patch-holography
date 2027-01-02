@@ -59,6 +59,8 @@ For $k=1$ the replay enumerates both grants from 48 through 60 independently, th
 
 At 21 and 38, grants 56 and 47 give the first three comparisons but mark 13 reaches 19 on 15 instead of 14. Adding $40(k-1)$ to both gives a failure at $j=12k+1$ with the smaller grant exactly one below the bound. In the native example with **216 and 207**, the twentieth mark, 61, reaches 19 on 63 instead of 62. A placement known in advance can have a different threshold.
 
+**Which side matters?** With both grants at least $40k+7$, failure occurs exactly at 21 and 38 with the right grant $Y=40k+7$, including a tie. At the base the replay also checks every pair with minimum 47 and maximum through 60, in both orders and priorities. It runs to clearance below 60. With a donor at 60 the original cut already decides the result and that donor remains saturated. In every failing case 19 still reads mark 10 on receipt 14. The same block removal gives the general case.
+
 ## Two readings without identifying a payer
 
 For equal purchases of at least 40 per donor in the proved family, allow 23 to see only the signs of its entries. Read entry 8. If it is an issue, read 26. If it is a receipt, read 32.
@@ -102,6 +104,8 @@ A_{j+1+b}=B_j+d,\qquad B_{j+3}=A_{j+1}+e
 ```
 
 whenever all these receipts exist. Thus $B_{j+3}-B_j=d+e$ on an early return and is strictly smaller on a late one. For $m\ge3$ the first four complete gaps already have four distinct sets of maxima. Positive changes of units preserve these sets. Since 40's entire book is the same, a deterministic choice of dates from that book needs at least four different extra reports, or two bits in a fixed length code.
+
+This requirement assumes **exactly constant delays, strictly increasing dates and no other information at 40**. At 19 the first two advances for $j=4,7$ already reveal the placement by receipt 9. The four pairs of early and late returns are distinct. Observer 19 needs no extra report to read them.
 
 **Predicting a date before reading that receipt's mail.** Compare 3 and 10 against 21 and 38. The first different carried mark at 19 is at receipt 8. It cannot influence 40 along the matched payments until 40[10], the first receipt whose past includes 19[8]. If 40 commits dates using only its earlier signed entries, marks and copies of those two fields from 19 along the same paths, its dates at 4, 7 and 10 must agree between runs. This assumes a fixed reporting convention, with no information in waiting, routing or omissions. In both runs the gap from 4 to 7 fixes the delay sum. From 7 to 10 one run needs equality and the other strict inequality. Even unrestricted copies of the available prefixes from 19 cannot resolve this in advance.
 

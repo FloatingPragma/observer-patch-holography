@@ -47,6 +47,13 @@ def compare(w, rev, a, control):
         assert early == (False, True, False) and Y > X
         assert (P, S, Y) == (Q(13, 18), Q(55, 72), Q(65, 86) if rev else Q(33, 43))
     assert (P > S) == (X > Y) and P != X and S != Y
+    residual = arrived[1] - (1 - X) * arrived[0] - X * arrived[2]
+    assert residual == (-2 if a == 3 else Q(1 if rev else 3, 2))
+    assert abs(residual) >= Q(1, 2)
+    if rev and a == 21:
+        # An error of a quarter of an entry suffices to reach equality.
+        adjusted = [t + Q(sign, 4) for t, sign in zip(arrived, (1, -1, 1), strict=True)]
+        assert fraction(adjusted) == X
     # Relative delay spread forced by the issue and receipt clocks.
     assert abs(P - X) == Q(1, 36)
     assert received[2] - received[0] == issued[2] - issued[0] == 72

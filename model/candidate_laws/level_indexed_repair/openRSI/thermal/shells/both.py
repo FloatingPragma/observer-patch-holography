@@ -1,6 +1,7 @@
 """Predict exact carried marks, check causal priority and reconstruct both dates."""
 
 from collections import Counter
+from fractions import Fraction
 from itertools import pairwise, product
 from pathlib import Path
 from runpy import run_path
@@ -68,9 +69,15 @@ def registered(f, placement):
     assert (len(a), a[2], b[1]) == (311, first, 12)
     assert Counter(a[i] for i in range(5, 903, 3)) == sample
     assert Counter(v for i, v in b.items() if i != 1) == Counter({12: returns})
+    # The later first arrivals at 19 are not sent back as exact marks.
+    assert set(b) == {
+        j for j, i in increases(f[0]).items() if i == j + 1 and j + 3 <= len(f[1])
+    }
+    if placement == (3, 10):
+        assert increases(f[0])[4] == 5 and increases(f[0])[7] == 9
+        assert (a[5], b[4]) == (15, 12)
     if placement in ((3, 10), (21, 38)):
-        # A matched spacing at repeated phase. Both station gains cancel
-        # from the contrast between the two trials.
+        # Matched launch and arrival spacings determine the gain in each trial.
         assert increases(f[1])[5] == 7 and increases(f[1])[11] == 13
         assert 3 * 6 + f[0][10] - f[0][4] == 6 + 3 * (f[1][12] - f[1][6]) == 24
     print(
@@ -83,25 +90,36 @@ def registered(f, placement):
     )
 
 
-def dates(f, word, total):
+def dates(f, word, total, vary=None):
     # Date 40[1], 19[1] at zero on their respective books.
     n = len(f[0])
+    s = Fraction(1, 1000)
     b = {1: 0}
     a = {1: 0}
     for t, j in enumerate(range(1, n, 3)):
         late = 0 if t == 0 else int(word[(t - 1) % 4])
+        assert int(f[0][j] != j) == late  # 19 knows it at receipt j+1.
         b[j + 1], b[j + 2] = b[j] + 1, b[j] + 2
-        b[j + 3] = b[j] + total - late
-        a[j + 1] = b[j + 3] - total // 2
-        a[j + 2], a[j + 3] = a[j + 1] + 1, a[j + 1] + 2
+        if vary is None:
+            b[j + 3] = b[j] + total - late
+            a[j + 1] = b[j + 3] - total // 2
+            a[j + 2], a[j + 3] = a[j + 1] + 1, a[j + 1] + 2
+        else:
+            assert total == 4 and vary in ("U", "V")
+            b[j + 3] = b[j] + 4
+            a[j + 1] = b[j] + 2 - (s * late if vary == "U" else 0)
+            a[j + 2], a[j + 3] = a[j + 1] + s, a[j + 1] + 1
     # The last blocks extrapolate beyond the cut. Test actual receipts only.
-    for row, x, y, delay in (
-        (f[0], a, b, total - total // 2),
-        (f[1], b, a, total // 2),
+    for row, x, y, delay, direction in (
+        (f[0], a, b, total - total // 2, "V"),
+        (f[1], b, a, total // 2, "U"),
     ):
         assert all(x[i] < x[i + 1] for i in range(1, n))
         assert all(y[k] < x[i] for i, k in enumerate(row, 1) if k > 0)
-        assert {x[i] - y[k] for k, i in increases(row).items()} == {delay}
+        expected = {delay}
+        if direction == vary and "1" in word:
+            expected.add(delay + s)
+        assert {x[i] - y[k] for k, i in increases(row).items()} == expected
     assert b[3] - b[2] == 1
     gaps = [b[j + 3] - b[j] for j in range(4, n - 2, 3)]
     assert max(gaps) == total
@@ -196,16 +214,61 @@ def panel(amount):
             assert set(at19) == {1, *js} and set(at40) == {j - 2 for j in js}
             if amount == 3120:
                 registered(f, (u, v))
-            signatures = {dates(f, word, d) for d in (4, 5, 8)}
+            signatures = {dates(f, word, d) for d in (Fraction(7, 2), 4, 5, 8)}
+            for direction in ("U", "V"):
+                dates(f, word, 4, direction)
             assert len(signatures) == 1
             fingerprints[u, v] = word, signatures.pop()
         assert len({s for _, s in fingerprints.values()}) == 4
         print(amount, "reverse priority", key[0], "per balanced run", amount // 10 - 1)
 
+    for t, expected in enumerate((4, 1)):
+        readings = [
+            [(words[7 * t], tuple(raw[t])) for _, _, (words, raw) in group[1:5]]
+            for group in data
+        ]
+        assert readings[0] == readings[1] and len(set(readings[0])) == expected
+    return data
+
+
+def prefix(long, short):
+    # Stop immediately before either donor first spends fewer than three.
+    w = run_path(str(HERE / "warning.py"))
+    openings = F["R"]["read"](HERE / "warning.json.gz", w["DIGEST"])
+    fixed = 0
+    for (key, opening, *_), (k1, *larger), (k2, *smaller) in zip(
+        openings, long, short, strict=True
+    ):
+        assert key == k1 == k2
+        for (grant, start, (words, raw)), (_, _, (more, marks)) in zip(
+            smaller[:4], larger, strict=True
+        ):
+            u, x, v, y = grant
+            run = w["Replay"](opening, key[0], u, x, v, y)
+            for _ in range(3000):
+                if any(run.sides[h] == run.lane and run.stock[h] < 3 for h in (u, v)):
+                    break
+                run.step()
+            else:
+                raise AssertionError("No small payment")
+            paid, before = run.report()
+            assert all(a.startswith(b) for a, b in zip(words, paid, strict=True))
+            for t in (0, 1):
+                assert more[7 * t].startswith(words[7 * t])
+                assert marks[t][: len(raw[t])] == raw[t]
+                assert raw[t][: len(before[t])] == before[t]
+            a, b = map(increases, F["clip"](before, start))
+            done = [j for j in range(4, 545, 3) if j in a and j - 2 in b]
+            assert done == list(
+                range(4, 544 if (u, v) in ((3, 38), (21, 10)) else 545, 3)
+            )
+            fixed += len(done)
+    assert fixed == 1444
+    print("Pairs before either donor first pays fewer than three", fixed)
+
 
 def check():
-    for amount in PANELS:
-        panel(amount)
+    prefix(panel(3120), panel(1820))
 
 
 if __name__ == "__main__":

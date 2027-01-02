@@ -104,7 +104,47 @@ def fit(series):
     return Q(b[2] - a[2], a[3] - b[3])
 
 
+def placements():
+    # Follow both endpoint marks regardless of path, then require the fixed
+    # relay sequence. An absent exact echo is distinct from a wrong date.
+    both = run_path(str(HERE / "both.py"))
+    name, digest = both["PANELS"][3120]
+    data = F["R"]["read"](HERE / (name + ".json.gz"), digest)
+    assert [k for k, *_ in data] == [[p, 0, 0, 1, 113, 118] for p in (False, True)]
+    expected = {
+        (3, 10): (300, 300, 0),
+        (3, 38): (300, 300, 0),
+        (21, 10): (150, 75, 75),
+        (21, 38): (0, 0, 300),
+    }
+    for key, *rows in data:
+        assert [r[0] for r in rows] == [[a, 3120, b, 3120] for a, b in expected]
+        for (a, _, b, _), start, (words, raw) in rows:
+            f = F["clip"](raw, start)
+            at19, at40 = map(both["increases"], f)
+            fixed = trace(words, raw, start, key[0])
+            right = on_path = absent = 0
+            for i in range(5, 903, 3):
+                j = at40[i]
+                k = at19[j]
+                assert j == i + 2
+                prediction = forecast(i, raw[0][i - 1], start[1])
+                previous = at19[j - 3] - (j - 2)
+                current = k - (j + 1)
+                assert previous in (0, 1) and current in (0, 1)
+                assert prediction[1] == i + 4 - previous
+                hit = prediction == (j, k)
+                right += hit
+                if fixed[i] is None:
+                    absent += 1
+                else:
+                    assert fixed[i][:2] == (j, k)
+                    on_path += hit
+            assert (right, on_path, absent) == expected[a, b]
+
+
 def check():
+    placements()
     rows = F["read"]()
     key, *trials = rows[1]
     assert not key[0] and key[3] == 1

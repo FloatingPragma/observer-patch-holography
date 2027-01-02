@@ -529,6 +529,7 @@ def run():
         "../openRSI/thermal/shells/startup.py",
         "../openRSI/thermal/shells/bypass.py",
         "../openRSI/thermal/shells/one_station.py",
+        "../openRSI/thermal/shells/sweep.py",
         "../openRSI/thermal/shells/cost.py",
         "../openRSI/thermal/shells/route.py",
         "../openRSI/thermal/shells/overlap.py",

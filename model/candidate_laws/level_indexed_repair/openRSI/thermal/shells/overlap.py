@@ -64,8 +64,17 @@ def check():
             route = routes[0]
             assert len(pool) == 2 and route == [0, 0, 1, 1] * periods
             case = CASES[fixed, cmd]
+            purchases = (
+                ({3: 156, 10: 364}, {3: 316, 21: 48, 10: 156})
+                if fixed
+                else ({3: 52, 10: 468}, {3: 468, 10: 52})
+            )
             counts = []
             for letter, (words, _) in enumerate(pool):
+                # Each book returns to its opening balance at clearance.
+                for u, word in zip(W["D"], words, strict=True):
+                    net = sum(1 if k < 3 else -1 for k in bytes.fromhex(word))
+                    assert net == purchases[letter].get(u, 0)
                 ends, intervals = enclosures(words, rev)
                 assert intervals == case[letter]
                 counts.append(ends)

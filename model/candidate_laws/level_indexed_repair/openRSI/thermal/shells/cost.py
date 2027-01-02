@@ -94,6 +94,7 @@ def check():
             f = Counter({3: x - h, 21: h, 10: y - k, 38: k})
             w = T["decode"](key, raw)
             issues = {u: [-v for v in word if v < 0] for u, word in w.items()}
+            assert len(issues) == 8 and all(issues.values())
             for u in w:
                 paid_by = Counter(v for v in w[u] if v > 0)
                 assert all(paid_by[v] == issues[v].count(u) for v in w)

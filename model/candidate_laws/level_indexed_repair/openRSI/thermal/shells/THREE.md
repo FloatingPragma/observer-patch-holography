@@ -34,6 +34,8 @@ If each direction separately preserves intervals up to a constant gain, then $r(
 
 All twelve cases reproduce the forecast at 23 and the sign at 10. The six timing comparisons per placement repeat a common pattern. They are deterministic checks, with no estimate of independent statistical significance. **Neither equality holds.** For instance, write $P_i=aX_i+d_i$ for any positive a. The middle delay minus the interpolation of the other two at fraction $r(X)$ equals $(P_3-P_1)(r(P)-r(X))$. Thus the spread of the delays must be at least $72/36=2$ entries at 23. This allows handling or a poor choice of clock.
 
+**Resolution.** Keep X's counted fraction exact. The middle arrival at 10 differs from the three-quarter interpolation of its neighbours by −2 entries in A, +1.5 in ordinary B and +0.5 in reversed B. If each of the three dates at 10 can move by at most $u$ entries, this residual can change by $2u$. All signs survive $u<1/4$. At a quarter, moving both endpoints later and the middle earlier gives equality in reversed B. Exact entry numbers carry no independent guarantee of this time resolution.
+
 The short control (40,240) gives after, after, before in B as predicted, under both priorities. There was no sign forecast for the short runs. Their counted $r(Y)$ actually lies above 3/4 in A and below it in B. Even A's alternating order at 23 did not suffice to force a sign at 10 on these clocks.
 
 ## A second test using only common pulses at the ends
