@@ -274,6 +274,11 @@ def test_clock_comparison_on_reordered_grants():
     run_path(str(base / "read.py"))["check"]()
 
 
+def test_costs_of_two_enclosed_issue_chains():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky/clocks"
+    run_path(str(base / "chains.py"))["check"]()
+
+
 def test_clock_comparison_controls():
     import pytest
 

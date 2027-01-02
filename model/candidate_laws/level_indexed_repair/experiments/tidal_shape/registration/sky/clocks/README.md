@@ -17,6 +17,9 @@ $\bar E_8 P/\hbar\ge4\pi/3$ under the [motion and detector hypotheses](ENERGY.md
 There is a [separate bound on durations at seven sites](DURATION.md)
 that requires no clock at those sites.
 
+On the separate [six-purchase archive](CHAINS.md), a causal chain test removes
+the need for a static comparison if both observers maximize proper time.
+
 ## 1 · Preparation and replay
 
 Use the [two-sponsor preparation](../../../reply_area/three/echo/ring/pitch/transfer/list/click/arms/twins/exchange/three_probes.py)
