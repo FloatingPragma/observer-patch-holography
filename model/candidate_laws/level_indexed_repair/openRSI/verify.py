@@ -45,6 +45,8 @@ def main():
     run("community/injections/spare.py")
     run("first_tick/check.py")
     run("first_tick/sharp.py")
+    run("first_tick/peak/check.py")
+    run("first_tick/peak/records.py")
     run("first_tick/device.py")
     run("first_tick/arrival.py")
     run("first_tick/driven.py")
@@ -53,6 +55,7 @@ def main():
     run("phase_marks/coherent.py")
     run("clock/returns/collapse.py")
     run("clock/returns/tail_meter.py")
+    run("clock/returns/bracket.py")
     run("clock/returns/radar.py")
     run("next_trip/reports.py")
     if not args.offline:
