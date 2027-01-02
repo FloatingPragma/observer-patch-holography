@@ -77,6 +77,7 @@ def main():
     run("clock/returns/three_rates.py")
     run("clock/returns/receiver.py")
     run("clock/returns/sweep.py")
+    run("clock/returns/apex.py")
     run("clock/returns/match5.py")
     run("clock/returns/other5.py")
     run("clock/returns/packets.py")

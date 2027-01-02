@@ -8,6 +8,8 @@
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 
+**When must a probe come back to 19?** A [normal launch](clock/returns/APEX.md) turns a partial field measurement into a return deadline on one clock. In a static comparison two angles at different speeds can also predict a clock ratio. All the surveyed planar links together can miss this response.
+
 **What does the bill at Y tell U about the energy of a quantum clock?** [Five binary readings](phase_marks/ENERGY.md) on two directly probed openings exclude a common one-grant mean energy under passive sampling at a common S fraction. The bound allows arbitrary harmonics. A payer-dependent detector fits both words at the old price.
 
 **Which clocks must vary, and what would light from 19 tell 8?** On 124 preparations [three receipt lists](clock/returns/THREE_RATES.md) can be regular two at a time. The interval from 60 to 61 at 8 would put a number on the joint failure. On [six directed links](clock/returns/RECEIVER.md) across all 992 settings, compare first light with registration. A [frequency sweep](clock/returns/SWEEP.md) can test the integrated source even with varying registration waits. The physical readings remain to be taken.

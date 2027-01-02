@@ -92,3 +92,7 @@ def test_frequency_samples_and_direct_range():
 
 def test_one_grant_energy():
     run_path(str(HERE / "energy.py"))["check"]()
+
+
+def test_normal_source_return_and_angles():
+    run_path(str(HERE.parent / "clock/returns/apex.py"))["check"]()

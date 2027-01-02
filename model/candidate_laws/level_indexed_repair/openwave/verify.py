@@ -70,6 +70,7 @@ def run():
         "../openRSI/clock/returns/three_rates.py",
         "../openRSI/clock/returns/receiver.py",
         "../openRSI/clock/returns/sweep.py",
+        "../openRSI/clock/returns/apex.py",
         "../openRSI/clock/returns/match5.py",
         "../openRSI/clock/returns/other5.py",
         "../openRSI/clock/returns/packets.py",
