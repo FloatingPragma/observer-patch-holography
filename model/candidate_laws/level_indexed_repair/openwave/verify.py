@@ -730,6 +730,7 @@ def run():
         "../openRSI/thermal/shells/prediction.py",
         "../openRSI/thermal/shells/shield.py",
         "../openRSI/thermal/shells/receiver_843.py",
+        "../openRSI/thermal/shells/triad_cycles.py",
         "../openRSI/thermal/shells/brackets.py",
         "../openRSI/thermal/shells/work_transfer.py",
         "../openRSI/thermal/shells/twin_rates.py",
