@@ -2,7 +2,7 @@
 
 **2a · Conditional theorem for [PC-011629](https://openrsi.foundation/openrsi-physics/commons/p/PC-011629/).** Alice and Charlie each choose one of two settings and record a sign. Bob has no setting and reports one of finitely many labels. Assume the complete table admits shared classical randomness, and the two outer signs are independent at every setting pair when Bob is ignored. If an independent coin keeps at most **one third** of Bob's reports, two independent classical sources reproduce every probability, including the failures. Five labels attain this threshold.
 
-This improves the [quarter bound](FLAGS.md#why-a-quarter-always-suffices). It applies to biased outcomes and to quantum preparations whenever their complete tables admit shared classical randomness. The [independent proof by elimination](UNIVERSAL_PAIR.md) gives the same rate and five-label obstruction. Here we use the active constraints at the optimum and give a [solver for rational input](third.py). A [two-report quantum family](TWO_LIMIT.md) proves that even for two independent quantum sources the sharp universal guarantee is one third.
+This improves the [quarter bound](FLAGS.md#why-a-quarter-always-suffices). It applies to biased outcomes and to quantum preparations whenever their complete tables admit shared classical randomness. The [independent proof by elimination](UNIVERSAL_PAIR.md) gives the same rate and five-label obstruction. Here we use the active constraints at the optimum and give a [solver for rational input](third.py). A [two-report quantum family](TWO_LIMIT.md) proves that the guarantee is sharp even for two independent quantum sources whose complete table admits shared randomness before erasure.
 
 ## What is being tested
 

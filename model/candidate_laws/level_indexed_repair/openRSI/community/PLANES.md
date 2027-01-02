@@ -28,6 +28,8 @@ $$
 
 Then $E$ is a convex combination of sign products for any finite Bob list. For instance $p=(1-h)/2$ always gives a positive radius. For an interior point, apply the test after radial normalization and mix the result with independent fair signs. The origin is immediate. The roles of the observers can be reversed.
 
+**A shorter test.** The [one-direction theorem](CHORDS.md#the-test) proves locality whenever $Ch+S\le1$. Include the strong axis if necessary, set it aside and apply the theorem. The remaining polygon lies in a rectangle of width $2Ch$ and height $2S$. Its perimeter is at most $4(Ch+S)$ by bounding each edge by the sum of its absolute coordinate changes and using convexity. Restore the axis and discard any added settings. This covers the sufficient condition above. Indeed $S\le p/2$ gives $1-C+CS\le S^2+S<p$. Hence $C^2h\le1-p<C(1-S)$. The construction below still gives its explicit distribution.
+
 The [community review](https://github.com/OpenRSI-Foundation/physics-commons/issues/16591) highlights the remaining near-axis cases. The listed results include [a sector with $S/C\ge0.173$](https://github.com/OpenRSI-Foundation/physics-commons/issues/16065), [an inner disk](https://github.com/OpenRSI-Foundation/physics-commons/issues/14888), [an earlier arc](https://github.com/OpenRSI-Foundation/physics-commons/issues/14638) and [lists of at most four settings on one side](https://github.com/OpenRSI-Foundation/physics-commons/issues/14906). The bound here allows lengths above four on both sides and reaches the circle at arbitrarily small positive $S/C$. It shrinks with Alice's gap. It leaves the unrestricted conjecture open.
 
 ## Which record must Bob select?

@@ -2,7 +2,9 @@
 
 **2a · Conditional theorem for [PC-011629](https://openrsi.foundation/openrsi-physics/commons/p/PC-011629/).** Alice and Charlie have two binary settings each. Bob has no setting and reports one of two results. An independent coin erases Bob's report on some attempts. Keep all attempts, including failures. Suppose the complete table before erasure can be explained by shared classical randomness.
 
-**One third is the largest success rate that always permits two independent classical sources to reproduce the complete table of two independent quantum sources.** The [general lower bound](THIRD.md) gives the guarantee. Here a family of two-qubit pairs with two reports has exact thresholds tending to $1/3$. For every rate above $1/3$ some member of the family excludes the independent classical explanation. The limiting preparation itself has no rare reports and gives no exclusion.
+**For two independent quantum sources whose complete table is local with shared randomness before erasure, one third is the largest success rate guaranteeing a model with two independent classical sources.** The [general lower bound](THIRD.md) gives the guarantee. Here a family of two-qubit pairs with two reports has exact thresholds tending to $1/3$. For every rate above $1/3$ some member of the family excludes the independent classical explanation. The limiting preparation itself has no rare reports and gives no exclusion.
+
+The qualification is necessary. If a model with independent classical sources fits at any positive rate, condition that model on Bob's success. Bob has no setting. Success therefore reweights the two hidden variables by a function independent of the wing choices. The new joint distribution is a shared random record, and Bob uses his conditional response. For independent erasure of the target, this reproduces exactly its table before erasure. Thus a table already violating shared locality cannot admit the proposed model at any positive rate.
 
 | Pair amplitude ratio $t^2$ | Critical success rate, rounded |
 |---|---:|
@@ -122,7 +124,7 @@ for some $r,s\in[0,1]$. Since $p^2D=A$, the necessary products read
 \eta \ell\le (1-2pr)s .
 ```
 
-**The universal constant.** Add the inequalities. The right side is $1+r(Q-1)-2prs\le Q$. As $u\downarrow0$, $z,h,\ell,Q$ all tend to one. Thus any fixed $\eta>1/3$ fails for sufficiently small positive $u$. The [one-third guarantee](THIRD.md#the-product-bound-on-lists) applies to all members of this family, since the wings are independent when Bob is ignored and the full table is shared-local. This proves sharpness for quantum sources, even for two reports before erasure.
+**The universal constant.** Add the inequalities. The right side is $1+r(Q-1)-2prs\le Q$. As $u\downarrow0$, $z,h,\ell,Q$ all tend to one. Thus any fixed $\eta>1/3$ fails for sufficiently small positive $u$. The [one-third guarantee](THIRD.md#the-product-bound-on-lists) applies to all members of this family, since the wings are independent when Bob is ignored and the full table is shared-local. This proves sharpness for independent quantum sources with a shared-local table before erasure, even for two reports.
 
 ## Exact critical rate at positive amplitude
 

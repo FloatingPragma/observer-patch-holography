@@ -57,6 +57,67 @@ def geometry():
     assert Q(3, 14) > Q(1, 6) and Q(1, 2) > Q(2, 3) ** 2
 
 
+def cost_extension():
+    # Failure of the compressed inverse test in WALSH_SIX.md.
+    x = Q(1, 6)
+    a = Q(251, 200)
+    assert Q(4, 3) * (1 + 4 * x / 9) * (1 + x / 3) * (1 - x) > a
+    # L/k >= (1+x/3)(1-x), where x=1/k; use the worst x.
+    ratio = (1 + x / 3) * (1 - x)
+    assert (1 + 3 * x * x / (4 * ratio)) / (4 * ratio) < Q(3, 10)
+    assert Q(2, 5) * x / (2 * ratio) < Q(1, 25)
+    assert (3 - a) + Q(2, 25) ** 2 / (1 - Q(3, 10)) < 6 * (1 - Q(7072, 10000))
+    assert Q(7072, 10000) ** 2 > Q(1, 2)
+    assert 6 - 2 * a + 4 * Q(3, 25) ** 2 / (1 - 2 * Q(3, 10)) < 6 * Q(61, 100)
+    # With three rows, either of two Walsh columns sees both relative signs.
+    for pair in PAIRS:
+        for rows in combinations(D, 3):
+            for i in rows:
+                assert any(
+                    sum(char(i, t) * char(j, t) for t in pair) == 0 for j in rows
+                )
+    # A and B are the two active triples. Check all choices of the two
+    # failed label tests by positive pivots in rational elimination.
+    triples = list(combinations(D, 3))
+    count = 0
+    for left, right in product(triples, repeat=2):
+        for i, j in product(left, right):
+            terms = [
+                outer(basis(k, v))
+                for k, labels in enumerate((left + (i, i), right + (j, j)))
+                for v in labels
+            ]
+            M = [
+                [sum(p[4 * u + v] for p in terms) - Q(61, 100) * (u == v) for v in D]
+                for u in D
+            ]
+            for k in D:
+                assert M[k][k] > 0
+                for u in range(k + 1, 4):
+                    for v in range(k + 1, 4):
+                        M[u][v] -= M[u][k] * M[k][v] / M[k][k]
+            count += 1
+    assert count == 144
+    # r_6=(18-sqrt(304))/10 and s_6=(sqrt(304)-12)/8.
+    lo, hi = Q(17435595774, 10**9), Q(17435595775, 10**9)
+    assert lo**2 < 304 < hi**2
+    for root in (lo, hi):
+        r = (18 - root) / 10
+        rate = 2 * (1 + r * r) / (3 * (1 + r * r) - 2 * r)
+        visibility = 1 - 4 * r * r / (3 * (1 + r * r))
+        assert Q(".6926460") < rate < Q(".6926461")
+        assert Q(".9957661") < visibility < Q(".9957662")
+        assert Q(".9287665") < 1 - 4 * (1 - (root - 12) / 8) / 18 < Q(".9287666")
+    # A probability point missed by the old family.
+    eta, w = Q(6921, 10000), Q(21, 10000)
+    assert eta - 6 * w > (hi - 12) / 8
+    assert (8 * (eta - 7 * w) + 15) ** 2 < 417
+    r7 = Q(49, 1000)
+    assert (1 - r7 * r7) / (3 * r7 - r7 * r7) < 7
+    assert 2 * r7 * r7 / (3 * (1 + r7 * r7) - 2 * r7) < w
+    print("144 triple comparisons, the six endpoint and the separating score pass.")
+
+
 def rotate(matrix, perm, shift, phase):
     # U has a single nonzero entry in column i, at row perm[i] XOR shift.
     new = [Q(0)] * 16
@@ -75,7 +136,7 @@ def standard_branch(r):
     s = rate
     if r:
         k = (1 - r * r) / (3 * r - r * r)
-        assert k >= 7
+        assert k >= 6
         s -= k * wrong
         assert 2 * s * s + (3 * k / 2 - 3) * s + 1 - k == 0 and 2 * s > Q(4, 3)
         assert (1 - r) / (1 + r) == 1 - 2 * (1 - s) / k
@@ -144,7 +205,8 @@ def twirl(r):
 
 def check():
     geometry()
-    for r in (Q(0), Q(1, 50), Q(1, 24), Q(1, 22)):
+    cost_extension()
+    for r in (Q(0), Q(1, 50), Q(1, 24), Q(1, 22), Q(1, 18)):
         twirl(r)
     # A synthetic design point with all attempts retained.
     trials = 10**6

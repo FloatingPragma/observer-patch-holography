@@ -4,6 +4,8 @@
 
 The [two questions at U](PAIR_ERRORS.md) motivated the pair test. Those questions merely relabel four openings. An encoder allowed to send the opening as a classical message can answer both. Here the two programs use incompatible bases. The device, quantum probabilities and trusted calibration are supplied. There is no photonic run or claim that U implements this device.
 
+**Extension.** The [support calculation](WALSH_SIX.md) extends the sharp inequalities from $\kappa\ge7$ to $\kappa\ge6$, with a probability table separated only by the stronger family. The argument below for the earlier range remains independent.
+
 ## What Alice and Bob compare
 
 Index the four modes by two-bit strings. Use the standard basis and the real Walsh basis with entries $(-1)^{i\cdot j}/2$. Write $P_i,Q_j$ for the projectors. For each fresh trial Alice draws a uniform program and a uniform unordered pair of different labels independently. She prepares the equal **incoherent** mixture of the two projectors in that basis. Only this one system enters the encoder. Neither the pair, its preparation flags nor a separate program signal reaches it. The decoder gets the program, at most three quantum levels, and any classical record the encoder extracts, including its random choices. No entanglement or additional input path bridges the cut.
@@ -21,7 +23,7 @@ $$
 
 This holds for arbitrary input-dependent erasures. At $L=0$, take $\kappa$ to infinity. In particular an ideal four-mode device reporting correctly on 70% of attempts rules out three levels in the exact probability test. A device reporting on 65% can have the same perfect conditional accuracy with three levels.
 
-The [measurement simulation framework][theory] and [the lossless four-label result][prior] provide context. The latter gives a lossless success ceiling of $11/12$. The question here is how selective silence changes the comparison. The [Commons page][pc] also credits general tests by Qian. An experimental demonstration for the broader problem remains open here.
+The [measurement simulation framework][theory] and [the lossless four-label result][prior] provide context. The latter gives a lossless success ceiling of $11/12$. For comparison, [Ioannou et al., Claim 4](https://arxiv.org/pdf/2202.12980#page=4) exclude lower-dimensional simulation at any positive efficiency when **all projective measurements** must be available with the specified loss. Here only two programs are tested. The question is how selective silence changes their comparison. The [Commons page][pc] also credits general tests by Qian. An experimental demonstration for the broader problem remains open here.
 
 ## Bound for each classical message
 
@@ -86,7 +88,9 @@ $$
 
 On c and a the diagonal of X is $(s,2s)$. Subtracting a P reward gives diagonal $(s-1+\kappa/2,2s-1+\kappa/2)$ and off-diagonal magnitude $\kappa/2$. Both diagonals are positive and the determinant is $2s^2+(3\kappa/2-3)s+1-\kappa=0$. On the remaining space the reward is negative. Interchange a and b for Y.
 
-**Orthogonal.** Here $PQP=P/2$ and $QPQ=Q/2$. Thus $(P-Q)^2$ acts by $1/2$ on both ranges, which span the space because they have zero intersection. Take
+**Orthogonal.** This branch is already excluded by the active totals. Indeed $PQP=P/2$ and $QPQ=Q/2$ give $(P+Q-I)^2=I/2$ on the two ranges, which span the space. Thus the four active $q$ values sum to at least $\kappa(1-1/\sqrt2)$, yet each pair sums to less than $3/4$. This would require $\kappa<3/(2-\sqrt2)<5.13$.
+
+An independent operator check also works. Here $PQP=P/2$ and $QPQ=Q/2$. Thus $(P-Q)^2$ acts by $1/2$ on both ranges, which span the space because they have zero intersection. Take
 
 $$
  X=s[I+\sqrt2(P-Q)],\qquad Y=dI-X .
@@ -133,7 +137,7 @@ $$
  w=\frac{2r^2}{3(1+r^2)-2r}.
 $$
 
-For $0<r<1$ the first decreases and the second increases. Above $\eta_7$ the inequalities still apply. This proof gives no sharp threshold there.
+For $0<r<1$ the first decreases and the second increases. Above $\eta_7$ the inequalities still apply. The [extension](WALSH_SIX.md) gives the sharp threshold up to $\eta_6$. Beyond that efficiency this argument gives bounds only.
 
 ## Finite trial design
 
@@ -141,7 +145,7 @@ Preselect $\kappa=7$ and one million independent trials. Score a missing report 
 
 The range is 10.5, so the systematic shift is at most 0.0105. Hoeffding's one-sided radius 0.02 has risk below 0.001 since $2\cdot10^6(0.02/10.5)^2>7$. As $s=(\sqrt{417}-15)/8<0.678$, a mean above **0.7085** suffices. A synthetic example with 780,000 reports including 3,900 outside and 220,000 missing scores 0.73905. These counts illustrate sensitivity only.
 
-Run `python3 -IBS walsh_loss.py` here. The [exact replay](walsh_loss.py) checks the overlap cases, numerical margins, all 96 transformations and the full effects and pair probabilities at four rational values of r, including zero. It also checks the trial arithmetic. The inequalities for the continuum follow from the argument above.
+Run `python3 -IBS walsh_loss.py` here. The [exact replay](walsh_loss.py) checks the overlap cases, numerical margins, all 96 transformations and the full effects and pair probabilities at five rational values of r, including zero. It also checks the trial arithmetic. The inequalities for the continuum follow from the argument above.
 
 [pc]: https://openrsi.foundation/openrsi-physics/commons/p/PC-005650/
 [theory]: https://doi.org/10.1103/PhysRevLett.129.190401
