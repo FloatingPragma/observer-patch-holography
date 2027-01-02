@@ -86,6 +86,16 @@ An interval wholly between 0.18 and 23/39 excludes both proposals under
 these assumptions. Counting the assigned prices again cannot decide.
 A change of calibration across preparations would require a new test.
 
+## The relay fails a longer comparison
+
+[Four paths through five purchases](PATHS.md) exclude **every**
+common nonnegative price for a carried advance at 19 and the
+constant-delay relay at 23. This holds even with free stationary
+conversion. Pricing the latest reply actually received instead of
+the payment just sent gives an order consistent with every signed
+path at 19, 23 and 40. Unequal prices can also work. Both leave
+independent clock calibration open.
+
 ## What if 19 and 40 both keep this clock?
 
 In [twelve further purchases](RATES.md) both prices fail with
@@ -134,6 +144,7 @@ python -IBS relay.py
 python -IBS twins.py
 python -IBS memory.py
 python -IBS rates.py
+python -IBS paths.py
 ```
 
 [Acquisition](acquire.py) uses the [same service and opening](../../openRSI/thermal/shells/EXTRA_TEN.md)

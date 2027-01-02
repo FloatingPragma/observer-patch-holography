@@ -68,3 +68,8 @@ def test_two_prices_and_three_station_assignments():
     assert rates["bounds"](rows, Q(19, 20)) == (Q(45396, 45503), Q(132283, 137459))
     assert rates["bounds"](rows, Q(77, 79)) == (Q(363168, 364025), Q(534446, 544525))
     rates["transfer"]()
+
+
+def test_relay_at_four_comparable_paths():
+    paths = run_path(str(HERE / "paths.py"))
+    assert paths["check"]() == [5, 2, 5, 2]
