@@ -31,6 +31,12 @@ establishes receipt offsets. It supplies neither the two null
 pilots nor a freely falling detector. The controls below use
 constructed curvatures.
 
+[One tangential visitor](VISITOR.md) and a spatial turn predict the
+initial release, clock ratio and oblique track in a static spherical
+account. [Weak effects](WEAK.md) gives resolution bounds.
+[Gravity comparisons](COMPARISONS.md) records the evidence and the
+remaining premises for OW-26 and OW-27.
+
 ## What the observers write down
 
 At one event compare the same forward and backward null pilot

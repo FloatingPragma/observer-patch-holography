@@ -310,3 +310,7 @@ def test_later_dispatches():
 def test_flights_in_one_purchase():
     path = HERE.parent / "openRSI/switch/transit/intake/dial/radar/within.py"
     run_path(str(path))["check_purchase"]()
+
+
+def test_tangential_visitor_and_weak_gravity():
+    run_path(str(HERE/"tidal_shape/visitor.py"))["check"]()
