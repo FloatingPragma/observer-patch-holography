@@ -2,6 +2,7 @@
 
 **2 January 2027 · Bounded Level 202, seed 1486.** Two experiments use the same [repair law](../../SPEC.md) and opening with different choices of purchases. Keep the two sets of trials separate.
 
+* **2a and 2b.** [One delayed unit at 10](LAST_UNIT.md) leaves all seven books outside 3 identical while changing which source events reach 19. The original 102 and 103 releases test [the cost of opposite inputs](COMPLEMENT.md). One unoccupied level lets a common drive reproduce any final unitary at arbitrarily small mean cost. A [random tick](TICK_STOP.md) or a [calibrated loss flag](LOSS.md) could test the cost independently.
 * **2a and 2b.** [Random stops within eight flips](SAMPLING.md) retain an energy test with arbitrarily fast control. It requires a matched unread parity measurement and a calibrated sampling rule. Run `python3 -IBS sampling.py`.
 * **2a and 2b.** [One grant at 10](BALANCE_METER.md) lets two neighbours read its balance without its funding record. The assay uses ordinary service and was tested at all 48 collector postings. Run `python3 -IBS balance_meter.py` here.
 * **2a and 2b.** [Two phase comparisons](PARITY_WORK.md) test which part of the drive at 10 can constrain a release at 19. They allow arbitrarily rapid switching. The signed books predict the relative response under the proposed quantum detector.

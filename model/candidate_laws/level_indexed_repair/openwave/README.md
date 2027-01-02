@@ -8,6 +8,8 @@
 
 **What can 10 recover with one fixed question (OW-03 calibration)?** [The first payment to 23](../openRSI/thermal/PAYMENTS.md) gives a binary sequence identifying every one of 2,080 cleared reports within 242 commands. On another preparation a hit occurs once in 20 commands and once in 39 local issues. Both programs require new funding.
 
+**What can the source at 10 tell 19 (OW-26/27)?** [A report from 3](../openRSI/phase_marks/LAST_UNIT.md) decides whether receipt 10 at 19 encloses entry 178 or 181 at 10. The [opposite-input test](../openRSI/phase_marks/COMPLEMENT.md) exposes a missing energy assumption even on matched records. A [single random tick](../openRSI/phase_marks/TICK_STOP.md) or [one loss flag per trial](../openRSI/phase_marks/LOSS.md) would give independent comparisons with calibrated apparatus.
+
 **What if the control switches arbitrarily fast (OW-26/27)?** [An unread parity measurement](../openRSI/phase_marks/SAMPLING.md) under a calibrated lottery could still bound acceleration at 19 without comparing the lengths of the eight intervals. The signed books identify the intervals. They supply no energy reading inside them.
 
 **Can a single balance bit test gravity (OW-26/27)?** [Eight changes between payments](../openRSI/phase_marks/RESETS.md) give a conditional lower bound on the acceleration at 19 even with fresh control at each receipt. Energy coverage between readings and the optical premises remain open.
