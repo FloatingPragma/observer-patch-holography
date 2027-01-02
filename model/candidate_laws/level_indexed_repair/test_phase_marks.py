@@ -112,3 +112,7 @@ def test_decode_the_cleared_reports_at_ten():
 
 def test_predict_the_return_at_p():
     run_path(str(HERE / "echo.py"))["check"]()
+
+
+def test_history_retained_by_the_clock():
+    run_path(str(HERE / "history.py"))["check"]()

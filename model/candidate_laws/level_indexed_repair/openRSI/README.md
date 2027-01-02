@@ -10,6 +10,8 @@
 
 **When must a probe come back to 19?** A [normal launch](clock/returns/APEX.md) turns a partial field measurement into a return deadline on one clock. In a static comparison two angles at different speeds can also predict a clock ratio. All the surveyed planar links together can miss this response.
 
+**How far back must a common clock rule read?** On the [working blanks](phase_marks/HISTORY.md) a window of 42 recent entries suffices through P8 under the stated energy bound. Through P14 the minimum is 78. One retained bit beside the current entry suffices throughout.
+
 **When should P hear back from U?** [Three echoes](phase_marks/ECHO.md) compare two independent clocks on 26 working blanks. The low-energy quantum fit requires a late echo under a constant clock rate comparison. An earlier echo requires a different light transfer or a change in the detector assumptions.
 
 **How much can 10 learn after clearance on 1486?** [One observer can recover all 2,080 joint reports](phase_marks/DOORS.md) on a single copy. The worst case takes eight first destinations or twelve binary receipt counts. After moving 104 grants the same reports recur, giving a control for a proposed static source.

@@ -4,7 +4,7 @@
 
 ## One exchange on both books
 
-Use [the purchase experiment][jobs] on the first bounded Level 202 patch at ordinary priority. The [replay](echo.py) starts with the same 47 releases passing the exterior and intake controls. Keep all 26 blanks, six original and twenty from changed releases. Set P = 65157 and U = 65180.
+Use [the purchase experiment][jobs] on the two bounded Level 202 patches at ordinary priority. The [replay](echo.py) starts with the same 47 releases passing the exterior and intake controls. Keep all 26 blanks, six original and twenty from changed releases. Twenty-three are on the first patch and three on the second. Set P = 65157 and U = 65180.
 
 At U, after each intake and each following group of issues, offer two jobs on a fresh copy. Count payments before top-up. From the intake containing the fifth receipt from P through the group of issues after the eighth intake from S, U always gives `2010` four times. These are the available jobs on separate tests of the same release. Keep the unprobed continuation for the echo.
 

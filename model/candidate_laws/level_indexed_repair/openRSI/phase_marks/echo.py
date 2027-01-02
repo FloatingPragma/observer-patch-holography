@@ -79,6 +79,7 @@ def panel():
     supplied = E["load"]()
     held = E["load"](True)
     rows = Counter()
+    patches = Counter()
     total = 0
     for k, word in matched.items():
         level, reverse, priority, case, edit, occupied = k
@@ -114,7 +115,9 @@ def panel():
             assert groups[k+3] == [echoes[i], echoes[i]+1]
             assert groups[k+4][-1] == sends[j+1]
         total += compare(q, chart, u, p, cuts, sends, echoes)
+        patches[reverse] += 1
         rows[edit == "base", 1+dates[0]] += 1
+    assert patches == {False: 23, True: 3}
     assert rows == {(True, 27): 6, (False, 27): 16, (False, 26): 4}
     print("Verified entries", total)
     print("Blank panels by original setting and P5 at U", dict(rows))
