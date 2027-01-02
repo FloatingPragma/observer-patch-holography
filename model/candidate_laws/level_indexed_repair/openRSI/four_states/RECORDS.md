@@ -1,6 +1,6 @@
 # Seven answers to learn the phase
 
-**2a · Observer measurement · PC-005056.** At P, use each incoming payment from H as a local clock tick. In each complete intake, did S pay P? Score one for yes and zero for no. With the repeating pattern fixed in advance, read the first seven answers to determine its phase and predict the next 57. A four-state autonomous classical machine has probability at most **1/1296** of matching that continuation, even with an arbitrary starting distribution after the first seven. On the same trials, four states suffice for the analogous answers about F.
+**2a · Observer measurement · PC-005056.** At P, use each incoming payment from H as a local clock tick. In each complete intake, did S pay P? Score one for yes and zero for no. Given the repeating pattern read from the archive, use the first seven answers to determine its phase and predict the next 57. A four-state autonomous classical machine has probability at most **1/1296** of matching that continuation, even with an arbitrary starting distribution after the first seven. On the same trials, four states suffice for the analogous answers about F.
 
 [Four-state theorem](README.md) · [Exact replay](records.py) · [Two-return preparation](../../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/README.md) · [Original books](../../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/books.json.gz)
 
@@ -18,6 +18,8 @@ Our first prediction that `010100` would start at contacts $27+8k$ on both place
 For disjoint factors multiply their probability ceilings. Given a successful past of positive probability the machine has some distribution on its four states at the next factor. The bound holds for every distribution. This requires no independence. Thus the probability of either specified 64-bit S record is at most $(4/11)^8$. Below we strengthen the test that lets P learn the phase.
 
 ## A stronger estimate on one block
+
+The later [sharp bound](sharp/README.md) of $1024/3125$ improves the $1/3$ argument below on this block of complexity six.
 
 Use the notation and first-difference inequality (1) of the [proof](README.md#who-owns-each-suffix). The first-difference test alone leaves no assignment on `010100100` or `0100100101` if success exceeds $1/4$. Indeed a state assigned two incompatible suffixes $i<j$ differing before offset $j-i$ could achieve at most $1/4$ on the earlier one. For the first word take positions 0, 1, 5, 6, 7. For the second take 0, 1, 2, 6, 7. Each pair in a list has such an early difference, requiring five distinct states. The [replay](records.py) checks each pair.
 

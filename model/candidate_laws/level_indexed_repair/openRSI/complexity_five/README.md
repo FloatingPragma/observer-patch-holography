@@ -9,7 +9,7 @@
 | 3 | $1/4$ | [Single tick](TICK.md) and [other records](THREE.md) |
 | 4 | $1024/3125$ | [Four-state proof](../four_states/sharp/README.md) |
 
-Thus for **every** word of complexity five and **every** smaller state count, $P_d(w)\le P_d(00001)<1/e$. For higher complexity the table still bounds these four probabilities. It leaves open comparison with the single tick of that higher complexity. [Zhang and Cui](https://github.com/OpenRSI-Foundation/physics-commons/issues/9178) established the comparison through complexity four. This extends their result, using [Qian's argument](https://github.com/OpenRSI-Foundation/physics-commons/issues/7752) for the timing of a first tick.
+Thus for **every** word of complexity five and **every** smaller state count, $P_d(w)\le P_d(00001)<1/e$. For higher complexity the table still bounds these four probabilities. The [two-state proof](../two_states/README.md) compares with a single tick of that higher complexity as well. At three states [ten of the sixteen minimal words](TIES.md) attain $1/4$ and the other six fall strictly below $1/5$. [Zhang and Cui](https://github.com/OpenRSI-Foundation/physics-commons/issues/9178) established the comparison through complexity four. This extends their result, using [Qian's argument](https://github.com/OpenRSI-Foundation/physics-commons/issues/7752) for the timing of a first tick.
 
 [Observer P's six answers](PREDICTORS.md) give a test of the table against quantum devices with two, three or four levels.
 
@@ -19,7 +19,7 @@ At each use a classical device receives the same request. Its current state dete
 
 Any contiguous factor bounds success on the entire word from above. One can start the same device with the distribution induced at the beginning of that factor. Choose a shortest factor of complexity at least five. Its two one-letter truncations admit deterministic generators with four states. Prepending a single transient state to a generator for the suffix gives complexity exactly five. The two generators agree on the overlap, with an offset of one use. If that overlap has at least 16 bits the pair of states must repeat, counting the pair just after the overlap too. Determinism would continue their agreement through the last bit, a contradiction. Thus length at most 17 suffices.
 
-The two independent enumerations in [two.py](two.py) and [three.py](three.py) agree on [the 16 shortest obstructions](../four_states/README.md#the-finite-list) up to bit exchange. With one state a shortest word contains both bits and has length at least five. Take any five positions including both labels. If j are ones, their joint probability is at most $(j/5)^j(1-j/5)^{5-j}$ by optimizing the Bernoulli parameter. The maximum at j equal to one or four gives the first row, attained on 00001.
+[two.py](two.py) and [three.py](three.py) use the same suffix test. An independent [enumeration of deterministic streams](../four_states/audit.py) agrees with both on [the 16 shortest obstructions](../four_states/README.md#the-finite-list) up to bit exchange. With one state a shortest word contains both bits and has length at least five. Take any five positions including both labels. If j are ones, their joint probability is at most $(j/5)^j(1-j/5)^{5-j}$ by optimizing the Bernoulli parameter. The maximum at j equal to one or four gives the first row, attained on 00001.
 
 ## Reproduction
 
@@ -29,6 +29,9 @@ Run these checks from this directory using standard Python with assertions enabl
 python3 -IBS two.py
 python3 -IBS tick.py
 python3 -IBS three.py
+python3 -IBS ties.py
+python3 -IBS ../four_states/audit.py
+python3 -IBS ../four_states/sharp/retained.py
 python3 -IBS records.py
 python3 -IBS ../four_states/sharp/check.py
 python3 -IBS ../four_states/sharp/interval.py

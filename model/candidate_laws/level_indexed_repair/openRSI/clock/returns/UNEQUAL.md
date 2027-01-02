@@ -79,6 +79,8 @@ But $d_{40,23}\ge p+q$ implies $\rho_{40,23}\le\rho_{38,23}-q$. The left side is
 
 Thus changing the split between flight and a constant proper registration delay cannot save this clock interpretation while the half-period sums transfer. Freeing those sums, allowing variable registration, or using pilot control changes the test. This exclusion by itself gives no absolute flight length or gravitational coupling.
 
+[The flight-time ceiling](FLIGHT.md) gives a conditional upper bound for the 21 to 38 link if the variation of the proper waits is bounded.
+
 Run **python3 -IBS unequal.py** here. The replay checks the comparisons and elementary constant-term controls. The argument above covers the continuous parameters.
 
 [chart]: ../../../experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/twins/exchange/PREDICTION.md

@@ -43,6 +43,13 @@ def check():
         P["compare"](sites, chart, runs[-1], calls)
         pairs = "".join(str(2 * a + b) for a, b in calls[0])
         assert pairs == ("30131211", "13013121")[index] * 6
+        # Same F-without-S detector. Shift the start one H receipt.
+        only_f = "".join(str(int(symbol == "1")) for symbol in pairs)
+        for j in range(5):
+            first = 5 + index + 8 * j
+            a, b = only_f[first : first + 7], only_f[first + 1 : first + 8]
+            assert a == "0110010" and b == "1100101"
+            assert DC(a) == DC(b) == 5
         slow = "".join(str(int(u) // 2) for u in pairs)
         fast = "".join(str(int(u) % 2) for u in pairs)
         assert (DC(fast), DC(slow), DC(pairs)) == (4, 8, 8)

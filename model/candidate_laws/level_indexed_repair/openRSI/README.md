@@ -8,17 +8,23 @@
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 
+**Can 19 and 40 jointly predict a spare payment at 23?** [Two sponsor reports](phase_marks/SPONSORS.md) agree with all 2,400 marked balances. [One delayed grant](phase_marks/DELAYED.md) preserves all eight passive contact records and makes that rule fail. A mounted test gives 10 a payment in only one arm.
+
 **Can 23 spend what 19 reads?** [A spare job](phase_marks/BEAM.md) predicts the excess on 2,112 probe reports and misses 64 reports on another preparation. Across 40 fresh settings, each successful early purchase removes just the selected excess. [The momentum test](phase_marks/KICKS.md) identifies two contacts per station. A [separate free triangle](phase_marks/TRIANGLE.md) could determine a sign without calibrating clock rates.
 
 **Which return arrives first?** [The six-observer cycle](phase_marks/ORDER.md) has 524,832 complete comparisons, all compatible with stationary and freely separating flat fits. A three-probe prediction uses only local order. With common wavefront labels [two probes](phase_marks/PILOT.md) can distinguish the sign of a plane profile under the stated hypotheses.
 
 **Is one tick easiest with two states at every complexity (PC-005056)?** [Yes, at every length](two_states/README.md). The [equality list](two_states/EQUALITY.md) includes seven families up to complement for complexities five and above. On [704 records at 19](two_states/CLOCK.md), optimizing the initial tick leaves at most one chance in ten for the next observed bit.
 
+**What would determine the range between 21 and 38?** [Five payments each way](clock/returns/TAIL_METER.md) would identify the optical length and predict a reserved registration on a supported linear tail given stable clocks and two constant waits. [The existing orders](clock/returns/COLLAPSE.md) admit arbitrarily short lengths with fixed outer arms.
+
 **Can fixed delays conceal a clock change?** Two late returns on [496 priority pairs](clock/returns/STATIC.md) exclude every direction of the positive plane with proper sponsors and fixed calibrated registration lags on unit links. [Four workers](clock/returns/UNEQUAL.md) suffice even with unequal lengths if the total time to respond stays at half a period and the workers use proper timers.
 
 **Must B wait for the whole service to end?** [Eager replies](commands/eager/README.md) on the V and P placement preserve all 1,152 later answers at U. B pays immediately on 108 previously silent releases. An order control changes U’s own signed record while retaining both answers.
 
-**Is one tick easiest at complexity five (PC-005056)?** [Yes, for every smaller memory](complexity_five/README.md). The bounds are 256/3125, 4/27, 1/4 and 1024/3125. A [three-level quantum predictor](complexity_five/PREDICTORS.md) beats the four-state classical ceiling on six answers at P and then favors the wrong seventh answer.
+**Does one tick attain the optimum at complexity five (PC-005056)?** [Ten words tie at three states](complexity_five/TIES.md). Moving [P’s start by one contact](five_states/RECORDS.md#one-contact-later-with-the-same-detector) takes the optimum from $1/4$ to below $1/5$ without changing complexity.
+
+**Does the tick attain all four bounds?** [Yes, for every smaller memory](complexity_five/README.md). The bounds are 256/3125, 4/27, 1/4 and 1024/3125. A [three-level quantum predictor](complexity_five/PREDICTORS.md) beats the four-state classical ceiling on six answers at P and then favors the wrong seventh answer.
 
 **Can the registered payments hide a delay?** [A change of delivery time](clock/returns/ECHO.md) can preserve all proper intervals in the books. Comparing first light with registration at 8 and 21 would distinguish the two specified accounts. [288 further settings](clock/returns/MENU.md) retain the required pair of sends, with a tighter bound on 21’s recovery in 128.
 
@@ -27,6 +33,8 @@
 **How far below joint detection (PC-91725)?** The [spare-label estimate](community/injections/SPARE.md) and [permutation estimate](community/injections/FULL.md) strengthen the explicit gap for separable detectors. At three labels, full length and overlap one half the gap exceeds 0.000046.
 
 **What can four states do (PC-005056)?** [The sharp ceiling](four_states/sharp/README.md) is 1024/3125 on every binary word that needs at least five states for certainty. A single tick on use five attains it. [Exact interval checks](four_states/sharp/INTERVAL.md) finish the last two words.
+
+**What can 8 tell 19 before the gap?** [8’s delivered count](first_tick/DRIVEN.md) brings the minimum down to six on the 704 settings. A new one-bit grant report would allow three states from a common start. [544 comparisons](first_tick/ARRIVAL.md) locate the first warning of a change in spacing.
 
 **Can one device guarantee every record at 19?** [One fixed update](first_tick/DEVICE.md) needs 458 classical states or quantum dimensions for the 14 gap sequences, allowing a different start for each setting. A device with 81 can guarantee only 128 of 704 settings although each word separately fits.
 

@@ -106,8 +106,47 @@ def algebra():
     print(n, "first intercept comparisons")
 
 
+def ceiling():
+    """Independent flight-time ceiling checks, including the q=0 boundary."""
+    half = 4
+    period = 2 * half
+    ratio = 2 ** (4 * period)
+    k = 2 * period * 2**period
+    # b=ln 2 > 1/2. Enlarge C so the checked estimate is rational.
+    c = 2 ** (half + 2 * period + 1)
+    count = 0
+    for x in (2**24, 2**27):
+
+        def cost(y):
+            return 2 * ratio * y + (ratio + 1) * (k + c) + Q(2 * c * k, y)
+
+        envelope = max(cost(x // 2), cost(2 * x))
+        assert cost(x) < envelope
+        for p in range(1, 4):
+            for q in range(4):
+                t = 2 * (p + q)
+                w = 2 * (p + q * 2 ** (half - q)) * 2 ** (3 - p)
+                gap = w - Q(t * 2 ** (3 - p), 2**q)
+                linear = 2 * q * (1 - Q(1, 2**half))
+                assert w <= k and gap >= linear
+                for d in range(1, 4):
+                    for step in range(2 * d + 1):
+                        need = Q(0)
+                        for y in (x, x * ratio):
+                            via = Q(y, 2**t) + w
+                            direct = Q(y, 2**step) + step * 2 ** (3 - d)
+                            need = max(need, via / direct - 1, direct / via - 1)
+                        assert need * envelope >= linear * (ratio - 1)
+                        if q == 0 and d == p and step == 2 * p:
+                            assert need == linear == 0
+                        count += 1
+    assert count == 360
+    print(count, "controls for the optical time ceiling")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     algebra()
+    ceiling()
     records()
