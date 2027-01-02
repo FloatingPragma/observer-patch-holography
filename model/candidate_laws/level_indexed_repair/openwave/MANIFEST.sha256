@@ -3981,7 +3981,7 @@ b74c083dc3a5baffe91c130d8b7c6d09b4c994e56b83c65c5263c0ac4e90fc89  ../experiments
 35e489f104d834cb99d6fde094c94a600a015e82106d1d91139e056f1f9c5134  ../openRSI/thermal/rate_transfer.py
 4dc8b7358987ade11f71b8ea7ee9d80aa84b5dbe5ac743add1a0787f458ea358  ../openRSI/thermal/acquire_split_rates.py
 a66c0690eddd0a380a69e12bb584e84ea52a4d0c38715bee3eb79c39e58c0eda  ../openRSI/thermal/split_rates.json.gz
-0dbed6379d318678b52067d5cf559dfebf3a739e1ca4740fe756afad77fff08d  ../test_compact_response.py
+46f647056ce82dd379ac5cda53c3e62c2f81f3823cb64300f3c98c36b5dcdf0f  ../test_compact_response.py
 5770596cc53c92fb048cc5594d7d2cac611a1bd0d4e62f65fd2d8a4dc8ab029e  free_persistence/batches/README.md
 f2912b4fa3d9b58fdcc0b5cb7fc7610f12cc06ac9bebaa5e41740443a7be8fb7  free_persistence/batches/PLAN.md
 76d91f2eb02d58f7e64454f6cedca02ef52b5d33f61713e7f4391bfb517d76b2  free_persistence/batches/read.py
@@ -4127,7 +4127,7 @@ a78a96e25c1a7fe7f1413308dd39f74e0f4ee9043c22999b5d3e2188b12597fb  ../openRSI/the
 6eafd850e317e82ac41d67c573a5b4c0e739d4ec35fad2b38b50c72e6c6bc60c  ../openRSI/thermal/shells/FRONTS.md
 71b617e70ca7a5c6a9cb9df5d62403283d9eee73b8ffdbce441795f18e0ae5b6  ../openRSI/thermal/shells/RELEASE.md
 87a3a8015684722784b1528d3504f03474f731116fc1e4f30df79c24ca0582b2  ../openRSI/thermal/shells/GRANT.md
-9d2df6d14eb0980f6375c775328fa8b86330b820b75db35771169728d56ed911  ../openRSI/thermal/shells/acquire_fronts.py
+1961f907348c1a0d32c373e484fbf854d1be887e518e1376f2227e3b4e9634c5  ../openRSI/thermal/shells/acquire_fronts.py
 b02e2cc5e3796ef2190ab4b05e38ee3d8bc955ea5c2a272f060e413b74cb130a  ../openRSI/thermal/shells/fronts.json.gz
 446117446eda6cb755aad5c85964a52ee49c512fc291d10a914820d48bd087b0  ../openRSI/thermal/shells/fronts.py
 e6d580704b8ae7d3cd97d54b32e8f4371a7b7fa526a5361738a71e31496a84a0  ../openRSI/thermal/shells/grant.py
@@ -4340,3 +4340,7 @@ cd436bcd7b04e4eb610d1a29addfb916f9e257910e02c5df9b87a6b6a790d4a3  ../experiments
 07e5818bee3005bc9f48c06cbc8912a438900cfd0130927955fa0ad39f5820b5  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/free_wave/read.py
 5bf007180215ca67e51c766f23621ffdf85753587ba54b94fa9938c4108042b9  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/priced/read.py
 32fa4c6427f62e9baa1e7b0c2425e08af7a2543c252e83e5f30f1aff0ae4565d  ../experiments/collective_current/phase_transport/half_rate/spatial/alias/priced/README.md
+b872ee0cc4aab3df2831aa31cacad242162bc0de35b33f81811c431c315d6d35  ../openRSI/thermal/shells/CYCLES.md
+668dfa5352f61bebf8eebfd6845c6403052d153ffa45944b2cdbbe0223f9e6ac  ../openRSI/thermal/shells/cycles.py
+66dd574514a4c750d77c8fd471bee3416c13edede254118aa6078e3ff7e5f363  ../openRSI/thermal/shells/CYCLE_PLAN.md
+a5a992226b170d875343eb878390f9fc3279ca0f5271033557e05d43742774c2  ../openRSI/thermal/shells/cycles.json.gz

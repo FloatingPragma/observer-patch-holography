@@ -1,5 +1,7 @@
 # Measuring fall, clock rates and pulse directions
 
+[When all eight observers complete their turns](../openRSI/thermal/shells/CYCLES.md), 8 and 10 reconstruct the fraction of payments funded at 3. It predicts both endpoint counts on five new blocks. A different assignment at 10 also fits the proposed clock comparison. At one station three releases would give a ratio of changes of 99/70 or 70/99, respectively, if that fraction tracks mass. Which quantity gravitates remains open.
+
 [Two releases](../openRSI/thermal/shells/AMPLITUDE.md) must differ by 0.3151 to 0.3664 in their normalized changes under the stationary count hypothesis. A free light train would fix each change. The [common payment pasts](../openRSI/thermal/shells/FIRST_TIDE.md) cannot price the required early tidal readings accurately. [Two entropy and volume responses](../openRSI/thermal/shells/DUAL_VOLUME.md) offer a separate test. Physical releases, surveys and the energy of the same source remain open.
 
 [Observer 40](../openRSI/thermal/shells/APPOINTMENT.md) cannot schedule receipt 96 from its first 95 entries and marks alone if the marks are immediate direct pulses with fixed delays. An earlier check permits both histories. A [nine-credit intervention](../openRSI/thermal/shells/RESERVE.md) missed the second target at 40. The [revised test](../openRSI/thermal/shells/PHASE.md) succeeded on two new pairs and the correction. The [minimum holds](../openRSI/thermal/shells/REDUCTION.md) change when two observers can distinguish purchases with the same total.
