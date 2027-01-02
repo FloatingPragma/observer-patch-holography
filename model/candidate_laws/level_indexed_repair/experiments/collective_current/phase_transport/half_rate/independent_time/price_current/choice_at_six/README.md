@@ -4,6 +4,8 @@
 
 [Plan before the native run](PLAN.md) · [Books and tickets](six.json.gz) · [Acquisition](acquire.py) · [Checker](check.py) · [Original five preparations](../../CHOICE_PRICE.md)
 
+**Audit of the delay.** On those 37 occupied openings all 166 balances and next doors have already returned at P6. Repeating the same requests checks that the implementation gives the same answer. On the five slower openings, delaying the choice changes which appointment C can pay at. The [return check](return_check/README.md) separates these controls and tests the vacancies independently.
+
 ## What U can read
 
 Repeat the [two choices](../../JOINT_CHOICES.md) on the two bounded Level 202 placements in ordinary priority. Use the 37 openings in which U (65180) passively sees 1010 from P5 through S6. Repeat each with the resident at Y (65163) omitted. P and S mean receipts at U from 65157 and 65171 respectively, numbered on each contact. Each appointment follows the whole intake. No extra grants enter the choices.
@@ -34,7 +36,7 @@ Suppose one autonomous step carries a complete description from one [passive wor
 Take positions 0 through 3 starting at P5 for each of the five preparations. All have the sixteen-mark passive word 2010 repeated four times. Add positions 0 through 7 of a sixth preparation, occupied opening 1, with 20201010 repeated twice.
 
 * For 338 of the 378 pairs of positions, some **common forward delay** within the measured words gives different certain job counts. The checker exhibits the distinction by scanning both suffixes together.
-* The other 40 pairs have distinct quiet preparations at the same position $j$. Wait $4-j$ steps to P6 and ask X. The two tickets separate every such pair.
+* The other 40 pairs have distinct quiet preparations at the same position $j$. Wait $4-j$ steps to P6 and ask X. The two tickets separate every such pair. Even after discarding every ticket number, the [second and fifth payers](return_check/README.md#what-the-intervention-tests) on C’s new receipts under X give five different answers.
 
 Every pair therefore admits a fixed experiment with different certain answers. Quantum supports must be orthogonal, since the effect for one answer has eigenvalue one on one support and zero on the other. Classical states must likewise be distinct. **At least 28 directions or states** are required. This argument never runs the step backwards. It uses the extra eight passive readings and the delayed tickets. A model that can import the distinctions from outside need not store them locally.
 
