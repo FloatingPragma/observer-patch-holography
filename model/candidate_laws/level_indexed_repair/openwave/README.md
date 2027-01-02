@@ -4,6 +4,8 @@
 
 **Can the clock comparison change at fixed cost (OW-03/27)?** [Observer 18](anchor_test/full_opening/exits/rhythm/second_flow/README.md) predicts the counts of 38 workers on repeating blocks. [Moving the same funding](anchor_test/full_opening/exits/rhythm/second_flow/FUEL.md) changes both clock readings between marked payments while preserving every directed total. A separate [loop test](anchor_test/full_opening/exits/lattice/repeat/README.md) shows how a choice of detector can give any of 64 exact frequency fits on six patterns and fail on every transfer.
 
+**Can longer work tests recover a pulse rate (OW-03/30)?** [All 38 first bids](anchor_test/full_opening/exits/rhythm/work_scale/first_bid/README.md) rule out a common positive price below silence for any job on fresh probe records starting at one site. Starting 11 and 18 together distinguishes two histories with the same pulse readings.
+
 **Can 14 predict the timing and price before seeing either (OW-03/30)?** [After 80 signs](anchor_test/full_opening/exits/rhythm/frequency/third/forecast/README.md), 14 can bracket emission and arrival by two of its own payments and predict the bid count. The templates recognize seven of 1,483 starts. [Follow 26 through the first timing miss](https://ldc.floatingpragma.ai/?view=openwave&experiment=lasting) on a separate release.
 
 **Can 18 read a memory at 30 (OW-03)?** [Posting ten](anchor_test/full_opening/exits/rhythm/frequency/recall/README.md) changes sign at fixed total counts and restored work. A local instrument selects a payer. The simultaneous restart control changes frequency by changing which side first pays. [Replay the four payments](https://ldc.floatingpragma.ai/?view=openwave&experiment=recall).
@@ -67,6 +69,8 @@
 **Can an observer see a relay delay change in advance (OW-27 and OW-26)?** At 23 [two signs predict both endpoints](../openRSI/thermal/shells/WARNING.md) on balanced exposures of 40, 60, 80 and every further multiple of 20 per side. An intake after payment 90 on the 347 and 300 trial warns before 40 sees its first different mark on 92. This predicts receipt order. Elapsed time and gravity remain open.
 
 **Can fixed flight times calibrate a single relay (OW-26 and OW-27)?** On [complete Level 4](../openRSI/thermal/shells/REISSUE_TIMES.md) any strictly increasing dates on one book extend after an overall dilation, even with every flight prescribed. Two specific relay waits at 25 can take any positive lengths in common flight units. The joint lower bound on the spread remains in force.
+
+**What can 4720 learn on matched releases (OW-26 and OW-27)?** A [local purchase](../openRSI/thermal/shells/PAID_RETURN.md) reads the [combined relay answer](../openRSI/thermal/shells/RELAY_PAIR.md) by the fourth receipt, on a changed path. On untouched copies [four independent interval readings](../openRSI/thermal/shells/FOUR_INTERVALS.md) would separate the shared clock shape from every weighting at 4720 through thirteen contacts. All 969 triples can tie and choosing adaptively still takes four readings. A [three-level clock](../openRSI/thermal/shells/MISSED_TURNS.md) offers a conditional sector test with independent strength control.
 
 **Does the 4720 comparison require equal gains (OW-26 and OW-27)?** [An interval ratio](../openRSI/thermal/shells/RELATIVE_GAIN.md) still distinguishes a common weighting up to any fixed gain from independent weights through seven contacts. A one-percent change can defeat the simpler test of which interval is longer.
 
