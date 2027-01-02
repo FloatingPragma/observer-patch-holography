@@ -26,7 +26,7 @@ def read_four(window, payers, priority):
     return 0
 
 
-def serial_paths(u, i, j, k, books, links, opening):
+def initial(u, i, j, k, opening):
     hands = opening.copy()
     hands[4378] = 1 - i
     hands[4455] = 0 if j < 0 else 2
@@ -34,6 +34,11 @@ def serial_paths(u, i, j, k, books, links, opening):
     hands[4425] = 1 if k < 0 else 2 if k > 0 else 0
     hands[4527] = int(k == -2)
     hands[4514] = 2 * int(k == 2)
+    return hands
+
+
+def serial_paths(u, i, j, k, books, links, opening, setup=initial):
+    hands = setup(u, i, j, k, opening)
     stream = {v: iter(words) for v, words in books.items()}
     legs = []
     for payer in PAYERS[u]:
@@ -54,7 +59,7 @@ def serial_paths(u, i, j, k, books, links, opening):
     return legs
 
 
-def verify_cases(rows, links, hand, excluded, reverse):
+def verify_cases(rows, links, hand, excluded, reverse, setup=initial, suffix=14):
     trips, scores = {}, {}
     x_by_i, y_by_j, reference = {}, {}, {}
     tail = None
@@ -63,21 +68,24 @@ def verify_cases(rows, links, hand, excluded, reverse):
         assert key not in scores
         book, active = F["unpack"](serial), F["unpack"](parallel)
         assert set(excluded).isdisjoint(book.keys() | active.keys())
-        p, q = serial_paths(*key, book, links, hand)
+        p, q = serial_paths(*key, book, links, hand, setup)
         F["compare"](links, [u], p, q, active, reverse)
         if u == INNER:
             assert (len(p)-1, len(q)-1) == (8+2*i, 8+2*j)
             assert x_by_i.setdefault(i, p) == p and y_by_j.setdefault(j, q) == q
             trips[i, j] = p, q
         else:
-            assert len(p)-1 == 34+2*k and reference.setdefault(k, p) == p
+            assert len(p)-1 == 20+suffix+2*k and reference.setdefault(k, p) == p
             x, y = trips[i, j]
-            assert q[4:-14] == x + y[1:]
+            assert q[4:-suffix] == x + y[1:]
             if tail is None:
-                tail = q[:5], q[-15:]
-            assert (q[:5], q[-15:]) == tail
-            # 4452 really receives both returns even when 4468 pays in parallel.
-            assert active[INNER] == book[INNER] == bytes([5, 0, 3, 1, 4, 2])
+                tail = q[:5], q[-suffix-1:]
+            assert (q[:5], q[-suffix-1:]) == tail
+            assert book[INNER] == bytes([5, 0, 3, 1, 4, 2])
+            # The first outer return may interrupt the longer inner menu.
+            assert book[INNER].startswith(active[INNER])
+            if suffix == 14:
+                assert active[INNER] == book[INNER]
         for raw, words in ((one, book[u]), (two, active[u])):
             codes = bytes(8-v if reverse and v >= 3 else v for v in bytes.fromhex(raw))
             assert words == codes[:len(words)] and len(words) in (3, 4)

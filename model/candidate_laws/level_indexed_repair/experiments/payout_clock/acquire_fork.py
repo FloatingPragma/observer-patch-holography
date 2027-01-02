@@ -66,19 +66,38 @@ def balanced(start, excluded, rev, reverse):
     return rows
 
 
-def nested(start, excluded, rev, reverse, treatment=None):
+def seven(hand, u, i, j, k):
+    hand[[4478, 4361, 4410]] = [1, 1, 0]
+    for v, digits in ((4363, "2100000"), (4378, "2221000"), (4366, "0000021")):
+        hand[v] = int(digits[i+3])
+    for v, digits in ((4455, "1022222"), (4450, "1110222"), (4405, "0000021")):
+        hand[v] = int(digits[j+3])
+    if u == 4468:
+        changes = [{4447: 0}, {4425: 1, 4447: 2}, {4447: 2}, {4444: 1}, {4444: 0},
+                   {4435: 0}, {4524: 0}, {4425: 1, 4524: 2}, {4430: 0}, {4425: 1},
+                   {}, {4425: 2}, {4425: 2, 4514: 2}]
+        for v, d in changes[k+6].items():
+            hand[v] = d
+
+
+def nested(start, excluded, rev, reverse, treatment=None, *, wide=False):
     from engine import Settlement
 
     rows = []
+    m = 3 if wide else 1
+    options = range(-m, m+1)
     for u in ((4452, 4468) if treatment is None else (4468,)):
-        ks = (0,) if u == 4452 else range(-2, 3)
-        for i, j, k in product(range(-1, 2), range(-1, 2), ks):
+        ks = (0,) if u == 4452 else range(-2*m, 2*m+1)
+        for i, j, k in product(options, options, ks):
             hand = start.hand.copy()
-            hand[4378] = 1 - i
-            hand[[4455, 4450]] = [(0, 0), (2, 0), (2, 2)][j+1]
-            hand[[4425, 4527, 4514]] = [
-                (1, 1, 0), (1, 0, 0), (0, 0, 0), (2, 0, 0), (2, 0, 2)
-            ][k+2]
+            if wide:
+                seven(hand, u, i, j, k)
+            else:
+                hand[4378] = 1 - i
+                hand[[4455, 4450]] = [(0, 0), (2, 0), (2, 2)][j+1]
+                hand[[4425, 4527, 4514]] = [
+                    (1, 1, 0), (1, 0, 0), (0, 0, 0), (2, 0, 0), (2, 0, 2)
+                ][k+2]
             case = [[u, i, j, k]]
             for units in ((2, 3) if treatment is None else (3,)):
                 stock = start.stock.copy()
@@ -135,6 +154,8 @@ def capture(mode):
             if mode != "fork":
                 if mode == "mark":
                     cases = marks(start, rev, reverse)
+                elif mode == "seven":
+                    cases = nested(start, excluded, rev, reverse, wide=True)
                 else:
                     run = balanced if mode == "balance" else nested
                     cases = run(start, excluded, rev, reverse)
@@ -168,7 +189,7 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("fork", "balance", "nested", "mark"), default="fork", nargs="?")
+    parser.add_argument("mode", choices=("fork", "balance", "nested", "mark", "seven"), default="fork", nargs="?")
     parser.add_argument("--record", action="store_true", help="create only an absent archive")
     args = parser.parse_args()
     if not __debug__:

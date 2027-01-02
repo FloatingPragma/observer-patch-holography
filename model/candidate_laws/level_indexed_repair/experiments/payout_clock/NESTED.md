@@ -117,6 +117,9 @@ $$
 
 The records give exact categories. They supply no value for either
 tolerance in physical seconds.
+Allowing [unknown balance widths](SEVEN.md) makes gains from
+just above a quarter to just below four times the other gain
+possible on this menu. A wider menu tightens both limits.
 
 **One receiver alone.** At 4452 alone the levels 0, 1, 3 give the
 same signs as 0, 1, 2. At 4468 alone equal sums at fixed k force

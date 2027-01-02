@@ -21,6 +21,13 @@ def replay(links, hand, sink, setting, treatment, reverse):
         live[4410] = 1
         hand.update({4410: 0, 4405: 2})
     labels = Counter({4410: 0 if treatment == "muted" else 128})
+    books = paid_prefix(links, hand, sink, live, labels, reverse, lambda _, paid: O in paid)
+    assert set(books).isdisjoint((0, 7, 1938, 6168, 7060, 1104))
+    return books
+
+
+def paid_prefix(links, hand, sink, live, labels, reverse, stop):
+    """Single-label sparse replay. All working registers start with one plus live."""
     books = defaultdict(bytearray)
     while live:
         incoming = defaultdict(list)
@@ -37,8 +44,7 @@ def replay(links, hand, sink, setting, treatment, reverse):
             for u, bits in sorted(paid, reverse=reverse):
                 books[v].append(3 + sorted(links[v]).index(u) + bits)
                 labels[v] |= bits
-        if O in incoming:
-            assert set(books).isdisjoint((0, 7, 1938, 6168, 7060, 1104))
+        if stop(books, incoming):
             return books
         live = {v: len(row) for v, row in incoming.items()}
     raise AssertionError("Lost both returns")

@@ -120,3 +120,16 @@ def test_same_balance_with_opposite_inner_comparisons():
     assert mark["check"]() == {
         (True, True): 6, (True, False): 9, (False, True): 21, (False, False): 9,
     }
+
+
+def test_unknown_balance_widths():
+    seven = run_path(str(HERE / "seven.py"))
+    assert seven["check"]() == {
+        (4452, -1): 21, (4452, 0): 7, (4452, 1): 21,
+        (4468, -1): 294, (4468, 0): 49, (4468, 1): 294,
+    }
+
+
+def test_relay_limits_the_advance():
+    midway = run_path(str(HERE / "midway.py"))
+    assert midway["check"]() == (18, 6, 90, 75)

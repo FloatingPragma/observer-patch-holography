@@ -32,6 +32,14 @@ ordinary openings with no external payment during repair.
 An [extra unit at 4410](MARK.md) makes a distinction that was
 missing at both receivers visible in their own receipts.
 
+With [seven settings per trip](SEVEN.md), even unknown fixed
+balance widths constrain the relative gain in an additive
+description to lie strictly between 2/3 and 3/2. A
+[midway comparison](MIDWAY.md) reads one trip setting on
+the same release as the endpoint. The probe changes 18 of 135
+endpoint answers. Two queries on matched copies avoid that
+change on this menu.
+
 ## How much of the neighbourhood must the clocks read?
 
 On separate [single pulses](LOCAL.md) on the complete Level 4
