@@ -7,6 +7,8 @@
 * [Three neighbour answers](MASKS.md) ask a different question. How much information must a message retain to give stationarity on an open family of work surveys? At 33 a controlled comparison rejects 876 of 877 deterministic groupings. An analytic argument treats fixed finite noisy messages. We supply the weights of the comparisons.
 * [Direct purchases at one volume](ADVANCE.md) replace the pooled work panels with actual grants at three leaves. A fourth equal-volume comparison at 33 excludes a counting bias that fits all three earlier pair and triple totals.
 
+[Local funding at 33](CALLS.md) gives four matching comparisons with equal counts. It also gives a two-sided change of entropy at fixed work and fixed triple frequency. [A timing bound](NESTED.md) and [a missing angle](HULL.md) test whether the work lengths can serve as physical ranges.
+
 [Law](../../../../SPEC.md) · [Original purchases](../PRICE.md) · [Signed books](../price.gz) · [Three new placements](acquire.py) · [Exact reader](read.py)
 
 ## What a comparison means
