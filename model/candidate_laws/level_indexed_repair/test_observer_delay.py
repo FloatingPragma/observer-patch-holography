@@ -43,6 +43,12 @@ def test_identical_sender_history_and_receiver_wait_bound():
     run_path(str(ARRIVAL / "fifth.py"))["check"]()
 
 
+def test_marked_return_and_local_ratios():
+    assert run_path(str(RACE / "radar.py"))["check"]() == 5
+    run_path(str(RACE / "turns.py"))["main"]()
+    run_path(str(RACE / "balance.py"))["check"]()
+
+
 def test_gateway_clocks_on_the_same_paths():
     for name in ("gateways.py", "tariffs.py", "transfer_clock.py", "full_clock.py", "curvature.py", "single.py"):
         run_path(str(RACE / name), run_name="__main__")
@@ -68,3 +74,15 @@ def test_direct_delivery_and_order_reversals_on_each_book():
 def test_transferable_clock_on_the_three_continuing_preparations():
     run_path(str(RACE / "separate.py"))["main"]()
     run_path(str(RACE / "transfer_order.py"))["check"]()
+
+
+def test_peer_registration_glues_the_full_record():
+    run_path(str(RACE / "registered/read.py"))["check"]()
+
+
+def test_clock_table_on_all_short_releases():
+    run_path(str(RACE / "peer/short.py"))["check"](RACE)
+
+
+def test_independent_turn_threshold():
+    run_path(str(ARRIVAL / "turn_limits.py"))["check"]()

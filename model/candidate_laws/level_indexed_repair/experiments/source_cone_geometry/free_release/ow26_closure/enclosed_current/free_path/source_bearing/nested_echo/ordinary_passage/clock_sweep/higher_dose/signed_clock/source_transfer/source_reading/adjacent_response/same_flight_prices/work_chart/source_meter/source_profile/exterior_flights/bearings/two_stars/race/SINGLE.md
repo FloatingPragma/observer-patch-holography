@@ -46,7 +46,7 @@ The reader checks every receipt comparison on the indicated domains. The strict 
 
 ## How much memory suffices if the conversions are free?
 
-Keep one additive price table per observer and separate increasing conversions, fixed across all three preparations and the two single grants. Prices may depend on the current symbol and a specified number of preceding symbols. Require nonnegative increments and strictly increasing receipt readings. **One preceding symbol suffices at 7, with none at 18. Zero at both is impossible.** This is a minimum for representing receipt order in this class. The conversions here may have arbitrary shape.
+Keep one additive price table per observer and separate increasing conversions, fixed across all three preparations and the two single grants. Prices may depend on the current symbol and a specified number of preceding symbols. Require nonnegative increments and strictly increasing receipt readings. **One preceding symbol suffices at 7, with none at 18. Zero at both is impossible.** This is a minimum for representing receipt order in this class. The conversions here may have arbitrary shape. The [additional releases](peer/README.md#how-far-the-earlier-clock-fit-transfers) rule out the receipt count alone at 18 beyond these five histories. A [price for the current symbol at 18](peer/README.md#one-replacement-on-the-49-earlier-runs) still works on the 49 earlier runs.
 
 For the lower bound compare the [uninterrupted experiments](CURVATURE.md). Both A openings require $X_{292}<Y_{278}$ by pair 88. B requires the reverse by pair 87. At 18 the six counts through receipt 278 agree exactly at $(126,71,81,93,92,93)$. At 7 the counts through receipt 292 on B are $(108,91,93,126,126,126)$. Each A has one additional issue through gateway 0 and no other difference in the six totals. With prices depending only on the current symbol this can only move the date at 7 later or leave it unchanged. Both required orders cannot hold.
 
@@ -66,7 +66,7 @@ The table at 18 was learned from other readers' comparisons. It supplies an orde
 
 ## How even could the gaps at 18 be?
 
-Take 7's additive index as the comparison unit. Allow any fixed nonnegative price at 7 for the current symbol and its predecessor, with a separate price for the first symbol. Allow any increasing table $Y_j$ at 18 indexed by receipt number alone. Require one calibration for all histories. Let $m$ and $M$ be the smallest and largest of the 932 steps $Y_{j+1}-Y_j$ from receipt 1 through 933. Then
+Take 7's additive index as the comparison unit. Allow any fixed nonnegative price at 7 for the current symbol and its predecessor, with a separate price for the first symbol. Allow any increasing table $Y_j$ at 18 indexed by receipt number alone. Require one calibration for the five histories above. The bound below refers to these histories. No such table survives adding the two [runs at 33 and 52](peer/README.md#how-far-the-earlier-clock-fit-transfers). Let $m$ and $M$ be the smallest and largest of the 932 steps $Y_{j+1}-Y_j$ from receipt 1 through 933. Then
 $$
 \frac{M}{m}>\frac{8140}{3643}\approx 2.23442.
 $$

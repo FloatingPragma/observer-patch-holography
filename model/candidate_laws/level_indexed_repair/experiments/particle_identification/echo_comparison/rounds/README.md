@@ -14,6 +14,10 @@ book. Only the candidate account has to add the translated intervals.
 No agreement on an origin, on a rate per receipt or on simultaneity
 enters the test.
 
+On a separate bounded Level 202 preparation, [observer 215](forks/README.md)
+can compare predictions from two proposed clocks using the same two
+receiving doors. The test still needs an independent duration reading.
+
 ## Which reading did we reserve?
 
 [Before opening seed 20270131](PLAN.md) we fixed how to pick seven
@@ -151,3 +155,8 @@ remain possible. A physical signal, independent ranging and the
 response to a measured source are still needed to infer gravity.
 
 [Comparing all ten clocks at once](CALENDARS.md) bounds two intervals on 0’s book and shows why testing every pair separately can miss an inconsistency.
+
+[Two orders of the same routes](affine/README.md) exclude even fixed
+affine transfers for the first reports on five triples of a fresh
+opening. [Two separate counters](prompt/README.md) use prompt returns
+to predict a shared intake for 241 distinct payments on another opening.

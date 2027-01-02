@@ -63,6 +63,16 @@ def test_funded_leaf_reports():
     run_path(str(FORKS / "comparison" / "advance.py"))["check"]()
 
 
+def test_feedback_and_geometry():
+    for script in ("calls.py", "nested.py", "hull.py", "sixth.py", "direct.py"):
+        run_path(str(FORKS / "comparison" / script))["check"]()
+
+
+def test_transfer_and_sequential_reports():
+    for script in ("cross.py", "next.py", "history.py"):
+        run_path(str(FORKS / "comparison" / script))["check"]()
+
+
 def test_neighbour_reports(monkeypatch):
     path = FORKS / "comparison" / "masks.py"
     monkeypatch.setattr(sys, "argv", [str(path)])

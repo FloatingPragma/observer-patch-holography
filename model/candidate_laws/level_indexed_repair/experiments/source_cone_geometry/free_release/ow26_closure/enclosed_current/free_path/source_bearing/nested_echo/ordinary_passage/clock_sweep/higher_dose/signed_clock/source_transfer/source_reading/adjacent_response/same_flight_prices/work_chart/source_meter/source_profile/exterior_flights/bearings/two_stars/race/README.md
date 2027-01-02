@@ -12,6 +12,8 @@ read the answer agreed. They used different clock numbers.
 · [A work angle and a clock bound on the same releases](SIGHT.md)
 · [Two delivery totals at 18](BRACKET.md)
 
+[Two single grants before training](RADAR.md) give a second test of the extra reply time. [Adding a third launcher](TURNS.md) tests two ratios on local clocks.
+
 ## What the observers can compare
 
 Continue each of the [three preparations](../repeated/README.md)

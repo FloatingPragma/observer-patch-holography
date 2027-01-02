@@ -49,6 +49,18 @@ Two earlier bounds follow.
 * **Pair 142.** When both rates are affine or constant, $Q'P-QP'$ is constant. The first two groups already disagree. This covers two independent past half-lines, even with different upper endpoints.
 * **Pair 219.** When either rate is affine or has a real root, three groups suffice. Take that rate as the denominator, since reciprocation reverses the derivative sign throughout the common range. For an affine denominator the second derivative of the ratio has constant weak sign, as multiplication by the cubed denominator gives a constant. For a quadratic denominator with root $r$ put $u=1/(z-r)$ and multiply numerator and denominator by $u^2$. This monotone change of coordinate on the common range leaves an affine denominator. The derivative can change sign at most once. This covers bounded modular intervals as well.
 
-These are sufficient lengths. The earliest such exclusion remains open. The argument also works for other increasing local indices whenever the paired increments agree. A different rate law or an increment that remembers earlier payments could break a premise. [One more payment in memory](MEMORY.md) gives an exact test on the same histories. No elapsed duration, acceleration or gravitational strength follows here.
+These are sufficient lengths. A shorter retrospective test from the observer-time team excludes the quadratic class by **pair 270** on all three openings. The earliest such exclusion remains open.
+
+| Group | Outer order | 1 | 2 | 3 | 4 | Last pair |
+|---|---|---|---|---|---|---:|
+| 1 A | X before Y | 174/143 | 195/168 | 310/299 | 331/324 | 103 |
+| 1 B | X before Y | 153/119 | 195/168 | 292/278 | 334/327 | 105 |
+| 2 | Y before X | 401/405 | 410/416 | 434/441 | 443/452 | 147 |
+| 3 | X before Y | 456/468 | 458/470 | 593/624 | 595/626 | 204 |
+| 4 | Y before X | 610/644 | 632/669 | 753/809 | 775/834 | 270 |
+
+The first and last arrows enclose the full span in the image of X. The [shorter check](peer/short.py) uses local order as well as the latest reported arrows. On B, receipts 335 and 411 of 7 already precede receipts 327 and 416 of 18. This covers the required earlier 334 and 410. The paired increments still match and all four signs reverse together.
+
+The argument also works for other increasing local indices whenever the paired increments agree. A different rate law or an increment that remembers earlier payments could break a premise. [One more payment in memory](MEMORY.md) gives an exact test on the same histories. No elapsed duration, acceleration or gravitational strength follows here.
 
 Run `python3 -IBS curvature.py` here. In the simulator environment run `python3 -IB curvature_native.py` for both service orders.

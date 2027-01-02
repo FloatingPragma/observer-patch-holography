@@ -67,6 +67,29 @@ def test_reversed_returns_and_fixed_source_collar():
         run_path(str(HERE/"tidal_shape/loops"/file))["check"]()
 
 
+def test_relay_durations_and_changed_funding_at_12():
+    for file in ("ring.py", "network.py", "reach.py"):
+        run_path(str(HERE / "tidal_shape/loops" / file))["check"]()
+
+
+def test_three_returns_and_an_independent_clock_comparison():
+    for file in ("clock_three.py", "retarded.py", "motion_three.py", "three/payer.py",
+                 "three/collision.py", "three/form.py", "three/scale.py"):
+        run_path(str(HERE / "tidal_shape" / file))["check"]()
+
+
+def test_fixed_link_through_settlement():
+    import subprocess
+    import sys
+
+    import pytest
+
+    if sys.platform != "linux":
+        pytest.skip("Native C11 replay on Linux")
+    script = HERE / "tidal_shape/three/settled.py"
+    subprocess.run([sys.executable, "-IB", str(script)], check=True)
+
+
 def test_three_observer_optics_and_five_frame_rank():
     run_path(str(HERE/"tidal_shape/optics.py"))["check"]()
 

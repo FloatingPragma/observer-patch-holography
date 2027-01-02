@@ -94,8 +94,9 @@ def local(priority, first, books, d, offset=None):
     return times
 
 
-def extend(books, paid, left, right):
-    """One date per issue. Enforce both d=1 and d=2 in millionths."""
+def extend(books, paid, left, right, *, weak=False):
+    """One date per issue. The weak endpoints instead have zero margin and lag."""
+    margin = 0 if weak else 1
     starts = [0]
     for w in books:
         starts.append(starts[-1] + len(w))
@@ -117,7 +118,7 @@ def extend(books, paid, left, right):
                 pos, k, index = next(incoming)
                 assert pos == j and books[k][index] < 3
                 node = starts[k] + index
-                shift = SCALE
+                shift = 0 if weak else SCALE
             if i in left:
                 value = (left[i][j] * SCALE - shift, right[i][j] * SCALE - 2 * shift)
                 assert fixed.setdefault(node, value) == value
@@ -139,8 +140,8 @@ def extend(books, paid, left, right):
                 return False
             x[v], y[v] = a, b
         for w, delta in successors[v]:
-            x[w] = max(x[w], x[v] + delta + 1)
-            y[w] = max(y[w], y[v] + 2 * delta + 1)
+            x[w] = max(x[w], x[v] + delta + margin)
+            y[w] = max(y[w], y[v] + 2 * delta + margin)
             indegree[w] -= 1
             if not indegree[w]:
                 order.append(w)
@@ -163,6 +164,20 @@ def trials():
                 yield name, n >= 2, (40, 19)[n % 2], r[4], r[5]
 
 
+def boundary(books, fraction):
+    # Weak endpoints only. The sponsor issues in a triple coincide.
+    stamps = {}
+    for i in (0, 7):
+        ticks = []
+        turn = 0
+        for c in books[i]:
+            if c == 0:
+                turn += 1
+            ticks.append(PERIOD * (turn + fraction * (c == 3)))
+        stamps[i] = ticks
+    return stamps
+
+
 def check():
     counts = {}
     missed = 0
@@ -179,12 +194,17 @@ def check():
             # Keep each sponsor-relay link intact and shift the second pair.
             test = [local(priority, first, books, d, 50) for d in (1, 2)]
             missed += not extend(books, paid, *test)
+            before = [local(priority, first, books, d, -50) for d in (1, 2)]
+            assert not extend(books, paid, *before)
+            assert extend(
+                books, paid, boundary(books, 0), boundary(books, 1), weak=True
+            )
         counts[name] = counts.get(name, 0) + 1
         if counts[name] == 1:
             print(name, flush=True)
     print(counts, links, "payments", missed, "failed half-turn controls")
     assert counts == dict(question=224, limit=256, switch=2880, restore=256, omit=256)
-    assert missed > 0
+    assert missed == 98 and links == 4803976
 
 
 if __name__ == "__main__":
