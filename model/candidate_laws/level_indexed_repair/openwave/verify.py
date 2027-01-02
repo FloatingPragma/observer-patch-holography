@@ -526,6 +526,8 @@ def run():
         "../openRSI/thermal/shells/small.py",
         "../openRSI/thermal/shells/two_readings.py",
         "../openRSI/thermal/shells/hidden.py",
+        "../openRSI/thermal/shells/tangent.py",
+        "../openRSI/thermal/shells/renew.py",
         "../openRSI/thermal/pulses/admissions.py",
         "../openRSI/thermal/pulses/meter.py",
         "../openRSI/thermal/real_cost.py",

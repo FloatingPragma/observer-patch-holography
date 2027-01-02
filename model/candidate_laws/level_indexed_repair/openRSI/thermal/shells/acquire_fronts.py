@@ -15,7 +15,9 @@ KEYS = [(pr, 0, 0, c, 113, 118) for pr in (False, True) for c in (0, 1)]
 
 
 def capture(panel_name="fronts"):
-    command = 0 if panel_name in ("reserve", "phase", "cycles", "two_cuts") else 1
+    command = (
+        0 if panel_name in ("reserve", "phase", "cycles", "two_cuts", "tangent") else 1
+    )
     keys = [k for k in KEYS if panel_name == "fronts" or k[3] == command]
     for name, digest in PLAN["sha256"].items():
         assert sha256((LAW / name).read_bytes()).hexdigest() == digest, name
@@ -112,6 +114,24 @@ def capture(panel_name="fronts"):
             ]
         elif panel_name == "cycles":
             records = [exchange(3, x, 10, 1040 - x, 104) for x in (2, 3, 4, 317, 723)]
+        elif panel_name == "tangent":
+            grants = (
+                0,
+                13,
+                312,
+                313,
+                380,
+                381,
+                520,
+                521,
+                659,
+                660,
+                727,
+                728,
+                1027,
+                1040,
+            )
+            records = [exchange(3, x, 10, 1040 - x, 104) for x in grants]
         elif panel_name == "two_cuts":
             records = []
             slot = 5 if key[0] else 3
@@ -181,6 +201,7 @@ if __name__ == "__main__":
         "--phase",
         "--cycles",
         "--two_cuts",
+        "--tangent",
     ):
         name = args.pop(0)[2:]
     if not __debug__ or args not in ([], ["--record"]):

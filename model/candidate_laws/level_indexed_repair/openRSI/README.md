@@ -30,6 +30,8 @@
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
 
+**Which way does a tangent ray turn?** On [14 complete blocks per priority](thermal/shells/TANGENT.md) two neighbours measure the fraction at 3 and predict both endpoint totals. Stationary square-root clocks and the common spherical vacuum fit force a turn away from the other sphere at 40 on 728 or at 19 on 312. [The repeated payment order](thermal/shells/RENEW.md) tests what those clocks would need to remember.
+
 **Can 19 tell which fraction of the payments at 3 was supplied there?** After 520 or 521, [a one-unit probe](thermal/shells/HIDDEN.md) lets 19 recover the fraction on this pair. Its original book and marks are identical. [Two local surveys with releases](thermal/shells/TWO_READINGS.md) would predict the other 86 ratios on the original eleven purchases. [Partial turns](thermal/shells/CANCEL.md) limit the domain of count clocks.
 
 **Can the 21 and 38 payments double as steady clock signals?** [Across nine settings](thermal/shells/EXCHANGES.md) at least one direct issue-to-receipt delay must exceed another in its own stream by a factor over 162 if identical signed pasts have equal elapsed readings and the full exposures use square-root clocks. [An oblique light train](thermal/shells/BEARINGS.md) would test the rates separately.
