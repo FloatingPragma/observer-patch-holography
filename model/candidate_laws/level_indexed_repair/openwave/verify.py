@@ -765,6 +765,7 @@ def run():
         "../openRSI/thermal/shells/paired_release.py",
         "../openRSI/thermal/shells/four_brackets.py",
         "../openRSI/thermal/shells/first_signs.py",
+        "../openRSI/thermal/shells/neighbour_clocks.py",
         "../openRSI/thermal/shells/one_payment.py",
         "../openRSI/thermal/shells/intervening.py",
         "../openRSI/thermal/shells/reversal.py",

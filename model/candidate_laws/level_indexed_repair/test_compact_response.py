@@ -231,5 +231,6 @@ def test_first_signs_transfer_and_release():
         "paired_release.py",
         "four_brackets.py",
         "first_signs.py",
+        "neighbour_clocks.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
