@@ -39,7 +39,43 @@ $$
 
 The uniform receipt clock gives $3\cdot3\cdot(3/2)-2=23/2$ on the right and 1 on the left. The same contradiction holds if A can assign arbitrary positive durations to its own gaps. This prediction tests a necessary identity. Even the earlier uniform gaps fail strict ordering. Setting B12 to one gives C12 equal to $3/2$ and F12 equal to $1/3$, although F12 encloses C12.
 
-## How much must the gaps vary?
+## Three independent limits from order alone
+
+Allow **arbitrary waits and arbitrary direct delays**. Compare the three lists of receipts at B, C and F by strictly ordered labels. Use one positive scale and offset per list. Let $x,y,z\ge1$ bound the ratio of longest to shortest consecutive gap on those three lists respectively. A comparison exists **if and only if**
+
+$$
+\boxed{xyz>4x+4y+2z+12}.
+$$
+
+For example, if the two clocks at 1596 and 1856 each stay within a factor of two, observer 1592 must measure gaps differing by **more than fourteenfold**. Even without a bound at 1592 the first two cannot both tick uniformly.
+
+**Necessity.** Write $b,c,f$ for the three shortest gaps in comparison units. In either measured chain B12 strictly contains C12 and F24, C23 contains F24 and B24, and F45 contains B24 and C35. Each pair of enclosed intervals is disjoint. Thus
+
+$$
+xb>c+2f,\qquad yc>2b+2f,\qquad zf>2b+2c.
+$$
+
+The last two imply $yz>4$. Add the three positive slacks with weights $yz-4,z+4,2y+2$ respectively. The sum is $b(xyz-4x-4y-2z-12)>0$.
+
+**Sufficiency.** For positive $\Delta=xyz-4x-4y-2z-12$, choose
+
+$$
+b=(yz+z+2y+2)/\Delta,\quad
+c=(xz+2z+2x+4)/\Delta,\quad
+f=(xy+2y+2x+4)/\Delta.
+$$
+
+Each slack is now one. In the order B1, C1, C2, F2, F3, F4, B2, B3, B4, C3, C4, C5, F5 give successive events gaps
+
+$$
+1/3,\ c,\ 1/3,\ f,\ f,\ 1/3,\ b,\ b,\ 1/3,\ c,\ c,\ 1/3 .
+$$
+
+Put F1 exactly $zf$ before F2. This puts F1 before B1 since $zf=2b+2c+1>c+2/3$. The three lists attain the requested ratios, even when one is one. All other events fit strictly between consecutive labels or after the last one. The construction assigns no clock to the repair scheduler.
+
+With $x=y=z=k$ the difference factors as $(k+2)(k^2-2k-6)$, giving $k>1+\sqrt7$. This part of the result uses just the order. The calculations below ask what survives the additional equal-delay comparisons and a fourth clock.
+
+## How much must the gaps vary with repeated direct delays?
 
 At each observer take the longest gap between consecutive receipts divided by the shortest. Let $k$ bound that ratio at B, C and F. **Then $k>1+\sqrt7$** (about 3.646). If the bound also applies at A, **$k$ must exceed the root above 4 of $k^3-3k^2-6k+4=0$** (about 4.201). Both bounds are sharp.
 

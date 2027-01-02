@@ -1,6 +1,6 @@
 # One more count gives the source's squared radius moment
 
-**2a and 2b · OW-26 and OW-27 · Level 202 patch 1477.** Fifty rim observers and the interior door reports already give the [harmonic moments](MOMENTS.md). Pool one more integer from inside, the total number of complete turns. This fixes the missing quadratic moment of the admissions. It distinguishes an inward move even when exactly the same 187 loads fill. The signed books also tell the observers how far from the centre those stored jobs lie.
+**2a and 2b · OW-26 and OW-27 · Level 202 patch 1477.** Fifty rim observers and the interior door reports already give the [harmonic moments](MOMENTS.md). Pool one more integer from inside, the total number of complete turns. This fixes the missing quadratic moment of the admissions. The harmonic moments already distinguish the internal move. It is the family of 60 switches below that needs the extra count, pooled across 145 books. The signed books also tell the observers how far from the centre those stored jobs lie.
 
 [Signed records](load.json.gz) · [Load experiment](WORK_LOAD.md) · [Exact comparison](trace_moment.py)
 

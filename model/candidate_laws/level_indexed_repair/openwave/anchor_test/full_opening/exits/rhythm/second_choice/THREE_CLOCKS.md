@@ -4,7 +4,7 @@
 
 We chose the prediction rule after seeing the eleven answers. The restriction on clock weights uses other releases. Two working clocks give both answers correctly on only **26 or 27 of 32** further cases. A timer that 4720 can read during the trial remains an experimental question.
 
-[Exact check](three_clocks.py) · [Integer bounds](clock_bounds.json) · [Chains](../../../../../../openRSI/thermal/shells/COMMON_RATES.md) · [Signed purchases](../../../../../../openRSI/thermal/shells/PAID_RETURN.md) · [Independent comparison at 4300](../../../../../../openRSI/thermal/shells/NEIGHBOUR_CLOCKS.md)
+[A local forecast at 4511](RELAY.md) · [Exact check](three_clocks.py) · [Integer bounds](clock_bounds.json) · [Chains](../../../../../../openRSI/thermal/shells/COMMON_RATES.md) · [Signed purchases](../../../../../../openRSI/thermal/shells/PAID_RETURN.md) · [Independent comparison at 4300](../../../../../../openRSI/thermal/shells/NEIGHBOUR_CLOCKS.md)
 
 ## What to read
 

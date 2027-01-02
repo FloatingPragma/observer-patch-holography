@@ -17,7 +17,7 @@ Give one unit at 2136 twice, then one at 3647, clearing after each. Use only the
 | 1852 | none | from 809 | 720 → 807 |
 | Both | from 1471 | from 809 | both |
 
-For the last column give **two further validation units**, one at each reader on that same copy. Each named job precedes any further receipt at its payer. The assay redistributes the source. Use matched undisturbed copies for mechanical or optical tests.
+For the last column give **two further validation units**, one at each reader on that same copy. Each named job precedes any further receipt at its payer. At the end of the first three grants, 1350 and 1852 each hold one unit in every case. The validation jobs are at 1354 and 720. The assay redistributes the source. Use matched undisturbed copies for mechanical or optical tests.
 
 The first unit fills 2136. The next goes through 1993 to 1852. With 1852 full it continues to 1350, and farther if that too is full. With both originally empty the final grant takes 85 transfers to 1350. With only 1852 funded it takes 315, ending 734 → 809 → 720. Observer 809 receives the first distinguishing exterior payment on transfer 314 of this last chain. Transfer indices describe order only.
 

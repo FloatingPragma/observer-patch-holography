@@ -123,7 +123,39 @@ def example(visits, k, delta, include_a):
     assert k < ratio < k + 20 * delta
 
 
+def order_bound():
+    # Independent ratio caps. A's readings and all delay equalities are left free.
+    chain = [s for s in ORDER if not s.startswith("A")]
+    assert chain == "F1 B1 C1 C2 F2 F3 F4 B2 B3 B4 C3 C4 C5 F5".split()
+    for x in map(Q, (1, 2, 3, 4, 9)):
+        for y in map(Q, (1, 2, 3, 4, 9)):
+            if x * y <= 2:
+                continue
+            limit = (4 * x + 4 * y + 12) / (x * y - 2)
+            if x == y == 2:
+                assert limit == 14
+            for z in (max(Q(1), limit + Q(1, 10**10)), limit + 10):
+                det = x * y * z - 4 * x - 4 * y - 2 * z - 12
+                assert det > 0
+                b = (y * z + z + 2 * y + 2) / det
+                c = (x * z + 2 * z + 2 * x + 4) / det
+                f = (x * y + 2 * y + 2 * x + 4) / det
+                h = Q(1, 3)
+                gaps = (h, c, h, f, f, h, b, b, h, c, c, h)
+                times = dict(
+                    zip(chain[1:], accumulate(gaps, initial=Q(0)), strict=True)
+                )
+                times["F1"] = times["F2"] - z * f
+                assert all(times[a] < times[d] for a, d in pairwise(chain))
+                for name, cap in zip("BCF", (x, y, z), strict=True):
+                    row = [times[s] for s in chain if s[0] == name]
+                    periods = [v - u for u, v in pairwise(row)]
+                    assert max(periods) == min(periods) * cap
+    print("Three separate ratio limits checked with arbitrary delays.")
+
+
 def check():
+    order_bound()
     with redirect_stdout(StringIO()):
         ONE["check"]()  # digest, preparations, both priorities, signed chains
     data = json.loads(decompress(ONE["DATA"].read_bytes()))

@@ -131,6 +131,7 @@ def check():
                         if w in outer and w != 1854
                     }
                 )
+            assert not set(SOURCE).intersection(v)
             y = received[1471, 1354]
             z = received[809, 720]
             assert y in (0, 1) and z in (0, 1)

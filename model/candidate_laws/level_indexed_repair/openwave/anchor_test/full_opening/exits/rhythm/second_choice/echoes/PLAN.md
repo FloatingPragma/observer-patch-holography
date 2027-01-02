@@ -1,0 +1,9 @@
+# Can local echoes compare the waiting times?
+
+**2a and 2b · OW-03 calibration and OW-27.** Use the [untouched intervals at 4300](../RELAY.md) at opening 1477, bounded Level 202, placement zero, stock one and joint clearance of 8,192 each at 732 and 2124. I checked that both intervals on all 21 releases have exactly matching counts of each directed contact and its reverse. They involve 182 different pairs of neighbours. Therefore the price of an interval under fixed directed durations depends only on the round trips. No equal outward and inward times are needed.
+
+## Prediction before the echo trials
+
+At each of the 118 workers touching two or more of those pairs, test a fresh copy. Start with three extra units there. Give each of its three neighbours two units as soon as it receives from the centre. The centre should see all three returns in opposite orders on reversing intake priority. Try also the smallest top-up paying back through the right door at each neighbour on that visit. Require the same return order despite the changed grants. Withhold the first necessary top-up as a control. A missed immediate return should be detectable in the local book as an intervening issue. Check both service traversals and both intake priorities. Use no service index as a time.
+
+If reversing priority establishes equal round-trip readings in comparison units, and those prices transfer to the unaltered single releases, every round trip in this connected set has one price. This would predict all 21 ratios from the two counts of matched contacts per release. Retain spread in the echo comparison and test how large it can be while preserving the split at 17/5. Also test the equivalent price prediction on different observer gaps. A common processing group can hide unequal times within it. Keep the transfer and resolution premises explicit.
