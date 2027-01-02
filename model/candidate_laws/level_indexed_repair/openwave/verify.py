@@ -486,6 +486,7 @@ def run():
         "../openRSI/thermal/shells/cuts.py",
         "../openRSI/thermal/shells/pilots.py",
         "../openRSI/thermal/shells/roles.py",
+        "../openRSI/thermal/shells/envelope.py",
         "../openRSI/thermal/pulses/admissions.py",
         "../openRSI/thermal/pulses/meter.py",
         "../openRSI/thermal/real_cost.py",

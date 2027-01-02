@@ -31,3 +31,7 @@ def test_direct_pulses_and_acknowledgements():
 
 def test_flight_time_at_extreme_purchases():
     run_path(str(THERMAL / "shells/roles.py"))["check"]()
+
+
+def test_one_clock_rate_interval():
+    run_path(str(THERMAL / "shells/envelope.py"))["check"]()

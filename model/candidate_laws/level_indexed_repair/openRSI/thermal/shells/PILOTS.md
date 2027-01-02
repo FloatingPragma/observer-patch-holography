@@ -25,13 +25,13 @@ The **tested interpretation** adds the following assumptions.
 * Within each preparation one constant factor converts durations between the stationary observers. Write q for the larger factor divided by the smaller. The [square-root assignment](README.md#a-test-of-the-clocks) has counts $(132,180)$ and $(180,132)$ at A and B. It gives $q=180/132=15/11$ if the ratios apply within the trials.
 * Every receipt launches one identified pulse immediately. In each preparation all pulses in one direction take the same positive time, with no missing, queued or concealed arrivals. A pulse is readable from arrival onward, including a simultaneous arrival. Observe just these prefixes. No later transmission has to occur before their comparison finishes.
 
-A negative outcome excludes this joint interpretation. Other clock inputs, delayed relays or a separate light instrument remain possible. The [factor $9/4$](OPTICS.md#a-wider-separation) refers to **different trials**. This result tests a premise for interpreting the whole family.
+A negative outcome excludes this joint interpretation. Other clock inputs, delayed relays or a separate light instrument remain possible. The [factor 9/4](OPTICS.md#a-wider-separation) refers to **different trials**. This result tests a premise for interpreting the whole family.
 
 ## Two paths from B's first to last receipt
 
-Write $b_j$ for the date of B's j-th receipt, $b_1=0$. Absorb the smaller conversion into A's units. In B's units the two sets of A dates are $m a_i$ plus a phase, with $m=1,q$. Absorb each phase into effective delays $p_m$ from B to A and $r_m$ from A to B. Either can then have either sign but $p_m+r_m>0$.
+Write $b_j$ for the date of B's j-th receipt, $b_1=0$. Absorb the smaller conversion into A's units. In B's units the two sets of A dates are $m a_i$ plus a phase, with $m=1,q$. Absorb each phase into effective delays $p_m$ from B to A and $r_m$ from A to B. Either can then have either sign but $p_m+r_m\gt 0$.
 
-If A at i knows at least j then $m a_i\ge b_j+p_m$. Otherwise $m a_i<b_j+p_m$. For B at k hearing at least i the corresponding condition is $b_k\ge m a_i+r_m$. The strict reverse applies if the mark is smaller. These comparisons include the first not-yet-heard number even when later marks skip it.
+If A at i knows at least j then $m a_i\ge b_j+p_m$. Otherwise $m a_i\lt b_j+p_m$. For B at k hearing at least i the corresponding condition is $b_k\ge m a_i+r_m$. The strict reverse applies if the mark is smaller. These comparisons include the first not-yet-heard number even when later marks skip it.
 
 Read each row below in alternating order, B then A then B and so on. Both start at B[1] and end at B[93]. The replay checks **each leg** from the appropriate local report.
 
@@ -44,21 +44,21 @@ Path Q lists comparisons. No causal transmission along an unheard leg is inferre
 
 Combine one forward and one return inequality, choosing one preparation on one leg and the other on the next. The middle date cancels because both histories have the same local dates. With $\alpha=p_q+q r_1$ and $\beta=q p_1+r_q$ define
 
-$$
- F(b)=(b+\alpha)/q,\qquad G(b)=qb+\beta .
-$$
+```math
+F(b)=(b+\alpha)/q,\qquad G(b)=qb+\beta .
+```
 
 For example, using $m=q$ outward from B and $m=1$ on the return gives the lower bound F on the next B date on P. On Q it gives a strict upper bound F. The reverse choice gives G. Both functions increase. Use the 31 pairs on P in two ways and the 32 pairs on Q in the opposite order. Writing powers for iteration gives
 
-$$
- \max\{G^{16}F^{15}(0),G^{15}F^{16}(0)\}\ \le b_{93}< F^{16}G^{16}(0).
-$$
+```math
+\max\lbrace G^{16}F^{15}(0),G^{15}F^{16}(0)\rbrace \ \le b_{93}< F^{16}G^{16}(0).
+```
 
-Put $S_j=1+q+\cdots+q^{j-1}$ and $C=\alpha+\beta$. The upper bound is $C S_{16}/q^{16}$, so $C>0$. The lower bounds are $q S_{15}\alpha+S_{16}\beta$ and $S_{16}\alpha/q+S_{15}\beta$. Their weighted average with weights $1/(q+1)$ and $q/(q+1)$ is $C(S_{16}-q^{16}/(q+1))$. Hence
+Put $S_j=1+q+\cdots+q^{j-1}$ and $C=\alpha+\beta$. The upper bound is $C S_{16}/q^{16}$, so $C\gt 0$. The lower bounds are $q S_{15}\alpha+S_{16}\beta$ and $S_{16}\alpha/q+S_{15}\beta$. Their weighted average with weights $1/(q+1)$ and $q/(q+1)$ is $C(S_{16}-q^{16}/(q+1))$. Hence
 
-$$
- \boxed{u=(q+1)S_{16}>q^{16}\big(q^{15}+(q+1)S_{15}\big)=v.}
-$$
+```math
+\boxed{u=(q+1)S_{16}>q^{16}\big(q^{15}+(q+1)S_{15}\big)=v.}
+```
 
 Dividing by $q^{16}$ leaves a strictly decreasing left side and a strictly increasing right side. At 1 their original values are 32 and 31. Rational substitution proves the displayed bracket for their single crossing. Equality fails because the upper path is strict.
 
@@ -74,18 +74,22 @@ Here is a short test requiring no polynomial arithmetic. For $q=15/11$ only thes
 Use the notation above and rescale times so $C=1$. Write $c=\alpha/q$, $e=\beta=1-qc$, $y=p_q+r_q$. A heard pair gives not only the bounds F and G but also $b\mapsto b+y$ by taking both legs at q.
 
 * The heard comparisons B[1], A[2], B[3], A[5], B[7] give $b_3\ge\max(c,y)$ and $b_7\ge\max(qb_3+e,b_3+y)$.
-* A[8] knows B[7] but lacks B[8]. At rate 1 use $a_8\ge b_7+p_1$ and at q use $q a_8<b_8+p_q$. Thus $b_8>qb_7+e-y$.
-* On the list B[1], A[1], B[2], A[3], B[5], A[7], B[8] every comparison is still short of its preceding number. Thus $b_8<F(G^2(0))=1+1/q-qc$.
+* A[8] knows B[7] but lacks B[8]. At rate 1 use $a_8\ge b_7+p_1$ and at q use $q a_8\lt b_8+p_q$. Thus $b_8\gt qb_7+e-y$.
+* On the list B[1], A[1], B[2], A[3], B[5], A[7], B[8] every comparison is still short of its preceding number. Thus $b_8\lt F(G^2(0))=1+1/q-qc$.
 
 Combining gives
-$$
- \max\{q+1-qc-y,\ (q^2-1)y+(q+1)e,\ 1+(q-1)y\}<1+1/q-qc .
-$$
-The first term requires $y>q-1/q=104/165$. The others give
-$$
- (q^2-1)y+q-1/q<q^2c<1-q(q-1)y,
-$$
-so $y<671/2460$, a contradiction.
+
+```math
+\max\lbrace q+1-qc-y,\ (q^2-1)y+(q+1)e,\ 1+(q-1)y\rbrace <1+1/q-qc .
+```
+
+The first term requires $y\gt q-1/q=104/165$. The others give
+
+```math
+(q^2-1)y+q-1/q<q^2c<1-q(q-1)y,
+```
+
+so $y\lt 671/2460$, a contradiction.
 
 **Seven each still fit.** Take $a=(0,25,89,90,152,177,178)$, $b=(0,90,149,150,210,211,299)$ and $(p_1,r_1)=(1,123)$, $(p_q,r_q)=(34,91)$. The replay checks every pulse comparison. Thus eight is the smallest common receipt budget for this test, using just these reports.
 

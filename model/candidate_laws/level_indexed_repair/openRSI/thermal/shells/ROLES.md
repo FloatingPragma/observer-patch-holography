@@ -45,31 +45,33 @@ For the first lap set $h(i)=0$ when the maximum mark is nonpositive. Otherwise s
 | $X=1040$ | 64 | 63 | 64 |
 | Both placements together | 84 | 83 | 84 |
 
-Extend each first-lap height by adding N for each completed lap. The reader checks that this increases by at least one on **every** recorded link, including marks referring to the preceding lap. Individually the extreme trials contain 64 alternating links. With the shared role dates the combined inequalities contain 84. Telescoping along the corresponding chain requires $Nd<1$ for any proposed common flight fraction d.
+Extend each first-lap height by adding N for each completed lap. The reader checks that this increases by at least one on **every** recorded link, including marks referring to the preceding lap. Individually the extreme trials contain 64 alternating links. With the shared role dates the combined inequalities contain 84. Telescoping along the corresponding chain requires $Nd\lt 1$ for any proposed common flight fraction d.
 
-For the converse choose $0<d<1/N$ and $\epsilon=1/N-d$. At within-lap receipt $i=1,\ldots,n$ after k whole laps give the local reading, in gain-adjusted units,
+For the converse choose $0\lt d\lt 1/N$ and $\epsilon=1/N-d$. At within-lap receipt $i=1,\ldots,n$ after k whole laps give the local reading, in gain-adjusted units,
 
-$$
- p\left(k+(1-\epsilon)\frac{h(i)}{N}\right)
- +\frac{\epsilon}{432}\bigl(p(i-1)+6\bigr).
-$$
+```math
+p\left(k+(1-\epsilon)\frac{h(i)}{N}\right) +\frac{\epsilon}{432}\bigl(p(i-1)+6\bigr).
+```
 
 The first reading is $6\epsilon/432$ before the role is known. At L the second height is zero in both setting tables. The [reader](roles.py) computes each proper reading from the available prefix alone and separately verifies the resulting comparisons.
 
-In common lap units the small correction lies between zero and $221\epsilon/432$. It makes every local gap positive and leaves room at the end of a lap. Along a transfer the normalized date increases by at least $(1-\epsilon)/N-221\epsilon/432>d+\epsilon/1728$. Across a lap boundary the k term only improves this bound. Allow a further $\epsilon/1728$ in local units for the issue following each receipt. The order still fits. Taking $\epsilon$ arbitrarily small proves sharpness. The replay uses $\epsilon=1/(10N)$.
+In common lap units the small correction lies between zero and $221\epsilon/432$. It makes every local gap positive and leaves room at the end of a lap. Along a transfer the normalized date increases by at least $(1-\epsilon)/N-221\epsilon/432\gt d+\epsilon/1728$. Across a lap boundary the k term only improves this bound. Allow a further $\epsilon/1728$ in local units for the issue following each receipt. The order still fits. Taking $\epsilon$ arbitrarily small proves sharpness. The replay uses $\epsilon=1/(10N)$.
 
 ## What a common role calibration would predict for a release
 
 The fractions need not be equal. Let $d_0,d_1$ be the **smallest** $J/D$ at each extreme setting over commands and priorities. For common role dates the first lap forces
-$$
- 42d_0+42d_1<1 .
-$$
+
+```math
+42d_0+42d_1<1 .
+```
+
 To verify it, count the setting of each link in a chain of inequalities. At each receipt retain the attainable count pairs from the previous local receipt. Also take the pairs at the largest opposite mark for each setting separately, adding one to the coordinate for that setting. Start at $(0,0)$, skip nonpositive marks and discard coordinatewise dominated pairs. This preserves every upper constraint for positive prices. At S receipt 96 the retained pairs include $(42,42)$.
 
 Write $R_X=F_{19}/F_{40}$ for the lapse ratio on a trial attaining each minimum. With gains fixed across the trials, $|\log R_0|+|\log R_{1040}|\ge\log(9/4)$. On the [static vacuum and causal placement hypotheses](RELEASE.md#bound-registered-in-advance), the largest endpoint value of $|A|\tau$ at that setting is at least $|\log R_X|/d_X$. Thus some endpoint on one of the trials must have
-$$
- \boxed{|A|\tau>42\log(9/4)>34.05.}
-$$
+
+```math
+\boxed{|A|\tau>42\log(9/4)>34.05.}
+```
 
 If gains and role dates are common only within a command, command 0 gives pairs $(39,40),(40,39)$ at L receipt 216. Command 1 gives $(36,37),(37,36)$ at S receipt 96. Adding each pair of inequalities gives the corresponding factors $39.5$ and $36.5$ in place of 42. Without common role dates the individual 64-link test still applies. The sharpness proved above concerns available flight fractions. It gives no sharpness claim for an acceleration in a particular geometry.
 
@@ -77,10 +79,10 @@ If gains and role dates are common only within a command, command 0 gives pairs 
 
 Assume the 2 and 3 periods, aligned cuts and uniform gaps $1/n$ in lap units, including between successive laps. Let $\alpha,\beta$ be the first readings at 19 and 40 in gain-adjusted proper units. Suppose each station uses its own initial local prefix with no separate command or funding signal. The first mark and signed prefix at each station agree across programs. Each station can be long, so fitting all 216 receipts leaves $\alpha,\beta\le1/72$.
 
-* At $X=0$, command 0, the mark $40[4]\prec19[2]$ requires $\alpha/2-\beta/3>3/864$.
-* At $X=1040$, command 1, $19[116]\prec40[52]$ requires $\beta/2-\alpha/3>1/864$.
+* At $X=0$, command 0, the mark $40[4]\prec19[2]$ requires $\alpha/2-\beta/3\gt 3/864$.
+* At $X=1040$, command 1, $19[116]\prec40[52]$ requires $\beta/2-\alpha/3\gt 1/864$.
 
-Their sum demands $\alpha+\beta>24/864$, impossible. For **one anonymous first tick**, $\alpha=\beta$, command 0 alone already fails the first inequality. Allowing station-specific phases and a known command changes the conclusion. Command 0 alone admits $(\alpha,\beta)=(11,5)/864$ and command 1 alone admits $(10,10)/864$. Both pass every mark on all three laps for each funding choice and priority. This test uses the alignment and initial information just specified. A free shift of one station's entire interval is a different test.
+Their sum demands $\alpha+\beta\gt 24/864$, impossible. For **one anonymous first tick**, $\alpha=\beta$, command 0 alone already fails the first inequality. Allowing station-specific phases and a known command changes the conclusion. Command 0 alone admits $(\alpha,\beta)=(11,5)/864$ and command 1 alone admits $(10,10)/864$. Both pass every mark on all three laps for each funding choice and priority. This test uses the alignment and initial information just specified. A free shift of one station's entire interval is a different test.
 
 ## Could the marks themselves be direct pulses?
 
@@ -93,7 +95,7 @@ Assume the same normalized date $T_S(i)$ or $T_L(j)$ for each role and ordinal a
 
 The larger mark at a fixed receipt requires the smaller delay. Both rows reverse that ordering. Even allowing a different fixed delay in each trial cannot work. These are the earliest contradictions by reversal of two jointly advancing positive marks from L to S.
 
-A second interpretation sends a pulse at **every** L receipt and samples the latest delivered one at S. Then $T_L(j)+d_X\le T_S(i)<T_L(j+1)+d_X$ whenever the next sender receipt exists. The same reversal argument applies even when a mark repeats. In command 0 use S receipts 2 and 6, with pairs $(4,2),(10,11)$. In command 1 use receipts 2 and 4, with pairs $(1,2),(7,5)$. The reader verifies minimality for this two-comparison test as well.
+A second interpretation sends a pulse at **every** L receipt and samples the latest delivered one at S. Then $T_L(j)+d_X\le T_S(i)\lt T_L(j+1)+d_X$ whenever the next sender receipt exists. The same reversal argument applies even when a mark repeats. In command 0 use S receipts 2 and 6, with pairs $(4,2),(10,11)$. In command 1 use receipts 2 and 4, with pairs $(1,2),(7,5)$. The reader verifies minimality for this two-comparison test as well.
 
 The marks are carried through intermediate payments that can wait. Their order alone permits both clocks above. A direct pulse comparison must independently identify emission and reception on a stable path and check the local timing calibration.
 
