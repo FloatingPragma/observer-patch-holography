@@ -4,7 +4,7 @@
 
 The [earlier controls](TOGETHER.md#controls-on-what-can-be-omitted) changed the weights of individual reports. Here a laboratory can buy the change by combining whole cycles, giving each completed trial one vote. A second purchase separates the cost of marking all five links. We also give a positive formula for the entropy ceiling using unsigned readings after two balance checks.
 
-[Replay](crossed.py) · [Eight new records](crossed.gz) · [Four earlier records](calls.gz) · [Reference law](../../../../SPEC.md)
+[Eight frequencies and the payer correction](OUTER.md) · [Replay](crossed.py) · [Eight new records](crossed.gz) · [Four earlier records](calls.gz) · [Reference law](../../../../SPEC.md)
 
 ## What is available before the answer?
 
