@@ -16,6 +16,14 @@ law remains open.
 [Clock bounds](CONVERSION.md) · [Detector proof](SPECTRUM.md) ·
 [Four identical books](TWINS.md) · [Finite memory](MEMORY.md) · [Two endpoint clocks](RATES.md)
 
+## How much of the neighbourhood must the clocks read?
+
+On separate [single pulses](LOCAL.md) on the complete Level 4
+sphere, observers 5357 and 5521 cannot date even their own receipts
+by stationary comparison from all the books within two contacts.
+A report from 5530 distinguishes two orders of twelve receipts
+when the completed books match. Used early it can be wrong.
+
 ## Which comparison needs more than the endpoint books?
 
 The [two-sender test](CROSS.md) uses just 38 units per preparation.

@@ -1,4 +1,4 @@
-"""Local clock and passive reader tests for command one."""
+"""Local clock and passive reader tests for payouts and single pulses."""
 
 from fractions import Fraction as Q
 from pathlib import Path
@@ -81,3 +81,8 @@ def test_reversed_intervals_on_identical_endpoint_books():
         (Q(10, 31), Q(8, 21)),
         (Q(23, 61), Q(10, 31)),
     ]
+
+
+def test_complete_local_books_on_one_pulse():
+    local = run_path(str(HERE / "local.py"))
+    assert local["check"]() == [(40, 208), (16, 94), (4, 22)]
