@@ -395,6 +395,8 @@ def main():
     run("phase_marks/enclosed.py")
     run("phase_marks/last.py")
     run("phase_marks/shared.py")
+    run("thermal/joint.py")
+    run("thermal/repeat.py")
     run("thermal/real.py")
     run("thermal/visibility.py")
     run("thermal/books.py")

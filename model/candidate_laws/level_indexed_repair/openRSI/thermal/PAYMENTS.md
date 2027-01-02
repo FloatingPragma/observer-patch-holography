@@ -2,7 +2,7 @@
 
 **2a and 2b · bounded Level 202, opening 1486.** Give one unit to 10 after each clearance. At 10 ask whether the **first new payment goes to 23**. The first 242 answers identify every possible cleared door report on the eight-site apparatus. The first 241 can leave two possibilities. Even reporting the full first door instead of one bit does not shorten the worst case with this command.
 
-A different question tests a clock. On two preparations 10 pays **3** first on exactly 483 of 1,040 commands. Yet 10 sees consecutive hits **86** times in one cycle and **88** in the other. This excludes a common exact stationary correlation sampled at two different fixed rates. A finite precision caveat below is important.
+A different question tests a clock. On two preparations 10 pays **3** first on exactly 483 of 1,040 commands. Yet 10 sees consecutive hits **86** times in one cycle and **88** in the other. This excludes a common exact stationary correlation sampled at two different fixed rates. The sample number here counts admissions. On the issue count the same first-to-3 indicator recurs every third issue in both preparations. A finite precision caveat below is important.
 
 [Native books](cycles.json.gz) · [Reader](books.py) · [Dimension checks](sharp.py) · [Thermal theorem](README.md) · [Earlier adaptive reader](../phase_marks/DOORS.md)
 
@@ -54,6 +54,8 @@ This is a uniform average over starting positions. We choose those weights expli
 
 Suppose the two normalized lists through lag N came from one stationary correlation $C(t)=\int e^{-i\omega t}d\mu$ on grids of spacings $\Delta_0,\Delta_1>0$. Each list gives $C(N\Delta_i)=1$. Hence each phase is an Nth root of unity almost surely on both grids. There is nonzero frequency mass. Therefore $\Delta_0/\Delta_1=a/b$ for coprime positive integers a,b. Both records have least period N because a shift with correlation 1 leaves the word invariant and its weight 483 is coprime to N. The sampled phases on the common finer grid $\Delta_0/a=\Delta_1/b$ are Nth roots too by Bézout. Thus a and b must both be units modulo N. The two lag lists can only be permutations by multiplication by a unit. The minima differ. In fact no lag in the second list gives 86.
 
+The door matters too. At the same admissions the first-to-23 lists of autocorrelations agree between preparations. So do the first-to-collector lists. On the issue count, marking only a first issue that pays 3, the two words are 483 copies of 100 and of 010. They have identical autocorrelations. The [repeat reader](repeat.py) checks all three comparisons.
+
 The result requires exact equality, a common spectral law and a constant step in each book. It allows unrelated time origins. Separate preparations can give different correlations. Also, with nonzero tolerance and unbounded energies, one common thermal scalar model can approximate these finite grids arbitrarily well if the step ratio is irrational. For each pair of target phases use their product probability. Pick an arbitrarily large positive frequency approximating both phases by density of irrational rotations, with the first phase exact. Use one ground level and one excited level per pair. Assign each transition its product probability divided by one plus its Boltzmann ratio as upward mass, with the remaining mass on its reverse. The reverse mass tends to zero as the frequencies increase. This gives convergence at every lag on the two finite grids. No bound on the apparatus bandwidth is in the records.
 
 ## What changes on the observer's issue clock
@@ -89,6 +91,8 @@ $$
  \operatorname{Tr}\rho\left(\sum_{j=0}^{n-1}(P(j\Delta)-pI)\right)^2=0 .
 $$
 The Gibbs preparation has full rank. The operator in parentheses vanishes. Taking its ordinary trace gives $\operatorname{rank}P=dp$. Thus the reduced denominator divides d. This requires dimensions 20 and 39 above and **1,040** for each first-to-3 word.
+
+The 1,040 bound uses the admission number. The issue version of the first-to-3 question has reduced denominator three and needs exactly three levels by the same argument and construction. The [sequential test](REPEAT.md) treats the 20 and 39 comparisons with imperfect repeatability and a general yes effect.
 
 All three bounds are attained. Use n equally spaced energy levels in the stated units, and let P project onto exactly the yes positions in the Fourier basis. Each step shifts the Fourier basis cyclically. The translated projectors commute at these dates. Every Fourier position has Gibbs probability $1/n$, so the same model reproduces the complete uniformly shifted binary record, including joint and sequential samples. No new input selects the phase.
 

@@ -413,6 +413,8 @@ def run():
         "../openRSI/phase_marks/enclosed.py",
         "../openRSI/phase_marks/last.py",
         "../openRSI/phase_marks/shared.py",
+        "../openRSI/thermal/joint.py",
+        "../openRSI/thermal/repeat.py",
         "../openRSI/thermal/real.py",
         "../openRSI/thermal/visibility.py",
         "../openRSI/thermal/books.py",

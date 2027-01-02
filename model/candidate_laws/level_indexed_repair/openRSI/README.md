@@ -16,6 +16,8 @@
 
 **Must 40 know the relative durations at 10?** [A uniform lottery over eight flips](phase_marks/SAMPLING.md) suffices for a conditional energy test with uniform stops within each flip. A second lottery handles timing biases under interval-mean energy ceilings.
 
+**How much can a repeat measurement add?** [One Hamiltonian for many probes](thermal/JOINT.md) gives an exact finite test for PC-008733. At 10 all pair correlations on a 20-position cycle need only seven levels. [An immediate repeat and a delayed retest](thermal/REPEAT.md) can certify twenty.
+
 **Can extra payments make a receipt come sooner?** [A late decision at 10](phase_marks/RELAY_DELAY.md) changes the order at 23 while preserving the entire recorded payment past of a return from 38. Two candidate clocks disagree on the sign of the change at 10.
 
 **May a test grant arrive early?** [Combine it with the work being measured](phase_marks/POOL.md). The outer pair needs 32 separate probes after clearance and the inner pair 24. Both pairs can read the amounts on the two sides.
