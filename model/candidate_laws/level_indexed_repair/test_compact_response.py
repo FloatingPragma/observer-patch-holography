@@ -70,3 +70,7 @@ def test_repeated_source_dates():
 
 def test_delivery_window():
     run_path(str(LAW / "openRSI/thermal/delivery_window.py"))["check"]()
+
+
+def test_delayed_payer_choice():
+    run_path(str(LAW / "openRSI/thermal/payer_choice.py"))["check"]()

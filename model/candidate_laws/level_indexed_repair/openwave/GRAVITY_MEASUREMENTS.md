@@ -1,5 +1,7 @@
 # Measuring fall, clock rates and pulse directions
 
+[Observers 8 and 3](../openRSI/thermal/PAYER_CHOICE.md) share their history up to the donor choice. Neither gets a grant. At reversed priority the same payer lists give opposite causal orders of the second receipts. A common start removes a relative offset assumption.
+
 [Two dispatches at 23](../openRSI/thermal/DELIVERY.md) fall inside 63 receipt gaps at 19. Their deliveries to 40 span 142 gaps. In a serial timing comparison even precise receipt dates admit equal delays when dispatch times are free.
 
 [Two clocks on a repeated source](../openRSI/thermal/RATE_TRANSFER.md) admit dates within 4% of one nominal tick with a shared mean ratio. Joint and staggered funding have equal totals but disagree on whether constant periods work.
