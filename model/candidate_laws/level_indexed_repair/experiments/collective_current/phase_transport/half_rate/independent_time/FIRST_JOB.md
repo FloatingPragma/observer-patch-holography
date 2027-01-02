@@ -81,3 +81,22 @@ For the passive launches on the patches the [exterior path](OUTER_PAYERS.md) giv
 **OW-03 and OW-30 remain conditional.** The [rest work instrument](../../../../particle_identification/energy/rest_pair/README.md) measures grants saved on a common job with the apparatus restored. Its captures are different preparations. To test the energy law, route the released phase into that kind of comparison. Keep the compensating intakes, the final capacity and losses in the bill. Then use one measured conversion to predict a second frequency. A matter wave test also needs a ranged wavelength and momentum on that release.
 
 Run `python3 -IBS first_job.py` here to verify the archive hashes, signed payments, agreement with the settled passive prefixes, controls and held readings. To reacquire in the law's native environment use `python3 -IB first_job.py --native`. Each record contains the mounting, opening, launch plan and experimental arms. Each arm stores the local cut lengths and tickets, the books after the last appointment and the books at $S_{10}$. Fresh-copy tickets are separate from the continuing books. The native repeat checks the refusals and comparison copies as well as the successes.
+
+## Can a neighbour tell that U asked twice?
+
+**Yes, on some mountings.** Keeping U's book fixed leaves a test at another observer. The [order reader](job_order.py) predicts the complete signed words at U, P, S and C on the two-request runs from their passive comparisons. This is a retrospective test.
+
+At each passive P cut take U's first block of issues. There are one or two. For each recipient locate that issue by directed ordinal. Move its receipt to the front of the intake immediately following the cut. Keep every other entry in order. The move has an operational reason. A [mounted issue](../../../../../service.c#L126) arrives immediately. In ordinary service U would make that payment along with the other senders, and the receiver would apply its own priority. U has just received on the opposite lane. The requests advance its next one or two payments before the other senders on its lane. The receiver has no intervening outgoing turn. This reasoning uses the unmarked preparation and no immediate request to the receiver. The experiment checks the alignment at both cuts.
+
+All **2,592** predicted books agree through the stop at U's tenth S receipt. Copying all books unchanged would give the following errors per 108 comparisons.
+
+| Placement and priority | U | P | S | C |
+|---|---:|---:|---:|---:|
+| Each Level 202 patch, ordinary | 0 | 0 | 0 | 0 |
+| Each Level 202 patch, reversed | 0 | 0 | 108 | 30 |
+| Level 5, ordinary | 0 | 0 | 0 | 18 |
+| Level 5, reversed | 0 | 0 | 108 | 23 |
+
+For the four example launches from the same opening, at fixed mounting, hold the readout procedure fixed as well. Within either procedure P and S each have identical 60-entry books across all four launches. U and C each distinguish all four, even at a common prefix length. Thus S can sometimes distinguish **how** U read the signal without learning **which** launch occurred. Keeping the order matters even at equal work. This tests a laboratory protocol and leaves the energy comparison open.
+
+Run `python3 -IBS job_order.py` for this additional comparison.
