@@ -33,7 +33,7 @@ def orders(s, c, probe):
     return plan
 
 
-def acquire():
+def acquire(jobs=None):
     tools = run_path(str(HERE / "acquire.py"))
     A, meter = tools["A"], tools["S"]["M"]
     fund = A["FUND"]
@@ -89,7 +89,7 @@ def acquire():
         assert not r.remaining and r.debit[x] == r.debit[y] == 600
         return (*P["journal"](r, idx, log), bills)
 
-    for key in cases():
+    for key in cases() if jobs is None else jobs:
         data = one(key, 40, False)
         assert data == one(key, 40, True)
         log, raw, marks, bills = data

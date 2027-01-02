@@ -35,7 +35,7 @@ Let 8 buy one more unit on the intake reaching receipt 114. Read 40's counts at 
 
 To check the order, match each payment by sender, receiver and ordinal. Follow the local orders and those matches forward from 10's reading. Its earliest possible influence reaches 19 on receipt $j+16$ and reaches 8 before the extra purchase. There is no use of a shared time origin. This order allows ordinary communication.
 
-**Control.** Change only the extra threshold to 115. Direct hold now gives 40 → 40. The other three increases are unchanged. On copies stopped after each return, let only 19 issue until the first refusal. The limits agree between the two thresholds in every preparation. All four give 396 issues after the second return. These are actual purchases. The first limit follows from $600+k-3t$ on receipt $k$ in turn $t$, since one unit must remain. These readings give work in payment units. An independent energy calibration is open.
+**Control.** Change only the extra threshold to 115. Direct hold now gives 40 → 40. The other three increases are unchanged. On copies stopped after each return, let only 19 issue until the first refusal. The limits agree between the two thresholds in every preparation. All four give 396 issues after the second return. These are actual purchases. The first limit follows from $600+k-3t$ on receipt $k$ in turn $t$, since one unit must remain. These readings give work in payment units. An independent energy calibration is open. [Tracing the payments](LAST_ISSUE.md) shows why the report missed the phase and how the observers recover it from the issues at 40.
 
 ## What is hidden depends on the instrument
 
