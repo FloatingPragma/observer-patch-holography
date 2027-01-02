@@ -589,6 +589,7 @@ def run():
         "../openRSI/thermal/shells/modular_source.py",
         "../openRSI/thermal/shells/three_replies.py",
         "../openRSI/thermal/shells/marked_time.py",
+        "../openRSI/thermal/shells/tick_spread.py",
         "../openRSI/thermal/shells/work_transfer.py",
         "../openRSI/thermal/shells/twin_rates.py",
         "../openRSI/thermal/shells/door_entropy.py",

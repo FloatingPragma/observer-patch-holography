@@ -140,6 +140,7 @@ def test_local_gravity_comparisons():
         "modular_source.py",
         "three_replies.py",
         "marked_time.py",
+        "tick_spread.py",
         "work_transfer.py",
         "twin_rates.py",
         "door_entropy.py",
