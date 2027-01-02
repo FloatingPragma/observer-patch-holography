@@ -69,6 +69,16 @@ first marks are zero.
 The result concerns this use of the counts to predict a
 common comparison. A change of threshold between trials or
 a price for visiting a neighbour at all is outside the class.
+There is a useful control with a different cut. Read each
+settled book up to its first issue to the stated parent,
+even if that payment belongs to later traffic. On every
+copy checked, this replaces every zero by one and leaves
+positive counts unchanged. The native acquisition checks
+this after settlement. An affine rule on these six new
+counts works exactly. Subtract one at each station to get
+the gaps below. This alternative needs the later payments.
+It does not use total receipts at settlement.
+
 The [earlier price bounds](RATES.md) concern different
 preparations on the bounded Level 202 opening.
 
@@ -126,8 +136,8 @@ receipt before paying 4455. Thus the same five stations can predict all
 231 answers by comparing their ordinary signed windows
 and **one delivered mark at 4450**. Use zero if the parent
 never pays 4450. This needs just that registration on a
-single copy per setting. No function of the
-other five windows and those marks alone can succeed.
+single copy per setting. No function of the five ordinary
+windows and the first two pairs of marks alone can succeed.
 This is a test of a withheld comparison. Some reporting
 windows finish after the first return.
 

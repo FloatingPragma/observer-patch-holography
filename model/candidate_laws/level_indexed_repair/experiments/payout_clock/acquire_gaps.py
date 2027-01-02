@@ -32,15 +32,26 @@ def mount(a, even, odd):
     return b, f
 
 
+def first_exit_control(bank, sizes):
+    """Allow later traffic up to the first payment back, even on a skipped branch."""
+    parents = {4363: 4452, 4366: 4363, 4455: 4452, 4450: 4455, 4405: 4450, 4444: 4447}
+    for u, parent in parents.items():
+        words = bank.words(u) & 7
+        door, = np.flatnonzero(bank.a.near[u] == parent)
+        first = np.flatnonzero(words == door)[0]
+        assert int((words[:first] >= 3).sum()) == max(1, sizes[u])
+
+
 def measure(a, rev, reverse):
     base = Settlement(a)
     while base.credit[4452] < 3 or base.credit[4468] + base.debit[4468] < 4:
         assert not base.settled
         base.advance(limit=1, reverse=reverse)
     rows = books_at_cut(base, [0, a.bea, *a.sources], rev)
-    sizes = {u: int(base.credit[u]) for pair in PAIRS for u in pair}
+    sizes = {u: int(base.credit[u]) for u in (4363, 4366, 4455, 4450, 4405, 4444)}
     base.advance(reverse=reverse)
     assert base.settled
+    first_exit_control(base, sizes)
     active = np.flatnonzero(base.debit + base.credit)
     reports = []
     for even, odd in PAIRS:

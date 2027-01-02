@@ -138,3 +138,13 @@ def test_relay_limits_the_advance():
 def test_gaps_on_activated_clocks():
     gaps = run_path(str(HERE / "gaps.py"))
     assert gaps["check"]() == ({-1: 69, 0: 28, 1: 50}, {1: 9, 2: 10})
+
+
+def test_common_clock_limits_beyond_trees():
+    loops = run_path(str(HERE / "loops.py"))
+    assert loops["check"]() == (520, Q(-1, 49), Q(1, 47))
+
+
+def test_six_repeated_routes_constrain_visit_prices():
+    prices = run_path(str(HERE / "prices.py"))
+    assert prices["check"]() == (43, Q(11, 7), Q(28, 43), Q(21, 29))

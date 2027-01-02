@@ -48,6 +48,19 @@ five stations' readings unchanged while all three outcomes
 occur at 4468. Including the clock at 4405 predicts those
 changes on the same releases.
 
+That interval rule [fails away from the trees](LOOPS.md).
+On 520 single releases on a separate bounded Level 202
+opening, 5170 and 4720 can always place their clocks in
+order. On **each** release another pair contradicts that
+assignment in common units. Even free relative calibration
+fails for 4947 and 4726 on release 5172.
+
+On the same bounded opening, [six repeated routes](PRICES.md)
+give a different prediction. Under equal times on each pair of
+repeated legs, pricing visits by their multiplicity leaves only
+a common charge per gap besides the unit. One measured ratio
+at 4720 would then predict a second on another release.
+
 ## How much of the neighbourhood must the clocks read?
 
 On separate [single pulses](LOCAL.md) on the complete Level 4
