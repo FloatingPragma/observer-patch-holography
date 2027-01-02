@@ -6,6 +6,8 @@
 
 **Can P predict intake 63 or 64?** [The eighteenth grant](../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/pause/eighteen/README.md) gives 01 at both chosen contacts. All 312 clocks of minimum size and width still fit the payment order. None predicts this answer with one flight per grant.
 
+**What can a five-state machine reproduce (PC-005056)?** [The five-state bound](five_states/README.md) is $4/11<1/e$ for every binary record that needs more than five states for certainty. Two enumerations and nine final arguments give this case. [Both payers at P](five_states/RECORDS.md) also test a predictor with seven states. The arbitrary-dimension question stays open.
+
 **How well can four states predict a clock (PC-005056)?** [For every finite binary word](four_states/README.md) requiring more than four states for certainty, the four-state maximum is at most $4/11<1/e$. After P uses seven answers to learn the phase, the [next 57](four_states/RECORDS.md) have probability at most 1/1296 under that model. Four states can predict the other branch exactly.
 
 **Can a detector assign a later mark to an earlier receipt?** [Two early zeros at 9 and 12](sorkin/README.md) exclude both later inputs of a common positive three-receipt response. [PC-012616](sorkin/PULSES.md) distinguishes a change caused by Gaussian sampling from a negative probability caused by removing the sampling.

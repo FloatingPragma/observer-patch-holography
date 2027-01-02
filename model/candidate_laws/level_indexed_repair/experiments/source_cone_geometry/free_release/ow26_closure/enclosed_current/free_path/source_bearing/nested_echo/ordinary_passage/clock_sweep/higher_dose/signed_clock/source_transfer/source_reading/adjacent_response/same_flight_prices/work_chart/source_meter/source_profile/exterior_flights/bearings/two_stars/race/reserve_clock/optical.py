@@ -144,6 +144,20 @@ def check():
         _, marks, edge = D["follow"](words, o[1], o[2], o[-1])
         assert all(marks[key] == v for key, v in r["marks"].items())
         assert len(edge) == sum(map(len, take.values()))
+        # Even issues, odd receipts and linked flights support the
+        # monotone date change for arbitrary positive flight and response.
+        assert all(t % 2 == 0 for row in send.values() for t in row)
+        assert all(t % 2 == 1 for row in take.values() for t in row)
+        dates = {}
+        for site, word in words.items():
+            h = int(site)
+            paid, heard = iter(send[h]), iter(take[h])
+            for j, op in enumerate(bytes.fromhex(word)):
+                dates[h, j] = next(paid if op < 3 else heard)
+            assert next(paid, None) is None and next(heard, None) is None
+        assert all(
+            dates[target] - dates[source] == 1 for target, source in edge.items()
+        )
         counts[gate] += 1
         which = "new" if gate == "earlier" else "old"
         counts[which] += len(edge)

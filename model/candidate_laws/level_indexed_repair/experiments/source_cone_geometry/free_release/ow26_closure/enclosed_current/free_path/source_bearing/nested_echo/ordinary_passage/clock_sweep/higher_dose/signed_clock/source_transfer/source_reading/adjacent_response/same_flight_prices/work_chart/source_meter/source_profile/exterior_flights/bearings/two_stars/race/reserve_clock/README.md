@@ -75,6 +75,14 @@ The [replay](optical.py) computes every signed book from the openings and instru
 
 This tests an overlap between local payment predictions and a macroscopic timing account. The signed contacts alone do not identify a quantum field, propagation in a surveyed 3+1D geometry or the response to stress. A direct isolated return via 35 with the same door and readiness, plus independent control of handling and the spread of the three issues, would test the inferred comparison. Neither a clock in seconds nor a gravitational strength has been inferred.
 
+## What would distinguish flight from handling?
+
+Fix any common positive flight $f$ and response $r$, and put $h=f+r$. Keep the period $2h$. At fixed $h$ **every split gives identical signed books and registered reports** on all 150 settings. The argument follows the [optical replay](optical.py) and excludes the deliberately changed fixed-lag controls.
+
+In its unit convention every issue has an even date $2j$ and every receipt an odd date $2j+1$. Send these dates to $jh$ and $jh+f$ respectively. The transformation preserves strict order and ties. The initial purchase is still at zero. An issue reaches its destination after $f$, its receiver is eligible to answer after $r$ subject to recovery, and a recovery deadline advances by $2h$. The maximum of the two deadlines therefore transfers. A remote grant is eligible at the same next cycle boundary. Local grants follow exactly the same receipts and issues. Induction over events now gives the same choices, credits and carried reports through clearance. The replay checks the parities and each directed flight.
+
+For the full triples the two echo times are $2f+r$ and $4f+3r$. The corresponding returns both precede their next cycle boundary by $r$. The trigger delays are $r$ from 18 and $f+2r$ from 35. Their difference is $h$ for every split. The bound of one flight cannot pick a split. A separately calibrated clock at 52 comparing the time from U to its return from 33 with one full period would predict $(2f+r)/(2h)$. For $f/h=1/4$ or $3/4$ the ratios are $5/8$ or $7/8$. Counting the entries between those events gives the same answer in both cases. This is the missing comparison for this family.
+
 ## Replay
 
 Run `python3 -IBS read.py`, `python3 -IBS prices.py`, `python3 -IBS full.py` and `python3 -IBS optical.py` here. For independent native repeats use `python -IB acquire.py`, `python -IB full_native.py` and `python -IB earlier_native.py` in the reference environment. These repeat the two service orders, the ordinary books and the separate registrations. The full and earlier series use 52 with 33, 79 and 35 in turn, and 110 with 79.
