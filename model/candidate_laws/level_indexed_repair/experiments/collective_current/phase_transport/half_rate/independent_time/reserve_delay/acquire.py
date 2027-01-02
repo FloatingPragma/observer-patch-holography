@@ -13,7 +13,7 @@ LAB = run_path(str(HERE.parent / "passive_run.py"))
 BOOKS = run_path(str(HERE.parent / "passive.py"))
 
 
-def collect():
+def collect(paired=False):
     amounts, doors = LAB["openings"]()[84]
     original = BOOKS["load"]()
     data = {}
@@ -28,15 +28,24 @@ def collect():
         for flip in range(2):
             key = f"{prefix}/{flip}"
             control = next(b for i, b in enumerate(BOOKS["trials"](original[key])) if i == 84)
-            for resident in range(2):
+            for resident in range(1 if paired else 2):
                 for turn in range(2):
                     stock, hand = start.a.stock.copy(), start.a.hand.copy()
                     stock[d] = resident
-                    hand[a] = (hand[a] + turn) % 3
+                    priority = start.a.priority.copy()
+                    if paired:
+                        # Both arms have the same registered priority at D.
+                        c, q = (nodes[at[u]] for u in (2039, 1993))
+                        assert set(priority[d]) == {a, c, q}
+                        priority[d] = (a, c, q)
+                        if turn:
+                            for sender in (c, q):
+                                hand[sender] = list(start.a.near[sender]).index(d)
+                    else:
+                        hand[a] = (hand[a] + turn) % 3
                     mask = start.a.mask.copy()
                     mask.fill(0)
                     mask[sources] = (1, 2, 4, 8)
-                    priority = start.a.priority.copy()
                     if flip:
                         priority = priority[:, ::-1].copy()
                     law = type(start)(replace(start.a, stock=stock, hand=hand, mask=mask,
@@ -52,11 +61,13 @@ def collect():
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Use assertions. --record creates a missing archive.")
-    raw = collect()
-    path = HERE / "books.json.gz"
-    if sys.argv[1:]:
+    flags = sys.argv[1:]
+    if not __debug__ or set(flags) - {"--paired", "--record"}:
+        raise SystemExit("Use assertions. --paired selects the extra runs. --record creates a missing archive.")
+    paired = "--paired" in flags
+    raw = collect(paired)
+    path = HERE / ("matched.json.gz" if paired else "books.json.gz")
+    if "--record" in flags:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(path.read_bytes()) == raw

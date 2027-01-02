@@ -18,8 +18,12 @@ EXTENDED = 40
 DIGEST = '351ffd146288f93ca0395b0859ed37d57943eb6d182b0fe222d0ae560c6fd8a4'
 
 
-def records(raw, mount, flip, resident, turn):
+def records(raw, mount, flip, resident, turn, *, paired=False):
     chart, at = LAB["layout"](int(mount.split("/")[0]), flip)
+    if paired:
+        priority = tuple(at[u] for u in (A, C, Q))
+        chart = chart.copy()
+        chart[at[D]] = chart[at[D]][0], priority[::-1] if flip else priority
     data = raw[f"{mount}/{flip}/{resident}/{turn}"]
     books = {int(u): bytes.fromhex(w) for u, w in data.items()}
     names = {at[u]: u for u in at if at[u] in books}
@@ -75,19 +79,22 @@ def date(run, u, i):
 def reading(run, row, edge, mode):
     (u, v, _), (i, j) = edge
     kind = () if mode == "link" else row[3][v, j]
+    if mode == "every" or (mode == "first" and (u, v) == (A, D)):
+        kind += (i == 1,)
     return {date(run, v, j): 1, date(run, u, i): -1, (0, u, v, kind): -1}
 
 
-def basis(rows, runs, mode, cut, initial):
+def basis(rows, runs, mode, cut, initial, *, paired=False):
     pivots = {}
     for run in runs:
         row = rows[run]
         for edge in sorted(row[2].items(), key=lambda item: max(item[1])):
-            (_, v, _), (i, j) = edge
+            (u, v, _), (i, j) = edge
             if (not i and not initial) or max(i, j) > cut:
                 continue
             if v == D and j == 1 and run[0] == 0:
-                continue
+                if not paired or (run[1] == 0 and u == A):
+                    continue
             residual = DOORS["reduce"](reading(run, row, edge, mode), pivots)
             if residual:
                 pivots[max(residual)] = residual
@@ -244,6 +251,99 @@ def check(raw, certificates, mount):
         print(mount, "pooled", cut, "unturned A,C,Q", target, "turned 111")
 
 
+def matched_rows(raw, mount):
+    rows = {}
+    chart, at = LAB["layout"](int(mount.split("/")[0]), 0)
+    for aimed in (0, 1):
+        row, other = (records(raw, mount, f, 0, aimed, paired=True) for f in (0, 1))
+        rows[0, aimed] = row
+        assert row[2:] == other[2:]
+        assert row[1].keys() == other[1].keys()
+        for key, group in row[1].items():
+            reverse = group[::-1] if key[2] else group
+            if not aimed and key == (D, 1, True):
+                reverse = (A, Q, C)
+            assert other[1][key] == reverse
+        assert tuple(row[0][:5]) == (35, 4, 5, 32, 33)
+        assert row[1][D, 1, True] == (A, C, Q)
+        assert row[1][D, 1, False] == (A, C)
+        assert row[1][A, 1, False] == (D, 1576)
+        for u in (A, C, Q):
+            assert row[2][u, D, 1] == (1 if u == A or aimed else 2, 1)
+    first, second = (bytes.fromhex(raw[f"{mount}/0/0/{t}"][str(at[A])]) for t in (0, 1))
+    assert first[:4] == second[:4]
+    assert [x % 8 >= 3 for x in first[:5]] == [True, True, False, False, True]
+    assert second[4] % 8 >= 3
+    assert chart[at[A]][0][first[2] % 8] == at[D]
+    return rows
+
+
+def contrast_witness(rows, mount, proofs):
+    """Check the two contrasts directly, without using the eliminated system."""
+    level = mount.split("/")[0]
+    cut = CUT if level == "5" else EXTENDED
+    norms = (140, Fraction(1606, 13)) if level == "5" else (Fraction(7543, 94), Fraction(24988, 303))
+    matches = {}
+    for run, row in rows.items():
+        for (u, v, _), (i, j) in row[2].items():
+            if not i or max(i, j) > cut:
+                continue
+            if run == (0, 0) and (u, v, j) == (A, D, 1):
+                continue
+            matches[run[1], u, i, v, j] = row[3][v, j]
+    for gap, expected in enumerate(norms, 1):
+        times, lengths = Counter(), Counter()
+        norm = 0
+        for arm, u, i, v, j, a, b in proofs[f"{level}/{gap}"]:
+            payers = matches[arm, u, i, v, j]
+            w = Fraction(a, b)
+            norm += abs(w)
+            times[arm, v, j] += w
+            times[arm, u, i] -= w
+            lengths[u, v, payers, i == 1] -= w
+        assert norm == expected and not any(lengths.values())
+        assert times == Counter({
+            (0, A, gap + 1): 1, (0, A, gap): -1,
+            (1, A, gap + 1): -1, (1, A, gap): 1,
+            (0, D, 2): -1, (0, D, 1): 1,
+        })
+
+
+def matched_check(raw, mount, proofs):
+    rows = matched_rows(raw, mount)
+    contrast_witness(rows, mount, proofs)
+    old, aimed = (0, 0), (0, 1)
+    for run, row in rows.items():
+        fixed_length(row, run)
+    # The second A payment to D in the original arm enters a singleton
+    # intake. The first D payment to A in the aimed arm also does so.
+    assert rows[old][2][A, D, 2] == (2, 2) and rows[old][3][D, 2] == (A,)
+    assert rows[aimed][2][D, A, 1] == (1, 2) and rows[aimed][3][A, 2] == (D,)
+    for cut in (CUT, EXTENDED):
+        for mode in ("first", "every"):
+            pivots = basis(rows, rows, mode, cut, False, paired=True)
+            test = ((A, D, 1), (1, 1))
+            missed = Counter(reading(old, rows[old], test, mode))
+            missed.subtract(span(old, U))
+            equal = span(old, U)
+            equal.subtract(span(aimed, U))
+            assert forced(equal, pivots)
+            in_units = mode == "first" and (cut == EXTENDED or mount == "5/0")
+            assert forced(missed, pivots) == in_units
+            for i in (1, 2):
+                for run, factor in ((old, 2), (aimed, 1)):
+                    gap = span(run, A, i)
+                    for key, value in span(run, U).items():
+                        gap[key] -= factor * value
+                    assert forced(gap, pivots) == in_units
+                contrast = span(old, A, i)
+                contrast.subtract(span(aimed, A, i))
+                contrast.subtract(span(old, D))
+                follows = cut == EXTENDED or mount == "5/0" or mode == "first"
+                assert forced(contrast, pivots) == follows
+            print(mount, cut, mode, "fixed in U intervals", in_units)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled.")
@@ -254,3 +354,10 @@ if __name__ == "__main__":
     assert len(archive) == 24 and len(proofs) == 6
     for place in ("5/0", "202/0", "202/1"):
         check(archive, proofs, place)
+    paired_data = gzip.decompress((HERE / "matched.json.gz").read_bytes())
+    assert sha256(paired_data).hexdigest() == "1bdfbce995d04ce2c5b28b1e44a8c30ae6ebdc8c35a52b1c908769d795227334"
+    paired_archive = json.loads(paired_data)
+    contrasts = json.loads(gzip.decompress((HERE / "contrast.json.gz").read_bytes()))
+    assert len(paired_archive) == 12 and len(contrasts) == 4
+    for place in ("5/0", "202/0", "202/1"):
+        matched_check(paired_archive, place, contrasts)

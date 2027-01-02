@@ -49,6 +49,8 @@ In an exploratory comparison share those durations across the four preparations 
 
 **A counterexample on the same records.** Allow the A to D duration for a full three-payer intake to depend on whether A is making its first response. Only the original empty target has this combination in the four preparations through 40 groups. Set that duration to 192 and every other duration to 64. The same positive dates now fit with zero extra residual everywhere. The observed separation of visits survives. A physical duration needs an independent calibration of this case.
 
+The [matched first-response test](MATCHED.md) gives A and D the same two prefixes while changing when C and Q pay. It checks which comparison survives when every sender gets its own first-response delay.
+
 ## Reproduce
 
 Run `python -IBS read.py` here. To compare every book with a fresh native run, use `python -IB acquire.py` in the [passive release](../passive_run.py) environment. This uses the reference service kernel directly. The archive keys give level, scan, priority, resident and turn in that order. The decompressed JSON has SHA-256 `351ffd146288f93ca0395b0859ed37d57943eb6d182b0fe222d0ae560c6fd8a4`. No scheduler reading serves as a clock.
