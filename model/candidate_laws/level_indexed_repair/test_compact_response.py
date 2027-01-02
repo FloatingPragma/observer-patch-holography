@@ -224,3 +224,12 @@ def test_outside_work_and_mean_gravity():
         "mean_field.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_first_signs_transfer_and_release():
+    for name in (
+        "paired_release.py",
+        "four_brackets.py",
+        "first_signs.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
