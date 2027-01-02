@@ -86,3 +86,12 @@ def test_clock_table_on_all_short_releases():
 
 def test_independent_turn_threshold():
     run_path(str(ARRIVAL / "turn_limits.py"))["check"]()
+
+
+def test_three_launches_and_paired_predictions():
+    run_path(str(RACE / "rotation/read.py"))["check"]()
+    run_path(str(RACE / "rotation/check_follow.py"))["check"]()
+
+
+def test_returning_clock_windows():
+    run_path(str(ARRIVAL / "returning/read.py"))["check"]()
