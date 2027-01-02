@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-02/03/30.** Observer 11 gets a recurring signal. Observer 18 recognizes the same payments without seeing 11's postings. On the seven preparations below, **one grant saved means one pulse, two saved means twice the frequency**. The blank stays quiet in the measured interval. On other preparations the same savings can give different frequencies.
 
-[Where the changes do not add](second_line/README.md) · [Test the two pulses separately](gate/README.md) · [Forecast before new acquisition](https://github.com/FloatingPragma/observer-patch-holography/blob/26c25218c6db7c20f6537794e442f1e030f83879/model/candidate_laws/level_indexed_repair/openwave/anchor_test/full_opening/exits/rhythm/frequency/PLAN.md) · [Native records](records.json.gz) · [Acquire](acquire.py) · [Replay](read.py) · [Finite check](proof.py) · [Signal paths](../clocks/README.md)
+[Predict a pulse without a launch date](local/README.md) · [Where the changes do not add](second_line/README.md) · [Test the two pulses separately](gate/README.md) · [Forecast before new acquisition](https://github.com/FloatingPragma/observer-patch-holography/blob/26c25218c6db7c20f6537794e442f1e030f83879/model/candidate_laws/level_indexed_repair/openwave/anchor_test/full_opening/exits/rhythm/frequency/PLAN.md) · [Native records](records.json.gz) · [Acquire](acquire.py) · [Replay](read.py) · [Finite check](proof.py) · [Signal paths](../clocks/README.md)
 
 ## What 18 measures
 

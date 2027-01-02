@@ -32,6 +32,8 @@ def run():
         "anchor_test/full_opening/exits/rhythm/read.py",
         "anchor_test/full_opening/exits/rhythm/cycles.py",
         "anchor_test/full_opening/exits/rhythm/arrival.py",
+        "anchor_test/full_opening/exits/rhythm/frequency/local/read.py",
+        "anchor_test/full_opening/exits/rhythm/frequency/local/start.py",
         "anchor_test/full_opening/exits/rhythm/second_flow/read.py",
         "anchor_test/full_opening/exits/rhythm/second_flow/fuel.py",
         "anchor_test/full_opening/exits/lattice/repeat/read.py",
