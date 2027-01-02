@@ -20,6 +20,8 @@ At six states, both `00000110` and `000001000000` have complexity seven. Each ha
 
 [Exact checks and controls](check.py) · [All records at four states](../four_states/README.md) · [All records at five states](../five_states/README.md)
 
+[Update on the first tick](peak/README.md). The exact optimum through twice the number of states sharpens the dimension bound. The [full records](peak/RECORDS.md) give a separate comparison on 14 words.
+
 ## Which continuations break every cycle?
 
 Use nonnegative matrices $T_0,T_1$ with row-stochastic sum. The entry $T_h(s,z)$ gives the probability of emitting h and moving from s to z. Write $T_U$ for the ordered product for a word U, taking the identity for the empty word, and $P_s(U)=(T_U\mathbf 1)_s$ for the probability from s. Two words are incompatible if they differ somewhere before the shorter one ends. Their probabilities add to at most one.

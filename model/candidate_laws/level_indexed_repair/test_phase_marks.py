@@ -55,3 +55,11 @@ def test_sponsor_prediction_and_late_grant():
 def test_two_way_registration():
     for script in ("collapse.py", "tail_meter.py"):
         run_path(str(HERE.parent / "clock/returns" / script), run_name="__main__")
+
+
+def test_coherent_arrivals_at_10():
+    run_path(str(HERE / "coherent.py"))["check"]()
+
+
+def test_two_free_echoes_after_the_pulse():
+    run_path(str(HERE.parent / "clock/returns/radar.py"))["check"]()

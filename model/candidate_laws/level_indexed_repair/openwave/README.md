@@ -12,6 +12,10 @@
 
 **Can U keep its prediction with an earlier payment (OW-03)?** [The eager controller](../openRSI/commands/eager/README.md) uses two delivered marks on the installed lanes and keeps U’s 1,152 later answers. It requires a preset program. H and V can distinguish the schedules.
 
+**What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. The records themselves are driven by payments from 8.
+
+**How much waiting is necessary (OW-27)?** [Four payments](../openRSI/clock/returns/FOUR.md) on 1486 would force a positive late wait for the proposed pulse and pilot intervals. Removing any one permits zero waits in that test. A measured wait cap would also [bound the free return ratio](../openRSI/clock/returns/FOUR.md#predicting-a-free-echo) near 19 (OW-26). Absolute proper intervals still need calibration.
+
 **Can the two-state clock predict the next tick (OW-03)?** The [all-complexity theorem](../openRSI/two_states/README.md) constrains a device optimized for the first tick at 19. [In all 704 settings](../openRSI/two_states/CLOCK.md) the next observed 1 gets probability at most one tenth. The ongoing payments supply fresh inputs.
 
 **Which delays can preserve the proper clocks (OW-26 and OW-27)?** [Constant delays](../openRSI/clock/returns/STATIC.md) fail on the late returns in the proposed unit laboratory. The conclusion extends to [unknown optical lengths](../openRSI/clock/returns/UNEQUAL.md) with a fixed total response time and proper worker timers. A [ceiling on the optical time from 21 to 38](../openRSI/clock/returns/FLIGHT.md) follows if the changes in waiting are bounded. That tolerance remains unmeasured.
