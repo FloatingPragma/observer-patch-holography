@@ -595,6 +595,7 @@ def main():
     run("switch/tidal.py")
     run("persistent/check.py")
     run("persistent/unequal.py")
+    run("steady/check.py")
     run("switch/selection.py")
     run("switch/drift.py")
     run("switch/common.py")
