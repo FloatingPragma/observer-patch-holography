@@ -57,7 +57,7 @@ def policy(name):
     return rows
 
 
-def acquire():
+def acquire(names=NAMES, periods_by_name=PERIODS, choose=policy):
     base = run_path(str(HERE.parent / "acquire.py"))
     from continuation import reserve, advance_reserved
 
@@ -71,7 +71,7 @@ def acquire():
             assert all(parent.words(u).tobytes() == w[u] for u in SITES)
 
             def run(name, periods):
-                pattern = policy(name)
+                pattern = choose(name)
                 stop = 3 * max(periods)
                 child = reserve(parent, {u: 4 * stop for u in (33,) + LEAVES})
                 count = Counter()
@@ -105,7 +105,7 @@ def acquire():
                     lines.append(b[len(w[u]) :].hex())
                 return [orders, lines]
 
-            return [run(*v) for v in zip(NAMES, PERIODS, strict=True)]
+            return [run(*v) for v in zip(names, periods_by_name, strict=True)]
 
         result.append(capture(False))
         assert result[-1] == capture(True)
@@ -117,14 +117,14 @@ def subtree(u, parent):
     return [u] + [a for v in D[u] if v not in (parent, 136) for a in subtree(v, u)]
 
 
-def read(name, periods, start, peers, raw):
+def read(name, periods, start, peers, raw, choose=policy):
     orders, lines = raw
     suffix = dict(zip(SITES, map(bytes.fromhex, lines), strict=True))
     hand = start.copy()
     at = Counter()
     calls = [bytearray() for u in ARMS]
     stop = 3 * max(periods)
-    pattern = policy(name)
+    pattern = choose(name)
     c = Counter()
     funds = iter(orders)
     grant_counts = Counter()
