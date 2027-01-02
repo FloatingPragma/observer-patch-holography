@@ -1,4 +1,4 @@
-# One reply tests two direct delivery times
+# One reply and two local comparisons test direct delivery
 
 **2a and 2b · OW-26 and OW-27 · bounded Level 202, seed 1486.**
 Observer 19 pays relay 8 three times. Between the first and second
@@ -63,6 +63,12 @@ It suffices that $A_1\ge A_2$ and $Z_2\ge Z_1$. These **two local
 comparisons** are invariant under independent constant changes of
 unit at H and R. Any fixed nonnegative increment per door and
 direction would give both signs. The test needs them only here.
+
+Equal spacing of H’s issues to R would instead imply $A_1<A_2$.
+The reply arrives strictly after the first issue to R. Thus the
+first gap starts partway through an issue interval and the second
+covers a full one. The two assumptions cannot be combined.
+
 With equal forward delays and equal H gaps instead, the single
 entry must take **longer** than the multi-entry word by $D_1+E$.
 This is a way to test the conversion independently on R's own

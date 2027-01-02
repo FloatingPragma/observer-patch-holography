@@ -5,7 +5,12 @@ For observers 7 and 18, the minimum memory of a price in this
 test is **one previous entry**. The same table and relative
 conversion pass all 5,367 receipt comparisons through pair 302.
 Both are retrospective. The frozen conversion misses a further
-comparison by predicting a tie.
+comparison by predicting a tie. The offset below applies only to
+these five runs. [More releases](peer/README.md) break the fit even
+with new conversions. In the runs at 33 and 52 the same two sums
+require opposite orders. A [different price table](peer/README.md#one-replacement-on-the-49-earlier-runs)
+fits the 49 earlier runs. [Peer reports](registered/README.md) recover
+the order across the opposite cases.
 
 [Exact reader](transfer_order.py) · [Preparations and tickets](CURVATURE.md)
 · [Common conversion test](MEMORY.md) · [Two-table control](SEPARATE.md)
@@ -110,7 +115,8 @@ transfer with known target orders.
 | 0 | $X_{98}\to Y_{56}$ | 484 | 346 | 346 | Tie, fails |
 | 16 | $Y_{56}\to X_{98}$ | 486 | 348.25 | 346 | Pass |
 
-In the 300 additional comparisons, the smallest slack is zero
+On these two runs the 300 comparisons include 294 from the shared
+opening and six after the grants. The smallest slack is zero
 for $X\to Y$ and $18/8$ for $Y\to X$. The tie above is the only
 miss. For the one-parameter family $F+\delta$ the old readings
 require $-1/8<\delta<1/8$. **All 5,667 comparisons hold exactly

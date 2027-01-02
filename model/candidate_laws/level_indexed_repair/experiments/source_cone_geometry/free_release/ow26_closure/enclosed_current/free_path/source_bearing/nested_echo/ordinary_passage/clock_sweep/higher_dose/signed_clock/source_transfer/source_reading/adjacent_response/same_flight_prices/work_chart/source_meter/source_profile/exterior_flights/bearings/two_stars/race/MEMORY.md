@@ -1,6 +1,6 @@
 # How much of the last payment does a clock need?
 
-**2b · OPH-09, OW-26 and OW-27.** With a common increasing conversion, a fixed additive price for the current entry and its predecessor works through **pair 289** on two preparations and fails at 290 for every choice of nonnegative prices. On the third preparation it can last through pair 296. Reading two predecessors lets one table account for all three books through pair 302. The table fitted through 296 gives a wrong prediction before that point.
+**2b · OPH-09, OW-26 and OW-27.** With a common increasing conversion, a fixed additive price for the current entry and its predecessor works through **pair 289** on two preparations and fails at 290 for every choice of nonnegative prices. On B the [refitted table](SINGLE.md#how-the-fitted-clocks-fare) with one preceding entry covers pair 302 and both single grants. Reading two predecessors lets one table account for all three books through pair 302. The table fitted through 296 gives a wrong prediction before that point.
 
 [Reader](curvature.py) · [Frozen tables and contradiction](memory.json) · [New payments](memory_tail.json.gz) · [Replacement table](replacement.json) · [Native check](curvature_native.py)
 

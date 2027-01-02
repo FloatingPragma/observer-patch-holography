@@ -68,3 +68,11 @@ def test_direct_delivery_and_order_reversals_on_each_book():
 def test_transferable_clock_on_the_three_continuing_preparations():
     run_path(str(RACE / "separate.py"))["main"]()
     run_path(str(RACE / "transfer_order.py"))["check"]()
+
+
+def test_peer_registration_glues_the_full_record():
+    run_path(str(RACE / "registered/read.py"))["check"]()
+
+
+def test_clock_table_on_all_short_releases():
+    run_path(str(RACE / "peer/short.py"))["check"](RACE)
