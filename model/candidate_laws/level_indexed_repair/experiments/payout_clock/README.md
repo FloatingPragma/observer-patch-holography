@@ -29,6 +29,8 @@ The [first comparison](FORK.md) changes the release at the
 receiver's first receipt. A [balance control](BALANCE.md) tests
 which detours offset each other. The two-receiver test uses only
 ordinary openings with no external payment during repair.
+An [extra unit at 4410](MARK.md) makes a distinction that was
+missing at both receivers visible in their own receipts.
 
 ## How much of the neighbourhood must the clocks read?
 

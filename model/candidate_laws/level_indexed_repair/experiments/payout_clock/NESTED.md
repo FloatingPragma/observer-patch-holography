@@ -52,6 +52,8 @@ know they are the same trips?
 Thus 4452 also participates on the 4468 run. Its separate
 comparison uses another opening. Matching the paths uses pooled
 records. The law does not send one receiver the other's book.
+In a [follow-up](MARK.md) one extra unit lets both identify
+which trip contains a detour, even when the sum is unchanged.
 
 ## A scale from the readings alone
 

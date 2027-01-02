@@ -20,7 +20,7 @@ def until(bank, grant, observer, target, reverse):
         bank.advance(limit=1, reverse=reverse)
 
 
-def books_at_cut(bank, excluded, rev):
+def books_at_cut(bank, excluded, rev, marked=False):
     import numpy as np
 
     touched = np.flatnonzero(bank.credit + bank.debit).tolist()
@@ -28,11 +28,11 @@ def books_at_cut(bank, excluded, rev):
     books = []
     for v in touched:
         words = bank.words(v).copy()
-        assert not (words >> 3).any()
+        assert not (words & (120 if marked else 248)).any()
         if rev:
-            incoming = words >= 3
+            incoming = (words & 7) >= 3
             size = int((bank.a.priority[v] >= 0).sum())
-            words[incoming] = 5 + size - words[incoming]
+            words[incoming] = (words[incoming] & 248) + (5 + size - (words[incoming] & 7))
         books.append([v, words.tobytes().hex()])
     return books
 
@@ -66,11 +66,11 @@ def balanced(start, excluded, rev, reverse):
     return rows
 
 
-def nested(start, excluded, rev, reverse):
+def nested(start, excluded, rev, reverse, treatment=None):
     from engine import Settlement
 
     rows = []
-    for u in (4452, 4468):
+    for u in ((4452, 4468) if treatment is None else (4468,)):
         ks = (0,) if u == 4452 else range(-2, 3)
         for i, j, k in product(range(-1, 2), range(-1, 2), ks):
             hand = start.hand.copy()
@@ -80,19 +80,37 @@ def nested(start, excluded, rev, reverse):
                 (1, 1, 0), (1, 0, 0), (0, 0, 0), (2, 0, 0), (2, 0, 2)
             ][k+2]
             case = [[u, i, j, k]]
-            for units in (2, 3):
+            for units in ((2, 3) if treatment is None else (3,)):
                 stock = start.stock.copy()
                 stock[u] = units
+                if treatment in ("marked", "muted"):
+                    stock[4410] = 2
+                    hand[4410], hand[4405] = 0, 2
                 bank = Settlement(replace(start, hand=hand, stock=stock))
                 while bank.credit[u] < 4 - units:
                     assert not bank.settled
                     bank.advance(limit=1, reverse=reverse)
-                case.append(books_at_cut(bank, excluded, rev))
+                case.append(books_at_cut(bank, excluded, rev, treatment is not None))
                 bank.advance(reverse=reverse)
                 assert bank.settled
                 case.append(bank.words(u)[:4].tobytes().hex())
             rows.append(case)
     return rows
+
+
+def marks(start, rev, reverse):
+    from opening import prepare
+
+    results = []
+    for treatment in ("bare", "marked", "muted"):
+        other = prepare(4, 2061, seed=1477, stock=1, reverse_priority=rev,
+                        mute_fifth=treatment == "muted")
+        for field in ("near", "hand", "priority", "active"):
+            assert (getattr(start, field) == getattr(other, field)).all()
+        assert other.sources[-1] == 4410 and other.bea == start.bea
+        excluded = [0, other.bea, *other.sources[:-1]]
+        results.append(nested(other, excluded, rev, reverse, treatment))
+    return results
 
 
 def capture(mode):
@@ -115,8 +133,11 @@ def capture(mode):
         ]
         for reverse in (False, True):
             if mode != "fork":
-                run = balanced if mode == "balance" else nested
-                cases = run(start, excluded, rev, reverse)
+                if mode == "mark":
+                    cases = marks(start, rev, reverse)
+                else:
+                    run = balanced if mode == "balance" else nested
+                    cases = run(start, excluded, rev, reverse)
                 if reverse:
                     assert rows[-1] == cases
                 else:
@@ -147,7 +168,7 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("fork", "balance", "nested"), default="fork", nargs="?")
+    parser.add_argument("mode", choices=("fork", "balance", "nested", "mark"), default="fork", nargs="?")
     parser.add_argument("--record", action="store_true", help="create only an absent archive")
     args = parser.parse_args()
     if not __debug__:

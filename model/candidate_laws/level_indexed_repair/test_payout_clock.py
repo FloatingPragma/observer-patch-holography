@@ -113,3 +113,10 @@ def test_two_receivers_on_the_same_trips():
     assert read([0, 1, 3, 2], (4363, 4455), priority) == -1
     with pytest.raises(AssertionError):
         read([0, 1, 4, 3], (4363, 4455), priority)
+
+
+def test_same_balance_with_opposite_inner_comparisons():
+    mark = run_path(str(HERE / "mark.py"))
+    assert mark["check"]() == {
+        (True, True): 6, (True, False): 9, (False, True): 21, (False, False): 9,
+    }
