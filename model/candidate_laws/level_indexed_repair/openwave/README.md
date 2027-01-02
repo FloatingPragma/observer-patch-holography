@@ -4,6 +4,8 @@
 
 **Can the clock comparison change at fixed cost (OW-03/27)?** [Observer 18](anchor_test/full_opening/exits/rhythm/second_flow/README.md) predicts the counts of 38 workers on repeating blocks. [Moving the same funding](anchor_test/full_opening/exits/rhythm/second_flow/FUEL.md) changes both clock readings between marked payments while preserving every directed total. A separate [loop test](anchor_test/full_opening/exits/lattice/repeat/README.md) shows how a choice of detector can give any of 64 exact frequency fits on six patterns and fail on every transfer.
 
+**Can the other books date the next seven intakes at 11 (OW-03/30)?** [A funded pilot](anchor_test/full_opening/exits/lattice/spatial_test/PILOT.md) gives exact forecasts for both incoming streams on 856 starts. The [proof](anchor_test/full_opening/exits/lattice/spatial_test/PILOT_PERIOD.md) carries them forward 21 ticks. A late intervention breaks the forecasts.
+
 **Who sets the return bit at 6118 (OW-03)?** [Change the earlier payments at 6369](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/RELAY_CONTROL.md) while 6118 receives the same inputs. Six comparisons switch. Seven controls lack a closing issue.
 
 **Does sector zero hide two different answers (OW-03)?** [Ask whether 4947 replies](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/BIT.md) before 5170 next issues. The two answers distinguish equal-population clock states in a conditional fit. Both are also predicted by the route.
