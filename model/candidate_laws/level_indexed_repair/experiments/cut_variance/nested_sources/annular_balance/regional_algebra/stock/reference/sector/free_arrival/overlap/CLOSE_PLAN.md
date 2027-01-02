@@ -1,0 +1,7 @@
+# A closed reading at 6
+
+**Follow-up to the [registered panels](PLAN.md).** The ordinary single-unit forecast was used to select opening 1524, caller 6, target 42 and the first release. It predicts a return to 6 after a visit to 42 exactly on the six histories where the cut-3 record has two completions. It predicts four successes on even settings and two on odd settings. This selection used the last warm issues and source journals. The marked returns and the closing procedure have yet to be run. Carry the same instrument to the other three openings without changing the decoder.
+
+Reserve two payload bits before warm settlement. At the completed source preparation, place the first bit at 42. Give 6 one unit. The next issue by 42 requires arrival of this very unit. Let ordinary service finish. Only then place a second bit at 17 and give 17 three units, enough to pay 6. At 6 scan incoming payments from its own launch until the first receipt bearing the second bit. Record whether the first bit arrived **strictly before** that receipt, and its first receipt number relative to launch. Include every trial.
+
+Compare to the archived unmarked payments through the first clearance, ignoring just the reserved bits. Check both codes by exchanging the bits and a silent control omitting the mark at 42. The laboratory supplies admission, bit reservation, the flag setters and the closing operation at clearance. The response deadline on 6's book is a positive receipt. It introduces no unit of physical time.
