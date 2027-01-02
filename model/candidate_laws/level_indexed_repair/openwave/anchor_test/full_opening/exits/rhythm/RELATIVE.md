@@ -1,6 +1,6 @@
 # Eleven postings with the launch hidden
 
-**2a · OW-03/30.** Give observer 32 eleven consecutive entries from inside the repeating stretch. Hide the starting point, all clock marks and even the names of the two payers. Keep which receipts came from the same payer. On [opening 1744, setting two](README.md) this is enough to predict the [work saved](../TWO.md). Ten entries sometimes leave two answers. The result holds for **every allowed payment date** in the finite argument below.
+**2a · OW-03/30.** Give observer 32 eleven consecutive entries from inside the repeating stretch. Hide the starting point, all clock marks and even the names of the two payers. Keep which receipts came from the same payer. For the seven starts on [opening 1744, setting two](README.md) this is enough to predict the [work saved](../TWO.md). Ten entries sometimes leave two answers. The result holds for **every allowed payment date** in the finite argument below.
 
 ## A second measurement
 
@@ -44,7 +44,7 @@ Run `python3 -IBS read.py`, `python3 -IBS arrival.py`, `python3 -IBS cycles.py` 
 
 ## Remove the need to select a repeating stretch
 
-**For preparations cleared before launch, 34 consecutive postings anywhere inside the discharge suffice.** This includes the beginning and the final depletion. Use setting two, either priority, the same seven preparations and any integer $n\ge16$. No later additions at 34 or 37. The observer needs to know the test protocol and that its entries are from this release. It needs neither a launch count nor the value of $n$.
+**For those seven preparations cleared before launch, 34 consecutive postings anywhere inside the discharge suffice.** This includes the beginning and the final depletion. Use setting two, either priority, the same seven preparations and any integer $n\ge16$. No later additions at 34 or 37. [Other single grants](doors/README.md) can defeat this reader. The observer needs to know the test protocol and that its entries are from this release. It needs neither a launch count nor the value of $n$.
 
 The eleven-entry rule can fail near either end. Even the **last 33** entries agree for B and AB, despite savings of one and two. In ordinary priority both end in
 

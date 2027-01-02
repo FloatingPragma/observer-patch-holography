@@ -1,6 +1,6 @@
-# A sixth of a turn per grant saved
+# A sixth of a turn per grant saved on seven preparations
 
-**2a and 2b · OW-02, OW-03, OW-30.** On one complete Level 0 opening, observer 32 predicts how much work two other observers will need. It keeps only the signs of its own payments. The rhythm repeats every twelve postings, even when the price changes. What changes is the **phase of its first harmonic**. The same calibration fails on a second opening.
+**2a and 2b · OW-02, OW-03, OW-30.** On one complete Level 0 opening, observer 32 can read the price of a job for seven listed preparations. [Changing just the worker given a grant](doors/README.md) breaks the calibration. It keeps only the signs of its own payments. The rhythm repeats every twelve postings, even when the price changes. What changes is the **phase of its first harmonic**. The same calibration fails on a second opening.
 
 [Prediction before the runs](PLAN.md) · [Signed records](books.json.gz) · [Acquire](acquire.py) · [Read](read.py) · [Check arbitrary dates](cycles.py) · [Read without a launch index](RELATIVE.md) · [First arrival](ARRIVAL.md) · [LDC](https://ldc.floatingpragma.ai/?view=openwave&experiment=blind-switch)
 
@@ -28,11 +28,11 @@ For signs $s_j=\pm1$ compute $F=\sum_{j=0}^{11}s_j z^j$ with $z=\exp(2\pi i/12)$
 
 ## What was held out
 
-The [plan](PLAN.md) describes the routing pilot at $n=16$. Native settlement then used 16, 23 and 41, both receipt priorities and both traversals. The two windows coincide at 16. Check four consecutive periods in each window. Counting each matched traversal pair once gives 198 runs.
+The [plan](PLAN.md) describes the routing pilot at $n=16$. Native settlement then used 16, 23 and 41, both receipt priorities and both traversals. The two windows coincide at 16. Check four consecutive periods in each window. Counting each matched traversal pair once gives 198 runs. For cleared preparations at 1744 the cycle argument below already fixes the longer repeating words from the shorter ones.
 
 * All 90 primary cases at 1744 matched 32's three launch settings. Loading 0 at receipt one makes B and the pair read SSS, with period two. Loading at three makes all five read DDS. At two the shortest period is twelve for all seven preparations, including both duplicate controls. The 36 duplicate runs span all three settings.
 * Move A or B or both into the release on 30 more runs at 1744. Each donor acts after reaching its own receipt 7, 19 or 43. On 16 runs at least one intake passes the requested number. The recorded dates include this overshoot. All four periods of the **later** window, after the interventions, still give the right price. Overall, **72 of 72** runs at setting two on 1744 give the correct phase at 32.
-* At 519 use A at 33 and B at 34. Among 42 control runs, **zero of ten** primary cases at setting two reproduce the joint table in either window. The [whole circuit](../lattice/README.md) on 519 carries a different job. The probe from 26 after clearance agrees with the prepared probe at every worker in all 198 runs.
+* At 519 use A at 33 and B at 34. Among 42 control runs, **zero of ten** primary cases at setting two reproduce the joint table in either window. The [whole circuit](../lattice/README.md) on 519 carries a different job. Yet [the prices of the five primary cases](doors/README.md) are the same at 13 and 16. The probe from 26 after clearance agrees with the prepared probe at every worker in all 198 runs.
 
 ## Why arbitrary payment dates work on 1744
 
@@ -46,6 +46,6 @@ For example, if the last grant is in by visit $t$ from launch, $t+77+14(r+1)\le 
 
 ## What this settles
 
-There is a second measurement of the prepared work, independent of the later probe, and a repeatable undriven interval after loading. The blank also oscillates. Classical routing reproduces both the phase and the constant amplitude. No assumption of quantum interference is needed. OW-03 still requires the same identified excitation's independently measured rest energy to predict a stable frequency on a calibrated observer clock. OW-30 still needs a wavelength and a held momentum prediction on that mode.
+The signs distinguish the three prices on these seven starts in a repeatable undriven interval after loading. Both flights depend on the same prepared doors. With a grant at 14 the same phase as the blank can accompany a different price. The blank also oscillates. Classical routing reproduces both the phase and the constant amplitude. No assumption of quantum interference is needed. OW-03 still requires the same identified excitation's independently measured rest energy to predict a stable frequency on a calibrated observer clock. OW-30 still needs a wavelength and a held momentum prediction on that mode.
 
 Run `python3 -IBS read.py` and `python3 -IBS cycles.py` here. To repeat native settlement with the reference dependencies run `python3 -IB acquire.py`. The compact books omit elapsed dates.

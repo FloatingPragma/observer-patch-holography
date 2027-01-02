@@ -1,6 +1,6 @@
 # The same clock report can arrive fresh or already waiting
 
-**2a and 2b · OW-03, opening 1744.** At 18, the same local comparison of two receipts covers an echo of two payments or eighteen. At 31 the observers can tell whether a mark from 0 was already there at the first handoff. This gives a timing test even with unknown positive waits. If the local comparison always prices the gap the same way, a model assigning each ordered turn a fixed duration needs at least a **17-fold spread**. The bound is attainable on the four flights below.
+**2a and 2b · OW-03, opening 1744.** At 18, the same local comparison of two receipts covers an echo of two payments or eighteen. At 31 the observers can tell whether a mark from 0 was already there at the first handoff. This order survives unknown positive waits. It constrains timing if the two gaps at 18 have equal duration. If the local comparison always prices the gap the same way, a model assigning each ordered turn a fixed duration needs at least a **17-fold spread**. The bound is attainable on the four flights below.
 
 [Replay](read.py) · [Probe](../../TWO.md) · [Two signals](../../switch/README.md) · [Closing flight](../../switch/BLIND.md) · [Carried marks](../../switch/RELAY.md) · [Earlier bounds](../../free_clock/BOUNDS.md)
 
@@ -21,7 +21,7 @@ Follow the matching issues and receipts. There is only one surplus in flight. At
 
 Here 0 records credit 105 **after** 31 hears from 18. This is an order comparison on delivered records. Earlier history can distinguish these trials. The match at 18 concerns this gap, including both marks, up to a common translation.
 
-Let $X$ be the first handoff receipt at 31, $Y$ the reply received at 18 and $E$ the generation of the new mark at 0. For any strictly increasing elapsed dates on these chains, the age $Y-E$ is **less** than $Y-X$ on the probe and **greater** on the signal. If the gap at 18 and the first passage from 18 to 31 both transfer unchanged, the age must therefore increase on the signal. This implication needs no model of waiting at 31. Assuming an equal age instead would force a longer probe interval from $X$ to $Y$.
+Let $X$ be the first handoff receipt at 31, $Y$ the reply received at 18 and $E$ the generation of the new mark at 0. For any strictly increasing elapsed dates on these chains, the age $Y-E$ is **less** than $Y-X$ on the probe and **greater** on the signal. If the gap at 18 and the first passage from 18 to 31 both transfer unchanged, the age must therefore increase on the signal. The equal gap and equal first passage are assumptions. This implication needs no model of waiting at 31. Assuming an equal age instead would force a longer probe interval from $X$ to $Y$.
 
 ## What a common gap calibration costs
 

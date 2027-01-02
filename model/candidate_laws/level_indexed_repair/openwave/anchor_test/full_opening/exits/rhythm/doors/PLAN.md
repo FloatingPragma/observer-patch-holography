@@ -1,0 +1,9 @@
+# Does a single grant at another worker keep the calibration?
+
+**2a · OW-02, OW-03, OW-30.** Forecast before acquiring these new releases. A separate reconstruction predicted two errors. The longer budget in the [frequency panel](../frequency/README.md) has already been run. Use the [original calibration](../README.md), opening 1744, placement 1, stock four, n = 16, loading 0 on the intake reaching receipt two. Use both receipt priorities and both traversals. Give one unit to any one of the 38 workers and let it clear before the release. Also keep the blank.
+
+* **14.** At 32, expect DSS from posting 97, the word for zero saved. On a copy after the release, expect both 13 and 16 to reach three on the probe from 26 with a cleared bid at 7. Expect the probe alone to miss.
+* **4.** Expect DDS, the word for one saved. Expect the same job to miss with no bid or any one bid. Two bids at 0 and 24 should suffice.
+* Check all 34-entry windows with payer identity up to exchange against the existing [dictionary](../RELATIVE.md). Outside 34 and 37 expect at least one wrong window in eleven of the 36 single preparations. The sign test with launch known should have 13 right, 11 wrong and 12 outside its table on those 36, **if** a cost above two is counted as zero saved. Also report those costs separately.
+
+Run the release twice in succession on the same preparation before bidding. Expect identical signed books on the two releases. Use native probes after the second release with no bid, with each possible single bid and with a successful completion for any remaining job. For the latter choose a shortest bid list by enumeration before the native test. A calculation on the original doors already finds six cases costing three, at 1, 2, 10, 15, 31 and 36. Check each minimum separately by replaying the cheaper bids. Keep the trigger, signed books, bids and receipts.
