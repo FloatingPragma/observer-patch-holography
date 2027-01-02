@@ -7,8 +7,10 @@ if 65 saves just one bit, whether observer 8 has reached receipt 56.
 It lowers the smallest possible ceiling on handling delays from **32 to
 10** times the shortest flight for 65 alone. [Requiring agreement
 with reader 3](JOINT.md) raises the minimum to 32. A single table
-there works for 3, 21 and 65. Both ceilings are sharp under the model
-below. Neither is a measurement of how long a transfer takes.
+there works for 3, 21 and 65. Both ceilings are sharp for the first
+three receipts. [Keeping later receipts](extended/README.md) requires
+up to 164 on these menus. [Overlapping releases](overlap/README.md)
+rule out the fixed table. Actual durations remain open.
 
 [Preparation](../RADAR.md) · [Order forecast](PLAN.md) · [Last test](PREDICT.md)
 · [Integer proof](timing.py) · [Replay](check_follow.py) · [Three readers](THREE.md)

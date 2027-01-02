@@ -100,3 +100,11 @@ def test_returning_clock_windows():
 def test_passive_reports_and_interval_spread():
     for name in ("receipts.py", "window.py", "last_issue.py", "spread.py"):
         run_path(str(RACE / name))["main" if name == "spread.py" else "check"]()
+
+
+def test_all_serial_receipt_gaps():
+    run_path(str(RACE / "rotation/extended/read.py"))["check"]()
+
+
+def test_crossed_payments_and_foreign_credit():
+    run_path(str(RACE / "rotation/overlap/read.py"))["check"]()
