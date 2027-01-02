@@ -50,3 +50,15 @@ def test_oblique_echoes():
 
 def test_steered_blocks():
     run_path(str(LAW / "openRSI/thermal/stream.py"))["check"]()
+
+
+def test_hidden_work():
+    folder = LAW / "openRSI/thermal"
+    menu = run_path(str(folder / "acquire_profile.py"))["DOSES"]
+    run_path(str(folder / "work_profile.py"))["check"](menu)
+    run_path(str(folder / "passive_work.py"))["check"]()
+
+
+def test_held_return_and_clock_bounds():
+    for f in ("receipt_return.py", "period_clock.py"):
+        run_path(str(LAW / "openRSI/thermal" / f))["check"]()

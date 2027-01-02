@@ -1,5 +1,7 @@
 # Measuring fall, clock rates and pulse directions
 
+[Measuring work from receipt counts](../openRSI/thermal/PROFILE.md) on 1486 recovers hidden central funding. [A joint exit](../openRSI/thermal/RETURN.md) predicts which receipt brings a return. [Clock variation](../openRSI/thermal/PERIOD_CLOCK.md) is forced by three payments. Mass and physical duration remain uncalibrated.
+
 [Ten changes at 10](../openRSI/phase_marks/RESET_CLOCK.md) can be read from the sender alone. A control separates identical histories with different local costs. [Four echoes at one station](../experiments/tidal_shape/RADAR.md) can replace an angular survey under the one-ray hypotheses. Both interventions still need calibration.
 
 [Signed collector exits](../openRSI/thermal/CENTRAL.md) give four equal-variance uncorrelated contributions on 1486. [A continuous sequence](../openRSI/thermal/STREAM.md) removes the initial distribution. Moving one intervention keeps total funding and final doors fixed but breaks the covariance test.
