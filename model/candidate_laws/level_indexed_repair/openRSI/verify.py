@@ -27,6 +27,7 @@ def main():
         out = args.export or Path(tmp) / "examples"
         run("cuts/verify.py", *opts, "--export", out)
         run("cuts/audit.py", out)
+    run("facets/check.py")
     run("menus/signed_arrows.py")
     run("menus/example.py")
     run("complexity_five/two.py")
@@ -489,6 +490,8 @@ def main():
     run("thermal/shells/return_sectors.py")
     run("thermal/shells/separate.py")
     run("thermal/shells/six_fringes.py")
+    run("thermal/shells/turn_scan.py")
+    run("thermal/shells/outgoing.py")
     run("thermal/shells/transfer_eight.py")
     run("thermal/shells/refit_eight.py")
     run("thermal/shells/one_more_price.py")

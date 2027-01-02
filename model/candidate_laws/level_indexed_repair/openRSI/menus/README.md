@@ -1,6 +1,6 @@
 # Every weighted menu facet in Cao’s family admits a finite process violation
 
-**Partial answer to [Physics Commons PC-091397](https://github.com/OpenRSI-Foundation/physics-commons/issues/13863).** Every facet in [Cao, Theorem 1](https://github.com/gitchw/physics-commons-contributions/blob/bc6f05a0b0d30c490ff2bd5c8a9fc9d2c2dfc936/pc91397/proof.md) admits a finite process violation. This includes all allowed positive weights, one-way choices and leaves on either side. Other forms of the tight causal inequality in the general question remain outside this theorem.
+**A special case of [the full construction for PC-091397](../facets/README.md).** This earlier argument covers every facet in [Cao, Theorem 1](https://github.com/gitchw/physics-commons-contributions/blob/bc6f05a0b0d30c490ff2bd5c8a9fc9d2c2dfc936/pc91397/proof.md), including positive weights, one-way choices and leaves on either side. It uses different instruments and gives a larger margin on the worked example.
 
 Alice and Bob can compare their registered answers without a shared clock. In the [worked example](#a-check-on-441-conditional-tables) any lottery over who went first has loss at least 21. The proposed process gives less than 19.63. The test uses the full conditional table, including both parties’ choices, over the same trials. It assumes the finite quantum instruments of the question. It makes no claim that a repair law produces those instruments.
 

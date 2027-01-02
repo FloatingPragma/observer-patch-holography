@@ -4,6 +4,8 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[Four orders on two outgoing streams](OUTGOING.md) exclude fixed relative rates per receipt even with 20% errors. Either end of each link can choose the stops. [Five local frequency scans](TURN_SCAN.md) would test a sixth clock reading without a prior upper bound on missed turns.
+
 [Four observers with separate clocks](SEPARATE.md) leave exactly two offsets for increasing responses on complete turns. At 3, counting 386 receipts on three purchases rules out a fifth such clock. On seven other purchases [one of six contrasts](SIX_FRINGES.md) must almost vanish under independent frequency bounds. [Two returns](RETURN_SECTORS.md) test whether free clocks can copy the native dial.
 
 [On a ninth preparation](THIRTEEN.md) observer 19 hears 853 where twelve preceding advance bits at 40 allow at most 852. Thirteen suffice in a retrospective fit on all nine.

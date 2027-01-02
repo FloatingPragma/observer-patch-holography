@@ -601,6 +601,8 @@ def run():
         "../openRSI/thermal/shells/return_sectors.py",
         "../openRSI/thermal/shells/separate.py",
         "../openRSI/thermal/shells/six_fringes.py",
+        "../openRSI/thermal/shells/turn_scan.py",
+        "../openRSI/thermal/shells/outgoing.py",
         "../openRSI/thermal/shells/transfer_eight.py",
         "../openRSI/thermal/shells/refit_eight.py",
         "../openRSI/thermal/shells/one_more_price.py",
