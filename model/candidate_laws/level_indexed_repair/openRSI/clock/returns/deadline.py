@@ -127,12 +127,21 @@ def intercept():
         times = [origin + scale * t for t in base]
         _, epoch, tilt = sky["fit"](ks, times)
         assert (epoch, tilt) == (origin, x)
-        for age, allowed in ((1200, True), (1000, False)):
+        for age, weak, strong in (
+            (1300, True, True),
+            (1200, True, False),
+            (1000, False, False),
+        ):
             r, s = origin - scale * age, origin - scale * (age - 195)
             assert r < s < min(times)
-            assert ((epoch - r) / (s - r) > Q(270, 49)) == allowed
+            ratio = (epoch - r) / (s - r)
+            assert (ratio > Q(270, 49)) == weak
+            assert (ratio > Q(25, 4)) == strong
     assert Q(1080, 196) == Q(270, 49)
-    print("Three clock calibrations keep both sky decisions")
+    assert 47 - Q(2116, 92) == 24
+    cutoff = 1 + Q(1080, 196) * (1 - Q(1, 46) - Q(24, 1080))
+    assert cutoff == Q(7064, 1127) > Q(25, 4)
+    print("Three clock calibrations keep all three pairs of sky decisions")
 
 
 if __name__ == "__main__":
