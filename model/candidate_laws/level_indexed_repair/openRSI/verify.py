@@ -277,6 +277,7 @@ def main():
     run("community/forks/comparison/together.py")
     run("community/forks/comparison/optical.py")
     run("community/forks/comparison/seven.py")
+    run("community/forks/comparison/crossed.py")
     run("community/forks/comparison/colours.py")
     run("community/forks/comparison/memory.py")
     run("community/forks/comparison/calls.py")
