@@ -16,3 +16,7 @@ def test_four():
 
 def test_matching():
     run_path(str(HERE / "matching.py"))["check"]()
+
+
+def test_biased_sources():
+    run_path(str(HERE / "flags.py"), run_name="__main__")

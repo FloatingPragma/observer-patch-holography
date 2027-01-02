@@ -533,6 +533,7 @@ def main():
     run("community/feedback/blocks_selection.py")
     run("community/bilocal.py")
     run("community/star.py")
+    run("community/flags.py")
     run("community/settings.py")
     run("community/four.py")
     run("community/matching.py")
