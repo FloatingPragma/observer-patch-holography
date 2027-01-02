@@ -6,6 +6,8 @@
 
 **How hard is a real thermal record (PC-008733)?** On n equally spaced dates, n at least three, [the worst case](thermal/REAL.md) needs exactly ⌊n/2⌋ + 2 levels. The [zero-correlation test](thermal/VISIBILITY.md) at 177 dates needs 20 levels, rising to 178 with the stated temperature and range information. [At 10](thermal/PAYMENTS.md) seven levels reproduce a scalar correlation for which a binary projector needs 20.
 
+**Must 40 know the relative durations at 10?** [A uniform lottery over eight flips](phase_marks/SAMPLING.md) suffices for a conditional energy test with uniform stops within each flip. A second lottery handles timing biases under interval-mean energy ceilings.
+
 **What survives fresh control on every receipt?** [Eight parity changes at 10](phase_marks/RESETS.md) still constrain a release at 19 under short passive intervals and the same optical tests. Unrestricted hidden switching can remove the mean-energy bound.
 
 **What can 40 predict at 19?** [Seven trips through 10](phase_marks/FALL.md) on the 1486 comparison give a lower bound on the initial fall of a probe at 19 from a time interval at 40. The conditional test leaves mass, absolute radius and the cosmological term free.
