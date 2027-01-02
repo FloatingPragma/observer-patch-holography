@@ -56,6 +56,10 @@ Let $r$ be the greatest ratio of enclosed B gaps to enclosing A gaps and $s$ the
 
 These are measured constraints on dates. The change from 3/2 to 2 on 63449 shows that the instrument order matters. In particular a change in the bound alone cannot identify gravity. The [earlier paired experiment](../../../../openRSI/switch/BEATS.md) used a prepared return train. Here both readers use only the delivered marks on finite releases. A third clock can impose additional constraints.
 
+**Change the event.** At each group close retain the number of complete peer groups reported so far. Reversing the order of receipts within a group cannot change this reading. The report at the close retains the maximum delivered mark. A worker only issues after processing the group. On 63449 the ratios become $3/2$ and $7/5$ under both priorities, giving product $21/10$. The product on 63450 stays at 4. Counting closes removes that dependence on priority and still excludes uniform periods.
+
+The two-book assumption matters. Suppose a single gap at A lasting at most ten contains a gap of at least six at B followed by a gap of at least six at C. All pairs separately pass, even including the implied comparisons. Both gaps together cannot fit.
+
 ## Independent checks
 
 Run `python3 -IBS nested.py` here. [The pair reader](nested.py) first uses only two payment words and two native report columns. It checks all four containments per seed across the two priorities. Then it compares every report with an independent traversal of the whole network. All 1,320 entries agreed. The registrations on replicas preserved all addresses and payment bytes. Run `python3 -IB mount.py --nested` in the [law environment](../../../../README.md) for native reproduction in both work orders.

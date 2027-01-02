@@ -1,5 +1,6 @@
 """Verify the opposing enclosures with the two registered readers alone."""
 
+from bisect import bisect_right
 from fractions import Fraction
 from pathlib import Path
 from runpy import run_path
@@ -70,6 +71,13 @@ def check():
         # Separate full-network audit. Neither the rank nor any third
         # reader's tape is available to the preceding comparison.
         books = B["records"](d)
+        # Repeat on group closes and retain only complete peer groups.
+        ac, bc = ([i for i, _ in books[w][0]] for w in (u, v))
+        x = [bisect_right(bc, a[i-1]) for i in ac]
+        y = [bisect_right(ac, b[i-1]) for i in bc]
+        assert C["valid"](x, y)
+        assert (C["biggest"](x, y)[0], C["biggest"](y, x)[0]) == (
+            (Fraction(3, 2), Fraction(7, 5)) if seed == 63449 else (2, 2))
         assert a == M["prior"](books, v, u) and b == M["prior"](books, u, v)
         total += len(a)+len(b)
         print(seed, d["options"]["reverse_priority"], *result)

@@ -6,6 +6,8 @@ The [local calculation](PROOF.md) uses three calibrations and no external dates.
 
 The [test without a steady payer](returns/README.md) recovers missed intervals by comparing several books. It also checks [whether a work cost can date individual replies](returns/RULER.md) when the order of receipt changes.
 
+The [combined purchase](survey/README.md) identifies every working link from one turn count per station. The [ten-reader test](survey/RING.md) bounds the timing uncertainty needed to explain the returns by direct travel in a flat space.
+
 ## 2a · What 3 can measure without a later grant
 
 On placement 1, station 3 is at home 1, lane 1. Its doors lead to 6, 12 and 0, on lane 0 at homes 3, 6 and 0. Begin with one resident per worker. Give the listed stations an extra supply once. Let the law settle the entire sphere. Use the actual ordered issues and receipts on 3's book. Measure turns there by issues on door zero. A credit counts an incoming payment. At any worker the number spent means issues less receipts.
