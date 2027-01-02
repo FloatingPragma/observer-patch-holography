@@ -69,4 +69,8 @@ $$
 First let the replica slack decrease to zero, then let $D'$ increase to $D_0$. This proves the upper bound including the infinite-budget-ratio regime.
 
 
+## Diverging offsets
+
+For $a\sim2\log n$ and $\lambda_n=a-2\log n\to-\infty$, the [same two bounds](CRITICAL.md#diverging-offsets) give a limit of $1/2$ for every $b_n=o(n)$. For $\lambda_n\to+\infty$ with finite $\kappa$, the limit is one. Indeed, compare from below at $a'=2\log n+\lambda$ for each fixed $\lambda$, keeping the budget unchanged. Then $(a')^2b_n/n\to\kappa$. As $\lambda\to+\infty$, the cost term in the displayed minimum diverges uniformly on every $[\delta,1/2]$ with $0<\delta<1/2$, forcing the minimizing $y$ to zero. The exact construction still gives the upper bound. This argument does not cover simultaneous divergence of $\lambda_n$ and $a^2b_n/n$ to $+\infty$.
+
 The [finite check](critical.py) tests the projection error numerically on 8, 16 and 32 dates, using exact rational arithmetic for the frequency identities. Run `python3 -IBS critical.py`. The limit proof is independent of this numerical check.

@@ -14,6 +14,8 @@ For any fixed $\epsilon>0$, the following hold for large n. The error column per
 | $(1+\epsilon)\log n\le a\le(2-\epsilon)\log n$ | $\sim n/2$ | $\sim n/2$ |
 | $a\ge(2+\epsilon)\log n$ | $n+1$ | $\sim n$ |
 
+For $a/\log n\to c$ with $2/3<c<3/4$, both minima are $\sim n/3$. Take $k=r=3$ below. The covering estimate uses $c>2/3$, and the construction uses $4c/3<1$.
+
 Already at **177 dates and $v=1/2$ the minimum for exact agreement is 178 for every $a\ge28$**. The upper construction for the middle row uses two groups of dates. A prescribed grid can have a different cost. Every lower bound allows arbitrary dates. These are resource tests of a proposed description. They do not establish a thermal source, a clock calibration, a horizon area or quantum gravity on the repair law.
 
 **At the transition.** The [sharp formula](CRITICAL.md) gives $d\sim5n/6$ for $v=1/2$ and $a=2\log n$. [Experimental resolution](RESOLUTION.md) changes the leading answer when the allowed sum of squared errors is comparable with $n/a^2$.
@@ -31,7 +33,7 @@ $$
 $$
  f_c(y)=\sum_j c_j e^{2\pi i u_j y}
 $$
-vanishes at every interval centre. For any covered x, $t\mapsto f_c(x+t)$ has a zero in $[-w/2,w/2]$. Split there. On either part the integral of the squared absolute value is at most $(2w/\pi)^2$ times that of the squared derivative. This is the interval Poincaré inequality after reflection at the free end.
+vanishes at every interval centre. For any covered x, $t\mapsto f_c(x+t)$ has a zero in $[-w/2,w/2]$. Split there. On either part the integral of the squared absolute value is at most $(2w/\pi)^2$ times that of the squared derivative. This is the interval Poincaré inequality after reflection at the free end. For this one-sided Wirtinger inequality see [Adcock, Gataric and Hansen, §3.2, (3.16)](https://arxiv.org/pdf/1411.0300#page=16) with $k=1$ and $c_1=2/\pi$.
 
 Average over t, sum over c and integrate in x. For $K=I$ each c contributes one to the full squared norm and at most $\pi^2$ to the derivative norm, by multiplying its coefficients by the phases and by $2\pi i u_j$. The omitted mass costs at most np by Bessel's inequality at each point. For the allowed errors, the two full sums change by at most $\sqrt{nb_n}$ and $\pi^2\sqrt{nb_n}$, respectively. Indeed $\|K-I\|_1\le\sqrt{nb_n}$ in trace norm, and the coefficient projections conjugated by the multipliers have operator norms at most one and $\pi^2$. This proves (1).
 
@@ -113,9 +115,15 @@ $$
  \le m d_0 e^{-a'h}/v+(1+4h^2)\sqrt{m b_m},\qquad 0<h<1/2 .
 $$
 
-**Two placements of the same 177 readings.** Use the 80-level example above, at the same T, $a=(118/49)\log2$, $v=1/2$ and $d_0=80$. Its placement fits the identity exactly. Any clock putting **89 dates in one twentieth of T** fails, even with error at most 0.003 in the complex modulus of every off-diagonal entry. Take $m=89$, $h=0.35$ and $b_m=89\cdot88\cdot0.003^2$. Then $a'h\ge(826/49)\log 2>16\log2$. The left side is 4.59 and the right side is less than 4. This test needs an independent upper bound on dimension. Without it the rejected placement may have a different fit.
+**Two placements of the same 177 readings.** Use the 80-level example above, at the same T, $a=(118/49)\log2$, $v=1/2$ and $d_0=80$. Its placement fits the identity exactly. Any clock putting **89 dates in one twentieth of T** fails, even with error at most 0.003 in the **complex modulus** of every off-diagonal entry. Take $m=89$, $h=0.35$ and $b_m=89\cdot88\cdot0.003^2$. Then $a'h\ge(826/49)\log 2>16\log2$. For $T'=T/20$ the left side is 4.59 and the right side is about 3.85. A shorter interval only decreases the right side.
 
-**Equally spaced dates at the transition.** Suppose $a/\log n\to2$ and $b_n=o(n)$. A clock that assigns a vanishing fraction of dates to a shrinking neighborhood of either endpoint, in the sense below, requires $d\ge n-o(n)$. Remove the first $\alpha T$ for any fixed $0<\alpha<1$. If the remaining count m is a positive fraction of n, then $a'/\log m$ stays above two by a fixed margin. The last lower bound in the table applies to this subinterval and gives $d\ge m-o(n)$. The same holds removing the last $\alpha T$. Thus a saving of a fraction y of n requires at least that fraction of dates in **each** end interval for every fixed $\alpha>0$ in the limit. Equivalently, if at one end the upper limiting fraction tends to zero as $\alpha\downarrow0$, there is no leading saving. This includes equally spaced dates, where the one-row upper bound gives $d\sim n$. At $a=2\log n$ and $v=1/2$ this separates equal spacing from the freely placed $5n/6$ answer for exact zeros.
+If the error can reach 0.003 **in each quadrature**, the squared error budget doubles. At $T'=T/20$ the right side becomes about 5.40, so $h=0.35$ is inconclusive. The same placement still fails at $h=0.30$. Now $a'h\ge(708/49)\log2>14\log2$, and the bound would require
+$$
+ 5.76 \le \frac{14240}{2^{14}}+1.36\cdot89\sqrt{176}\cdot0.003 < 5.69 .
+$$
+Both tests need an independent upper bound on dimension. Without it the rejected placement may have a different fit.
+
+**Equally spaced dates at the transition.** Suppose $a/\log n\to2$ and $b_n=o(n)$. A clock that assigns a vanishing fraction of dates to a shrinking neighborhood of at least one endpoint, in the sense below, requires $d\ge n-o(n)$. Remove the first $\alpha T$ for any fixed $0<\alpha<1$. If the remaining count m is a positive fraction of n, then $a'/\log m$ stays above two by a fixed margin. The last lower bound in the table applies to this subinterval and gives $d\ge m-o(n)$. The same holds removing the last $\alpha T$. Thus a saving of a fraction y of n requires at least that fraction of dates in **each** end interval for every fixed $\alpha>0$ in the limit. In particular, if at one end the upper limiting fraction tends to zero as $\alpha\downarrow0$, there is no leading saving. This includes equally spaced dates, where the one-row upper bound gives $d\sim n$. At $a=2\log n$ and $v=1/2$ this separates equal spacing from the freely placed $5n/6$ answer for exact zeros.
 
 Both comparisons use a proposed conversion of an observer's dates to thermal units. An index in a signed book does not supply the conversion.
 

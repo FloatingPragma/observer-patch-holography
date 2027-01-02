@@ -2,6 +2,8 @@
 
 **What if the observation window shrinks?** For n dates [the minimum dimension](CROSSOVER.md) goes from about half of n to n plus one as the ratio of inverse temperature to duration increases through a specific window. [The exact limit](CRITICAL.md) and [its dependence on precision](RESOLUTION.md) describe that window. Run `python3 -IBS crossover.py` and `python3 -IBS critical.py`.
 
+**One purchase or 26?** [The same 156 receipts](PACING.md) test whether elapsed times transfer to repeated purchases. The larger control links 204 changes at 8 to the duration at 19. Run `python3 -IBS pacing.py`.
+
 **What can a third observer test?** The [same payment past through receipt 93](PAST_93.md) allows a clock test at 8. Square-root pricing of two exposures requires a ratio above 9.70 in a stationary comparison. Run `python3 -IBS past_93.py`.
 
 **One local release test.** [Observer 19's earlier comparison](RELEASE_19.md) needs no pilot and handles a varying generator by measuring the drive on matched copies. The quantum bound is sharp. The spherical geometry and source assumptions remain to test. Run `python3 -IBS release_19.py`.

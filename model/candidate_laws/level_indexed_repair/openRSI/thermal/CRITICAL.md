@@ -189,6 +189,12 @@ At $r=r_*$ the first limit is $(1-y)/(1-vy)<1/v$ and the second equals $1/v$. Th
 
 If $y=0$ take only the ground and one high destination per frequency, with the same exact mass prescription. The single ground row has squared norm tending to one, so any fixed $v<1$ is allowed. The dimension is $N+1$, which gives the claimed bound also in this case.
 
+## Diverging offsets
+
+Suppose $a\sim2\log n$ and put $\lambda_n=a-2\log n$. For $\lambda_n\to-\infty$ the ratio $d_n/n$ tends to $1/2$. The [covering bound](CROSSOVER.md#a-bound-from-covering-frequencies) with $k=2$ gives the lower bound, and the [two-group construction](CROSSOVER.md#put-the-dates-in-groups) applies since $a/2-\log n=\lambda_n/2\to-\infty$.
+
+For $\lambda_n\to+\infty$ the ratio tends to one. At fixed $\beta$, increasing $a$ shortens the allowed interval, so any fit still works at a smaller $a$ with the same physical dates. Compare from below with the formula above at any fixed offset $\lambda$ with $e^{\lambda/2}v\ge1$. The [one-row construction](CROSSOVER.md#when-the-extra-level-is-compulsory) gives the matching upper bound.
+
 Run `python3 -IBS critical.py` to check the phase identities, the inverse pairing and the limiting ratio at visibility one half. The large-n argument is analytic.
 
 These are existence and obstruction statements for a Gibbs fit on a prescribed family of readings. The dates may cluster arbitrarily closely and the high energies are unbounded along the sequence. No thermal preparation, bandwidth, physical temperature or visibility certificate for a particular set of observer records follows from this theorem.
