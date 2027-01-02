@@ -11,6 +11,9 @@ HERE = Path(__file__).resolve().parent
 E = run_path(str(HERE.parents[1] / "phase_marks/enclosed.py"))
 T = E["T"]
 B = run_path(str(HERE / "both.py"))
+CAP = Q(132 * 185, 184)
+# Limiting (x, y) pairs in units of one entry at 10.
+ENDS = ((Q(907, 46), Q(785, 69)), (Q(432, 23), Q(595, 46)))
 
 
 def graph(w):
@@ -55,6 +58,30 @@ def cuts(w):
     )
 
 
+def price_bounds(data, shift):
+    def fits(w, x, y, h, strict):
+        dates = list(accumulate((w, y, x, x, y, x, x, y, x), initial=0))
+        for t, (_, lower, upper) in zip(dates, data, strict=True):
+            assert lower <= h + t and (upper == 186 or h + t <= upper)
+            if strict:
+                assert lower < h + t and (upper == 186 or h + t < upper)
+        return dates[-1]
+
+    b = 49 + shift
+    for d in (0, Q(1, 10)):
+        t = fits(d, Q(126 - b, 4), 12 + d, b - 2 * d, d > 0)
+        assert (t - 4 * d) * Q(184, 185) == Q((24334, 24104)[shift], 185)
+        # Equal returns, x = 2y. The ordinary lower endpoint is open.
+        y = Q(162 - b, 11) + d
+        t = fits(d, 2 * y, y, b - 2 * d, d > 0)
+        assert (t - 14 * d) * Q(184, 185) == Q((270296, 267904)[shift], 2035)
+    if shift:
+        t = fits(Q(1, 10), Q(102, 5), Q(51, 5), Q(249, 5), True)
+        assert t * Q(184, 185) == Q(122084, 925) < 132
+    for x, y in ENDS:
+        assert fits(0, x, y, 49, False) == CAP
+
+
 def contrast():
     panel = T["load"](T["EX"] / "two_readings.json.gz", T["PANEL"])
     drives = T["load"](E["SKY"] / "drives.json.gz", T["DRIVES"])
@@ -75,6 +102,9 @@ def contrast():
             186
         ] * 2
         assert w[19][1:19] == w[19][1:7] * 3
+        assert [i for i, v in enumerate(w[19][1:19:2], 1) if v == -8] == [2, 5, 8]
+        if not counts[shift]:
+            price_bounds(data, shift)
         counts[shift] += 1
     assert counts == {0: 72, 1: 72}
     # Check the stronger of the two priority constraints at both endpoints.
@@ -170,6 +200,34 @@ def cycles():
                 verify_prefix(r, rev, stride, origin)
 
 
+def alternatives(order, changes, books, block):
+    # Clear denominators. Test if any shift puts every dated event in order.
+    exits = [v != -8 for v in books[19][1:-1:2]]
+    for x, y, first in (
+        (1, 1, 1),
+        (2, 1, 2),
+        (2721, 1570, 0),
+        (864, 595, 0),
+        (385, 242, 2),
+    ):
+        for door in (False, True):
+            signal = exits if door else changes
+            stride = 8 * x + 4 * y if door else 4 * x + 8 * y
+            gaps = [x if bit else y for bit in signal]
+            if door:
+                gaps[0] = first
+            dates = list(accumulate((block * g for g in gaps), initial=0))
+            lo = max(
+                i * stride - t for t, (_, i, _) in zip(dates, order, strict=True) if i
+            )
+            hi = min(
+                j * stride - t
+                for t, (_, _, j) in zip(dates, order, strict=True)
+                if j <= len(books[10])
+            )
+            assert lo < hi
+
+
 def panels():
     groups = defaultdict(set)
     counts = Counter()
@@ -202,6 +260,7 @@ def panels():
                     if j <= len(books[10])
                 )
                 assert lo < (242 if u == 3 else 121) < hi
+                alternatives(order, changes, books, BLOCKS[u, v])
                 groups[u, v].add(unit)
                 if (u, v) == (3, 10):
                     at19 = B["increases"](marks)
@@ -209,6 +268,15 @@ def panels():
                     for i in range(5, n - 5, 6):
                         assert at19[at40[i]] == i + 4
                         assert at19[at40[i + 3]] == i + 6
+                        assert changes[i - 1 : i + 5] == [0, 0, 0, 3, 0, 3]
+                        assert books[19][2 * i - 1 : 2 * i + 11 : 2] == [
+                            -8,
+                            0,
+                            0,
+                            -8,
+                            0,
+                            0,
+                        ]
                         assert (
                             price[i + 3] - price[i - 1],
                             price[i + 5] - price[i + 2],
@@ -222,12 +290,18 @@ def check():
     contrast()
     cycles()
     panels()
-    cap = Q(132 * 185, 184)
-    x = cap - 113
-    y = (113 - 4 * x) / 3
-    assert Q(529, 4) * Q(184, 185) == Q(24334, 185)
-    assert (3 * y + x) / (2 * x + y) == Q(7431, 7012) > Q(10597, 10000)
-    assert x > 0 and y > 0
+    (xhi, ylo), (xlo, yhi) = ENDS
+    assert xhi == CAP - 113 and xlo == Q(303, 2) - CAP
+    assert 3 * ylo + 4 * xhi == 113 and 2 * yhi + 4 * xlo == 101
+    assert [(3 * y + x) / (2 * x + y) for x, y in ENDS] == [
+        Q(7431, 7012),
+        Q(2649, 2323),
+    ]
+    assert [(2 * y + 2 * x) / (2 * x + y) for x, y in ENDS] == [
+        Q(4291, 3506),
+        Q(2918, 2323),
+    ]
+    assert Q(10597, 10000) < Q(7431, 7012) < Q(2649, 2323) < Q(4291, 3506)
 
 
 if __name__ == "__main__":
