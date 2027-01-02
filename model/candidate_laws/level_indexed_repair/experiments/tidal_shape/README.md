@@ -99,7 +99,7 @@ Change the intensity of a beam parallel to the forward pilot,
 keeping the pilot covector $k$, reference frames and other
 stress fixed on matched preparations. Require the independent
 source comparison $\Delta T=\rho\, k\otimes k$ and the
-[Einstein response](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1887-L1905)
+[Einstein response](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1884-L1902)
 on those same records. Write $\kappa=2\pi/\eta=8\pi G_N$.
 Then $\Delta Y_i=\kappa\rho+\beta x_i$. The nuisance coefficient
 $\beta$ includes the change of longitudinal tide. With $x_B\ne1$,
