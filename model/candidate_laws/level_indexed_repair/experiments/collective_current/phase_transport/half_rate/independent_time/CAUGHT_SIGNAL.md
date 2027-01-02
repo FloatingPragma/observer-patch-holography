@@ -31,6 +31,8 @@ For Y's late task take the next issue missing at the end of the blank. The occup
 
 **Scope of the clock.** Write $T$ for one P interval. The [exterior passage test](OUTER_PAYERS.md) repeats on these books from P2 through the interval starting at P14 on both patches. If equal passage signatures have equal duration, the alternation at U has period $2T$ on the measured window. The reader also checks an alternative dating with unequal intervals. No global clock is used. The 4, 2 alternation on opening 1 has ended by the interval starting at P13, even while the exterior comparison continues to repeat. The sphere loses the alternation earlier.
 
+[All 96 openings](TRANSFER_PRICE.md) have the same early clock comparison on each bounded mounting. Three entries in Y’s own record separate the five alternating releases from the other 91. With a vacancy, the forecast of six counts of three misses on four of 23 withheld settings with matched clocks.
+
 ## Controls and scope
 
 There are **36 paired trials** across two bounded Level 202 placements, one complete Level 5 sphere and both priorities. These repeat six selected openings. The five with alternating signals were already known from the 96-opening survey. Direct vacancy pilots used the first patch. Before acquiring the physical capture trials we forecast the patterns from P3 through S9 on the patches and S6 on the sphere, the work, and recovery by delayed funding. The [reader](caught_signal.py) checks the earlier forecast in companion bits too. The late issue totals and exact endpoints of alternation are retrospective.

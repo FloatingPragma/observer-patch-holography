@@ -50,7 +50,7 @@ def offers(b, nodes, roles, rev, plan, pay):
     return result
 
 
-def acquire(pulses=False):
+def acquire(pulses=False, *, cases=CASES):
     import numpy as np
 
     run = run_path(str(HERE / "passive_run.py"))
@@ -76,7 +76,7 @@ def acquire(pulses=False):
                     b.debit - old[2],
                 )
 
-            for case in (3,) if pulses else CASES:
+            for case in (3,) if pulses else cases:
                 amounts, doors = run["openings"]()[case]
                 hot = run["FULL"]["launch"](
                     base,
