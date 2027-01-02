@@ -7,3 +7,14 @@ from runpy import run_path
 def test_relay_warning():
     reader = Path(__file__).parent / "openRSI/thermal/shells/warning.py"
     run_path(str(reader))["check"]()
+
+
+def test_three_observers():
+    root = Path(__file__).parent / "openRSI"
+    for reader in (
+        "phase_marks/six_readings.py",
+        "thermal/shells/split.py",
+        "thermal/shells/triads.py",
+        "thermal/shells/trit.py",
+    ):
+        run_path(str(root / reader))["check"]()

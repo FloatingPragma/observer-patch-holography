@@ -12,6 +12,8 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 
 [Two releases and two light signals](OPTICS.md) give a rejection test without choosing the inner station. [Complementary exposures](DOUBLE.md) put the third clock on one observer and give predictions from one balanced calibration.
 
+[Three observers](TRIADS.md) test six fixed total delays at once, with a control that keeps every elementary payment duration constant. A [four-reading bound](SPLIT.md) gives the sharp cost of a five-reading detector at minimum delay variation. [Five readings at 19](TRIT.md) give a separate bound from two gaps at 40.
+
 [Two signs at 23](WARNING.md) predict the advance pattern at both endpoints on command one for all equal grants of 40, 60, 80 and larger multiples of 20. A third sign can warn before 40 sees a change on unequal grants.
 
 ## What the observers actually measured
