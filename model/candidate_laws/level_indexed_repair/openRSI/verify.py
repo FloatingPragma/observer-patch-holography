@@ -65,6 +65,7 @@ def main():
     run("clock/returns/sight.py")
     run("clock/returns/radar.py")
     run("clock/returns/oblique.py")
+    run("clock/returns/corridor.py")
     run("clock/returns/match5.py")
     run("clock/returns/other5.py")
     run("clock/returns/packets.py")
@@ -73,10 +74,12 @@ def main():
     run("next_trip/bounds.py")
     run("next_trip/delivery.py")
     run("next_trip/direct.py")
+    run("next_trip/later.py")
     if not args.offline:
         run("next_trip/mail.py")
         run("next_trip/mail.py", "--short")
         run("next_trip/stages.py")
+        run("next_trip/repeat.py")
     if not args.offline:
         run("first_tick/direct.py")
         run("phase_marks/sponsors.py", "--journals")

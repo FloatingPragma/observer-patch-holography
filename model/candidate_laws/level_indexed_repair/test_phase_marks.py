@@ -68,3 +68,7 @@ def test_two_free_echoes_after_the_pulse():
 def test_oblique_clocks_and_packet_readings():
     for script in ("oblique.py", "match5.py", "other5.py", "packets.py"):
         run_path(str(HERE.parent / "clock/returns" / script), run_name="__main__")
+
+
+def test_three_paths_and_range():
+    run_path(str(HERE.parent / "clock/returns/corridor.py"))["check"]()

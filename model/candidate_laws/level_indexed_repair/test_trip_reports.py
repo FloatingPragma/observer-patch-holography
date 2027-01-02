@@ -18,3 +18,8 @@ def test_reporting_purchases():
 def test_each_endpoint_predicts_the_trip():
     script = Path(__file__).resolve().parent / "openRSI/next_trip/direct.py"
     run_path(str(script))["check"]()
+
+
+def test_later_release_payers():
+    script = Path(__file__).resolve().parent / "openRSI/next_trip/later.py"
+    run_path(str(script))["check"]()

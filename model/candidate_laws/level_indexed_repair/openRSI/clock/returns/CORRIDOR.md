@@ -1,0 +1,83 @@
+# How much earlier exposure can the clocks allow?
+
+**2a and 2b · OW-26 and OW-27 calibration · Bounded Level 202, opening 1486.** On 496 settings three short chains of receipts give a range test on a single preparation. At 19 measure a regular period P per **receipt**, and measure the initial separation L from supported 21 by early radar with known turnaround. Suppose 21 also has regular receipts, with unknown period and origin. In a flat comparison with the two laboratories at rest the records require
+$$
+ L/P\le 1/6.
+$$
+A larger measured ratio would require a change **by the early comparison itself** in the proposed plane. No exposure that begins later can supply it. If in addition 8 is free and the plane was flat until the central receipt of that comparison, the allowance is small. For example, $L/P=167/1000$ fails on every one of the 496 settings under the positive source hypotheses below.
+
+**Status.** The archives establish the receipt order. They contain neither this independent radar distance nor the proper periods, free-motion check and exposure measurement. A failure would challenge the joint assumptions. A variable clock, a moving laboratory or a different reconstruction can change the test. Keep the [clock based on issues in triples](DEADLINES.md) separate.
+
+## Three transfers through 8
+
+Follow [the signed receipts](../../../experiments/tidal_shape/registration/sky/RECEIPTS.md) on the four panels. Match each issue to its registration by directed occurrence. Start each leg at the payer’s preceding receipt, allowing arbitrary handling time. At 8 require that the incoming payment is registered before the outgoing issue. The sender of the first leg need never read a time at 8.
+
+| From | To |
+|---|---|
+| 21 at $m-2$ | 19 at $k-1$ |
+| 19 at $k$ | 21 at $m$ |
+| 21 at $m+1$ | 19 at $k+1$ |
+
+The [replay](corridor.py) takes the latest preceding origin available through 8 for each arrival at 21, and the earliest registration at 19 available through 8 for each issue from 21. It selects the first matching pair $(k,m)$ in increasing order. This rule leaves 496 other preparations unclassified.
+
+| Panel | Selected $(k,m)$ | Settings per pair | Last receipt N at 19 |
+|---|---|---:|---:|
+| Three probes | (22,34), (36,55) | 96 | 102 |
+| Three clocks | (26,40), (40,61) | 16 | 102 |
+| Uneven | (28,43), (44,67) | 64 | 102 |
+| Two readings | (22,34), (30,46), (42,64), (56,85) | 36 | 101 |
+
+In the first 96 with $(22,34)$ the intermediate receipt numbers at 8 are 64, 66 and 68. Two additional chains run from 19 at 100 through 297 to 21 at 151, and from 21 at 152 through 299 to 19 at 101. These give the [longer period bounds](../../../experiments/tidal_shape/registration/sky/RECEIPTS.md#which-entries-force-the-bounds). The early test uses just three chains.
+
+**Changed grant control.** Apply the same selection to the [twelve grant-date records](../../../experiments/tidal_shape/registration/sky/RECEIPTS.md#changing-one-grant) separately. The six ordinary-priority settings retain the same pair, (22,34) or (36,55) according to shift. Neither the advanced nor the delayed request changes it. The six reversed-priority settings still have no selected pair. Thus a changed history at 8 need not change this range test. The twelve settings include controls and are excluded from the 992 count.
+
+## Eliminate the other clock
+
+Use the [plane](RADAR.md#why-a-finite-echo-carries-the-past-pulse) with signal speed one and $F>0$. Support 19 and 21 at fixed spatial coordinates separated by early length L with signed longitudinal component z from 19 to 21. On 19’s proper clock put $t_i=iP$ at receipt i. Define $U(t)$ as its u coordinate, so $U'=F(U)$. The same integral $dt=du/F$ on 21 differs only by an origin. This common phase coordinate is available **under this hypothesis**. Neither laboratory reads a global clock.
+
+The conformal light cones require an increase in u of at least $L-z$ for a forward path and $L+z$ for a reverse path. These constraints apply to every causal relay through 8 without a path shortcut. Define
+$$
+ A=U^{-1}(U(t_k)+L-z)-t_k,\qquad
+ B_\pm=t_{k\pm1}-U^{-1}(U(t_{k\pm1})-L-z).
+$$
+Require these phases to be covered by the reconstruction. Let Q be the positive period of 21 and x its phase date at receipt m. The three necessary endpoint inequalities are
+$$
+ x-2Q\le t_{k-1}-B_-,\qquad x\ge t_k+A,\qquad
+ x+Q\le t_{k+1}-B_+ .
+$$
+Consequently $(P+A+B_-)/2\le Q\le P-A-B_+$, or exactly
+$$
+ \boxed{3A+B_-+2B_+\le P.}
+$$
+Conversely any Q in that interval and $x=t_k+A$ satisfy the three endpoint inequalities. This is sufficiency for these inequalities alone. Realizing the relay, the other entries and the proper clocks requires further checks.
+
+**Independent control.** A flat comparison has $A=L-z$ and $B_\pm=L+z$. The signed offset cancels. At $L=P/6$ the only period is $Q=2P/3$. With a transverse pair and 8 halfway between, direct light and immediate forwarding attain the three equalities. At smaller separation there is room for waits. No other book entries are assumed in this control.
+
+## A lower bound from the early receipts
+
+Write $q(t)=\log F(U(t))$. For nondecreasing F all three costs end by $t_{k+1}$ in a feasible comparison. They are at least the required changes in u divided by $F(U(t_{k+1}))$. Thus
+$$
+ q(t_{k+1})\ \ge\ \log(6L/P).
+$$
+In this metric $q'=F'$ and $q''=FF''=G_{19}/2$ for [the supported Einstein contraction](RADAR.md#the-independent-source-prediction). If the profile was flat with $F=1$ through $t_k$, the weighted exposure required **within one receipt interval** is
+$$
+ E=\frac12\int_{t_k}^{t_{k+1}}(t_{k+1}-t)G_{19}(t)\,dt=q(t_{k+1}).
+$$
+Under an independently established balance $|G_{19}-\kappa T_{19}|\le\delta$, replace G by the calibrated excess stress times the same coupling and widen the exposure interval by half the integral of the same weight times $\delta$, plus quadrature errors. For constant $\delta$ the balance allowance is $\delta P^2/4$. An unmeasured pulse between samples needs an independent bound. Without initial flatness keep the earlier value and slope in $q(t_{k+1})=q(t_k)+Pq'(t_k)+E$.
+
+## An upper bound if 8 is free
+
+Now require 8 to fall freely from early rest throughout, with no kicks. Assume the same plane covers the paths, $F=1$ through $t_k$ and $G_{19}\ge0$ through $t_N$. Thus $F\ge1$ and q is nondecreasing and convex. There is **no** assumed end to the pulse.
+
+On these same settings two additional chains go from 19 to 8 and back between receipts 1 and 2 and between receipts $N-1$ and N. They use the first outgoing payment after the earlier receipt and the issue at 8 registered at the later receipt. The [two-deadline argument](DEADLINES.md#a-comparison-on-one-clock) applies to the actual bounding receipt events. In detail, $v_8(u)=C+J(u)$ with $J'=F^{-2}$. Taking 19 at longitudinal position zero, the two chains give $v_8(U(t_1))\le U(t_2)$ and $v_8(U(t_N))\ge U(t_{N-1})$. Subtract to eliminate C. Then
+$$
+ \int_{t_2}^{t_{N-1}}(F-F^{-1})\,dt
+ \le\int_{t_1}^{t_2}F^{-1}\,dt+\int_{t_{N-1}}^{t_N}F^{-1}\,dt\le2P.
+$$
+Put $H=N-1-k$. From $t_{k+1}$ onward convexity gives $q(t)\ge E(t-t_k)/P$. Integrate $F-F^{-1}=2\sinh q\ge2q$ on that interval through $t_{N-1}$. Combining the two tests gives
+$$
+ \boxed{\max(0,\log(6L/P))\le E\le 2/(H^2-1).}
+$$
+The upper bounds range from $1/3120$ to $2/1935$. Even using the weakest bound and $e^x\le1/(1-x)$ gives $L/P<167/1000$. For uncertain calibration compare the full feasible intervals. A disjoint source measurement or a range outside this band excludes the joint reconstruction. Passing the inequalities does not establish the remaining clock, geometry or source premises.
+
+Run **python3 -IBS corridor.py** to check the causal chains and the rational bounds. The example ratio is a proposed discriminating measurement. In particular a mark at 19 later in the history cannot on its own date an earlier physical exposure.
