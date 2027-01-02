@@ -14,6 +14,8 @@
 
 **What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The first cut](../openRSI/first_tick/peak/CUTS.md) and [the second cut](../openRSI/first_tick/peak/HIGH.md) bring the comparison to 616 of 909 word and memory pairs. The records themselves are driven by payments from 8.
 
+**How can an accelerometer test the clock (OW-27)?** For [equal time per signed entry](../openRSI/clock/returns/IMPULSE.md) at 19 and 8, causal order forces integrated proper acceleration above 99 at 8 in the stated plane with 19 supported. The unit conversion cancels. The archive supplies the comparisons, leaving proper time and acceleration unmeasured.
+
 **Can one signal test both the clock and the direction (OW-27)?** [Two reserved returns](../openRSI/clock/returns/SIGHT.md) on 1486 would test a shared calibration at 19. A positive exposure gives an angular lower bound on a transverse link. On an axial link [equal registered readings](../openRSI/clock/returns/STAR.md) can conceal different motion.
 
 **What do payments through a free relay tell 19 (OW-26 and OW-27)?** [Two return deadlines](../openRSI/clock/returns/DEADLINES.md) bound the effect of an earlier positive pulse even with variable waits. The interpretation needs free motion at 8, support and proper timing at 19, the common plane and an independent source response.
