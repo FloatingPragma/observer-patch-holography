@@ -10,6 +10,8 @@
 
 **Can the other books date the next seven intakes at 11 (OW-03/30)?** [A funded pilot](anchor_test/full_opening/exits/lattice/spatial_test/PILOT.md) gives exact forecasts for both incoming streams on 856 starts. The [proof](anchor_test/full_opening/exits/lattice/spatial_test/PILOT_PERIOD.md) carries them forward 21 ticks. A late intervention breaks the forecasts.
 
+**Can the clock predict the response on a new preparation (OW-03 and OW-27)?** [Equal first payers and equal through counts](../openRSI/thermal/shells/PAYER_TRANSFER.md) allow two answers at 6118. At [pilot tick 16](../openRSI/thermal/shells/TWO_PILOTS.md) even the matching records at 6100 leave the answer open. A local receipt fixes the launch comparison. [One extra unit at 6122](../openRSI/thermal/shells/SECOND_PILOT.md) changes a subsequent count at 6118.
+
 **Who sets the return bit at 6118 (OW-03)?** [Change the earlier payments at 6369](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/RELAY_CONTROL.md) while 6118 receives the same inputs. Six comparisons switch. Seven controls lack a closing issue.
 
 **Does sector zero hide two different answers (OW-03)?** [Ask whether 4947 replies](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/BIT.md) before 5170 next issues. The two answers distinguish equal-population clock states in a conditional fit. Both are also predicted by the route.
