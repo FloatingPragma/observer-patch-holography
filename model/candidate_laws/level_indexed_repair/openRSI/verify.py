@@ -44,6 +44,7 @@ def main():
     run("community/injections/spare.py")
     run("first_tick/check.py")
     run("first_tick/sharp.py")
+    run("first_tick/device.py")
     run("clock/burst/read.py")
     run("clock/threshold/read.py")
     run("clock/threshold/bounds.py")

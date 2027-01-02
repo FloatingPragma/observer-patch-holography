@@ -36,3 +36,7 @@ def test_longitudinal_triangle():
     triangle = run_path(str(HERE / "tri.py"))
     for positive in (True, False):
         triangle["check"](positive)
+
+
+def test_one_update_across_the_704_settings():
+    run_path(str(HERE.parent / "first_tick" / "device.py"))["check"]()

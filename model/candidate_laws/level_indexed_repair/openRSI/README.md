@@ -28,6 +28,8 @@
 
 **What can four states do (PC-005056)?** [The sharp ceiling](four_states/sharp/README.md) is 1024/3125 on every binary word that needs at least five states for certainty. A single tick on use five attains it. [Exact interval checks](four_states/sharp/INTERVAL.md) finish the last two words.
 
+**Can one device guarantee every record at 19?** [One fixed update](first_tick/DEVICE.md) needs 458 classical states or quantum dimensions for the 14 gap sequences, allowing a different start for each setting. A device with 81 can guarantee only 128 of 704 settings although each word separately fits.
+
 **When is one tick easiest (PC-005056)?** The sharp dimension bound holds for [a long gap anywhere](first_tick/SHARP.md) and [all words with at most two changes](first_tick/SWITCH.md#every-binary-record-with-at-most-three-runs). This settles the comparison at complexity d plus one for those families. On all 704 settings [observer 19](first_tick/BOOK.md) records a test at complexity 19.
 
 **Can a sponsor keep proper time?** On 1486 the [order at 23](clock/burst/README.md) tests 40 even with a full [local memory](clock/burst/GAIN.md). Three receipts at 19 rule out a [common schedule](clock/threshold/README.md) across blank controls. Pilot control survives.

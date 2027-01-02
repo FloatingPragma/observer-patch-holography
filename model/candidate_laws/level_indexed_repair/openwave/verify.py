@@ -37,6 +37,7 @@ def run():
         "../openRSI/community/injections/spare.py",
         "../openRSI/first_tick/check.py",
         "../openRSI/first_tick/sharp.py",
+        "../openRSI/first_tick/device.py",
         "../openRSI/clock/burst/read.py",
         "../openRSI/clock/threshold/read.py",
         "../openRSI/clock/threshold/bounds.py",
