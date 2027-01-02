@@ -11,7 +11,7 @@ F = run_path(str(HERE / "receipts.py"))
 R = F["R"]
 
 
-def issued(books, roster, sink):
+def issued(books, roster, sink, readers=None):
     edges = TopologicalSorter()
     sends, receipts, input_count, output_count = {}, {}, {}, {}
     for u, tape in books.items():
@@ -36,7 +36,8 @@ def issued(books, roster, sink):
     incoming = {receipts[k]: v for k, v in sends.items()}
     for b, a in incoming.items():
         edges.add(b, a)
-    readers = {0, 18, 56, 42, 16, 33}
+    if readers is None:
+        readers = {0, 18, 56, 42, 16, 33}
     known = {}
     out = {}
     paid = {}

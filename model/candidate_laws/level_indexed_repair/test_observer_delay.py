@@ -108,3 +108,7 @@ def test_all_serial_receipt_gaps():
 
 def test_crossed_payments_and_foreign_credit():
     run_path(str(RACE / "rotation/overlap/read.py"))["check"]()
+
+
+def test_funded_past_and_enabled_issue():
+    run_path(str(RACE / "parallel/read.py"))["check"]()

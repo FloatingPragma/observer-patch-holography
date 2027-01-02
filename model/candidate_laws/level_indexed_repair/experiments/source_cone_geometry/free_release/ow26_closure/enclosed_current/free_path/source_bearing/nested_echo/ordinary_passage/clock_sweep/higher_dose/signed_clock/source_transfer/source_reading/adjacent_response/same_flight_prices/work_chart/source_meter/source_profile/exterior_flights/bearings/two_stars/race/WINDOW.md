@@ -89,3 +89,5 @@ This order also explains the [bit at 52](RECEIPTS.md) on its own launch. At 7's 
 Drop repeatability of one flight. In the unit example keep the wait at 35 at 13, restore the direct wait at 18 to one, and price just ticket 13 from 35 to 18 in B at $13+28\theta$. All the tested ratios at 35 still hold. An independent bound on that flight or on the wait from receipt 56 at 18 to its reply would separate the two accounts. More generally, if the common totals drift, the exact correction to $E+\theta R_B$ is $(R_B-R_A)+(P_A-P_B)$. A choice of clock, fixed travel and an identification of the source with gravitational stress are separate physical premises.
 
 Run `python3 -IBS window.py`. In the model environment `python -IB receipts_native.py` repeats the acquisitions at 52 and 35 on both service orders and compares the uncompressed archives byte for byte.
+
+[An enabled issue at 35](parallel/README.md) tests all these clock mixtures on funded histories that agree through dispatch.
