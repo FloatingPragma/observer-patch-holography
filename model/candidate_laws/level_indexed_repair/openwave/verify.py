@@ -515,6 +515,7 @@ def run():
         "../openRSI/thermal/shells/pilot.py",
         "../openRSI/thermal/shells/trit.py",
         "../openRSI/thermal/shells/split.py",
+        "../openRSI/thermal/shells/two_falls.py",
         "../openRSI/thermal/shells/triads.py",
         "../openRSI/thermal/shells/warning.py",
         "../openRSI/thermal/shells/both.py",

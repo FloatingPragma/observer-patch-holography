@@ -14,6 +14,7 @@ def test_three_observers():
     for reader in (
         "phase_marks/six_readings.py",
         "thermal/shells/split.py",
+        "thermal/shells/two_falls.py",
         "thermal/shells/triads.py",
         "thermal/shells/trit.py",
     ):

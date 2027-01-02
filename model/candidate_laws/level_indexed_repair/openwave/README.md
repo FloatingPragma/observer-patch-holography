@@ -2,6 +2,8 @@
 
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
+**Can an instrument at 23 constrain free motion at both ends (OW-26 and OW-27)?** A [two-station test](../openRSI/thermal/shells/TWO_FALLS.md) uses local changes in transverse separation and the compared clock rates. If a spherical source covers the instrument, the release at 19 predicts an independent reading at 40. Source coverage and physical measurements remain open.
+
 **Which clock comparison needs three observers (OW-26 and OW-27)?** In seven of eight balanced cases from 60 units per donor, [two paths through the same books](../openRSI/thermal/shells/TRIADS.md) force total delay variation. Timing the individual payments still admits one common travel time. An autonomous detector at 23 would face a higher energy cost at minimum variation. [A separate reading at 19](../openRSI/thermal/shells/TRIT.md) uses just the endpoint delays. Physical energy and geometry remain open.
 
 **Can an observer see a relay delay change in advance (OW-27 and OW-26)?** At 23 [two signs predict both endpoints](../openRSI/thermal/shells/WARNING.md) on balanced exposures of 40, 60, 80 and every further multiple of 20 per side. An intake after payment 90 on the 347 and 300 trial warns before 40 sees its first different mark on 92. This predicts receipt order. Elapsed time and gravity remain open.

@@ -410,6 +410,7 @@ def main():
     run("thermal/shells/pilots.py")
     run("thermal/shells/trit.py")
     run("thermal/shells/split.py")
+    run("thermal/shells/two_falls.py")
     run("thermal/shells/triads.py")
     run("thermal/shells/warning.py")
     run("thermal/shells/roles.py")

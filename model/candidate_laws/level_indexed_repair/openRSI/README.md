@@ -16,6 +16,8 @@
 
 **Which payer comes next?** At 90, [a periodic fit predicts 63 but the next payer is 125](steady/PAYERS.md). Each pair still fits. On the complete sphere, ten registrations at 27 bound how much the delays of regular signals must vary.
 
+**Can 19 predict the direction of free motion at 40?** For [two releases](thermal/shells/TWO_FALLS.md) equal clock rates and a two-to-one ratio of local radial spreading predict opposite directions and an acceleration ratio of 5/8 under the stated static and source assumptions. An energy bound from the six readings at 23 keeps the signs fixed over an interval of unequal rates.
+
 **Can every pair fit fixed delays while the three observers together cannot?** [19, 23 and 40](thermal/shells/TRIADS.md) give seven such cases on 1486 command one. The eighth fits all six delays. Reading two signed entries at 23 gives a [sharp energy cost](phase_marks/SIX_READINGS.md) for the same interval under a passive detector hypothesis. [A three-answer detector at 19](thermal/shells/TRIT.md) separately constrains two returns timed by 40.
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
