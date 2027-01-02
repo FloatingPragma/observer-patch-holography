@@ -1,0 +1,113 @@
+{
+  "base": "dcdb388c9c032adade88d875d6a542fb72a509a8",
+  "controls": [
+    "all signed words invariant to masking",
+    "same service in reverse",
+    "sham split",
+    "one-hop-only marks",
+    "altered reception"
+  ],
+  "files": {
+    "SPEC.md": "61e9be5e69ad04a6fd0ef4e7e42b651eb9f2761208de98cda3024229848e10f2",
+    "continuation.py": "4500d913554547771f548a73a3db68fc16ad8aa60598a212f8bbeb80d61d4d3b",
+    "engine.py": "5138e415eb8875f6f02ae1174147da73e5d1704fa7cde4d7b9dfc8a51fc15381",
+    "experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/acquire.py": "de49d40be5ee1b2f39de05d36cf2221f7cbb221712b6cf3e7a9ad30bbd29b666",
+    "experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/plan.py": "2c40ae0fd4802d127c2316f0286c9a8812761364360c7456ecf62f20fe90a2e0",
+    "opening.py": "c48e65b8c43c83f45eac165fcc804ad80ce0328efb5ec7df00cc091e415ed198",
+    "openwave/clock_crossing/DESIGN.md": "49392f099eafa291677acd08569cf33d85bbb0c595fa142942f178467db1d061",
+    "openwave/clock_crossing/acquire.py": "6dcf4d701919a949504b68665d6646094e7701534b119d33a79cc5766350bc83",
+    "rotor.c": "b35930f58c5713ea880e2a0dbfd7ceec28d7c02daf172d32820dbe50765e46ba",
+    "service.c": "4b136a4e788e76ac72e79664a755012de8744975756a2f3d9a2d50ab08e6f7b6"
+  },
+  "preparation": {
+    "bounded": true,
+    "contacts": [
+      19,
+      8,
+      21,
+      38,
+      23,
+      10,
+      3,
+      40
+    ],
+    "initial_bits": [
+      {},
+      {
+        "19": 1,
+        "40": 2
+      }
+    ],
+    "initial_hands": [
+      0,
+      1,
+      0,
+      2,
+      1,
+      1,
+      0,
+      1
+    ],
+    "level": 202,
+    "native_orders": [
+      "forward",
+      "reverse"
+    ],
+    "opening": 1486,
+    "priorities": [
+      false,
+      true
+    ],
+    "stock": 1,
+    "variants": "baseline and every single coordinate changed by +1 or +2 modulo 3"
+  },
+  "primary": {
+    "A_40_precedes": [
+      true,
+      false,
+      true
+    ],
+    "B_40_precedes": [
+      false,
+      true,
+      false
+    ],
+    "pair_index": 9,
+    "required_default_settings": 2,
+    "same_signed_words": [
+      19,
+      40
+    ]
+  },
+  "purchases": {
+    "A": [
+      10,
+      3,
+      3,
+      10,
+      10,
+      3
+    ],
+    "B": [
+      3,
+      10,
+      10,
+      3,
+      3,
+      10
+    ],
+    "count": 6,
+    "paired_null": [
+      52,
+      52
+    ],
+    "units": 104
+  },
+  "signal": {
+    "any_joint_change_default": true,
+    "check_both_priorities": true,
+    "no_missing_mark_default": true
+  },
+  "study": "2a/2b, OW-27, development only",
+  "upstream": "3cb321c0dd9043a0a992f0fa19955de76ae9b6f5"
+}
