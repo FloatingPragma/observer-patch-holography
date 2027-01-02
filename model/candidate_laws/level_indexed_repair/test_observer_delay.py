@@ -188,3 +188,8 @@ def test_independent_exterior_payment():
 def test_registration_error_floor():
     base = Path(__file__).parent / "experiments/tidal_shape/registration"
     run_path(str(base / "bound.py"))["check"]()
+
+
+def test_receipt_crossings():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration"
+    run_path(str(base / "crossings.py"))["check"]()

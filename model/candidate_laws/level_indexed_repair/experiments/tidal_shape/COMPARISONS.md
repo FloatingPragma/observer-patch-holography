@@ -59,6 +59,8 @@ With two reference balances fixed, [each exterior payee](../source_cone_geometry
 
 ## OW-27 clocks and light
 
+[Twenty reversals at 21 and 38](registration/CROSSINGS.md) exclude a constant duration per receipt in any common strictly causal dating on the 992 histories of opening 1486. When the baseline flight and registration split can change, a scaled account preserves all nominal registrations with arbitrarily small extra waits. The proposed first-arrival comparison cancels units and offsets, but needs a separate first catch.
+
 [Two repeated returns at 23](registration/README.md) give a lower bound on the total change in proper waiting times needed to restore both proposed ties. This uses the transferred nominal half-period sums, earlier ties and the same handling branches on opening 1486. The books have yet to bound that variation from above.
 
 [6’s closing receipt](../cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/README.md) turns a missing return into a locally decidable answer on four bounded openings. The earlier issue books predict every free path by ordinary service. Inferring gravitational delay or deflection requires the separate physical comparison in this row.
