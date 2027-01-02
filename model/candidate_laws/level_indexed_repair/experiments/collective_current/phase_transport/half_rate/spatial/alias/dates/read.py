@@ -39,7 +39,9 @@ def dates():
     e, n, _ = ledger(0, "---", 80)
     labels, piv, adj = D["system"](e, n)
     assert Q["ordered"]((labels, piv, adj, []), {}) == []
-    print("Blank payments, unknowns, independent equations", len(e), len(labels), len(piv))
+    print(
+        "Blank payments, unknowns, independent equations", len(e), len(labels), len(piv)
+    )
     start = (sites[0], 1)
     t = {start: {}}
     queue = [start]
@@ -70,6 +72,7 @@ def dates():
         row = diff((1, cost), (1, ref[x]), (-1, ref[y]))
         return not D["reduce"](diff((4, row), (-sum(row.values()), gap)), piv)
 
+    routes = Counter()
     history = {}
     local = {}
     for scan in (0, 1):
@@ -95,6 +98,26 @@ def dates():
                     assert dates.setdefault(b, dates[a] + sign) == dates[a] + sign
             for u in sites:
                 assert [dates[u, i] for i in range(1, 13)] == list(range(0, 24, 2))
+            # Test the two signed transfers at each intervening intake.
+            # A fresh handling signature can have independently dated endpoints.
+            edges = {(x, i, y, j) for (x, y, _), (i, j) in e.items()}
+            for source, relay, reader in ((65178, 65183, 65180), (65158, 65153, 64128)):
+                for k in range(1, 7):
+                    i, j = 2 * k - 1, 2 * k
+                    assert (dates[source, i], dates[relay, j], dates[reader, j]) == (
+                        4 * k - 4,
+                        4 * k - 3,
+                        4 * k - 2,
+                    )
+                    first = (source, i, relay, j) in edges
+                    second = (relay, j, reader, j) in edges
+                    assert first == second
+                    if first:
+                        assert ((relay, j), 1) in graph[source, i]
+                        via = ((reader, j), 1) in graph[relay, j]
+                        routes["direct" if via else "endpoints"] += 1
+                    else:
+                        routes["absent"] += 1
             assert ((S, 2), 1) in graph[U, 1] and ((U, 2), 1) in graph[S, 2]
             assert dates[S, 2] == 1
             # S's book through its return issue to U, including payloads.
@@ -113,6 +136,8 @@ def dates():
                         break
                     prefix.extend(group)
                 assert local.setdefault((u, key[1]), prefix) == prefix
+    print("Two-transfer paths at the intervening marks", routes)
+    assert routes == {"direct": 384, "endpoints": 384, "absent": 768}
     assert len(history) == 128 and len(set(history.values())) == 1
     print(len(history) * 36, "reader dates. S has one common first return prefix.")
 
