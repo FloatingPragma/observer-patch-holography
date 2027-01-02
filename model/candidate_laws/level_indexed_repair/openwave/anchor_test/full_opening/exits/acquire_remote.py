@@ -29,7 +29,7 @@ def menus(pairs):
     )
 
 
-def record(seed):
+def record(seed, *, probes=range(38), listeners=(16, 17)):
     lib = run_path(str(HERE.parent / "acquire.py"))
     start = lib["prepare"](0, placement=1, seed=seed, stock=4)
     cold = lib["Settlement"](start).advance()
@@ -43,13 +43,17 @@ def record(seed):
 
     plain = delta(cold, [0] * 38)
     doors = [[min(38, int(v)) for v in start.near[u]] for u in range(38)]
-    cases = list(pairs(seed, doors, cold.hand))
+    cases = [
+        (a, b)
+        for a, b in pairs(seed, doors, cold.hand)
+        if set(listeners).isdisjoint({a, b, *doors[a], *doors[b]})
+    ]
     records = []
     if cases:
         for prep in menus(cases):
             prefix = None
             tests = []
-            for probe in range(38):
+            for probe in probes:
                 bank = lib["reserve"](cold, (*prep, probe))
                 snapshots = []
                 for u in (*prep, probe):

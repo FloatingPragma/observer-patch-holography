@@ -27,6 +27,8 @@ def run():
         "anchor_test/full_opening/exits/read.py",
         "anchor_test/full_opening/exits/hold.py",
         "anchor_test/full_opening/exits/remote.py",
+        "anchor_test/full_opening/exits/others.py",
+        "anchor_test/full_opening/exits/two.py",
         "dispersion_check/read.py",
         "charge/separation_audit/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/priced/flight/read.py",

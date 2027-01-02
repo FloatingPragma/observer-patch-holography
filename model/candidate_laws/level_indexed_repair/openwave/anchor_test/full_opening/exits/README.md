@@ -1,5 +1,9 @@
 # Two settled changes buy one job at a remote receiver
 
+[New test with both listeners fixed](TWO.md) · On opening 1744 each listener excludes every one-grant alternative, even counting the entire bid and probe together. One case passed all controls in 2,048 openings.
+
+[Second listener](OTHERS.md) · In 31 of the 33 exact price tests another remote observer can attest the same saving on that very flight. This is a retrospective comparison.
+
 **2a · OW-02, using free flights from OW-04.** On complete Level 0, two separate working sites can each save one unit of work on the **same** test at a third site. The detector, threshold, probe and full range of openings were [fixed in advance](REMOTE_PLAN.md). No vacant traps, guide edits or detector at either prepared site enter this test. A single preparation sets the 511 keV work unit. The joint saving is **two units**, equivalent to **1,022 keV** on that calibration.
 
 [Survey and interruption](SURVEY.md) · [Native records](remote.json.gz) · [Independent replay](remote.py) · [Finite price proof](Exits.lean) · [Earlier apparatus](../../README.md)
