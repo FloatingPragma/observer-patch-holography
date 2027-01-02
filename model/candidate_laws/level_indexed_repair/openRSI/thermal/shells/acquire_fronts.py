@@ -15,7 +15,8 @@ KEYS = [(pr, 0, 0, c, 113, 118) for pr in (False, True) for c in (0, 1)]
 
 
 def capture(panel_name="fronts"):
-    keys = [k for k in KEYS if panel_name == "fronts" or k[3] == 1]
+    command = 0 if panel_name in ("reserve", "phase") else 1
+    keys = [k for k in KEYS if panel_name == "fronts" or k[3] == command]
     for name, digest in PLAN["sha256"].items():
         assert sha256((LAW / name).read_bytes()).hexdigest() == digest, name
     lib = run_path(str(SKY / "drives.py"))
@@ -66,7 +67,50 @@ def capture(panel_name="fronts"):
             assert not trial.remaining
             return record
 
-        if panel_name in ("both", "two"):
+        def delayed(x, held, payment):
+            donor, other = int(idx[3]), int(idx[10])
+            trial = reserve(bank, {donor: x, other: 1040 - x})
+            start = positions(trial)
+            initial = credits(trial)
+            debit = int(trial.debit[donor])
+            advance_reserved(
+                trial, {donor: x - held, other: 1040 - x}, limit=0, reverse=reverse
+            )
+            for _ in range(20000):
+                if int(trial.debit[donor]) - debit >= 3 * payment - 1:
+                    break
+                advance_reserved(trial, limit=1, reverse=reverse)
+            else:
+                raise RuntimeError("Donor did not reach the registered issue")
+            prefix = [n - m for n, m in zip(positions(trial), start, strict=True)]
+            advance_reserved(trial, {donor: held}, reverse=reverse)
+            assert trial.settled and not trial.remaining
+            assert all(trial.stock[u] == 1 for u in loc)
+            marks = [
+                trial.front[1 - i, a:b].tolist()
+                for i, (a, b) in enumerate(zip(initial, credits(trial), strict=True))
+            ]
+            return [[x, held, payment], initial, prefix, new(trial, start), marks]
+
+        if panel_name == "reserve":
+            records = [delayed(x, d, 220) for x in (312, 728) for d in (0, 8, 9)]
+            records.extend(
+                delayed(x, d, k)
+                for x in (416, 624)
+                for d, k in ((0, 290), (9, 220), (9, 290))
+            )
+        elif panel_name == "phase":
+            records = [
+                delayed(x, d, k)
+                for a, k, holds in (
+                    (104, 80, (0, 9, 10)),
+                    (208, 150, (0, 13, 14)),
+                    (416, 290, (10,)),
+                )
+                for x in (a, 1040 - a)
+                for d in holds
+            ]
+        elif panel_name in ("both", "two"):
             n = 3120 if panel_name == "both" else 1820
             records = [exchange(a, n, b, n, 1) for a in (3, 21) for b in (10, 38)]
             if panel_name == "two":
@@ -98,7 +142,14 @@ def capture(panel_name="fronts"):
 if __name__ == "__main__":
     args = sys.argv[1:]
     name = "fronts"
-    if args and args[0] in ("--both", "--two", "--drift", "--three"):
+    if args and args[0] in (
+        "--both",
+        "--two",
+        "--drift",
+        "--three",
+        "--reserve",
+        "--phase",
+    ):
         name = args.pop(0)[2:]
     if not __debug__ or args not in ([], ["--record"]):
         raise SystemExit("Use assertions. --record creates an absent file only.")

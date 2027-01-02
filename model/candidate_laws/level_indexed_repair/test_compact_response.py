@@ -124,3 +124,16 @@ def test_transfer_gravity_clocks():
         "sweep.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_local_gravity_comparisons():
+    for name in (
+        "reserve.py",
+        "phase.py",
+        "reduction.py",
+        "appointment.py",
+        "first_tide.py",
+        "dual_volume.py",
+        "amplitude.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
