@@ -38,6 +38,8 @@
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
 
+**Can observers compare the clocks without counting phase cycles (PC-015017)?** [Six squared contrasts](thermal/shells/SIX_SCANS.md) at two holds admit a finite test for rational rate weights. A synthetic example separates three proposed clocks. [Eight contrasts](thermal/shells/CONTRAST_ONLY.md) test the earlier seven settings. [A field control](thermal/shells/DETUNING.md) cancels one specified shift. The clock preparation, proper holds and spatial interference require measurements.
+
 **Can a measurement of gravity predict a quantum clock fringe (PC-015017)?** On [seven allocations](thermal/shells/SEVEN.md), 3 reads a delivered count at receipt 28 that identifies the comparison. With two stationary arms, [local turns at 19 and 40](thermal/shells/FRINGE.md) would fix the shorter hold required to predict both quadratures of a reserved interference scan. The delivered readings are measured. Clock coherence, differential shifts and the free launches still need independent tests.
 
 **Which way does a tangent ray turn?** On [14 complete blocks per priority](thermal/shells/TANGENT.md) two neighbours measure the fraction at 3 and predict both endpoint totals. Stationary square-root clocks and the common spherical vacuum fit force a turn away from the other sphere at 40 on 728 or at 19 on 312. [The repeated payment order](thermal/shells/RENEW.md) tests what those clocks would need to remember.

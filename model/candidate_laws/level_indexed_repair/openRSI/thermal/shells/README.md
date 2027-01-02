@@ -4,6 +4,10 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[One comparison of receipts](ONE_BOUNDARY.md) tests the clock at a clearance. A direct reply from 8 must take over 1.5 times the outward duration on the proposed rate and pricing rules. The signed paths suffice for this last prediction.
+
+[Two preparations](MARK_PRICES.md) bound a clock that adds separate prices for a door and a mark advance. [A joint price](JOINT_PRICES.md) evades this test but [four preparations](POOLED.md) constrain even that choice when clearance orders transfer. A competing clock passes the order check. [Six scans](SIX_SCANS.md) would distinguish its predicted fringe from two alternatives in one example. [Two transitions](DETUNING.md) control one field shift. [Eight ordinary contrasts](CONTRAST_ONLY.md) test a triple with an irrational hold fraction.
+
 [Two local readings](SIX_CUTS.md) give 3 both endpoint totals on fixed repeated funding. With an issue bound, 3 can also recover their ratio without knowing where purchases end. The signed histories alone can agree forever at different ratios.
 
 [Receipt 28 at 3](SEVEN.md) predicts the final count at 40 on seven allocations that give 3 identical signed books. With the signs alone, a [reply costing 23](MINIMAL.md) supplies the distinction. [Two local turns](FRINGE.md) on those preparations predict a held-out clock fringe. [Two ways to fund the stations](WIDE.md) double the counts at both ends while preserving the predicted release.
