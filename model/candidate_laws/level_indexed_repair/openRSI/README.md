@@ -10,7 +10,7 @@
 
 **Does the range bound need regular ticks?** [One ratio of three local gaps at 21](clock/returns/CORRIDOR.md#if-neither-observer-has-a-regular-receipt-clock) suffices with the intervals measured at 19. A relative variation of 1/1333 in the example at 21 changes the flat comparison.
 
-**How early must an exposure affect the range?** [Three ordered transfers](clock/returns/CORRIDOR.md) on 496 settings of 1486 bound the early separation in units of the receipt period at 19. With regular supported clocks and a free relay under the stated positive plane assumptions, even a ratio of 0.167 is too large.
+**How early must an exposure affect the range?** [Three ordered transfers](clock/returns/CORRIDOR.md) on 496 settings of 1486 bound the early separation in units of the receipt period at 19. With regular supported clocks and a free relay under the stated positive plane assumptions, even a ratio of 0.167 is too large [at any initial velocity](clock/returns/CORRIDOR.md#does-the-speed-at-release-matter).
 
 **How far does agreement on the first trip extend?** [Repeated releases](next_trip/LATER.md) on 1522 reveal the withheld payment at 228 by job eleven on all 44 pairs. In four cases 226 can tell by a payer’s identity through the third job.
 

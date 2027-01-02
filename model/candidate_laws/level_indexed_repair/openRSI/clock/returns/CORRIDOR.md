@@ -4,7 +4,7 @@
 $$
  L/P\le 1/6.
 $$
-A larger measured ratio would require a change **by the early comparison itself** in the proposed plane. No exposure that begins later can supply it. If in addition 8 is free and the plane was flat until the central receipt of that comparison, the allowance is small. For example, $L/P=167/1000$ fails on every one of the 496 settings under the positive source hypotheses below.
+A larger measured ratio would require a change **by the early comparison itself** in the proposed plane. No exposure that begins later can supply it. If in addition 8 is free and the plane was flat until the central receipt of that comparison, the allowance is small for any initial velocity. For example, $L/P=167/1000$ fails on every one of the 496 settings under the positive source hypotheses below.
 
 **Status.** The archives establish the receipt order. They contain neither this independent radar distance nor the proper periods, free-motion check and exposure measurement. A failure would challenge the joint assumptions. A variable clock, a moving laboratory or a different reconstruction can change the test. Keep the [clock based on issues in triples](DEADLINES.md) separate.
 
@@ -110,5 +110,34 @@ $$
  \le E\le \frac{bJ}{S^2-b^2}.}
 $$
 Use the measured $t_k,t_{k+1}$ in the source integral, with balance allowance $\delta b^2/4$ for constant error. Every duration in this formula belongs to 19. The sole input from 21 is its local ratio. These inequalities allow one to reject a proposed physical calibration without asserting a universal rate per repair.
+
+## Does the speed at release matter?
+
+**The exclusion of $L/P\ge167/1000$ holds for every initial velocity of a freely moving 8 on all 496 settings.** Keep the regular receipt clocks at 19 and 21 for this numerical test, the flat start through $t_k$ and $G_{19}\ge0$ through $t_N$. Use the same geodesic of 8 with no kick. There is no required period at 8. The stronger bound on E above used early rest.
+
+The Gravity team’s observation is that one can choose a null coordinate aligned with the motion to eliminate the unknown transverse speed. Take 19 at the spatial origin. Write $\boldsymbol x$ for the two transverse coordinates, $\boldsymbol p=d\boldsymbol x/du$ along 8 and $K=F^{-2}du/d\tau_8>0$. Both $\boldsymbol p$ and K are constant by the transverse and v translation symmetries. Timelike normalization gives $dv/du=|\boldsymbol p|^2+K^{-2}F^{-2}$. Put
+$$
+ W=\frac{v-2\boldsymbol p\cdot\boldsymbol x+|\boldsymbol p|^2u}{1+|\boldsymbol p|^2}.
+$$
+This is nondecreasing on future causal paths. For $du>0$ the numerator increases by at least $|d\boldsymbol x-\boldsymbol p\,du|^2/du$, and for $du=0$ only v can increase. At 19, $W=u$. At 8, $W=C+\lambda J(u)$ for some $\lambda>0$, with $J'=F^{-2}$ as above. The coordinate is used in the proof only. No observer needs to know $\boldsymbol p$.
+
+Write $U_i=U(t_i)$ and $V_i=J(U_i)$. Then $dV/dt=1/F$. A return through 8 from receipt i to receipt $i+1$ bounds both u and W at 8 between $U_i$ and $U_{i+1}$. Hence
+$$
+ U_i-\lambda V_{i+1}\le C\le U_{i+1}-\lambda V_i .
+$$
+The reader checks such returns at $i=1,k-1,k+1,N-1$. Eliminate C on the early pair and on the late pair. The same $\lambda$ must satisfy
+$$
+ \frac{U_{N-1}-U_{k+2}}{V_N-V_{k+1}}
+ \le\lambda\le
+ \frac{U_k-U_1}{V_{k-1}-V_2}
+ =\frac{t_k-t_1}{t_{k-1}-t_2}.
+$$
+Only the last equality uses the flat start. This is a necessary test even with unequal gaps.
+
+For the regular numerical comparison let $r=501/500$. The range test gives $E\ge\log r$. Convexity from $t_k$ onward gives $F(U(t_{k+1}+sP))\ge r^{1+s}$ for $s\ge0$ within the comparison. Integrate over $1\le s\le H-1$ for the numerator and $0\le s\le H$ for the denominator. We need
+$$
+ r^2\frac{r^{H-1}-r}{1-r^{-H}}\le\lambda\le\frac{k-1}{k-3}.
+$$
+For every listed $(k,N)$ the lower bound exceeds the upper by more than $1/125$, checked with rational arithmetic. For instance $(56,101)$ requires at least 1.0464 and at most 1.0378, rounded outward. No choice of velocity, launch direction or clock at 8 can reconcile the four returns under these hypotheses. An irregular clock at 19 or 21 changes the test. A force on 8 can also invalidate the constant $\lambda$ comparison.
 
 Run **python3 -IBS corridor.py** to check the causal chains and the rational bounds. The example ratio is a proposed discriminating measurement. In particular a mark at 19 later in the history cannot on its own date an earlier physical exposure.

@@ -60,7 +60,8 @@ def changed_grants():
         target = None if reverse else (22+2*shift, 34+3*shift)
         assert len(b) == 102 and select(a, b, c, d) == target
         if target:
-            for j in (1, 101):
+            k = target[0]
+            for j in (1, k-1, k+1, 101):
                 assert min(v for h, v in a if h == j) <= next(v for v, h in b if h == j+1)
     print("12 grant settings, 6 selected at the original receipt numbers")
 
@@ -113,12 +114,18 @@ def check():
                 assert (35, 68) in d and (68, 23) in b
                 narrow += 1
             # The two 19-to-19 causal chains each contain a single event at 8.
-            for j in (1, n-1):
+            for j in (1, k-1, k+1, n-1):
                 first = min(v for h, v in a if h == j)
                 last = next(v for v, h in b if h == j+1)
                 assert first <= last
             h = n-1-k
             upper = Q(2, h*h-1)
+            # Unknown constant of geodesic motion, independently constrained
+            # by an early and a late pair of return windows.
+            r = Q(501, 500)
+            lower_rate = r*r*(r**(h-1)-r)/(1-r**(-h))
+            upper_rate = Q(k-1, k-3)
+            assert lower_rate > upper_rate + Q(1, 125)
             bounds.add(upper)
             for duration in (Q(3, 7), Q(1), Q(14, 5)):
                 span, edges = h*duration, 2*duration
@@ -145,6 +152,7 @@ def check():
         assert date+period <= 1-distance
     print("992 settings, 496 three-path comparisons, 96 with all five")
     print("Bounds on log F from", min(bounds), "to", max(bounds))
+    print("All 496 have incompatible free rates at L/P >= 167/1000")
     changed_grants()
     variable()
 
