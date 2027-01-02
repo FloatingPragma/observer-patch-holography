@@ -57,7 +57,8 @@ to later commands is needed.
 The mounted apparatus still sets permissions and releases the replies
 at the appropriate stage. B can already have its final local entry before
 the S service and receive nothing there. Knowing the permission does not
-tell B that a silent service has finished. Other command types use their
+tell B that a silent service has finished. [Standing permission at H](TICKS.md) tests a different mounted release
+using the counts of signed entries at the two ends. Other command types use their
 previous mounted triggers. There is no elapsed time assigned to a lane.
 
 ## A sharp control on the placement

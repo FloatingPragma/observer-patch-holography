@@ -166,3 +166,12 @@ def test_source_receipt_at_248():
     work = next(p for p in RACE.parents if p.name == "work_chart")
     base = work / "turnaround/interval_clocks/carried_source/exterior_balance"
     run_path(str(base / "three_readers/origin/read.py"))["check"]()
+
+
+def test_overlap_and_arrival_panels():
+    base = Path(__file__).parent / (
+        "experiments/cut_variance/nested_sources/annular_balance/"
+        "regional_algebra/stock/reference/sector/free_arrival/overlap"
+    )
+    for name in ("read.py", "local.py", "exterior.py"):
+        run_path(str(base / name))["check"]()

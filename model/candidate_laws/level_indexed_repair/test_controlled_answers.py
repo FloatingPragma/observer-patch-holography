@@ -29,3 +29,7 @@ def test_peer_mark_at_c():
 
 def test_two_controller_readings():
     run_path(str(HERE / "readers.py"))["check"]()
+
+
+def test_local_release_and_early_receipt():
+    run_path(str(HERE / "ticks.py"))["check"]()
