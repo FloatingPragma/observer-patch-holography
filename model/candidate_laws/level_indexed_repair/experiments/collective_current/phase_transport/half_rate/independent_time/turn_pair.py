@@ -24,7 +24,7 @@ CASES = ("-", "3", "4", "3a", "4a", "34")
 PANELS = ((5, False), (202, False), (202, True))
 
 
-def acquire(later=False):
+def acquire(later=False, extra=()):
     ex = run_path(str(HERE / "passive_run.py"))
     lab = ex["LAB"]
     amounts, doors = ex["openings"]()[3]
@@ -42,6 +42,7 @@ def acquire(later=False):
             rim = set(units) | {t for r in units for t in chart[r][0]}
             if later >= 2:
                 rim.add(at[1942])
+            rim.update(at[i] for i in extra)
             look = (u, p, s, b, h)
             priority = first.a.priority.copy()
             if flip:
