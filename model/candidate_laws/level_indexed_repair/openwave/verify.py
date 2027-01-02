@@ -50,6 +50,8 @@ def run():
         "../openRSI/clock/returns/tail_meter.py",
         "../openRSI/clock/returns/bracket.py",
         "../openRSI/clock/returns/deadline.py",
+        "../openRSI/clock/returns/star.py",
+        "../openRSI/clock/returns/sight.py",
         "../openRSI/clock/returns/radar.py",
         "../openRSI/clock/returns/oblique.py",
         "../openRSI/clock/returns/match5.py",

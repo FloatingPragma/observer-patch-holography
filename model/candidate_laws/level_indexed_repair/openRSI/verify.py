@@ -57,6 +57,8 @@ def main():
     run("clock/returns/tail_meter.py")
     run("clock/returns/bracket.py")
     run("clock/returns/deadline.py")
+    run("clock/returns/star.py")
+    run("clock/returns/sight.py")
     run("clock/returns/radar.py")
     run("clock/returns/oblique.py")
     run("clock/returns/match5.py")

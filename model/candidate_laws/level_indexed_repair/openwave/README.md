@@ -14,6 +14,8 @@
 
 **What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. The records themselves are driven by payments from 8.
 
+**Can one signal test both the clock and the direction (OW-27)?** [Two reserved returns](../openRSI/clock/returns/SIGHT.md) on 1486 would test a shared calibration at 19. A positive exposure gives an angular lower bound on a transverse link. On an axial link [equal registered readings](../openRSI/clock/returns/STAR.md) can conceal different motion.
+
 **What do payments through a free relay tell 19 (OW-26 and OW-27)?** [Two return deadlines](../openRSI/clock/returns/DEADLINES.md) bound the effect of an earlier positive pulse even with variable waits. The interpretation needs free motion at 8, support and proper timing at 19, the common plane and an independent source response.
 
 **How much waiting is necessary (OW-27)?** [Four payments](../openRSI/clock/returns/FOUR.md) on 1486 would force a positive late wait for the proposed pulse and pilot intervals. Removing any one permits zero waits in that test. A measured wait cap would also [bound the free return ratio](../openRSI/clock/returns/FOUR.md#predicting-a-free-echo) near 19 (OW-26). Absolute proper intervals still need calibration.
