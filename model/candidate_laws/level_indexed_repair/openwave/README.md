@@ -12,7 +12,7 @@
 
 **Can U keep its prediction with an earlier payment (OW-03)?** [The eager controller](../openRSI/commands/eager/README.md) uses two delivered marks on the installed lanes and keeps U’s 1,152 later answers. It requires a preset program. H and V can distinguish the schedules.
 
-**What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. The records themselves are driven by payments from 8.
+**What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The first cut](../openRSI/first_tick/peak/CUTS.md) and [the second cut](../openRSI/first_tick/peak/HIGH.md) bring the comparison to 616 of 909 word and memory pairs. The records themselves are driven by payments from 8.
 
 **Can one signal test both the clock and the direction (OW-27)?** [Two reserved returns](../openRSI/clock/returns/SIGHT.md) on 1486 would test a shared calibration at 19. A positive exposure gives an angular lower bound on a transverse link. On an axial link [equal registered readings](../openRSI/clock/returns/STAR.md) can conceal different motion.
 

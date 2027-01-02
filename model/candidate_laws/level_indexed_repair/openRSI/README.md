@@ -14,6 +14,8 @@
 
 **Who needs to report before the next trip?** [A choice of listeners on opening 1522](next_trip/README.md) gives exactly 606 distinguishable descriptions for the depth-eight history and the next trip at 226 and 389. Of 640 preparations, 596 need no extra report. In the other 44 a single positive receipt report suffices.
 
+**Which words can tie a single tick (PC-005056)?** For deterministic complexity N and $d<N\le 2d$, [all binary words with up to three runs](first_tick/peak/WAITS.md) obey the comparison. For three runs [six tests](first_tick/peak/ATTAIN.md) decide equality. For longer records at 19 [two cuts](first_tick/peak/HIGH.md) bring the total to 616 of 909 word and memory pairs. These are partial results for the general conjecture.
+
 **When is the first tick most likely (PC-005056)?** For d states and use N, the [exact optimum](first_tick/peak/README.md) is known through twice d. Beyond that the peak is strictly below one quarter. The [full 100-bit records at 19](first_tick/peak/RECORDS.md) satisfy the conjectured comparison strictly for every memory size through 18. These results extend the [earlier submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/19571).
 
 **Can 19 distinguish free fall at 8?** [The same registration rule](clock/returns/STAR.md) keeps all eight books and their proposed proper dates with either motion on a weak positive exposure. On an oblique link [five directions](clock/returns/SIGHT.md) dated by 8 predict the directions and relative arrival times of two more transfers at 19. Optical readings remain to be measured.
