@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
+
 **Would an extra payment split the free flight (OW-04)?** [Worker 25 at credit 77](quiet_doors/README.md) is the only decision that all 703 two-site releases together miss when workers remember their received packets. A three-site test closes it. These observations force all 38 single flights through collection on one opening.
 
 **Which clock marks must agree (OW-03 and OW-27 calibration)?** [C predicts U's later answers](../openRSI/commands/MARKS.md) from a local order and a delivered V mark. Fixed dates for the matching C records and strictly increasing dates for V's departures require [different transit delays](../openRSI/commands/MARKS.md#what-difference-one-tick-makes). No proper duration has been measured here.

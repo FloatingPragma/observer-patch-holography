@@ -24,6 +24,7 @@ def run():
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/collision.py")], check=True)
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/restoration.py")], check=True)
     for script in (
+        "two_receipts/read.py",
         "quiet_doors/read.py",
         "quiet_doors/history.py",
         "../openRSI/complexity_five/two.py",
