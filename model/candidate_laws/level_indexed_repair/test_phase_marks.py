@@ -40,3 +40,18 @@ def test_longitudinal_triangle():
 
 def test_one_update_across_the_704_settings():
     run_path(str(HERE.parent / "first_tick" / "device.py"))["check"]()
+
+
+def test_clock_messages_and_grants():
+    run_path(str(HERE.parent / "first_tick/arrival.py"))["check"]()
+    run_path(str(HERE.parent / "first_tick/driven.py"))["check"]()
+
+
+def test_sponsor_prediction_and_late_grant():
+    for script in ("sponsors.py", "delayed.py"):
+        run_path(str(HERE / script), run_name="__main__")
+
+
+def test_two_way_registration():
+    for script in ("collapse.py", "tail_meter.py"):
+        run_path(str(HERE.parent / "clock/returns" / script), run_name="__main__")
