@@ -16,7 +16,12 @@ somewhere, quantum fields that resist joining gravity, a vacuum energy that fiel
 theory puts many orders of magnitude too high. With observers and their records
 first, each puzzle has a plain reason, and the reason is a theorem or a run.
 General relativity and quantum field theory stay right, as the descriptions
-observers make of their records.
+observers make of their records. Observers cannot unify the two, because
+spacetime is no container in which they exist. Quantum field theory has to fit
+their microscopic observations and general relativity in 3+1 dimensions their
+macroscopic ones, and wherever both apply, observers must agree on the
+predictions for the same measurements. This is the
+[premise of our research](INTERPRETATION_AND_TERMS.md).
 
 This page states the theory: its five parts with what supports each of them,
 the rules it keeps, its three premises, its numbers and what would refute it.
@@ -27,8 +32,8 @@ the rules it keeps, its three premises, its numbers and what would refute it.
 **1. Layer 1 computes the laws.** The surface is a sphere of triangles. Every
 triangle holds one native observer: an icosahedral cell with twelve ports, the
 echosahedron. Native observers are not conscious and do not think. Each one
-executes a single fixed rule. The main goal of the project is the unifying
-repair law, the one with which observers reconstruct exactly our Universe. The
+executes a single fixed rule. The main goal of the project is the one
+repair law from which observers reconstruct exactly our Universe. The
 OPH reference repair law is level-indexed repair, one local rule that runs unchanged
 on the sphere of every size
 ([executable-model paper](../paper/executable_observer_construction.pdf)). A
@@ -349,7 +354,7 @@ research on the same law.
 | Galactic composition rules | The extra mass of a source scales with radius and its square adds over sources. The two rules leave one constant a₀, fitted to galaxies. | [Dark sector](../cosmology/oph_dark_matter_paper.pdf) |
 | Lossless horizon | A horizon evolves without loss and holds e^(A/4) states. The ledger theorems hold for every finite system; their reading on a black hole needs this premise. | [Black-hole ledger](../cosmology/oph_black_hole_information_ledger.pdf) |
 | Spacetime and electrons for photons | Photon records travel on a supplied expanding spacetime and meet supplied electrons. | [Photon transport](../cosmology/oph_boltzmann_transport_derivation.pdf) |
-| Transfer to continuum Yang–Mills | The transfer test holds, so the gap of the finite repair process is the gap of the continuum Hamiltonian. | [Yang–Mills](../extra/yang_mills_gap_clay_problem.pdf) |
+| Mixing for continuum Yang–Mills | After one round of blur and repair every reading has changed by a fixed share of its spread, at one rate for all lattice spacings. That carries a gap to every continuum limit of local readings. Open. | [Yang–Mills](../extra/yang_mills_gap_clay_problem.pdf) |
 
 ## What would refute this
 

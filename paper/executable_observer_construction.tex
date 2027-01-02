@@ -64,18 +64,16 @@ Johnny Greavu}
 \end{center}
 
 \begin{abstract}
-We state the repair law of Observer Patch Holography as a complete finite computation and report what its observers
-measure. The holographic screen is a sphere divided into \(20\cdot4^{L}\) triangles, and each triangle holds a simple
-observer, a cell with twelve ports. One local rule runs unchanged at every size \(L\): a cell that holds more than one
-unit passes one to a neighbour, advances a pointer that selects the next neighbour, and hands over the records it holds.
-We prove that the work always ends when every cell has a path to an absorbing boundary, that its result is the same for
-every order of work, and that the records define one causal order in which every cell keeps a clock. We run the rule on
-complete spheres up to \(L=5\) and on regions of the sphere with \(L=202\), the size proposed for our Universe. Its
-observers detect the end of the work from two local accounts with no stop signal, select outcomes sharply on questions
-that commute, read a hidden clock from the traffic at its boundary, see one finite record reach its entropy ceiling, and follow a released
-unit over more than \(1{,}800\) transfers until it is absorbed. A second form of the law supplies the responses of the
-instruments that observers like us use and removes them one at a time. A table lists every supplied piece with the
-measurement that would replace it, and no run of the law establishes three premises of the theory.
+We state the repair law of Observer Patch Holography as a complete finite computation. The holographic screen is a
+sphere of \(20\cdot4^{L}\) triangles, each home to a simple observer with twelve ports. One local rule runs at every
+size: an observer with more than one unit passes one to a neighbour, turns a pointer to the next neighbour and hands
+over its records. We prove that, with an absorbing boundary in everyone's reach, the work ends with the same result
+for every order of work, and that the records define one causal order in which everyone keeps a clock. We run it on
+complete spheres and on regions of the sphere with \(L=202\), the size proposed for our Universe. Its observers detect
+the end of the work without a stop signal, read a hidden clock from the traffic at its boundary, see a finite record
+reach its entropy ceiling, and follow a released unit through over \(1{,}800\) transfers. A second form of the law
+supplies the responses of instruments like ours and removes them one at a time, each listed with the measurement that
+would replace it. Premises on port responses, entropy and click odds are open on the law.
 \end{abstract}
 
 \section{The argument in one page}
@@ -100,11 +98,15 @@ and reports what its observers record. The law writes transfers of units, pointe
 positions and delivered records. From these its observers reconstruct one causal
 order of events, and each dates its records by the units it has received. Spacetime,
 fields and particles are effective descriptions that observers build from such
-records, and none of them is an object on the screen. The calibrated readings of
+records, and none of them is an object on the screen. Quantum fields have to fit what
+observers measure of small things and general relativity what they measure of large ones.
+OPH takes as a premise that observers cannot unify the two. One law lies beneath both,
+and wherever both descriptions apply the observers must agree on the predictions for the
+same measurements, once perspective, information and units are accounted for. The calibrated readings of
 observers like us, from the odds of a click to a redshift, come from instrument
 responses, supplied wherever no record of the law has replaced them
 (Section~\ref{sec:sketch}). The law is the reference candidate in the search for the
-unifying repair law, the main goal of the project, which must let observers
+one repair law, the main goal of the project, which must let observers
 reconstruct exactly our Universe and produce the measured particle spectrum. Whether
 the repair law with nothing supplied is that law is open.
 
@@ -138,7 +140,7 @@ written or a machine-checked proof. \tagRecorded\ is computed from the books of 
 registers on a screen that the rule settled, named with its size and its opening.
 \tagPrepared\ is read on a settled history that also carries a specified preparation,
 such as a source given extra units, a pulse or a mounted detector. Each of these two
-tags names its run by a label R1 to R71, a row of the register of runs
+tags names its run by a label R1 to R76, a row of the register of runs
 (Table~\ref{tab:archive}). \tagSupplied\ marks a calibration, a detector response, a
 chart or an action that is put in by hand, and \tagOpen\ a link that is open.
 
@@ -150,14 +152,15 @@ links OPH-01 to OPH-20 of the scorecard on which every candidate law is read
 (Table~\ref{tab:chain}). The records show that the payments end with one history, that
 every transfer is matched at both ends with one causal order, and that every register
 keeps a clock of credits. On prepared screens they also show a readout of two accounts
-per contact that detects settlement, a sharp selection on readings that commute, a
+per contact that detects settlement, a sharp selection on readings that commute, two
+questions of which outside readers can answer only one, a
 hidden clock read from the traffic at its boundary, a ruler from the work that returns
 between two homes, a finite entropy ceiling, a source read from outside that forecasts
 free routes, a released unit that persists until it is absorbed and the outside funding
 that captured units replace on a fixed task, which adds exactly over two captures (runs
-R48 to R70). The opening, the receiver priority, the clock weights, the twelve-port
+R48 to R76). The opening, the receiver priority, the clock weights, the twelve-port
 instrument and every calibrated instrument response are supplied, and A1, A3 and
-click odds that no supplied piece fixes (OPH-02) are open (Table~\ref{tab:executable-thread}).
+click odds that no supplied piece fixes (OPH-02) are open (Table~\ref{tab:chain}).
 
 \paragraph{Established fields.} The records of the law form a finite partial order of
 events, the starting object of causal set theory \cite{BLMS1987,surya2019}, and its
@@ -680,8 +683,8 @@ exactly when a chain of arrows leads from the first to the second. Every strictl
 increasing assignment of times to the entries of one journal is compatible with the
 order. The theorem identifies the order of the pooled journals and makes no
 statement about which events a particular observer has received. That is read from
-the observer's own book and from the pages delivered to it, and two books that hold
-the same events hold the same order between them. \tagProved\ \tagLean
+the observer's own book and from the pages delivered to it, and two books never
+disagree on a relation that both hold. \tagProved\ \tagLean
 \end{theorem}
 
 \begin{proof}
@@ -707,6 +710,12 @@ the order of writing rises along every arrow and the conclusions of the theorem
 (\lean{writingIndex\_\allowbreak{}lt}, \lean{causal\_\allowbreak{}order\_\allowbreak{}history},
 \lean{journal\_\allowbreak{}order\_\allowbreak{}history}). \tagLean
 \end{proof}
+
+The pages between the observers matter here. On the sphere of size \(1\) two
+preparations give each of the registers \(13\) and \(50\) the same complete journal in
+both, while their six receipts interleave as \(ABBAAB\) in one and as \(BAABBA\) in
+the other. \tagPrepared[R72] The order of the two books is read from the journals between
+them.
 
 \begin{corollary}[The path of one additional payment count]\label{cor:quota}
 Under Theorem~\ref{thm:stop}, start two runs at the same settled cut with one
@@ -868,8 +877,10 @@ of Stone's theorem \cite{Stone1932}, which Lean checks
 (\lean{finiteStoneConverse\_\allowbreak{}of\_\allowbreak{}continuous}). \tagLean\ For the clock hand the
 unitary is \(e^{iu\ln\sigma}\), with \(\ln\sigma=(\ln3)\,\diag(0,1,2)-(\ln13)I\).
 Equivalently \(e^{-iuK}\) uses \(K=-\ln\sigma\). The
-rule supplies the reference weights, probe and increment. Given these, a register
-reads its parameter change as \(\Delta u\) times the number of incoming credits. \tagSupplied\ The credit count is the register's own clock, and
+reference weights, the probe and the increment are supplied, and no record of the rule
+selects them: weights \(1:a:a^2\) with the increment \(2\pi/(3\ln a)\) turn the hand
+alike for every \(a>1\). Given these, a register reads its parameter change as
+\(\Delta u\) times the number of its credits. \tagSupplied\ The credit count is the register's own clock, and
 neither it nor the version is an elapsed time, since the order of the entries admits
 every increasing assignment of durations (the consensus paper's proposition ``Any clock
 fits'' \cite{ophConsensus}). Two clocks are compared
@@ -879,6 +890,36 @@ acts trivially, so the phases of the clock hand are a supplied clock and no read
 of the records. In the sketch one tick is assigned one Planck time, a supplied
 conversion. The conversion of a credit into seconds or proper time on the rule is
 open (OPH-09). \tagOpen
+
+What the records do decide is which proposed clocks agree with each other. Call the
+interval between two successive credits of an observer a \emph{tick}. In one shared
+order some ticks of \(W\) lie inside a stretch of ticks of \(B\). Let \(r_B\) be the
+largest ratio of the number of enclosed ticks of \(W\) to the number of enclosing ticks
+of \(B\), and \(r_W\) the same with the names exchanged.
+
+\begin{proposition}[When two clocks fit one order]\label{prop:two-clocks}
+Times that respect the shared order and give every tick of \(B\) a length in
+\([L_B,H_B]\) and every tick of \(W\) a length in \([L_W,H_W]\), with \(0<L\le H\),
+exist exactly when \(H_B>r_BL_W\) and \(H_W>r_WL_B\). If each observer may choose its
+unit and lets its longest tick exceed its shortest by at most a factor \(K_B\) or
+\(K_W\), they exist exactly when \(K_BK_W>r_Br_W\). Two steady clocks fit exactly when
+\(r_Br_W<1\). \tagProved
+\end{proposition}
+
+\begin{proof}
+An enclosed stretch is shorter than the enclosing one, which gives both inequalities.
+For the converse put \(a=H_W/L_B\) and \(b=H_B/L_W\), and date the credits of \(B\) by
+their numbers. A credit \(k\) of \(W\) that follows credit \(p\) of \(B\) asks credit
+\(j\) of \(W\) to come after \(p+(j-k)/b\) if \(j\ge k\), and after \(p-a(k-j)\)
+if \(j<k\). Since \(b>r_B\) and \(a>r_W\), every such bound is smaller than the number of every
+credit of \(B\) that follows \(j\). The largest bound, raised a little, is therefore an
+admissible date of \(j\), and the ticks of \(W\) last between \(1/b\) and \(a\).
+Exchanging the names gives ticks of \(B\) between \(1/a\) and \(b\) for unit ticks of \(W\). Add
+\(x\) times the first dates and \(y\) times the second, with \(x+y/a=L_B\) and
+\(x/b+y=L_W\). Then \(x,y\ge0\), the longest ticks are \(x+yb=H_B\) and
+\(xa+y=H_W\), and every other entry finds a date between its neighbours in the order. With free units
+the two conditions ask for a ratio of units between \(r_W/K_W\) and \(K_B/r_B\).
+\end{proof}
 
 \section{The installed port response}
 \label{sec:ports}
@@ -1016,16 +1057,12 @@ instrument is typed in, the reading belongs to the instrument.
 Table~\ref{tab:archive} is the register of the executable evidence of OPH. A run is
 one form of the law on one screen with one opening or preparation. Its row states what
 was read and every supplied piece. \emph{Records} gives the identifier at
-\url{\ophruns} or links directly to the deposited records. A second implementation of the rule alone,
-written in JavaScript for the simulator in the browser, starts from the opening stored
-in each of the ten archives of the runs R1 to R3 and reproduces all \(21\) stored
-arrays of every archive byte for byte, with the fingerprint of the history equal to
-the stored and the published one, and its reader of journals agrees with the
-reference reader of the law on \(28{,}112\) entries of \(51\) registers in six
-archives; the test and its receipt are stored with the runs as
-\texttt{LIR-01-BROWSER-REPLAY}. \tagRecorded[R1, R2, R3] Nine of the ten runs replay in the
-browser simulator at \url{https://ldc.floatingpragma.ai/?view=replay}, and the run on the
-complete sphere of size \(5\) exceeds the budget of a phone and is a download.
+\url{\ophruns} or links directly to the deposited records. A second implementation of the
+rule, written in JavaScript, starts from the opening stored in each of the ten archives of
+the runs R1 to R3 and reproduces every stored array byte for byte
+(\texttt{LIR-01-BROWSER-REPLAY}). \tagRecorded[R1, R2, R3] Nine of the ten replay in the
+browser at \url{https://ldc.floatingpragma.ai/?view=replay}, and the run on the
+complete sphere of size \(5\) is a download.
 The other papers of the series cite the runs by the same labels. \emph{Rule} stands for the rule alone, which runs from a
 supplied opening under a supplied priority, and \emph{sketch} for the sketch, with its
 sharing rule or with its payments on a bench of supplied instruments
@@ -1631,7 +1668,8 @@ capture sets one grant to \(511\) keV. The second then reads \(511\) keV and the
 grant, and a resident at the meter gives \(1\), \(0\), \(0\), \(0\). \rf{Supplied:} the
 anchor of \(511\) keV, launch settings, guides, vacancies, probes, the task of
 \(W\). \rf{Records:}
-\lirref{experiments/particle_identification/energy/rest_pair/README.md}{books, restoration and controls}.\\
+\lirref{experiments/particle_identification/energy/rest_pair/README.md}{books, restoration and controls},
+\lirref{experiments/particle_identification/energy/rest_pair/HISTORY.md}{dates of purchase}.\\
 R61 & \textbf{Rule, prepared.} Sphere \(0\), opening \(5007\); bounded Level~\(202\).
 \rf{Preparation:} three grants at a site against one at each of its three neighbours,
 at every working site; on the region each of the \(326\) boundary payers is offered
@@ -1792,85 +1830,162 @@ one and two regular inputs per exchange. \(P\) can pay its neighbours extra
 units before service resumes. \rf{Read:} intake sizes at \(P\), receipts at
 \(H\) and one answer from the faster branch distinguish 23 ordinary turns from 24.
 The two branch phases advance by one and two eighths on an ordinary turn
-and by one eighth each on an extra set of three payments.
-\rf{Supplied:} the drive, grants, commands and matching of contacts.
+and by one eighth each on an extra set of three payments, one eighth for each
+unit paid into a branch. \rf{Supplied:} the drive, grants, commands and matching of contacts.
 \rf{Records:} \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/README.md}{clock counts},
 \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/FLOW.md}{phase comparisons}
 and \lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/orbit/source/turn/calibration/modular/README.md}{full credit counts and joint frequencies}.\\
+R72 & \textbf{Rule, prepared.} Spheres \(1\) and \(4\); bounded Level~\(202\). \rf{Preparation:} on sphere \(1\) one unit
+at every register and one more, with the opening hands found by a search; on sphere \(4\)
+four settings of two observers three or five contacts apart. \rf{Read:} the
+journals of the registers \(13\) and \(50\) agree in full between two settlements, and
+their receipts interleave as \(ABBAAB\) and as \(BAABBA\). In one settlement the
+receipts of \(B=50\), \(A=13\) and \(C=11\) stand in the order
+\(B_1A_1A_2C_1C_2B_2B_3C_3A_3\). With shortest ticks \(x,y,z\) of \(A,B,C\) and the longest
+at most \(K\) times as long, \(Kx>y+z\), \(Ky>x+z\) and \(Kz>y\) give \(K^3>2K+1\), that is
+\(K>(1+\sqrt5)/2\). On sphere \(4\) the whole books of each setting exclude two steady
+clocks that tick once per marked intake. On bounded Level~\(202\) five ordinary payments between the observers \(7\)
+and \(18\) order receipt \(i\) of \(7\) and receipt \(i-37\) of \(18\) alternately at
+\(i=131,132,133,135,136\), four changes, and two clocks that are projective functions of their
+counts, with one step per receipt and one per issue, allow three. \rf{Supplied:} openings, purchases. \rf{Records:}
+\lirref{experiments/clock_crossing/README.md}{two settlements},
+\lirref{experiments/clock_crossing/MOTION.md}{three clocks},
+\lirref{experiments/clock_enclosures/README.md}{two clocks},
+\lirref{experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/race/THIRD.md}{five payments}.\\
+R73 & \textbf{Rule, prepared.} Sphere \(4\) and two bounded Level~\(202\) regions.
+\rf{Preparation:} pairs of homes with one unit and facing hands, whose label sets hold
+one bit each; after the writing, two units to one home of a pair. \rf{Read:} the chosen bit
+arrives on the first receipt of an outside reader in \(48\) runs, and the pooled outside books
+are independent of the other. Two units split between the homes show neither bit, and hands
+turned by one door show both. Two pairs carry the three questions at \(120^\circ\), and
+three pairs add a second triple at a right angle. One effect that the matrices of the
+second source allow would separate two preparations by \(27/32\), and they share \(8\)
+of \(32\) instructions, so no reader exceeds \(24/32\). \rf{Supplied:} labels, hands,
+weights, the access of readers. \rf{Records:}
+\lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/README.md}{two bits},
+\lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/PROOF.md}{three questions},
+\lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/README.md}{second triple},
+\lirref{experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/choice/trine/quarter/joint_answers/balance/EFFECTS.md}{effects}.\\
+R74 & \textbf{Rule, prepared.} A ring of eight homes on bounded Level~\(202\).
+\rf{Preparation:} one unit at one of two homes and one of two times of a grant, hence
+four histories; observer \(23\) releases one further unit by a rule fixed in advance.
+\rf{Read:} three release rules make observer \(40\) read the placement, the time or
+their relative phase from three receipt gaps of its own book, and on the six even pairs of
+histories the answers are certain or even, as for three perpendicular measurements of a
+qubit. The forecast made before a further delay was run holds on all its \(480\) histories. The
+same unit released without a rule answers yes on one history alone, which no qubit effect
+does. \rf{Supplied:} grants, release rules, the pairs. \rf{Records:}
+\lirref{experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/twins/exchange/blind/RESERVE.md}{four questions}.\\
+R75 & \textbf{Rule, prepared.} Bounded Level~\(202\) and sphere \(3\), four units at
+every home. \rf{Preparation:} a centre with three stations six pairs of contacts away
+and twelve apart, and a centre with four on two diagonals. \rf{Read:} all \(87\) and
+all \(140\) comparisons of a departure with the last report that misses it and the first
+that hears it. Sums over windows of one clock remove its dates. The three
+stations exclude flat and spherical space and the two diagonals flat and hyperbolic space, in
+every dimension and with fixed costs of sending and receiving. With two units at every
+home most comparisons fail, and nothing is concluded there. \rf{Supplied:} openings, the
+choice of stations, the reading of a missing report. \rf{Records:}
+\lirref{experiments/clock_crossing/diamond/RANGES.md}{three stations},
+\lirref{experiments/clock_crossing/diamond/GEOMETRY.md}{four stations}.\\
+R76 & \textbf{Rule, prepared.} Eight observers on bounded Level~\(202\), six of them in a ring.
+\rf{Preparation:} \(600\) units at each of the two others, then single units at uneven receipts
+of the ring, on \(256\) settings. \rf{Read:} one chart at rest, with one flight for every contact,
+one unit of time to respond and four between two bursts of a home, forecast all
+\(985{,}728\) entries of the eight journals and all \(768\) purchases that ran to their first
+refusal. The forecast was published before the runs, and flights three times as long miss on every
+setting. On the same records a quantum description with three modes, one for each receipt slot of a
+period, gives the answer that observer \(19\) reads to a question on two trains of payments at
+observer \(10\). \rf{Supplied:} grants, and the constants of the chart, which follow the timing of
+the rule and were checked on \(640\) earlier settings. \rf{Records:}
+\lirref{experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/twins/exchange/PREDICTION.md}{forecast},
+\lirref{experiments/tidal_shape/reply_area/three/echo/ring/pitch/transfer/list/click/arms/twins/exchange/FIT.md}{comparison}.\\
 \end{longtable}
 }
 
 \subsection{What the rule writes with no supplied reading}
 \label{sec:writes}
 
-The readings of this subsection are written by the rule on the stated preparation,
-and no reading is entered into them. Funding, pacing, couplings and opening hands are
-specified in each case, and each result holds on its instrument. Under the sharing
-rule every original is delivered on page \(1+d\). \tagRecorded[R9, R10] All holders
-hold identical copies, and every order of service gives the same books
-(Proposition~\ref{thm:ball}). \tagProved\ Every observer reconstructs one causal order from its own book.
-\tagRecorded[R11] The paid rule settles with stocks, hands and gateway counts that do
-not depend on the order. \tagRecorded[R1, R2, R3] Ada and Bea confirm each other's clocks
-of credits. \tagRecorded[R4] On paid contacts a detector writes its own arrivals.
-\tagPrepared[R12] A pulse stretches with no entered redshift. \tagPrepared[R13] A
-receipt count and a difference between two watches fall inside their forecasts, and
-on a changed fixture with two attachments the forecast made for one fails.
-\tagPrepared[R14, R16] A response volume grows between two surveys of one continuing
-history. \tagPrepared[R15] Two readers capture two individual clicks, with counts
-that come from the mounted apparatus, so no derivation of a square rule from ordinary
-service follows from them. \tagPrepared[R17] One run corrects a chart: a flat and a
-positively curved chart forecast about \(35{,}460\) local credits for a direct light
-echo, and the paid reply takes two. \tagPrepared[R18] Both charts describe the
-records with other accelerated paths, and a common optical ruler and a calibration
-from source to curvature are open.
+The rule writes these readings on the stated preparation, and no reading is entered into
+them. Under the sharing rule every original arrives on page \(1+d\) \tagRecorded[R9, R10],
+every order of service gives the same books (Proposition~\ref{thm:ball}) \tagProved, and
+every observer reconstructs one causal order from its own book. \tagRecorded[R11] The paid
+rule settles with stocks, hands and gateway counts that do not depend on the order of work
+\tagRecorded[R1, R2, R3], and Ada and Bea confirm each other's clocks of credits.
+\tagRecorded[R4] On paid contacts a detector writes its own arrivals \tagPrepared[R12], a
+pulse stretches with no entered redshift \tagPrepared[R13], and a response volume grows
+between two surveys of one continuing history. \tagPrepared[R15] A receipt count and a
+difference between two watches fall inside their forecasts, and on a changed fixture with
+two attachments the forecast made for one fails. \tagPrepared[R14, R16] Two readers capture
+two individual clicks, with counts that come from the mounted apparatus. \tagPrepared[R17]
+One run corrects a chart: a flat and a positively curved chart forecast about \(35{,}460\)
+local credits for a direct light echo, and the paid reply takes two. \tagPrepared[R18] Both
+charts describe the records with other accelerated paths.
 
 \subsection{Readings by chain}
 \label{sec:bychain}
 
 \paragraph{Clicks and odds.} On a definite opening every ordinary reading of the rule
 is certain or impossible. Odds enter through an ensemble of openings or through a
-fresh choice, and both are supplied in every experiment on clicks. \tagSupplied\ Of
-three parts of the premise of the Born theorem \cite{ophEvents}, two lack a record of
-the law, and the third is recorded on readings that commute.
-\emph{Weights:} no supplied piece may fix them. No weights on the openings give four
-fair clicks to two observers who keep their earlier bits and the marks of their
-receipts, or three to observers who keep their entire ordered journals, and seven
-source programmes cannot erase the opening. \tagPrepared[R19] \emph{Memory:} balanced counts of single
-clicks leave the joint record free. On a prepared timing phase the outcomes of one
-observer at two credits predict its next twelve \tagPrepared[R22], and an observer's
-own count of payments discloses its next result \tagPrepared[R19], so a statement of
-odds names who holds which records when the forecast is made. A selection that keeps
-what it told apart is recorded. On the three signs of one resident every yes-or-no
-question is a sharp selection for every enrolled mixture with any weights: disjoint
-selections add, one selection after another is their intersection, and a turn cancels
-its inverse (\lirref{openwave/charge_profile/scattering/conditioning/Instrument.lean}{\lean{branch}},
+fresh choice, and both are supplied in every experiment on clicks. \tagSupplied\ The
+Born theorem \cite{ophEvents} asks the records for three things: a selection that keeps
+what it told apart, weights that no supplied piece fixes, and questions whose order matters.
+
+\emph{A sharp selection} is recorded on readings that commute. On the three signs of one
+resident every yes-or-no question is a sharp selection for every enrolled mixture with any
+weights: disjoint selections add, one selection after another is their intersection, and a
+turn cancels its inverse
+(\lirref{openwave/charge_profile/scattering/conditioning/Instrument.lean}{\lean{branch}},
 \lean{disjoint\_\allowbreak{}add}, \lean{sequential}, \lean{turn\_\allowbreak{}reverses}).
 \tagLean\ A coarse observer learns that the sign lies in a pair, with the same complete
 book for both signs, and a finer observer names the sign afterwards.
 \tagPrepared[R49] A reset to one prescribed sign would erase that distinction, and a
 second instrument excludes a fixed reset by two different later marks after the same
-early mark. \tagPrepared[R50] The readings commute, and the tables are the same
-whether or not a superposition inside an accepted pair keeps its phase. \emph{Incompatible
-questions:} on the span of the ordinary launch choices every effect is diagonal, and
-ordinary service holds no reversible action on a retained record whose two orders
-differ (Section~\ref{sec:ports}). \tagOpen\ On a prepared instrument of the rule two
-downstream readers recover after settlement whether Ada received two releases
-together, and a late witness loses the distinction. \tagPrepared[R21] A second
-observer two links away predicts the same twelve outcomes as the first.
-\tagPrepared[R22] Since every effect on the span of the ordinary launch choices is
-diagonal, a coherent sum and its dephased mixture give the same ordinary records, and
-given its opening the rule is itself a deterministic classical account of every click
-record. \tagProved\ The rule's own counts refute a reading of its dark pairings as
-amplitudes: two pairings of three sources give no click at receiver \(11\), which for
-cancelling amplitudes forces four clicks in four on the third
+early mark. \tagPrepared[R50] The tables are the same whether or not a superposition
+inside an accepted pair keeps its phase.
+
+\emph{Weights and memory.} No weights on the openings give four
+fair clicks to two observers who keep their earlier bits and the marks of their
+receipts, or three to observers who keep their entire ordered journals, and seven
+source programmes cannot erase the opening. \tagPrepared[R19] Balanced counts of single
+clicks leave the joint record free. On a prepared timing phase the outcomes of one
+observer at two credits predict its next twelve, and a second observer two links away
+predicts the same twelve \tagPrepared[R22]; an observer's
+own count of payments discloses its next result \tagPrepared[R19]. A statement of
+odds therefore names who holds which records when the forecast is made. On a prepared
+instrument two downstream readers recover after settlement whether Ada received two
+releases together, and a late witness loses the distinction. \tagPrepared[R21]
+
+\emph{Questions whose order matters.} On the span of the ordinary launch choices every
+effect is diagonal, and given its opening the rule is itself a deterministic classical
+account of every click record. \tagProved\ Observers who hold no private book do meet
+questions that exclude each other. Let two homes whose hands face each other hold one
+bit each. A grant to one of them brings its bit to an outside reader on the first
+receipt, and the payment that carries it overwrites what the other home could send. No
+outside test, however it adapts, learns both bits. \tagProved\ \tagPrepared[R73] A source
+built from such pairs answers three yes-or-no questions, each with certainty on its own
+preparation and with mean \(-\frac12\) on the other two, and no outside test tells its
+three even mixtures of opposites apart. In every finite matrix description the three
+questions are then directions of one qubit at \(120^\circ\), and no two commute. An
+account that gives the three mixtures one hidden distribution reaches at most \(12\) on
+the score \(2\sum_iC_{ii}-3\sum_{i\ne j}C_{ij}\) of the mean answers \(C_{ij}\), and the
+records give \(15\). \tagProved\ \tagPrepared[R73] The weights, the facing hands and the rule
+on who reads which book are supplied, and with the private books open a classical
+account explains every run. The choice of questions matters as much. On a ring of eight
+homes three questions at one price give the frequencies of three perpendicular
+measurements of a qubit, and a fourth at the same price would need an effect with
+the eigenvalue \((1-\sqrt3)/4<0\). \tagPrepared[R74] The rule's own counts also refute a
+reading of its dark pairings as amplitudes: two pairings of three sources give no click
+at receiver \(11\), which for cancelling amplitudes forces four clicks in four on the third
 (\lirref{openwave/charge_profile/sign/Sign.lean}{\lean{held\_\allowbreak{}pair}}), and
-the receiver counts none. \tagPrepared[R51] A negative overlap appears on a mounted
-pickup that supplies the phase. \tagSupplied\ One forecast is conditional. If three
+the receiver counts none. \tagPrepared[R51] One forecast is conditional. If three
 source mixtures that one density matrix describes answer alike and certain preparations
 are preserved, then on a source prepared with the plus sign at \(60^\circ\) the question
 at \(0^\circ\), asked first, lowers the plus rate at \(30^\circ\) from \(3/4\) to
 \(3/8\). The mounted optical model of the sketch reproduces the table, and no instrument
-of the rule reads it. \tagPrepared[R23] A source made of
+of the rule reads it. \tagPrepared[R23] A reversible action on a retained record whose two
+orders differ is open (Section~\ref{sec:ports}). \tagOpen
+
+\emph{Two and three observers.} A source made of
 the homes' own hands, with a supplied wiring and optical field, stops where
 predetermined answers stop. Two isolated stars of four homes each choose among three
 dials and seal the answer in their own books, which disagree in \(16\), \(48\) and
@@ -1884,47 +1999,36 @@ observer recovers its first answer in every repeat, where a sharp measurement in
 other basis in between predicts one in three. \tagPrepared[R52] On a ring of six homes
 three tags pass the test for a table that one unitary operation would give, and a
 mixture of three shifts gives the same table. The next stage decides. With the middle
-tag recorded and a new unit released through it, all \(27\) joint frequencies differ
+tag recorded and a further unit released through it, all \(27\) joint frequencies differ
 from two independent stages, so the guide keeps a memory of the first tag.
 \tagPrepared[R69] A repair of separated homes
 that yields the correlations of the pair state is open.
 \tagOpen
 
-\paragraph{Clocks, ranges and charts.} Credits turn the observer's clock hand. Three
-debits turn its gateway hand once. A signed departure and acknowledged return give a
-round-trip count. Range requires a clock calibration, signal speed and turnaround time.
-Which count can a second observer recover? We use Emad Mostaque's
-criterion~\cite{MostaqueRecords}. A record fixes an answer if at least one admissible
+\paragraph{Clocks, ranges and charts.} Credits turn the observer's clock hand, and three
+debits turn its gateway hand once. A signed departure and an acknowledged return give a
+round-trip count, and a range needs in addition a clock calibration, a signal speed and a
+turnaround time. Which count can a second observer recover? By Emad Mostaque's
+criterion~\cite{MostaqueRecords} a record fixes an answer if at least one admissible
 history gives that record and all such histories agree on the answer.
-On two copies \(H\) counts 24 payments from \(P\) between two exchanges.
-The intake sizes at \(P\) agree for seven exchanges at each end.
-Yet \(P\) counts 23 payments from \(H\) on one copy and 24 on the other.
-One neighbour's record of whether its own partner paid it
-at a specified exchange distinguishes the copies. So does \(H\)'s own clock.
-Counting \emph{all} its credits between the same two receipts gives 51 and 52
-respectively, a difference of one sector. \tagPrepared[R71]
-
-After \(P\)'s 48th receipt from \(H\), let \(P\) pay each neighbour up to
-nine extra times in one burst of complete turns. Between its 41st and 60th
-receipts from \(P\), \(H\) counts all its credits. That interval predicts
-how many payments \(P\) receives from \(H\) between the exchanges marked
-41 and 81. At both placements 30 credits predict 31 such payments. Allow
-a tenth extra turn and the same 30 credits also admit 30 payments.
-The sector at mark 61 relative to mark 41 distinguishes the two.
-\tagPrepared[R71]
-
-Can the records also pick out the reference in Proposition~\ref{prop:clock}?
-We apply Emad Mostaque's construction of modular phases from joint
-probabilities and their projections~\cite{MostaqueFlow}. On each placement
-take eight openings and eight stages of the experiment with extra payments.
-Did the intake size at \(P\) change four turns later? Did the fast neighbour
-pay \(P\) on the first turn? The counts in binary order are \(4,12,12,36\).
-Keeping either one of the two middle outcomes with the two extremes gives
-the proportions \(1:3:9\). \tagPrepared[R71] If the four outcomes label
-one-dimensional spectral projections, both restrictions give the same modular
-action on their common transitions. The records also admit ordinary counting
-with no observation of a transition between sectors. Establishing the probe
-and its rate from these readings remains open. \tagOpen
+On two copies of one preparation \(H\) receives \(24\) payments from \(P\) between two
+exchanges, and the intake sizes at \(P\) agree for seven exchanges at each end, yet \(H\)
+pays \(P\) \(23\) times on one copy and \(24\) times on the other. The debits of \(H\) settle the
+count, and so do all its credits between the same two receipts, \(51\) or \(52\), or one
+neighbour's record of whether its own partner paid it at a specified exchange. Let \(P\)
+then pay each neighbour up to nine extra times in one burst of complete turns, while the
+other two doors of \(H\) receive what the undisturbed release gives them. At both
+placements \(30\) credits of \(H\) between two marked receipts forecast \(31\) payments of
+\(H\) to \(P\) over a longer interval. A tenth extra turn would also admit \(30\), and the
+sector of \(H\)'s clock hand at the next mark tells the two apart. \tagPrepared[R71]
+Mostaque also reconstructs modular phases from joint probabilities and their
+projections~\cite{MostaqueFlow}. Two questions about the intakes at \(P\), put to eight openings at eight
+stages, give the joint counts \(4,12,12,36\), and either middle outcome with the two
+extremes gives the proportions \(1:3:9\) of the reference of Proposition~\ref{prop:clock}.
+\tagPrepared[R71] If the four outcomes label one-dimensional spectral projections, both
+restrictions give the same modular action on their common transitions. The design makes
+the two answers independent, so ordinary counting explains the table, and a probe and a
+rate that the records themselves select are open. \tagOpen
 
 On a bounded Level~202 preparation register~45 hears the reply after one credit. With a supplied label gate,
 its own book also holds register~66's \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/cut_variance/echo_clock_marks/README.md}{receipt and departure counts},
@@ -1936,30 +2040,43 @@ For coasting stations and straight light a convexity argument
 excludes one regular period per three debits. \tagPrepared[R24] One turn of the
 gateway hand of Cal lies inside a turn of Ada and then a turn of Ada inside a turn of
 Cal, which excludes a constant lapse or gain between the two hands. \tagRecorded[R25]
-These clocks run on payments. Between two payments through the same gateway a home pays
+
+\emph{A clock read from outside.} Clocks of credits run on payments. Between two payments through the same gateway a home pays
 three times, so its credits advance by \(3+S_2-S_1\), with \(S_1\) and \(S_2\) its
 stocks just before the two payments. \tagProved\ On a flight of one unit three credit
 intervals can last one common period at every home, and the order of three early credits
 at each of two homes forecasts the order of their later ones. In tested traffic of many
-units no such period exists. \tagPrepared[R63] On the complete sphere
-of size \(0\) with one unit more at each of Ada's three
-neighbours, three positive receipt comparisons force a fixed rate between two credit
-clocks below \(4/5\) and above \(2\), which excludes every fixed affine conversion
-between them (\lean{no\_\allowbreak{}common\_\allowbreak{}affine\_\allowbreak{}clock}).
+units no such period exists. \tagPrepared[R63] Proposition~\ref{prop:two-clocks} sorts the rest. On the complete sphere
+of size \(0\) with one unit more at each of Ada's three neighbours, three positive
+receipt comparisons force a fixed rate between two credit clocks below \(4/5\) and above
+\(2\), so \(r_Br_W\ge\frac52\) and no fixed affine conversion links them
+(\lean{no\_\allowbreak{}common\_\allowbreak{}affine\_\allowbreak{}clock}).
 \tagRecorded[R45]\ \tagLean\ On a flight near a measured source two credit intervals of
-each of two observers lie inside one of the other, so one of the two clocks has an
-interval more than twice as long as another of its own. On a mounted circuit two
-receivers with different payers keep a mean rate of two to one within two parts in ten
-thousand. \tagPrepared[R64] A clock can be read from outside.
-The receipts \(C\) of a home follow from the payments \(X\)
+each of two observers lie inside one of the other, so \(r_Br_W\ge4\) and one of the two
+clocks has an interval more than twice as long as another of its own. \tagPrepared[R64] On the
+complete sphere of size \(4\) the books of observer \(0\) and of another observer exclude two steady
+clocks. Three clocks can conflict although every two agree: nine receipts of three
+observers on the sphere of size \(1\) force one of them to an interval more than
+\((1+\sqrt5)/2\) times another of its own, and any two of the three fit at every factor above
+one. \tagPrepared[R72] In the mean, counts can agree. On a mounted circuit two
+receivers with different payers keep a rate of two to one within two parts in ten
+thousand. \tagPrepared[R64] Under any traffic two neighbours keep one ratio of receipts, up to a
+bounded error, exactly when every home where units enter weighs on the two in that
+ratio, its weight being the mean number of visits that a random walk from it makes
+before collection
+(\lirref{openRSI/community/FLOW.md}{proof}, by the method of \cite{HolroydPropp2010}).
+\tagProved\ An observer also reads its neighbour's clock in its own book: three times the payments it has
+received from the neighbour equals the neighbour's receipts up to a fixed offset, within
+two, as long as nobody grants units there. \tagProved\ The receipts \(C\) of a home follow from the payments \(X\)
 that reach its three neighbours from outside the four homes, the first and last
 positions of the neighbours' doors and the grants \(N\) of the region,
 \(2C=X+\sum_u\delta_u+N-\Delta\), with the book of the home withheld
 (\lirref{experiments/transverse_survey/reciprocal_beams/boundary_range/free_return/triangle_clock/traffic_control/Traffic.lean}{\lean{local\_\allowbreak{}clock\_\allowbreak{}balance}}).
 \tagLean\ It is a Gauss law for a clock: every door pays in turn, so the count inside
 is a flow through the boundary, and nothing is synchronized. The forecast is exact on
-all \(5{,}120\) flights of a survey on bounded Level~\(202\). \tagPrepared[R54] Several charts fit
-the tested books: for four clocks a stationary chart with two directions of space and,
+all \(5{,}120\) flights of a survey on bounded Level~\(202\). \tagPrepared[R54]
+
+\emph{Charts that fit.} Several charts fit the tested books: for four clocks a stationary chart with two directions of space and,
 on their credits \(4\) to \(150\), one with moving stations on a line \tagPrepared[R27],
 for fifty homes two charts with three directions whose volumes differ by \(\sqrt2\) and
 a plane with two link lengths \tagRecorded[R4], and a planar and a folded layout in
@@ -1977,7 +2094,12 @@ The flat-dimension conclusion holds for this survey of the five first payments u
 its premise. Over the book of station \(91\) the same premise gives two windows that
 force opposite distance orders in a stationary chart, and both orders fit the
 recorded transfers when an absent path counts as a journey that need not have been
-made. \tagRecorded[R44] A surface that carries the routes supplies no distance. The
+made. \tagRecorded[R44] Returns between stations at rest decide more. Two surveys, of a
+centre with three stations and of a centre with four, fit no flat, spherical or hyperbolic space of
+any dimension, even if every clock drifts freely, when a missing report is read as one
+that could not arrive. \tagProved\ \tagPrepared[R75]
+
+\emph{A ruler of returned work.} A surface that carries the routes supplies no distance. The
 work that returns between two homes gives a ruler in work units. Units
 forwarded door by door wander like a random walk, so the ruler converges to the
 effective resistance of the wiring, and the star residual at every interior home lies
@@ -1989,12 +2111,24 @@ forecast of \(51\) to \(187\), excludes the hyperbolic and the spherical space o
 dimensions that fit five. \tagPrepared[R55] Prices of returned work also forecast the
 credits at which five observers in line register the crest of a passing disturbance, all
 ten differences on a held width, and as squared distances they fit no five points of
-flat three-dimensional space. \tagPrepared[R70] At a large dose the ruler reads the
-same ranges with a source formed and with its home vacant. \tagPrepared[R58] Four
+flat three-dimensional space. \tagPrepared[R70] Which part of this work feels a source? Buy
+\(q\) units at home \(j\) and let them clear, with \(q\) such that every door is
+restored. Each home then pays equally through its three doors, so balance at every home
+gives for the payments of home \(i\)
+\[
+ N_{ij}=3q\,(L^{-1})_{ij}+n_i,
+\]
+with \(L\) three times the identity less the matrix of links and \(n_i\) the
+payments that any other load causes at \(i\). \tagProved\ The ranges
+\((N_{ii}+N_{jj}-N_{ij}-N_{ji})/3q\) depend on the wiring alone and are the same with a source
+formed and with its home vacant \tagPrepared[R58], and the difference
+\(N_{ij}-N_{ji}=n_i-n_j\) of two one-way purchases reads the source. Four
 returns on one path exclude a fixed optical return on a clock that is a projective
 function of the credit
 (\lirref{experiments/horizon_inference/ow28_closure/return_drift/modular/FourReturns.lean}{\lean{no\_\allowbreak{}four}}).
-\tagRecorded[R56]\ \tagLean\ Each
+\tagRecorded[R56]\ \tagLean\ Five ordinary payments between two
+observers exclude every pair of such clocks with one step per receipt and one per issue.
+\tagProved\ \tagPrepared[R72] Each
 exclusion holds under one named premise
 beyond the order of records: an absence read as a
 missing signal, a fixed duration per credit or per turn, stationarity, or a supplied
@@ -2002,7 +2136,7 @@ ruler. With the premise dropped a second chart fits the same books, in several c
 one of fewer dimensions. No record of the law fixes a dimension of space, a curvature
 or a duration by itself. Two instruments would decide between the charts: a proper
 range between two stations, which the ruler of returned work is not, since it measures
-the wiring and loses a source at a large dose, and a clock unit that is independent of
+the wiring and no source, and a clock unit that is independent of
 the payments it times. Both are open. \tagOpen
 
 \begin{intuition}
@@ -2021,17 +2155,17 @@ stamp: a neighbour reads in its own book, at a contact named beforehand, the cre
 of Ada that the chain forecasts. Turning Ada's hand by one keeps the chain and misses
 all five forecasts. No particular unit travels: on the region \(3{,}716\) local
 records of operations and labels change, and \(3{,}645\) of them lie outside the
-\(71\) payers of the chain. Bea reads the surplus in her own book from two direct
-messages. \tagRecorded[R29] The messages do not exclude a second source elsewhere.
-\tagOpen\ Within one
+\(71\) payers of the chain. \tagRecorded[R29] Within one
 settlement every station on the path of one shortage receives two units and pays two,
 so one incoming shortage becomes one outgoing shortage. Two sets of observers with no
 home in common follow it through thirty detections and agree on the next encounter,
-each set from its own books. At that encounter two continuations fit, swapping them
+each set from its own books. There two continuations fit, swapping them
 changes no record, and a plain interruption of traffic explains the data.
-\tagRecorded[R30] A released unit persists until it is absorbed. By
+\tagRecorded[R30]
+
+\emph{A released unit persists.} By
 Corollary~\ref{cor:quota} the payments above the reference quota form one causal path
-that carries exactly one unit on every causal cut. \tagProved\ On the complete sphere
+that carries exactly one unit on every causal cut until it is absorbed. \tagProved\ On the complete sphere
 of size \(4\) one release travels \(1{,}839\) paid contacts to a catcher, where a
 grant then buys a task that it does not buy with the source off, and a vacancy on the
 path stops the flight after \(920\) payments. \tagPrepared[R59] Matched debits and credits give a local balance of stock: on any
@@ -2040,22 +2174,20 @@ outside or to collectors, plus grants, and both sums are read from the gateway c
 (\leanref{ObserverPatchHolography/PayRule/RegionBalance}{balance\_\allowbreak{}books};
 across a half-service of the lane rule,
 \leanref{ObserverPatchHolography/PayRule/RegionBalance}{balance\_\allowbreak{}half}).
-\tagLean\ In each of \(22\) pairs of settlements that differ in whether one payment
-passes a marked home, the first four entries of a later relay differ only in the label
-of one incoming payment, and the relay's next two payments carry the same content in
-both settlements. When one payment is delayed, the relay's first outgoing payment
-differs too. \tagRecorded[R31] Let a signed amount be one function of the common
+\tagLean\ What can such a unit carry? Let a signed amount be one function of the common
 payload of a payment, the same at every site, valued in a group in which doubling is
-injective, and conserved at every relay that spends all its arriving units. The
-balance at the relay gives the labelled and the blank payload the same value, and by
-induction along the payments of these openings every payment carries that value, so
-the conserved total is a multiple of the payment count. \tagProved\ On screens with
+injective, and conserved at every relay that spends all its arriving units. On the \(22\)
+pairs of settlements of R31 the balance at a relay gives the labelled and the blank payload the same value, and by
+induction along the payments every payment carries that value, so
+the conserved total is a multiple of the payment count. \tagProved\ \tagRecorded[R31] On screens with
 one resident per working home every additive real reading that the pooled collection
 and the later response fix gives a grant the same value at every site
 (\lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_\allowbreak{}charge\_\allowbreak{}uniform}}),
 and \(326\) boundary payers fix coefficient one at all \(6{,}426\) working registers of
 bounded Level~\(202\). \tagLean\ \tagPrepared[R61] The balance supplies no electric
-calibration and no interaction with a probe. A resting capture
+calibration and no interaction with a probe.
+
+\emph{A unit at rest has a price.} A resting capture
 can be weighed by its \emph{rest work}, the outside funding it replaces on a
 fixed task. Two vacancies six contacts apart each hold a released surplus,
 and one receiver prices a fixed task: the fewest extra grants are \(2\), \(1\), \(1\)
@@ -2063,11 +2195,13 @@ and \(0\) for no capture, either one and both. With the apparatus restored the f
 bills give \(E_{AB}-E_A-E_B+E_0=0\) with no law of composition assumed
 (\lirref{experiments/particle_identification/energy/rest_pair/RestWork.lean}{\lean{common\_\allowbreak{}terminal}}).
 \tagLean\ With one grant set to \(511\) keV by the first capture, the second reads
-\(511\) keV and the pair \(1{,}022\) keV. \tagPrepared[R60] The anchor is supplied, and
+\(511\) keV and the pair \(1{,}022\) keV. A second grant bought before or after the
+first payment leads to the same payments in every book, so every price that a supplier reads
+from its own book gives both grants one value. \tagPrepared[R60] The anchor is supplied, and
 a diverted path or a saturated meter breaks the table. Three outside receivers place
 such a pair of captures at its two homes, one unit at each, and exclude work at the
 other eleven homes of the region. \tagPrepared[R68] Outside observers also weigh a unit
-on its way. The surplus is one grant at two homes that it passes and at the home where
+on its way: the surplus is one grant at two homes that it passes and at the home where
 it comes to rest, and a fresh grant in its place restores every later payment.
 \tagPrepared[R66] One payer's two payments carry opposite calibrated signs to two
 catchers, and three neighbours of a capture forecast the sign of its response to a
@@ -2097,46 +2231,45 @@ home. \tagProved
 
 \paragraph{Entropy, area and a bench of 58 homes.} The gravity chain of OPH starts
 from a premise: a region at its saturated ceiling at fixed volume, where the first
-changes of entropy and area cancel \cite{ophEinstein}. A finite form of the premise is
-recorded on one register. A distant receiver reads two dates, one of which leaves four
-histories and the other two, and the entropy \(H\) of the dates and the mean logarithm
-\(K\) of the histories left obey \(H+K\le\log_2 6\). One of eight held windows reaches
-the bound, with unequal counts of the six histories, and there the first changes
-cancel, \(H'=-1\) bit against \(K'=+1\) bit. At a fixed mean work volume the gain that
-balances the date entropy against the area of a tetrahedron of work distances is
-\(814.3\) and \(821.6\) bits per unit of work area on two collars. \tagPrepared[R57]
-These are readings at a finite dose in work units: one common gain misses a slope, and
-the ruler loses the source at a large dose. The premise for a proper area at a fixed
-proper volume has no record of the law. \tagOpen\ Observer \(66\)'s two arrival intervals distinguish
-one source placement even with its reporter silent. \tagPrepared[R47] Their calibration
-against independently measured proper area and volume remains open. At fixed volume, with
-\(S+\eta A\) below a ceiling near \(t=0\) and equal to it at \(t=0\), the first
-changes cancel, \(S'+\eta A'=0\)
-(\lean{saturated\_\allowbreak{}ceiling\_\allowbreak{}on\_\allowbreak{}fixed\_\allowbreak{}volume\_\allowbreak{}path}).
-\tagLean\ Two unit rulers at a right angle span a patch whose area rate is
-\(A(x'+y')\), so \(x'\le-S'/(2\eta A)\) or \(y'\le-S'/(2\eta A)\), and a measured
-\(x'\) fixes the forecast \(y'=-S'/(\eta A)-x'\)
-(\lean{two\_\allowbreak{}rulers\_\allowbreak{}on\_\allowbreak{}one\_\allowbreak{}patch}).
-\tagLean\ Ten balls with bounded errors \(e_b\), \(e_a\) and \(e_s\) in
-stationarity, area response and first law give Einstein's equation within
-\((e_b+\eta e_a+e_s)/(\eta C_\ell)\) with \(C_\ell=4\pi\ell^4/15\)
+changes of entropy and area cancel \cite{ophEinstein}. For a path with \(S+\eta A\) below a
+ceiling near \(t=0\) and equal to it at \(t=0\), Lean checks \(S'+\eta A'=0\)
+(\lean{saturated\_\allowbreak{}ceiling\_\allowbreak{}on\_\allowbreak{}fixed\_\allowbreak{}volume\_\allowbreak{}path}),
+that one measured edge rate of a rectangular patch then fixes the other
+(\lean{two\_\allowbreak{}rulers\_\allowbreak{}on\_\allowbreak{}one\_\allowbreak{}patch}),
+and that ten balls with bounded errors give Einstein's equation within a bound
 (\lean{residual\_\allowbreak{}bound},
-\lean{small\_\allowbreak{}ball\_\allowbreak{}tensor\_\allowbreak{}bound}). \tagLean\
-On the entropy side, with \(d_i\) outside completions compatible with the inside
-report \(i\), \(Z=\sum_id_i\) and \(K=\sum_ip_i\ln d_i\), the finite stock identity
-reads \(S+K=\ln Z-D(p\,\|\,d/Z)\). On the standard opening the three pairs of sender
-and outcome occur equally often in Ada's confirmed prefix, which makes the identity
-an equality for that projected report within one book. The count over the whole
-settlement breaks it. \tagRecorded[R32] On four homes two outside observers read \(p\)
-from their own books, the count of outside records, with one further bit of an inside
-home, is \(d=(7,7,10,3,3,0,2,2,2)\), and at equal shares of funding
-the first changes of \(S\) and \(K\) cancel in every direction
-of funding at a fixed work volume. The work area of the cut stays fixed, and no one area
-of the cut balances the entropies of its two sides. \tagPrepared[R67] The slope
-of the counted entropy changes its
-sign with the reports that the regional reader counts. The choice of reader decides
-the sign of a forecast, and which part enters a physical source is open.
-\tagRecorded[R33]
+\lean{small\_\allowbreak{}ball\_\allowbreak{}tensor\_\allowbreak{}bound}). \tagLean
+
+\emph{Balance on the records.} The law has finite forms of the premise. Let every list of last doors that
+the payments on a tree of homes allow be equally frequent. Read the returned-work distances
+between a home and its three neighbours as squared lengths. They span a parallelepiped at the
+home, with squared volume \(V\) and three faces whose squared areas add to \(Q\), and the
+entropy of the last door of the home, given those of its neighbours, is
+\[
+ H=\ln3+V\ln\tfrac98-Q\ln\tfrac32 ,
+\]
+so at fixed work volume \(H'+\ln\frac32\,Q'=0\), with one rate for every such home
+(\lirref{experiments/tidal_shape/reply_area/four/turns/ENTROPY.md}{proof}). \tagProved\ The
+equal frequencies and the tree are supplied. On four homes two outside observers read the
+frequencies \(p_i\) of an inside report from their own books, and with \(d_i\) the number of outside
+records that go with report \(i\), \(Z=\sum_id_i\), \(S\) the entropy of \(p\) and \(K=\sum_ip_i\ln d_i\),
+\[
+ S+K=\ln Z-D(p\,\|\,d/Z).
+\]
+At equal shares of funding the first changes of \(S\) and \(K\) cancel in every direction of
+funding. The work area of the cut stays fixed there, and no one area of the cut balances the entropies
+of its two sides. \tagPrepared[R67] The identity also holds with equality on Ada's confirmed
+prefix, and the count over the whole settlement breaks it. \tagRecorded[R32] A distant receiver
+that reads two dates, one of which leaves four histories and the other two, reaches the
+ceiling \(\log_2 6\) on one of eight held windows, where the first changes cancel, \(-1\)
+bit against \(+1\) bit. At a fixed mean work volume the gain between the date entropy and the
+area of a tetrahedron of work distances is \(814.3\) and \(821.6\) bits per unit of work area on two
+collars at one finite dose, and one common gain misses a slope. \tagPrepared[R57] The slope of a counted entropy
+changes its sign with the reports that the reader counts, so a law of gravity has to say which
+records form the stock. \tagRecorded[R33] Two arrival intervals of observer \(66\)
+distinguish one source placement even with its reporter silent. \tagPrepared[R47] All
+of these are areas and volumes in units of work. The premise for a proper area at a fixed proper volume has no
+record of the law. \tagOpen
 
 \begin{intuition}
 Bea reads a detector. Before anyone asks a second question, a third observer, Cal,
@@ -2155,18 +2288,15 @@ after a release. Cal forecasts the cohort mean of \(A\) as \(1+2f\), or \(3-2f\)
 the empty receipt opens the shutter, and sends the forecast to \(A\), \(C\) and Ada
 before the question leaves. Each of the \(24\) cohort means equals its sealed
 forecast, and the forecast reached \(A\) before the launch in each case.
-\tagPrepared[R34] A timing-only account passes the same test. The reading identifies
-an instrument response: two shares of deposits with the same entropy give means of
+\tagPrepared[R34] A timing-only account passes the same test. The reading identifies an
+instrument response: two shares of deposits with the same entropy give means of
 \(1.5\) and \(2.5\), and the reverse return of \(C\) is one credit throughout, so a
-quicker echo alone identifies no shorter ruler. Three recipes that turn the clocks of
-the bench into rulers are excluded on the same homes. A credit read as travel time
-gives a negative half-flight between two stations. \tagPrepared[R34, R35]\ One
+quicker echo alone identifies no shorter ruler. On the same homes a credit read as travel
+time gives a negative half-flight between two stations \tagPrepared[R34, R35], and one
 constant rate per clock is contradictory on four returned questions
-(\lean{incompatible\_\allowbreak{}rescalings}). \tagLean\ The
-paid display reads one pilot period with the shutter closed and open on every
-directed door. Ada's list of identified residents grows from \(1\) to \(58\), which is
-growth of a surveyed region and no growth of distances. \tagRecorded[R35]\ The tests
-leave a guided or delayed account with three directions of space possible. \tagOpen\ In the
+(\lean{incompatible\_\allowbreak{}rescalings}). \tagLean\ Ada's list of identified residents
+grows from \(1\) to \(58\), which is growth of a surveyed region and no growth of
+distances. \tagRecorded[R35]\ In the
 model laboratory of the sketch (R36) observers carry out the procedures that the
 missing instruments need: they choose a radius that encloses a quiet volume and read
 a second direction across a beam. \tagSupplied\ The premise would be shown by three
@@ -2321,47 +2451,9 @@ replacement even where the histograms of first clicks match, so each replacement
 compared with a competing account that the named observers could distinguish.
 \tagModel
 
-\begin{table}[ht]
-\centering\regsize
-\begin{tabular}{@{}L{3.0cm}L{6.3cm}L{6.3cm}@{}}
-\toprule
-Premise or measurement & Established by the sketch & Supplied or open\\
-\midrule
-A1, screen and complete port response & Readers locate their homes and the side on
-which a report arrived & The full twelve-port response with bracket closure on the
-instrument used for the physical claims\\
-A2, agreement on a shared reading & Two observers identify one original and keep it
-across later copies. Both service orders give the same delivered books & Agreement
-on all patch overlaps, proper turns and independently settled refinements\\
-A3, constrained maximum randomness & Some detector preparations enumerate a complete
-set of orientations or launch tickets & An independent reference, feasible set and
-separating cover for which the repair selects the optimum. Uniform launch tickets
-are an input\\
-Subjective time & Each observer reads phase and winding and compares a dated receipt
-& Reference state, probe coupling and tick convention. One Planck time per tick is
-supplied\\
-First and later clicks & \(9/25\) and \(16/25\) on the H/V filter follow from its
-equivalent mixtures and calibration & Complex-effect calibration, phase symmetry, the
-sharp exit and the launch ensemble\\
-Gravity and volume & The clock and echo books admit several expanding Einstein
-descriptions. The paired-watch forecast held & Source preparation, the map from
-clocks to proper time, the absolute coupling, same-source stress, energy and area\\
-Particle fields and cosmology & The finite replay of Earth preserves the recorded
-collider, timing, spectrum, survey and clock comparisons & The instrument law of
-Earth, masses, couplings, cosmic history, observer emergence and a continuum limit\\
-Equality at size \(202\) & The homes \(0\) and \(3\) recover the same finite protected
-register after seven registered replacements & Equality for every admissible human
-protocol is the supplied target\\
-\bottomrule
-\end{tabular}
-\caption{The premise ledger of the sketch.}
-\label{tab:ledger}
-\end{table}
-
-\paragraph{Removals on record.} Table~\ref{tab:ledger} is the premise ledger of the
-sketch. The entries \emph{Removed} of Table~\ref{tab:supplied} give each removal that
-a team recorded, with its instrument and run. Each removal holds on its instrument and
-leaves the kit of every other instrument as it is, and each row of
+\paragraph{Removals on record.} The entries \emph{Removed} of Table~\ref{tab:supplied}
+give each removal that a team recorded, with its instrument and run. Each holds on its
+instrument and leaves the kit of every other instrument as it is, and each row of
 Table~\ref{tab:archive} names what stays supplied in its run. \tagSupplied
 
 \section{What a book determines}
@@ -2793,10 +2885,14 @@ Table~\ref{tab:chain} lists the requirements that the theorems place on a law: t
 three premises A1 to A3 and the links OPH-01 to OPH-20, against which every candidate
 law is read. For each row it names the theorem with its paper and its Lean
 declaration or module, and what the records of the repair law show, with the run of
-Table~\ref{tab:archive}. Every theorem keeps its proof. The standing of a row on the
-repair law is the standing of its chain in Table~\ref{tab:executable-thread}.
+Table~\ref{tab:archive}. Every theorem keeps its proof.
 
-\input{tex_fragments/EXECUTABLE_THREAD.tex}
+\paragraph{One model, seven chains.} The finite theorems of OPH are implications. If the
+records of named observers have stated properties, then those observers share one causal
+order and read quantum probabilities, a gauge algebra, a geometry, Einstein's equation,
+particles and a cosmology. The executable model is where the premises are tested, on one
+rule and on screens that this rule settled. A reading counts for a chain when it is taken
+on the same law, the same screen and the same records as the premise.
 
 {\regsize
 \setlength{\tabcolsep}{4pt}\setlength{\LTcapwidth}{\linewidth}
@@ -2834,7 +2930,10 @@ A3 \emph{Maximum randomness}
 \leanref{ObserverPatchHolography/CoreAxioms}{Info\allowbreak{}Projection\allowbreak{}Spec},
 \leanref{InformationProjection/GlobalObjective}{conditionalResampling\_\allowbreak{}objective\_\allowbreak{}eq\_\allowbreak{}zero\_\allowbreak{}iff}
 & The joint relative entropy is least at the supplied uniform law of nine starting
-pairs (R20); a reference that selects the actual histories is open\\
+pairs (R20); on a tree fed from its root the distance from equal weights is a sum over the
+forks, each term the information that one branch holds about the other
+(\lirref{openRSI/community/forks/THEOREM.md}{proof}); a reference that selects the
+actual histories is open\\
 \addlinespace
 OPH-01 \emph{Consensus and locality}
 & One outcome for every terminating, locally joining repair, a journal is a ball, one
@@ -2862,8 +2961,11 @@ OPH-02 \emph{Events and Born probabilities}
 \leanref{EventAlgebra/OperationalBornBridge}{Operational\allowbreak{}Born\allowbreak{}Bridge}
 & On a definite opening every ordinary reading is certain or impossible; odds enter
 through a supplied ensemble or a fresh choice (R19, R20); disjoint outcomes add
-exactly across \(75\) preparations (R50); weights that no supplied piece fixes and
-questions whose two orders differ are open\\
+exactly across \(75\) preparations (R50); outside readers meet two questions of which only
+one can be answered, and three that only noncommuting matrices describe (R73), while one
+effect that those matrices allow can be read by nobody (R73) and a fourth question breaks a
+qubit (R74); weights that no supplied piece fixes and a reversible action whose two orders
+differ are open\\
 OPH-03 \emph{Conditioning}
 & An instrument that keeps every input certain of its outcome is the L\"uders branch:
 event-algebra paper.
@@ -2929,7 +3031,9 @@ by two readers (R4); three neighbours forecast a hidden clock from the records o
 its boundary (R54,
 \lirref{experiments/transverse_survey/reciprocal_beams/boundary_range/free_return/triangle_clock/traffic_control/Traffic.lean}{\lean{local\_\allowbreak{}clock\_\allowbreak{}balance}});
 a flight of one unit admits a common period of three credits (R63), and two receivers
-with different payers keep one mean rate (R64); named classes of clocks (R24, R25), a
+with different payers keep one mean rate (R64); two clocks fit one order exactly when
+\(K_BK_W>r_Br_W\) (Proposition~\ref{prop:two-clocks}); three can conflict although every two
+agree (R72); named classes of clocks (R24, R25), a
 fixed affine conversion
 (R45, \leanref{Geometry/Receipts/PaidReceiptClock}{no\_\allowbreak{}common\_\allowbreak{}affine\_\allowbreak{}clock}), one constant rate
 per clock (R35,
@@ -2947,8 +3051,8 @@ nine events admit no chart with one direction (R45,
 \leanref{Geometry/Receipts/PaidEventLine}{no\_\allowbreak{}faithful\_\allowbreak{}line}); on
 one survey ten label-free pairs fit three directions or the surface with five handles
 and no flat chart with two, under a premise that over a full book forces opposite
-distance orders (R44); a ruler of returned work excludes its own reading as a flat
-or constantly curved space of three dimensions and loses a source at a large dose (R55,
+distance orders (R44); returns between stations at rest fit no space of constant
+curvature (R75); a ruler of returned work measures the wiring and no source (R55,
 R58, R70); Theorems~\ref{thm:insideout} and~\ref{thm:four} state what three
 coordinates need\\
 OPH-11 \emph{Quantum fields and continuum}
@@ -2985,7 +3089,8 @@ spacetime paper.
 & A finite ceiling is reached on one held register of six histories, and a gain
 between entropy and work area is read at a fixed mean work volume (R57); it differs by
 collar and dose; on four homes the entropy balances a count of outside records, and no
-one area of the cut balances both sides (R67); the ceiling
+one area of the cut balances both sides (R67); on a tree with equally frequent lists it
+balances a squared work area at one rate (Section~\ref{sec:bychain}); the ceiling
 for a proper area at a fixed proper volume is open.
 Lean checks the implication from the premise to the forecast of a second ruler
 (\leanref{ObserverPatchHolography/EinsteinBranch/FixedVolumeRulers}{two\_\allowbreak{}rulers\_\allowbreak{}on\_\allowbreak{}one\_\allowbreak{}patch})\\
@@ -3016,8 +3121,9 @@ inertia and detector response are open\\
 OPH-19 \emph{Joint prediction}
 & The four derivations on one law with one interface, one set of clocks, one source
 and one system of units
-& The runs use different preparations; their joint realization on one opening is
-open\\
+& One chart at rest forecast every entry of eight observers on \(256\) settings, and a
+quantum description gives the answers that one of them reads there (R76); a source of measured
+stress, a gravitational reading and a gauge response on the same records are open\\
 OPH-20 \emph{Physical correspondence}
 & ``The count fixes the vacuum'' and ``A fixed screen means \(w=-1\)'': vacuum paper
 \cite{ophVacuum}. Omitted shared records as a source: dark-sector paper
@@ -3082,9 +3188,10 @@ path from every working register to a collector (Theorem~\ref{thm:stop}), the fi
 stocks, hands and gateway counts are the same for every order of work with the same
 grants at every register (Theorem~\ref{thm:totals}), and the lane rule writes one
 history for every order of independent work (Theorem~\ref{thm:order}). The pooled
-journals carry one causal order, which two books that hold the same events share
+journals carry one causal order, on which no two books disagree
 (Theorem~\ref{thm:causal}), and every register has a clock in its credits
-(Proposition~\ref{prop:clock}). \tagProved\ The rule is settled on the complete
+(Proposition~\ref{prop:clock}), with an exact test of when two clocks fit one order
+(Proposition~\ref{prop:two-clocks}). \tagProved\ The rule is settled on the complete
 spheres of sizes \(0\) to \(5\) and on the bounded region of the sphere of size
 \(202\). \tagRecorded[R1, R2] One unit more travels as one unbranched chain with a
 forecast stamp \tagRecorded[R29], and two sets of readers with no home in common
@@ -3117,7 +3224,7 @@ The quantum and the gauge chain wait for a reversible action on a retained recor
 whose two orders differ: both orders of two pushes on one retained probe, with the
 inverse, on an excitation of the unmodified rule. The geometry and the gravity chain
 wait for a proper range with a clock that is calibrated independently of it. The
-ruler of returned work measures the wiring and loses a source at a large dose (R55,
+ruler of returned work measures the wiring and no source (R55,
 R58). For two stations of the bounded region the range is \(2\) in one layout that fits
 the books and \(\sqrt2\) in the other. The
 receiver priority comes before both, because every reading from paid contacts depends
@@ -3279,7 +3386,7 @@ Every run cited in the papers of this series is a row of Table~\ref{tab:archive}
 records of the runs R1 to R47 are available for download at \url{\ophruns}, in the release
 \texttt{20261227-lir-v1}, whose manifest has the SHA-256
 \texttt{a4ae94857c9b84c7\allowbreak{}984e102e87211edb\allowbreak{}af9623ba19a99882\allowbreak{}e519f11a3ecf3ca1}.
-The records of R48 to R71 are in the repository, linked from their rows.
+The records of R48 to R76 are in the repository, linked from their rows.
 Nine of the ten complete histories of the runs R1 to R3 replay in the browser simulator
 linked there.
 
@@ -3373,6 +3480,10 @@ Order-Independent Consensus Without Sequential Materialisation}, 2026.
 L.~Florescu, L.~Levine and Y.~Peres, ``The range of a rotor walk,''
 \emph{American Mathematical Monthly} \textbf{123} (2016), 627--642;
 arXiv:1408.5533. \url{https://arxiv.org/abs/1408.5533}.
+
+\bibitem{HolroydPropp2010}
+A.~E.~Holroyd and J.~Propp, ``Rotor walks and Markov chains,'' 2010.
+arXiv:0904.4507. \url{https://arxiv.org/abs/0904.4507}.
 
 \bibitem{BondLevine1}
 B.~Bond and L.~Levine, ``Abelian networks I. Foundations and examples,''

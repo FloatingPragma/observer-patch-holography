@@ -55,20 +55,20 @@ and CHSH Interoperability}}
 \end{center}
 
 \begin{abstract}
-Ask a quantum system a question and it gives one of a few answers. How much weight
+A quantum system gives one of a few answers to a question. How much weight
 does each answer carry, what do you know afterwards, and what happens when you
-ask again? We prove the rules for finite systems, on paper and, for almost every
-step, in the Lean proof assistant. As soon as weights add up, they are traces
-against one fixed matrix. After an answer, exactly one update leaves every state
-alone that was sure of this answer, and finitely many tests tell it from all
-others. If the answer is kept from you, the state loses exactly what no
-undisturbing test can see, as if a coin had flipped the sign of every part.
-Kept by themselves, answers form an ordinary table of chances. Answers that commute
-are entries in a notebook, read in any order and reread with certainty. Two
-observers who compare answers in a Bell test reach at most \(2\sqrt2\), one state
-reaches it, and notebooks reach at most \(2\). Nothing one observer does changes what
-the other sees. Frequencies of records alone force the trace rule, once two
-records that fit together can be read in one experiment.
+ask again? We prove the rules for finite systems, on paper and, for most
+steps, in the Lean proof assistant. If weights add up over all answers, the unsharp
+ones included, they are traces against one fixed matrix. Frequencies of records alone force
+this rule once equal effects have equal frequencies and any two effects that fit together
+can be read in one experiment. Of all updates a quantum device can make, exactly one leaves
+every state alone that was sure of the answer.
+An answer kept from you costs exactly what no undisturbing test can see. Answers that
+commute are entries in a notebook, read in any order and reread with certainty. Questions
+that do not commute share one history when every answer is kept in a protected record. Two
+observers in a Bell test reach at most \(2\sqrt2\), notebooks at most
+\(2\), and nothing one of them does changes what the other sees. A joint reading of several
+systems can beat every exchange of records.
 \end{abstract}
 
 \section{The argument in one page}
@@ -166,19 +166,20 @@ all certain states alone (Theorem~\ref{thm:select})
 only nearly (Theorem~\ref{thm:finite-test} and Proposition~\ref{prop:stability}).
 \tagProved
 \item An answer that is not told removes exactly what undisturbing tests cannot see
-(Theorem~\ref{thm:pinching-range}). What is left is the average over random signs
-(Theorem~\ref{thm:signs}), it is a conditional expectation
-(Theorem~\ref{thm:pinching-ce}), and a superposition across sectors looks like a mixture
+(Theorem~\ref{thm:pinching-range}). What is left is the average over random signs (Theorem~\ref{thm:signs}) and a conditional
+expectation (Theorem~\ref{thm:pinching-ce}), and a superposition across sectors looks like a mixture
 (Corollary~\ref{cor:sectors}). \tagLean
 \item The answers by themselves form an ordinary table of numbers with ordinary
 conditional probability (Theorem~\ref{thm:average}) \tagLean, so a notebook of
 commuting answers can be read in any order and reread with certainty
-(Corollary~\ref{cor:notebook}). \tagProved
+(Corollary~\ref{cor:notebook}), and answers to questions that do not commute form one
+history once each is kept in a protected record (Proposition~\ref{prop:history}). \tagProved
 \item Two observers who compare answers obey the bound \(2\sqrt2\), one state
 reaches it, and notebooks obey the bound \(2\)
 (Theorems~\ref{thm:tsirelson}, \ref{thm:saturation} and~\ref{thm:records-two}).
 What one of them does leaves the statistics of the other as they were
-(Theorem~\ref{thm:no-signal}). \tagLean
+(Theorem~\ref{thm:no-signal}). \tagLean\ One joint reading of systems that several observers
+hold can beat every exchange of their records (Theorem~\ref{thm:joint}). \tagProved
 \end{enumerate}
 
 Most facts are classical: the trace rule~\cite{vonneumann1932,gleason1957,busch2003},
@@ -200,12 +201,14 @@ takes as inputs.
 
 \paragraph{Where the executable model enters.}
 Its law is the repair law of Section~\ref{sec:events}, the reference candidate in the
-search for the unifying repair law, and the final law has not been found~\cite{ophExecutable}.
+search for the one repair law from which observers reconstruct exactly our Universe, and the final law has not been found~\cite{ophExecutable}.
 The law has to discharge the conditions of items~1 and~3. On it preparation weights and the joint source of
 separated pairs are supplied. \tagSupplied\ On commuting readings of the rule observers
 record additivity and a sharp selection that keeps what it told apart. \tagPrepared[R49, R50]\
-Weights that no supplied piece fixes, questions whose two orders differ and coherence
-inside a degenerate outcome are open. \tagOpen
+On a source with supplied bits and weights, readers of the
+outside books meet three questions of which no two commute in any matrix description.
+\tagPrepared[R73]\ Weights that no supplied piece fixes, a reversible action whose two orders
+differ and coherence inside a degenerate outcome are open. \tagOpen
 
 \paragraph{What becomes natural.}
 Three puzzles of quantum theory come from one picture: the state is a thing that
@@ -213,16 +216,15 @@ exists in space whether or not anybody records anything. Then a measurement has 
 make the thing jump, and one asks when and how the wave function collapses, why the
 outcome is definite and its chance the square of an amplitude, and how two distant
 partners can agree with no signal between them. Read the state instead as an
-observer's bookkeeping of which records it can expect. With the records first the
-puzzles do not arise, and what is left of each is a question that a theorem below
-answers.
+observer's bookkeeping of which records it can expect. With the records first these puzzles
+do not arise, and a theorem below answers what is left.
 \begin{itemize}[leftmargin=2em,itemsep=2pt]
 \item \emph{Definite outcomes and the Born rule.} A measurement writes a record, and a
 written record is read again with certainty, by anyone and in any order
 (Theorem~\ref{thm:update} and Corollary~\ref{cor:notebook}). Before it is written
 there are only weights for the records to come. Weights that add up are traces
-against one state, which for a single arrow are the squares of its amplitudes, and
-the frequencies of records force them (Theorems~\ref{thm:busch}
+against one state, which for a single arrow are the squares of its amplitudes, and under two
+conditions the frequencies of records force them (Theorems~\ref{thm:busch}
 and~\ref{thm:born-bridge}).
 \item \emph{No collapse to explain.} Learning a record updates the bookkeeping. The
 update is fixed: only L\"uders' rule leaves alone every expectation that was sure of
@@ -232,11 +234,10 @@ and~\ref{thm:average}). Nothing physical jumps. A record becomes a fact when the
 observers who can compare it agree on it, which the consensus
 paper~\cite{ophConsensus} proves for the records of its model.
 \item \emph{Partners agree without a signal.} Nothing Ann does changes any weight that
-Bob sees (Theorem~\ref{thm:no-signal}), and their score stays at or below \(2\sqrt2\)
+Bob sees before her answer reaches him (Theorem~\ref{thm:no-signal}), and their score stays at or below \(2\sqrt2\)
 (Theorem~\ref{thm:tsirelson}). Answers written down in advance reach at most \(2\)
-(Theorem~\ref{thm:records-two}). The stronger agreement is a property of their two
-lists of records laid side by side, shows only when they are compared, and carries no
-message.
+(Theorem~\ref{thm:records-two}). The stronger agreement shows only when their two
+lists of records are laid side by side, and it carries no message.
 \end{itemize}
 
 \section{Weighing answers}
@@ -318,8 +319,7 @@ real combination of effects.
 
 
 No continuity is assumed. The rule has to add up across different questions, and
-this is where its force lies. Within one state nothing can be changed alone: another
-weight for a single effect breaks the adding up.
+this is where its force lies. Within one state another weight for a single effect breaks the adding up.
 
 \begin{example}[Adding up inside each question is too little]\label{ex:cube}
 For \(n=2\) the sharp answers are \(0\), \(1\) and the events
@@ -426,19 +426,39 @@ told apart. \tagPrepared[R49, R50]\ On other rings a unitary matrix and a mixtur
 three shifts give the same table for three tags. \tagPrepared[R69]\ A statement of odds
 therefore names who holds which records when the forecast is made.
 
-The third part is questions that do not commute. By the trace rule of
-Theorem~\ref{thm:busch} and the update of Theorem~\ref{thm:update}, on a source that is
-certain of plus at \(60^\circ\), the question of a polarization filter at \(0^\circ\)
-asked before the one at \(30^\circ\) lowers the plus rate there from \(3/4\) to
-\(\frac14\cdot\frac34+\frac34\cdot\frac14=3/8\), with joint counts \(3\), \(1\), \(3\)
-and \(9\) of \(16\). \tagProved\ On the mounted optical model of the sketch, of \(32\)
-source payments \(24\) end positive at the second filter alone and \(12\) with the first
-inserted, with joint counts \(6\), \(2\), \(6\) and \(18\), on the complete sphere of
-size \(4\) and on the region. \tagPrepared[R23]\ Its phase plates, coherent sum and
-difference, rank comparator, reciprocal splitter, storage and funding are supplied and
-fix this table. \tagSupplied\ Questions whose orders differ are open on the law's own
-records. A reversible action on a retained record whose two orders differ would replace the
-supplied pieces and allow this test on those records. \tagOpen
+The third part is questions that do not commute. By Theorems~\ref{thm:busch}
+and~\ref{thm:update}, on a source that is certain of plus at \(60^\circ\), the question of a
+polarization filter at \(0^\circ\) asked before the one at \(30^\circ\) lowers the plus rate
+there from \(3/4\) to \(\frac14\cdot\frac34+\frac34\cdot\frac14=3/8\). \tagProved\ On the mounted
+optical model of the sketch \(24\) of \(32\) source payments end positive at the second filter
+alone and \(12\) with the first inserted. \tagPrepared[R23]\ Its phase plates, coherent sum and
+difference, rank comparator, reciprocal splitter, storage and funding are supplied and fix this
+table. \tagSupplied
+
+In the rule alone, outside readers meet questions that exclude each other. Two homes whose
+hands face each other hold one bit each. The first payment between them lets one bit out and
+overwrites the other for every outside reader, whatever is paid afterwards. A source of two such pairs
+answers three yes-or-no questions. Each is certain on its own preparation and has mean
+\(-\frac12\) on the other two, and no outside reader can tell the three equal mixtures of a
+preparation with its opposite apart. \tagPrepared[R73]\ In every finite matrix description that
+gives these mixtures one state \(\Omega\), the questions are Hermitian matrices with \(A_i^2=1\) on
+the support of \(\Omega\) and \(\Tr(\Omega A_iA_j)=-\frac12\) for \(i\ne j\). Then
+\(\Tr(\Omega(A_1+A_2+A_3)^2)=3-3=0\), so \(A_1+A_2+A_3=0\) there, and \(A_1A_2+A_2A_1=-1\): the
+three are directions of one qubit at \(120^\circ\), and no two commute. \tagProved\ Let \(C_{ij}\)
+be the mean answer to question \(j\) on the preparation that is certain of plus for \(i\). An account
+that gives the three mixtures one hidden distribution, as in the test of Spekkens and
+others~\cite{spekkens2009}, reaches at most \(12\) on
+\(2\sum_iC_{ii}-3\sum_{i\ne j}C_{ij}\), and the records give \(15\). \tagPrepared[R73]
+
+Questions that exclude each other are not enough for (O2) either. On a source of three pairs with
+two questions \(A\), \(B\) at \(120^\circ\), the effect \(\frac12(1+Q)\) with
+\(Q=(5A-4B)/8\) would answer yes with probability \(30/32\) on one preparation and \(3/32\) on
+another. These two share \(8\) of their \(32\) instructions, so no reader tells them apart by more than
+\(24/32\), and this effect is the effect of no event. \tagPrepared[R73]\ The bits, the hands, the
+weights of the preparations and the rule on who reads which book are supplied, and for a reader of
+the openings all effects are diagonal and every run has a classical account. \tagSupplied\ Weights that
+no supplied piece fixes, a reversible action on a retained record whose
+two orders differ and a source on which every effect is read are open. \tagOpen
 
 \subsection{Two answers that cannot both be sharp}
 
@@ -469,17 +489,14 @@ value \(0\).
 A sharp answer to one question means that the arrow points along one of its
 directions. If the directions of a second question are tilted against the first, an
 arrow along a direction of the first throws shadows on several directions of the
-second, so the second answer spreads. The commutator measures the tilt. The
-inequality says how much spread the tilt forces, and it does so through the state:
-it bounds the product of the two spreads by what the state shows of the commutator.
+second, so the second answer spreads. The commutator measures the tilt, and the
+inequality bounds the product of the two spreads by what the state shows of the commutator.
 An arrow can sit on a direction of one question and give the other answer a large
-spread while the commutator shows nothing, as \(Z\) and \(X\) do in the example. So
-the inequality is a statement about one state and two questions, which is how a
-laboratory meets it.
+spread while the commutator shows nothing, as \(Z\) and \(X\) do in the example.
 \end{intuition}
 
-The inequality was found by Robertson~\cite{robertson1929}. The example shows that it
-bounds what a state reveals about a commutator, not the commutator itself.
+The inequality is Robertson's~\cite{robertson1929}. It is a statement about one state and two
+questions, and its bound can vanish while the commutator does not.
 
 \section{Updating after an answer}
 \label{sec:lueders}
@@ -541,15 +558,11 @@ Part (c) is the usual formula for conditional probability.
 
 \begin{intuition}
 Before a measurement a particle seems to have no definite value, and afterwards it has
-one, found with the square of an amplitude as its chance. That looks strange if the
-state is a thing that must turn from vague to definite. Take the state instead as a
-list of expectations for records not written yet. A measurement writes a record. Part
-(a) says what ``definite'' means: once the answer is in, asking again gives it with
-certainty, as often as one likes. A written page reads the same every time it is
-opened. The chances before it was written are the weights of Section~\ref{sec:events},
-and Theorem~\ref{thm:busch} leaves no other rule that adds up. These are the rules of
-von Neumann and L\"uders~\cite{vonneumann1932,lueders1950}, with the weights of Gleason
-and Busch; checked in Lean.
+one. That looks strange if the state is a thing that must turn from vague to definite. Take it
+instead as a list of expectations for records not written yet. A measurement writes a record, and
+part (a) says what ``definite'' means: once the answer is in, asking again gives it with
+certainty, as a written page reads the same every time it is opened. These are the rules of
+von Neumann and L\"uders~\cite{vonneumann1932,lueders1950}.
 \end{intuition}
 
 \subsection{No other update leaves certain states alone}
@@ -604,17 +617,13 @@ repeats with certainty. It is a different update: an arrow that was sure of
 
 \begin{intuition}
 When and how does the wave function collapse? The question assumes a state that
-lives out in the world and has to jump when someone looks. Drop that assumption and
-let the state be an observer's bookkeeping of the records it can expect. Learning a
-record then updates the bookkeeping, as a detective crosses suspects off a list when an
-alibi comes in. A suspect who was the only one left stays on the list untouched, and
-Theorem~\ref{thm:select} turns this into a rule: the only update that leaves alone
-every expectation that was sure of the answer is L\"uders' rule. Nothing in the
-world has to jump for that. Forgetting an answer is an average over what one does not
-know (Section~\ref{sec:pinching}), learning and forgetting commute
-(Proposition~\ref{prop:lueders-natural}), and no update of one observer changes what a
-distant one can see (Theorem~\ref{thm:no-signal}). Each of these is checked in Lean for
-finite systems.
+lives out in the world and has to jump when someone looks. Let the state be an observer's
+bookkeeping of the records it can expect. Learning a record then updates the bookkeeping, as a
+detective crosses suspects off a list when an alibi comes in. A suspect who was the only one left
+stays on the list untouched, and Theorem~\ref{thm:select} turns this into a rule: the only update that
+leaves alone every expectation that was sure of the answer is L\"uders' rule. Forgetting an answer is
+an average over what one does not know (Section~\ref{sec:pinching}), and no update of one observer
+changes what a distant one can see (Theorem~\ref{thm:no-signal}).
 \end{intuition}
 
 
@@ -666,10 +675,8 @@ No laboratory sees a probability of exactly one. If every test fails only rarely
 device should be close to the right one, and the question is how close. Picture the
 device as one big machine that writes the label and a private note into a drawer next
 to the arrow. Each test that nearly passes says that, for its arrow, the machine nearly
-writes the right label and the same note for every direction of a block. Replacing the
-notes by their average and then by a note of length one moves the machine only a little,
-and the result is exactly the right device. A machine that is moved a little changes
-every output a little, also when the arrow is shared with a far-away partner.
+writes the right label and the same note for every direction of a block. Giving a block one common note
+moves the machine only a little, and the result is exactly the right device.
 \end{intuition}
 
 Write the device with its label as \(\Phi(X)=\sum_y\Phi_y(X)\otimes\ket y\langle y|\),
@@ -740,10 +747,7 @@ For commuting events \(Z\) and \(X\) and every state \(\rho\),
 \((1-Z)(1-X)\) is an event, so its weight is not negative. Expand the product.
 \end{proof}
 
-If one check passes nine times in ten and another eight times in ten, both pass at least
-seven times in ten. Applied to two return tests in complementary bases on a system and a
-reference, whose joint event is a single entangled direction, the proposition turns two
-frequencies into a lower bound for the frequency of that direction.
+If one check passes nine times in ten and another eight, both pass at least seven times in ten.
 
 
 \section{An answer that is not told}
@@ -819,8 +823,7 @@ and the average over all choices of signs is pinching:
 signs. It is \(1\) for \(i=j\) and \(0\) otherwise.
 \end{proof}
 
-So an untold answer and a random unitary kick are the same thing for everyone who
-has only the state.
+So for everyone who has only the state, an untold answer is a random unitary kick.
 
 \begin{example}[One coin for all answers is not enough]\label{ex:global-sign}
 Take \(n=2\), the question \(e_1,e_2\) and \(X=e_1e_2^*\). Then \(\pinch(X)=0\), but
@@ -834,9 +837,7 @@ changes nothing; the coins of Theorem~\ref{thm:signs} must be independent. \tagL
 Pinching behaves like taking an average over what one does not know. It keeps the
 weight of every test that gets along with the question, it can be pulled through such
 tests, and it makes everything smaller. In probability this is a conditional
-expectation, the average of a quantity given part of the information. Umegaki carried
-the notion to algebras of matrices and operators, and Tomiyama showed that a projection
-of norm one onto a subalgebra always has these properties.
+expectation, the average of a quantity given part of the information.
 \end{intuition}
 
 \begin{theorem}[The untold answer is a conditional expectation]\label{thm:pinching-ce}
@@ -968,11 +969,6 @@ every matrix on the range of \(P_i\) and is a multiple \(c_iP_i\). Hence
 \(Z=\sum_iP_iZP_i=\sum_ic_iP_i\in D\).
 \end{proof}
 
-The table of answers is what process theories call a classical structure. Coecke,
-Pavlovic and Vicary showed that the structures that copy and compare on a finite
-space are exactly its orthogonal bases~\cite{coeckepavlovicvicary2013}, here the basis
-of answers.
-
 Keeping only the weights of the answers is the map
 \[
  \avg(X)=\sum_i\frac{\Tr(XP_i)}{\Tr(P_i)}\,P_i .
@@ -1006,10 +1002,6 @@ holds because \(\avg(X)\in D\subseteq N\).
 \(P_j\), so its normalized form is the same.
 \end{proof}
 
-
-In words, (c) says: on the level of answers,
-learning \(P_j\) replaces the table of weights by the table that is certain of
-\(j\).
 
 \begin{corollary}[Reading a notebook]\label{cor:notebook}
 Let \(C_1,\dots,C_m\) be events that commute with each other, the entries of a
@@ -1047,6 +1039,43 @@ Ask \(Q\). Whatever comes out, the arrow then points at \(45^\circ\) to \(e_1\),
 \(P\) has weight \(\tfrac12\). The certainty is gone. Rereading with certainty is a
 property of commuting entries.
 \end{example}
+
+What saves the history of such questions is a kept copy of each answer. A record of \(P\) in
+a second system, made before \(Q\) is asked, commutes with \(Q\) although \(P\) does not.
+
+\begin{proposition}[Kept answers form one history]\label{prop:history}
+Several observers put questions \(P^1,\dots,P^m\), which need not commute, to one system in this
+order, and the state is the arrow \(\psi\). The answer to question \(j\) is kept in a
+record with effects \(R^j_b\), \(\sum_bR^j_b=1\), that commute with the effects of all other records and
+with every question asked after \(j\). Let each record be right with certainty when its observer
+asks only the questions of his own. Then, when all questions are asked, the answers
+\(h=(h_1,\dots,h_m)\) leave
+\[
+ w_h=P^m_{h_m}\cdots P^1_{h_1}\psi=R^1_{h_1}\cdots R^m_{h_m}\psi .
+\]
+Histories with different answers are orthogonal, and \(h\) has probability
+\(\ip{\psi}{R^1_{h_1}\cdots R^m_{h_m}\psi}\), the joint table of the records. Summed over the answers
+of the others, it is the table that each observer finds alone. \tagProved
+\end{proposition}
+
+\begin{proof}
+Let \(v\) be what is left before question \(j\) when its observer asks alone. Later questions of his
+commute with \(R^j\), so certainty says \(\ip{P^j_bv}{R^j_cP^j_bv}=0\) for \(c\ne b\). Hence
+\(R^j_cP^j_bv=0\), and since the \(R^j_c\) add to \(1\), \(R^j_bP^j_bv=P^j_bv\). Summing
+\(R^j_bP^j_cv\) over \(c\) gives \(R^j_bv=P^j_bv\). In the full order suppose the questions before \(j\)
+have been replaced by their records. The records of the other observers commute with \(P^j\)
+and \(R^j\) and come out to the left. What is left of his own is \(v\), by the same induction when he
+asks alone. So \(P^j\) can be replaced by \(R^j\) here too, which gives the formula. The same step shows that
+\(R^j_c\) sends \(w_h\) to itself for \(c=h_j\) and to \(0\) otherwise, so different histories are
+orthogonal. They add up to \(\psi\), and therefore \(\norm{w_h}^2=\ip{\psi}{w_h}\).
+\end{proof}
+
+So observers whose records are protected in this way share one history, and it is made of their records,
+however little their questions commute. That records make histories add up is due to Gell-Mann and
+Hartle~\cite{gellmannhartle1993}. How the histories of several observers merge is problem PC-14213 of
+the OpenRSI physics catalogue, where Titov~\cite{titov2026} found how accurate the records of
+yes-or-no questions have to be. The proposition is a theorem of standard quantum theory. It supplies no
+record on the repair law.
 
 \begin{proposition}[Forgetting the inside of an answer loses products]\label{prop:not-mult}
 \(\avg(XY)=\avg(X)\avg(Y)\) for all \(X,Y\in N\) exactly when every answer has
@@ -1100,9 +1129,7 @@ Square the score. Every question squares to one, so four ones come out, and the
 only thing left is a product of two failures: how much Ann's questions refuse to
 commute, times how much Bob's do. Each failure is at most two. So the square is at
 most eight. If either friend has questions that commute, this term is gone and the
-bound falls back to two. The extra correlation is paid for in both rooms. The score is
-the one of Clauser, Horne, Shimony and Holt~\cite{chsh1969}, and the bound is
-Tsirelson's~\cite{tsirelson1980}.
+bound falls back to two. The extra correlation is paid for in both rooms.
 \end{intuition}
 
 \begin{proof}
@@ -1171,7 +1198,7 @@ Ann's factor. Then \(\Tr\bigl(M(1\otimes B)\bigr)=\Tr(M_BB)\) for every \(B\). I
 applies any operation with Kraus operators \(K_a\otimes1\),
 \(\sum_aK_a^*K_a=1\), the partial trace is unchanged:
 \(\sum_a(K_a\otimes1)M(K_a\otimes1)^*\) has the same \(M_B\). So no question Ann
-asks, told or not, changes any weight Bob can see. \tagLean
+asks changes any weight that Bob can see before her answer reaches him. \tagLean
 \end{theorem}
 
 \begin{proof}
@@ -1186,16 +1213,12 @@ Two partners who were prepared together and then separated find their answers
 correlated more strongly than any list of answers fixed in advance allows. With one
 state of the world that Ann's measurement changes at once, this looks like something
 travelling between the rooms. Drop that picture. Bob's weights are fixed by his part of
-the shared state, and whatever Ann asks, told or untold, is an operation that leaves
-his part as it was. Think of two sealed envelopes prepared together: each owner alone
-sees nothing unusual, and the pattern appears only when the two are opened side by
-side. Envelopes with answers written inside reach a score of at most \(2\)
-(Theorem~\ref{thm:records-two}). A shared state reaches \(2\sqrt2\)
-(Theorem~\ref{thm:saturation}) and no more (Theorem~\ref{thm:tsirelson}). So the extra
+the shared state, and whatever Ann asks leaves his part as it was. Think of two sealed
+envelopes prepared together: each owner alone sees nothing unusual, and the pattern appears
+only when the two are opened side by side. Envelopes with answers written inside reach a score of
+at most \(2\) (Theorem~\ref{thm:records-two}), and a shared state reaches \(2\sqrt2\). So the extra
 agreement is no hidden list, and it is no signal either. It was prepared when the
-partners were together, it becomes a fact when their records are compared, and Bob's
-weights alone never change. This is the bound of Clauser, Horne, Shimony and Holt and of
-Tsirelson~\cite{chsh1969,tsirelson1980}; all three statements are checked in Lean.
+partners were together, and it becomes a fact when their records are compared.
 \end{intuition}
 
 \begin{example}[Commuting is not the same as separate rooms]\label{ex:cross-wing}
@@ -1208,6 +1231,99 @@ Theorem~\ref{thm:records-two} needs the settings to sit in the rooms; commuting 
 them is not enough. \tagLean
 \end{example}
 
+\subsection{What an exchange of records leaves out}
+
+\begin{intuition}
+Two friends hold one sealed card each, from a hand dealt without repeats, and the faces look
+alike. Over the telephone they can tell each other all they read and choose every look by
+what they heard. Somebody who may look at both cards at once guesses the hand more often. He
+asks one question about the pair, and no list of questions about single cards adds up to it.
+\end{intuition}
+
+\begin{theorem}[A joint reading beats every conversation]\label{thm:joint}
+Let \(n\ge3\), \(2\le k\le n\) and \(0<s<1\), and let \(\psi_1,\dots,\psi_n\) be arrows of length
+one with \(\ip{\psi_i}{\psi_j}=s\) for \(i\ne j\). One of the \(m=n!/(n-k)!\) lists
+\(f=(f(1),\dots,f(k))\) of distinct labels is drawn with equal chances, and \(k\) observers receive
+one system each, the \(i\)-th in the state \(\psi_{f(i)}\). Put \(G_{fg}=s^{d(f,g)}\), where
+\(d(f,g)\) counts the places at which \(f\) and \(g\) differ.
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item The best joint reading guesses the list with probability \(P=(\Tr\sqrt G/m)^2\).
+\item Observers who share no entangled state, read their own systems and tell each other the
+results, in any number of rounds and with every reading chosen by what they heard, stay below
+\(P\) by a positive amount that depends on \(n\), \(k\) and \(s\) alone. \tagProved
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The \(\psi_b\) are independent, and we restrict every system to their span. For a word \(L\) of
+\(k\) labels, repeats allowed, put \(\Psi_L=\psi_{L(1)}\otimes\cdots\otimes\psi_{L(k)}\). These form a
+basis, and \(G\) is the Gram matrix of the \(\Psi_f\). Put \(Y=\sqrt G\) and
+\(p_f=\sum_g(Y^{-1})_{gf}\Psi_g\). The \(p_f\) are orthonormal, with \(\ip{\Psi_g}{p_f}=Y_{gf}\) real. Moving
+places and renaming labels leaves \(G\) and \(Y\) as they are and takes every list to every other, so
+\(Y_{ff}=a=\Tr Y/m\) for all \(f\).
+
+(a) Let \(E_f\) be the effect of the guess \(f\) on the span of the signals, written in the basis
+\(p\). The success probability is \(\frac1m\sum_f\Tr(E_fYe_fe_f^*Y)=a^2-\frac1m\sum_f\Tr(E_fZ_f)\) with
+\(Z_f=aY-Ye_fe_f^*Y\). Here \(Z_f=Y^{1/2}(a-uu^*)Y^{1/2}\) with \(u=Y^{1/2}e_f\) and
+\(\norm u^2=a\), so \(Z_f\ge0\) and its kernel is spanned by \(e_f\). The maximum is \(a^2\), and it is
+reached only by \(E_f=e_fe_f^*\).
+
+(b) In such a conversation every guess has an effect \(M_f\) that is a sum of terms \(vv^*\) with product
+vectors \(v\). The families of \(m\) such effects with sum \(1\) form a compact set, whatever the
+number of rounds, so it is enough that none reaches \(a^2\). Suppose one does. By (a)
+the expectation of \(M_f\) in \(p_f\) is one, so \(M_fp_f=p_f\), and every \(v\) in \(M_f\) has a projection
+\(c\,p_f\) on the span of the signals. With \(w=v/c\) for \(c\ne0\) this gives \(p_f=\sum\lvert c\rvert^2w\) and
+\(\sum\lvert c\rvert^2=1\). For such a \(w=w_1\otimes\cdots\otimes w_k\) one has \(\ip{\Psi_f}{w}=a\), and
+with \(z_i(b)=\ip{\psi_b}{w_i}/\ip{\psi_{f(i)}}{w_i}\)
+\begin{equation}\label{eq:lists}
+ \textstyle\prod_iz_i(g(i))=Y_{gf}/a\quad\text{for every list }g .
+\end{equation}
+
+\emph{A label is left over, \(k<n\).} Some \(Y_{gf}\ne0\) has a label in \(g\) that is not in \(f\). Otherwise \(Y\),
+and with it \(G=Y^2\), would vanish between lists with different label sets. The symmetries that fix \(f\) take
+this label to every unused \(b\) at every place \(i\), so \(z_i(b)\ne0\). Putting \(b\) at place
+\(i\) of \(f\) fixes \(z_i(b)\) by~\eqref{eq:lists}, and then putting \(b\) at place \(j\) and \(f(j)\) at place \(i\) fixes
+\(z_i(f(j))\). So all \(w\) have the same overlaps with the basis \(\Psi_L\), and \(p_f\) is itself a product.
+Expand its factors in the \(\psi_b\). No label occurs in two of them, since \(p_f\) lies in the span of lists
+without repeats. The \(i\)-th contains \(f(i)\), since \(\Psi_f\) has the coefficient
+\((Y^{-1})_{ff}>0\). An unused label in one factor would by symmetry occur in all. So \(p_f\) is a
+multiple of \(\Psi_f\), but the \(p_f\) are orthogonal and the \(\Psi_f\) are not.
+
+\emph{All labels are used, \(k=n\).} Write \(z_{ij}=z_i(f(j))\). Some \(Y_{gf}\ne0\) with \(g\ne f\), since \(G\) is no
+multiple of \(1\), and by symmetry \(z_{ij}\ne0\) for all \(i\ne j\). Lists that differ from \(f\) by a
+transposition or a three-cycle give constants \(t=z_{ij}z_{ji}\) and
+\(\beta=z_{ij}z_{jl}z_{li}\), the same in both directions round the cycle, so \(\beta^2=t^3\) and
+\(t>0\). With \(r=\beta/t\), \(h_1=1\) and \(h_j=z_{1j}/r\) it follows that \(z_{ij}=rh_j/h_i\) for \(i\ne j\). So
+for a word \(L\) that uses label \(f(j_i)\) at place \(i\), \(\ip{\Psi_L}{w}=a\,r^{d(f,L)}\prod_ih_{j_i}/h_i\). For a
+list the last product is \(1\). In general it depends only on \(w\) and on how often \(L\) uses each label. Averaging
+over \(w\) gives
+\begin{equation}\label{eq:words}
+ \ip{\Psi_L}{p_f}=a\,r^{d(f,L)}B_L ,
+\end{equation}
+and \(B_L\) is the same for all \(f\), because moving places takes \(f\) to every other list and leaves the
+label count of \(L\) alone. Let \(L\) have the label \(x\) at every place except \(j\), and \(y\ne x\) at \(j\). For
+\(q=r,s\) the number \(u_q(f)=q^{d(f,L)}\) is \(q^n\), \(q^{n-2}\) or \(q^{n-1}\) when \(f(j)\) is \(x\), \(y\) or a
+third label. By~\eqref{eq:words} and \(\Psi_g=\sum_fY_{gf}p_f\),
+\(u_s(g)=\ip{\Psi_L}{\Psi_g}=aB_L\sum_fY_{gf}u_r(f)\). By symmetry \(\sum_{f(j)=b}Y_{gf}\) depends only on
+whether \(g(j)=b\), so the differences between the three values of \(u_s\) are one common multiple of those
+of \(u_r\). In both lists the third value minus the first is \(q\) times the second minus the third. Hence \(r=s\),
+\(Y=aG\), and \(G=Y^2=a^2G^2\) makes \(G\) a multiple of \(1\), which is false.
+\end{proof}
+
+For three labels, two observers and \(s=\frac12\) the joint reading succeeds with probability \(0.8626\),
+and a semidefinite bound computed numerically keeps every conversation below \(0.8582\). That separated
+observers can know less than a joint reading even of product states was found by Peres and
+Wootters~\cite{pereswootters1991} and by Bennett and others~\cite{bennett1999}. Murshid and
+others~\cite{murshid2026} proved (b) for \(n=3\), \(k=2\) and conjectured the general case, which is problem
+PC-91725 of the OpenRSI physics catalogue. Zixuan He announced a proof~\cite{he2026}, the proof
+accepted there is Titov's~\cite{titov2027}, and the one above is our own
+(\lirref{openRSI/community/injections/README.md}{with an explicit gap}).
+
+For observers who share a history the theorem draws a line. An exchange of records settles every question about
+records~\cite{ophConsensus}, and a joint question about systems that several observers keep asks for more: an
+action on the systems together. The trace rule and the quantum preparations are supplied here, and no record of
+the repair law realizes them. \tagSupplied
+
 
 \section{Relation to established work}
 \label{sec:related}
@@ -1216,25 +1332,19 @@ Every theorem of this paper has a classical counterpart, and we name the sources
 which each idea is taken.
 
 \paragraph{Weights and updates.} The trace rule for sharp answers is Gleason's
-theorem~\cite{gleason1957}, and the short version for effects that Theorem~\ref{thm:busch}
-follows is Busch's~\cite{busch2003}. The update is L\"uders' rule~\cite{lueders1950},
-refining von Neumann's~\cite{vonneumann1932}; outcome maps are Kraus
-operations~\cite{kraus1983}, devices with labels are instruments in the sense of Davies
-and Lewis~\cite{davieslewis1970}, and the drawer in the proof of
-Proposition~\ref{prop:stability} is Stinespring's dilation~\cite{stinespring1955}. The
-distance there is Kitaev's diamond norm~\cite{kitaev1997,watrous2018}. Robertson's
-inequality~\cite{robertson1929} is taken over unchanged. What this paper adds is the
-operational version, Theorem~\ref{thm:born-bridge}, in which the trace rule follows from
-the frequencies of records under (O1) and (O2), together with the obstruction for records
-in one basis, and the selection results with a finite test and its stable form.
+theorem~\cite{gleason1957}, and Theorem~\ref{thm:busch} follows Busch's short version for
+effects~\cite{busch2003}. The drawer in the proof of Proposition~\ref{prop:stability} is
+Stinespring's dilation~\cite{stinespring1955}. This paper adds the operational version,
+Theorem~\ref{thm:born-bridge}, in which the trace rule follows from the frequencies of records under
+(O1) and (O2), together with the obstruction for records in one basis, and the selection results with
+a finite test and its stable form.
 
 \paragraph{Algebras of observables.} Haag and Kastler~\cite{haagkastler1964} attach an
 algebra of observables to each region of spacetime and read physics off the inclusions
 between them, as told in Haag's book~\cite{haag1996} and Araki's~\cite{araki1999}.
 Observer Patch Holography takes the idea that observables come as algebras with
 inclusions, and it attaches them to observers and their records instead of to regions of
-a given spacetime. The algebras here are finite: \(N\) for the tests that get along with
-a question and \(D\) for its records, with \(D\) the centre of \(N\).
+a given spacetime.
 
 \paragraph{Conditional expectations and modular flow.} Umegaki defined conditional
 expectations on operator algebras~\cite{umegaki1954}, Tomiyama proved that projections of
@@ -1248,26 +1358,19 @@ boost, Connes and Rovelli~\cite{connesrovelli1994} proposed that the modular flo
 state defines physical time, and Borchers reviewed the uses of the theory in field
 theory~\cite{borchers2000}. Observer Patch Holography reads an observer's clock as the
 calibrated modular flow of its own state, in the spirit of Connes and Rovelli. This paper
-uses the flow only in the remark after Theorem~\ref{thm:pinching-ce}: pinching keeps
-\(\rho\) exactly when \(\rho\in N\), and then \(N\) is invariant under the flow, as
-Takesaki's theorem requires.
+uses the flow only in the remark after Theorem~\ref{thm:pinching-ce}.
 
-\paragraph{Sectors and records.} Superselection is due to Wick, Wightman and
-Wigner~\cite{wick1952}. In Corollary~\ref{cor:sectors} the sectors are the answers of a
-question and the rule follows from which tests are available. Abramsky and
-Coecke~\cite{abramskycoecke2004} described quantum protocols as processes in a category,
-and Coecke, Pavlovic and Vicary~\cite{coeckepavlovicvicary2013} identified the classical
-structures that copy and compare with orthogonal bases. The notebook \(D\) is such a
-structure, and Proposition~\ref{prop:not-mult} is the matching statement that forgetting
-the inside of an answer keeps sums but not products.
+\paragraph{Sectors and records.} The superselection rules of Wick, Wightman and
+Wigner~\cite{wick1952} concern charges. In Corollary~\ref{cor:sectors} the sectors are the answers of a
+question and the rule follows from which tests are available. The notebook \(D\) is a classical
+structure in the sense of Coecke, Pavlovic and Vicary~\cite{coeckepavlovicvicary2013}, within the
+description of quantum protocols as processes in a category by Abramsky and
+Coecke~\cite{abramskycoecke2004}.
 
 \paragraph{Bell tests.} The score is that of Bell~\cite{bell1964} and of Clauser, Horne,
 Shimony and Holt~\cite{chsh1969}, and the bound \(2\sqrt2\) is
-Tsirelson's~\cite{tsirelson1980}. Fine~\cite{fine1982} showed that the bounds \(2\) are
-exactly the condition for one joint table of answers. Theorem~\ref{thm:records-two} gives the bound
-\(2\) for states diagonal in a product basis with settings that need not commute inside
-a room, and Example~\ref{ex:cross-wing} shows that commuting across the rooms is not
-enough.
+Tsirelson's~\cite{tsirelson1980}. Theorem~\ref{thm:records-two} allows settings that do not commute inside
+a room, and Example~\ref{ex:cross-wing} marks its limit.
 
 \paragraph{Formal proofs.} Echenim and Mhalla proved the CHSH inequality and Tsirelson's
 bound in Isabelle/HOL~\cite{echenimmhalla2024}. In Lean, Mathlib has the CHSH and
@@ -1291,28 +1394,25 @@ notebook, arrows are just lists of numbers.
 \end{intuition}
 
 For finite systems we have proved that additive weights are traces against a state,
-and that frequencies of records force such weights when compatible answers can be read
-together. One update leaves certain states alone; finitely many tests single it out,
-and tests that pass only nearly bound the distance to it. An untold answer is the
-conditional expectation onto what undisturbing tests can see, it turns answers into
-sectors, and it commutes with learning a compatible answer. Commuting records obey
-ordinary probability and can be reread with certainty, and forgetting the inside of an
-answer keeps sums but not products. Two observers who compare answers are bounded by
-\(2\sqrt2\), and by \(2\) when they share records alone, and nothing one of them does
-changes what the other sees. The state, the question and the split into two
-rooms are inputs of every theorem. Which of them a given world supplies is a
+and that frequencies of records force such weights under (O1) and (O2). One update leaves certain
+states alone, and finitely many tests single it out. An untold answer is the conditional expectation
+onto what undisturbing tests can see, and it turns answers into sectors. Commuting records obey
+ordinary probability and can be reread with certainty, and questions that do not commute share one
+history when their answers are kept. Two observers who compare answers are bounded by
+\(2\sqrt2\), and by \(2\) when they share records alone. Nothing one of them does
+changes what the other sees, and a joint reading can beat every exchange of records. The state, the
+question and the split into rooms are inputs of every theorem. Which of them a given world supplies is a
 question for the theory of that world. On the repair law of Observer Patch
 Holography~\cite{ophExecutable} the weights of the preparations and the joint source of
 separated pairs are supplied \tagSupplied, additivity and a sharp selection that keeps
-what it told apart hold on commuting readings \tagPrepared[R49, R50], and weights that no
-supplied piece fixes, questions whose two orders differ and coherence inside a degenerate
-outcome are open (Section~\ref{sec:events}). \tagOpen
+what it told apart hold on commuting readings \tagPrepared[R49, R50], and outside readers meet
+questions that exclude each other \tagPrepared[R73]. Section~\ref{sec:events} names what is open.
 
 \section*{Where to check each step}
 
 {\footnotesize
 \renewcommand{\arraystretch}{1.08}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.33\textwidth}l>{\raggedright\arraybackslash}p{0.5\textwidth}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.31\textwidth}l>{\raggedright\arraybackslash}p{0.53\textwidth}@{}}
 \toprule
 Step & Kind & Source\\
 \midrule
@@ -1323,10 +1423,9 @@ Weights, Proposition~\ref{prop:weights} & \tagLean & \leanref{EventAlgebra/Finit
 One rule, Theorem~\ref{thm:busch} & \tagLean & \leanref{EventAlgebra/FiniteBuschGleason}{finite\_\allowbreak busch\_\allowbreak gleason}\\
 Records alone, Theorem~\ref{thm:born-bridge}, Proposition~\ref{prop:diag-obstruction} & \tagLean & \leanref{EventAlgebra/OperationalBornBridge}{operational\_\allowbreak record\_\allowbreak probabilities\_\allowbreak unique\_\allowbreak born}, \leanref{EventAlgebra/OperationalBornBridge}{no\_\allowbreak operationalEffectQuotient\_\allowbreak of\_\allowbreak offDiagonal\_\allowbreak effect}, \leanref{EventAlgebra/OperationalBornBridge}{diagonal\_\allowbreak qubit\_\allowbreak records\_\allowbreak no\_\allowbreak operationalEffectQuotient}\\
 The premise on the repair law, Section~\ref{sec:events} & \tagOpen & Ref.~\cite{ophExecutable}\\
-Clicks and tags on rings, a timing phase, sharp selection and two filters,
-Section~\ref{sec:events} & \tagPrepared & Ref.~\cite{ophExecutable}, runs R19, R22, R23,
-R49, R50 and R69:
-the sketch and the rule alone, complete spheres of sizes \(0\), \(4\) and \(5\) and a bounded region of the sphere of size \(202\), with the supplied pieces named in the text\\
+Clicks and tags on rings, a timing phase, sharp selection, two filters and questions that exclude
+each other, Section~\ref{sec:events} & \tagPrepared & Ref.~\cite{ophExecutable}, runs R19, R22, R23,
+R49, R50, R69 and R73, with the supplied pieces named in the text\\
 Robertson, Theorem~\ref{thm:robertson} & \tagLean & \leanref{EventAlgebra/Robertson}{finite\_\allowbreak state\_\allowbreak robertson\_\allowbreak commutator}, \leanref{EventAlgebra/Robertson}{pauli\_\allowbreak xy\_\allowbreak noncommuting\_\allowbreak control}, \leanref{EventAlgebra/Robertson}{pauli\_\allowbreak z\_\allowbreak zero\_\allowbreak variance\_\allowbreak control}\\
 Certain states, Lemma~\ref{lem:certain} & \tagLean & \leanref{EventAlgebra/Lueders}{mul\_\allowbreak eq\_\allowbreak self\_\allowbreak of\_\allowbreak bornWeight\_\allowbreak one}\\
 The update, Theorem~\ref{thm:update} & \tagLean & \leanref{EventAlgebra/Lueders}{luedersUpdate\_\allowbreak isState}, \leanref{EventAlgebra/Lueders}{luedersUpdate\_\allowbreak idem}, \leanref{EventAlgebra/Lueders}{luedersUpdate\_\allowbreak eq\_\allowbreak self\_\allowbreak iff}, \leanref{EventAlgebra/Lueders}{luedersUpdate\_\allowbreak luedersUpdate\_\allowbreak of\_\allowbreak commute}\\
@@ -1348,7 +1447,7 @@ Notebooks reach two, Theorem~\ref{thm:records-two} & \tagLean & \leanref{EventAl
 Separable notebooks, after Theorem~\ref{thm:records-two} & \tagLean & \leanref{EventAlgebra/ProductSplitSeparability}{productDiagonal\_\allowbreak separable}\\
 Nothing is sent, Theorem~\ref{thm:no-signal} & \tagLean & \leanref{EventAlgebra/SlotLocalitySurface}{trace\_\allowbreak mul\_\allowbreak slotRight}, \leanref{EventAlgebra/SlotLocalitySurface}{slot\_\allowbreak locality\_\allowbreak receipts}\\
 Commuting is not enough, Example~\ref{ex:cross-wing} & \tagLean & \leanref{EventAlgebra/ProductSplitSeparability}{crossWing\_\allowbreak commutation\_\allowbreak not\_\allowbreak sufficient}\\
-Theorem~\ref{thm:finite-test} for all blocks, Propositions~\ref{prop:stability} and~\ref{prop:not-mult}, the centre in Proposition~\ref{prop:span}, Corollary~\ref{cor:notebook} & \tagProved & this paper\\
+Theorem~\ref{thm:finite-test} for all blocks, Propositions~\ref{prop:stability}, \ref{prop:history} and~\ref{prop:not-mult}, the centre in Proposition~\ref{prop:span}, Corollary~\ref{cor:notebook}, Theorem~\ref{thm:joint} & \tagProved & this paper\\
 \end{longtable}
 }
 
@@ -1357,7 +1456,7 @@ standard three of Lean. In the repository~\cite{observerPatchHolographyRepo}, th
 command \texttt{lake build EventAlgebra} checks them all.
 
 \bibliographystyle{plainnat}
-{\raggedright
+{\footnotesize\raggedright\setlength{\bibsep}{2.5pt plus 1pt}
 \bibliography{machine_checked_finite_event_algebras}
 \par}
 

@@ -116,7 +116,7 @@ inertia of a moving body, a frequency and a detector response are open research
 the electron takes its spin, its motion and its response to light, read by observers
 in the reconstructed space. Tracking a released excitation and detecting its motion
 independently is the open research step on this law, and the measured particle spectrum
-is a test of the unifying repair law that the project looks for.
+is a test of the one repair law that the project looks for.
 
 The algebra also leaves the global form of the group open. It is
 (SU(3) × SU(2) × U(1))/ℤ₆ on the five-level code, which is declared, and no record of

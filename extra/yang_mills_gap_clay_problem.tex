@@ -62,17 +62,15 @@
 \end{center}
 
 \begin{abstract}
-The classical waves of the strong force carry no mass, yet the quantum theory is expected to have a gap above its vacuum,
-and nobody has proved it. We read the gap from records. Two observers hold the same record of a lattice gauge field except
-for one link, and each fills in that link from the statistics of the vacuum. How far their readings then differ defines a
-repair process whose gap can be read from records of one moment. We bound it from below whenever the links influence each
-other weakly, and show that the bound is sharp. A transfer test states when the repair process is the time evolution of
-the lattice theory. If the test holds, the two gaps are equal. The \(\mathbb Z_2\) Hamiltonian passes at every coupling.
-Its Wilson transfer matrix fails at all small plaquette couplings. For continuous groups two-sided bounds replace the test:
-\(\SU(3)\) on a strongly coupled lattice has a gap that does not depend on the box, and at every coupling two blurred
-reports enclose the gap of a finite box. One observer can test a proposed gap, and its relativistic form, from ordered
-readings in a short window of its own clock. One mixing estimate is open as the spacing goes to zero, so this is no
-solution of the Clay problem.
+The classical waves of the strong force carry no mass, yet the quantum theory is expected to have a gap above its vacuum.
+Nobody has proved it. We read the gap from records. Two observers share the record of a lattice gauge field except for one
+link, and each fills in that link from the statistics of the vacuum. Their disagreement defines a repair process whose gap
+is a reading of one moment. For weak influence between the links we prove a sharp lower bound. If a transfer test holds,
+the repair process is the time evolution of the lattice theory and the two gaps are equal. The \(\mathbb Z_2\) Hamiltonian
+passes at every coupling. Wilson's time step fails at small plaquette couplings. For continuous groups we prove bounds. At strong coupling the gap of \(\SU(3)\) lies between two numbers
+that hold for every box. At any coupling two blurred reports enclose it for a finite box. One observer can test a
+proposed gap in a short window of its own clock. One mixing estimate, uniform as the spacing goes to zero, would carry the
+gap to the continuum. It is open, and this paper does not solve the Clay problem.
 \end{abstract}
 
 \section{The puzzle and the argument in one page}
@@ -110,8 +108,8 @@ bounds.}
 Each step carries a tag for its kind of evidence: \tagProved\ a complete written proof, \tagLean\ one that is also
 machine-checked, \tagSupplied\ an input put in by hand, \tagOpen\ an unresolved link.
 \begin{enumerate}[1.,leftmargin=*]
-\item A lattice gauge theory in its Hamiltonian form has one lowest state, the vacuum, and a gap: the rate at which the
-  slowest disturbance of the vacuum fades. \tagSupplied
+\item The starting point is a lattice gauge theory in its Hamiltonian form. \tagSupplied\ It has one lowest state, the
+  vacuum, and a gap: the rate at which the slowest disturbance of the vacuum fades. \tagProved
 \item Records of one moment fix the vacuum and leave only the unit of time open. One delayed comparison on the observers'
   clocks fixes it. \tagProved
 \item Redrawing one link from the others turns the vacuum into a repair process. Its energy is half the mean squared
@@ -120,7 +118,8 @@ machine-checked, \tagSupplied\ an input put in by hand, \tagOpen\ an unresolved 
   least \(1-\eta\) in every box. The bound is sharp, and it fails if the repairs choose their link by reading the whole
   configuration. \tagProved
 \item The transfer test asks the time evolution to be a sum of single-link pieces that treat all values of a link alike.
-  If the test holds, the gap of the lattice theory equals the repair gap. \tagLean
+  If the test holds, the gap of the lattice theory equals the repair gap. \tagProved\ For equally likely values the step that
+  such a piece can only be a redraw is machine-checked. \tagLean
 \item The \(\mathbb Z_2\) Hamiltonian passes the test at every coupling. The Wilson time step fails it. \tagProved
 \item No theory with continuous links can pass exactly. Inequalities take over. At strong coupling \(\SU(3)\) has a gap
   between \(\alpha/4\) and \(24\,\alpha\) in every box, where \(\alpha\) is the electric unit. \tagProved
@@ -130,23 +129,24 @@ machine-checked, \tagSupplied\ an input put in by hand, \tagOpen\ an unresolved 
   and the relativistic form of the gap from energy and momentum readings in one laboratory. A theory with exact dilations
   has no gap. \tagProved
 \item If one mixing estimate holds uniformly while the lattice is refined, every limit of the local readings has a single
-  vacuum and the gap survives. \tagProved{} The estimate itself is not proved. \tagOpen
+  vacuum and the gap survives. \tagProved\ The estimate itself is not proved. \tagOpen\ The Clay problem asks in addition
+  that the limit be relativistic and be Yang--Mills theory (Section~\ref{sec:limit}). \tagOpen
 \end{enumerate}
 
-Observer patch holography needs this comparison because its observers describe the records on their own patch of a
-holographic screen, the finite surface on which, in that theory, all records are written, by a gauge field, and a gap
-decides how quickly the records of distant observers stop depending on each other. The theorems below concern the
-quantum theory and its continuum limit, so none of them is a statement about the repair law, the local rule that the
+In observer patch holography all records are written on a holographic screen, a finite surface, and observers describe the
+records on their own patches by a gauge field. A gap decides how quickly the records of distant observers stop depending
+on each other, so the theory needs this comparison. The theorems below concern the lattice quantum theory and its
+continuum limit. None of them is a statement about the repair law, the local rule that the
 executable model of that programme runs on the cells of the screen. The title calls a passed transfer test a transfer
 receipt, and the lower bound of item~4, which rests on Dobrushin's condition of weak influence, a Dobrushin repair floor.
 
 \paragraph{Where the executable model enters.} Under the repair law a cell with more than one unit passes one to a
-neighbour together with its records. The repair law is the reference candidate in the search for the unifying repair
-law, and the final law has not been found~\cite{ophExecutable}. Each cell has twelve ports, the directions in which it
+neighbour together with its records. The repair law is the reference candidate in the search for the one repair
+law from which observers reconstruct exactly our Universe~\cite{ophExecutable}. Each cell has twelve ports, the directions in which it
 can be pushed and can answer, at the corners of an icosahedron, and the response installed on them is supplied.
 \tagSupplied\ It fixes the gauge algebra of that instrument by the gauge paper's theorem \emph{Twelve answers are the
 Standard Model algebra}~\cite{ophGauge}. \tagProved\ No record of a running law shows the response acting on a content
-that observers follow. The order of two pushes on one retained record, with the inverse of each, would replace the
+that observers follow. Both orders of two pushes on one retained record, with the inverse of each, would replace the
 supplied piece. A matter current and a quantum gauge field as descriptions of the law's records are open (requirements
 OPH-07 and OPH-11 of the scorecard in~\cite{ophExecutable}). \tagOpen
 
@@ -390,8 +390,7 @@ What seems strange: a floor that never depends on the size of the system sounds 
 assumption is that any local-looking repair will do. Drop it and look at what the proof really uses. Two neighbours who
 copy each other almost always forget their common value very slowly: that is example (a), and the floor catches it exactly.
 A clerk who decides which file to correct by reading the whole archive can be arbitrarily slow, even when the files are
-independent: that is example (b). Proposition~\ref{prop:needed} proves both by exact spectra, and the code in the closing
-table checks them.
+independent: that is example (b). Proposition~\ref{prop:needed} proves both by exact spectra.
 \end{intuition}
 
 \begin{proof}
@@ -446,7 +445,7 @@ changes link \(e\) alone and treats the other links as fixed parameters. At fixe
 functions of the single entry \(x_e\): on the \emph{fibre} of link \(e\), with the conditional law \(\pi_e\).
 
 \begin{lemma}[A symmetric piece is a redraw]\label{lem:scalar}
-Let \(F\) be a finite set with a probability law \(\nu\) that charges every point, and let \(D\) be self-adjoint and
+Let \(F\) be a finite set of at least two points with a probability law \(\nu\) that charges every point, and let \(D\) be self-adjoint and
 nonnegative on \(L^2(F,\nu)\), with kernel exactly the constants. Suppose that \(F\) has two points, or that \(\nu\) is uniform
 and \(D\) commutes with every permutation of \(F\). Then \(D=c\,(I-E_F)\) for exactly one \(c>0\), where \(E_Ff\) is the mean of
 \(f\).
@@ -461,9 +460,8 @@ kernel, so \(a+b|F|=0\) and \(D=a(I-J/|F|)=a(I-E_F)\). Since \(D\ge0\) and \(D\n
 \(I-E_F\ne0\).
 \end{proof}
 
-Applied fibre by fibre, the lemma gives \(D_e=c_e(I-P_e)\) with a number \(c_e\) for each value of the other links: a rate that
-depends on the surroundings and not on the value that is replaced. That is the transfer test. It asks the time evolution to
-change one link at a time and to treat all values of a link alike.
+Applied fibre by fibre, the lemma gives \(D_e=c_e(I-P_e)\) with one rate \(c_e\) for each value of the other links. So the
+transfer test asks the time evolution to change one link at a time and to treat all values of a link alike.
 
 \begin{theorem}[Identification]\label{thm:ident}
 Suppose the theory passes the transfer test with rates \(c_e\).
@@ -676,7 +674,8 @@ Let \(G=\SU(3)\) on a periodic cubic lattice with at least three links per side,
 Redrawing single links has a repair gap of at least \(25/57\) in the same vacuum.
 \end{theorem}
 
-Here \(b_p=12/g^4\), so the condition is \(g^4\ge192\). This is strong coupling, with a coarse lattice. Gaps and decay
+For the observers this says that the delayed comparison of every centred reading falls at least as fast as
+\(e^{-\alpha h/4}\) with the delay \(h\), in a box of any size. Here \(b_p=12/g^4\), so the condition is \(g^4\ge192\). This is strong coupling, with a coarse lattice. Gaps and decay
 of correlations at strong coupling are known for Wilson's measure on space-time
 lattices~\cite{osterwalderSeiler,shenStrong}. Here we obtain the gap of the Hamiltonian from the repair of
 single links, with numbers. The proof has three parts: curvature of the conditional laws gives repair, the curvature is
@@ -840,7 +839,7 @@ for one link or two, in any order. With \(b_p\le\frac1{16}\), at most four squar
 \[
  A\le4\cdot\tfrac1{16}\cdot\tfrac16=\tfrac1{24},\qquad B_*\le\tfrac1{96},\qquad B_\Sigma\le4\cdot3\cdot\tfrac1{96}=\tfrac18 .
 \]
-Take \((d,\sigma,r)=(\frac9{100},\frac3{200},\frac4{25})\) and \(\kappa=\frac34\). The three lines of \eqref{eq:box} read
+Take \((d,\sigma,r)=(\frac9{100},\frac3{200},\frac4{25})\) and \(\kappa=\frac34\). With the left sides rounded up, the three lines of \eqref{eq:box} read
 \[
  0.0627<0.0675,\qquad 0.0207<0.0225,\qquad 0.2338<0.24 .
 \]
@@ -1358,7 +1357,7 @@ In the limit the centred name is a vector \(v\perp\mathbf1\) with \(\langle v,\m
 The mixing estimate is no detour. It follows from what one wants to know on the lattices themselves.
 
 \begin{proposition}[The estimate is necessary for a uniform lattice gap]\label{prop:converse}
-If \(\gYM\ge\gamma\) on every lattice of the sequence, then \eqref{eq:mix} holds for all blurs \(s_n\) with rate \(\gamma/(1+\tau_n\gamma)\) and \(\varepsilon_n=0\).
+If \(\gYM\ge\gamma\) on every lattice of the sequence, then \eqref{eq:mix} holds for all blurs \(s_n\) with \(\varepsilon_n=0\) and the rate \(\gamma/(1+\tau_n\gamma)\), which tends to \(\gamma\) as \(\tau_n\to0\).
 \end{proposition}
 \begin{proof}
 By the first inequality of \eqref{eq:sandwich}, \(\mathcal B_{s_n}\ge K_n(I+\tau_nK_n)^{-1}\ge\gamma/(1+\tau_n\gamma)\) on centred readings.
@@ -1382,8 +1381,7 @@ For the theory of the Clay problem the spacing \(a_n\) goes to zero, the couplin
 nothing. On each lattice of such a sequence Corollary~\ref{cor:closes} encloses the gap. Three statements separate these
 results from the Clay problem.
 \begin{enumerate}[(i),leftmargin=2em]
-\item \emph{Mixing.} The estimate \eqref{eq:mix} holds with one rate \(\gamma>0\) for all \(n\), along spacings \(a_n\to0\), on
-  readings at fixed physical separations. Observers can test it on joint records of one moment, but finitely many tests do
+\item \emph{Mixing.} The estimate \eqref{eq:mix} holds with one rate \(\gamma>0\) in physical units for all \(n\), along spacings \(a_n\to0\). Observers can test it on joint records of one moment, but finitely many tests do
   not bound the infimum. \tagOpen
 \item \emph{Relativistic spectrum.} The limit carries space translations and boosts, and the test of
   Theorem~\ref{thm:cone} holds with \(m>0\). \tagOpen
@@ -1406,12 +1404,11 @@ traveller sees which of them he has walked. The list below names each tool, its 
 is added.
 \end{intuition}
 
-\textbf{The problem.} Jaffe and Witten state the problem and the axioms a solution must meet~\cite{jaffeWitten}. This paper
-takes that statement as it is and claims no solution.
+\textbf{The problem.} Jaffe and Witten state the problem and the axioms a solution must meet~\cite{jaffeWitten}.
 
 \textbf{Lattice gauge theory.} Wilson introduced the lattice regularization with plaquette action and transfer
-matrix~\cite{wilson74}; Kogut and Susskind gave the Hamiltonian form \eqref{eq:H}~\cite{ks1975}. Both enter unchanged. The new
-point is the transfer test: the Kogut--Susskind \(\mathbb Z_2\) Hamiltonian is exactly a repair process, while the
+matrix~\cite{wilson74}; Kogut and Susskind gave the Hamiltonian form \eqref{eq:H}~\cite{ks1975}. Both enter unchanged. This
+paper adds the transfer test: the Kogut--Susskind \(\mathbb Z_2\) Hamiltonian is exactly a repair process, while the
 logarithm of Wilson's transfer matrix contains pair flips (Theorem~\ref{thm:wilson}).
 
 \textbf{Constructive quantum field theory.} Osterwalder and Schrader gave the axioms for Euclidean correlations and the
@@ -1433,28 +1430,27 @@ gap, as in Wu's Poincar\'e inequalities~\cite{wu06}. The curvature bound is the 
 \'Emery~\cite{bakryEmery}. Shen, Zhu and Zhu use Langevin dynamics and the same criterion for Wilson's measure at strong
 coupling~\cite{shenStrong}, and Chatterjee surveys the probabilistic side of the problem~\cite{chatterjee19}. The blur and
 repair round is the proximal sampler on manifolds of Guan, Balasubramanian and Ma~\cite{heatGuan}. Here these tools act on the
-Hamiltonian vacuum, and the new point is that their energies are the disagreements of two observers who fill in a missing
-link, and that under the transfer test they are the quantum time evolution itself.
+Hamiltonian vacuum. Their energies are the disagreements of two observers who fill in a missing
+link, and under the transfer test they are the quantum time evolution itself.
 
 \textbf{Quantum field theory of observers.} The Reeh--Schlieder theorem~\cite{reehSchlieder61} makes one laboratory enough in
-Theorem~\ref{thm:short}. That the bottom of the spectrum and the relativistic gap can be read from an arbitrarily short window
-of one observer's clock, and from local energy and momentum readings, is the observer form of the spectral condition.
+Theorem~\ref{thm:short}. Both theorems of Section~\ref{sec:observer} rest on the spectral condition.
 
-\textbf{What is new.} The gap as a comparison of records of one moment; the transfer test, with a theory on each side; the
+\textbf{What this paper adds.} The gap as a comparison of records of one moment; the transfer test, with a theory on each side; the
 explicit \(\SU(3)\) Hamiltonian bounds from the curvature of the vacuum; the two-report enclosure at any coupling; the
-one-window and one-laboratory tests; and the reduction of the continuum step to one mixing estimate, which a uniform lattice
-gap implies.
+one-window and one-laboratory tests; and the reduction of the gap in a continuum limit to one mixing estimate, which a
+uniform lattice gap implies.
 
 \section{What is proved}
 \label{sec:proved}
 
 \begin{intuition}
 What seems strange: a famous unsolved problem, and a paper that proves many theorems about it without solving it. The hidden
-assumption is that a partial result must be vague about what is missing. Drop it: here the missing piece is one sentence.
+assumption is that a partial result must be vague about what is missing. Drop it: for the gap the missing piece is one sentence.
 Two people who compare notes about one moment can say how fast a disturbance dies once their clocks are calibrated. On one
 lattice this works at any coupling; on a coarse lattice it works for all sizes at once. To carry it to the finest lattices
 one must know that a small blur changes every reading by at least the same share, however fine the grid, like a ruler
-that keeps its marks when the paper is enlarged. That sentence is the open part.
+that keeps its marks when the paper is enlarged. That sentence is open.
 \end{intuition}
 
 \begin{itemize}[leftmargin=*]
@@ -1463,10 +1459,10 @@ that keeps its marks when the paper is enlarged. That sentence is the open part.
 \item If the transfer test holds, this gap is the gap of the lattice theory. A single-link piece that treats all values of a link alike is a redraw. The \(\mathbb Z_2\) Hamiltonian passes at every coupling and size. Its Wilson time step fails. Theories with continuous links cannot pass exactly.
 \item For continuous links the repair comparison gives bounds. \(\SU(3)\) with \(b_p\le1/16\) has a gap between \(\alpha/4\) and \(24\,\alpha\) in every box and in the infinite lattice. At every coupling two blurred reports enclose the gap of a finite lattice, as closely as desired.
 \item One observer reads the bottom of the spectrum from a short window of its own clock, and the relativistic gap from energy and momentum readings in one laboratory. A theory with exact dilations has no gap.
-\item A mixing estimate that is uniform in the spacing would carry the gap to every limit of local readings.
+\item A mixing estimate that is uniform in the spacing would carry the gap to every limit of local readings. It is open, and so are the relativistic spectrum of the limit and its identification as Yang--Mills theory. This paper does not solve the Clay problem.
 \end{itemize}
 
-Observers who share records of a lattice field would see this: the more freely a missing link can be redrawn from its context, the faster a disturbance of the field fades from their records. The gap concerns pure Yang--Mills theory. A theory with an unbroken electromagnetic field and a massless photon has no positive gap above its vacuum. The paper is no solution of the Clay problem.
+Observers who share records of a lattice field would see this: the more freely a missing link can be redrawn from its context, the faster a disturbance of the field fades from their records. The gap concerns pure Yang--Mills theory. A theory with an unbroken electromagnetic field and a massless photon has no positive gap above its vacuum.
 
 \section*{Where to check each step}
 \begin{center}\small
@@ -1475,7 +1471,7 @@ Observers who share records of a lattice field would see this: the more freely a
 Step & Kind & Source \\
 \midrule
 One delay fixes the clock unit, Lemma~\ref{lem:clock} & proof & this paper \\
-Interference example and real-time conversion, Section~\ref{sec:setup} & calculation & \coderef{yang_mills/one_lag.py}{single-separation checks} \\
+Example with two readings and real-time conversion, Section~\ref{sec:setup} & calculation & \coderef{yang_mills/one_lag.py}{single-separation checks} \\
 Repair floor and identification, Theorems \ref{thm:floor} and \ref{thm:ident} & proof & this paper \\
 A rate floor passes to the sum of repairs, Theorem~\ref{thm:floor} & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{dirichlet\_domination\_family} \\
 Sharpness and locality, Proposition~\ref{prop:needed} & proof & this paper \\

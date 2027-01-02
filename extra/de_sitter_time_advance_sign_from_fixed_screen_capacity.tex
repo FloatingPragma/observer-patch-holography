@@ -54,17 +54,16 @@ from a Finite Screen with Fixed Capacity}}
 \end{center}
 
 \begin{abstract}
-An observer in empty de Sitter space is surrounded by a horizon. When the observer sends out a pulse of light,
+An observer in empty de Sitter space is surrounded by a horizon. When it sends out a pulse of light,
 signals on their way in arrive sooner. Around a black hole the same experiment gives a delay. We explain the sign by
-counting. Give the holographic screen a fixed, finite number of states, and let whatever the observer holds be taken from that number.
-The largest entropy left to the horizon is then highest when the observer holds nothing, and it falls by exactly
+counting. Give the holographic screen a fixed, finite number of states, and let the observer's share be taken from it.
+The largest entropy left to the horizon is highest when the observer holds nothing, and falls by exactly
 \(-\log(1-f)\) when the observer holds a fraction \(f\). So a pulse that leaves the observer can only give states back. Take
-the screen to be the observer's horizon and read its entropy as its area, as in Einstein's theory. The horizon then moves
-outwards, away from the incoming signal. We prove the advance for a round pulse of light in the vacuum case and express its
-size through the count alone. The same fixed count sets the vacuum term that an observer like us reads from its horizon,
-\(\Lambda=12\pi/A\). It lies 1.7 percent below the value of Planck's fit and is in tension with fits to galaxy distances
-and with the distance ladder. With a ruler and a clock, an empty region around the observer is the static patch of de
-Sitter space; whether the observers' own records supply that ruler and clock is open.
+the screen to be the observer's horizon and read its entropy as its area. The horizon then moves
+outwards, away from the incoming signal. For a round pulse in the vacuum case we prove the advance and express its size
+through the count and the waiting time. The same count sets the vacuum term that an observer like us reads from its horizon,
+\(\Lambda=12\pi/A\). It lies 1.7 percent below the value of Planck's fit and is in tension with galaxy distances and the
+distance ladder. Whether observers' records supply the ruler and the clock of this geometry is open.
 \end{abstract}
 
 \section{The argument in one page}
@@ -78,8 +77,8 @@ surface on which the records are written, gives that edge a fixed number of stat
 shore that moves. A swimmer heading for you from near the shore gets a head start when the shore moves out behind them.
 Energy that crosses a horizon makes it grow: around you that means outwards, behind every incoming signal, and around a black hole it means after the signal that tries to leave.
 Theorem~\ref{thm:transfersign} proves that the horizon's count can only rise when the observer gives something away, and
-Lean checks it. Theorem~\ref{thm:advance} proves the head start on an exact solution of Einstein's equation. Reading it as
-a time on an observer's own clock holds given a ruler and a clock.
+Lean checks the exact drop. Theorem~\ref{thm:advance} proves the head start on an exact solution of Einstein's equation.
+It is a time on the observer's own clock once a ruler and a clock are given.
 \end{intuition}
 
 \begin{figure}[ht]
@@ -118,30 +117,27 @@ want a stronger vacuum and the distance ladder a faster present expansion.
 \end{enumerate}
 
 \paragraph{The puzzles.} Radar echoes that pass the Sun come back late \cite{shapiro1964}, and in Einstein's theory
-positive energy delays the light that crosses it in flat space and around black holes \cite{gaoWald2000}. Yet in de Sitter
-space an observer who sends a pulse of light away receives the signals that follow sooner
-\cite{aalsmaShiu2020,chenStanfordTangYang2026}. Chen, Stanford, Tang and Yang turned this sign into a test: a proposal in
-which a path integral with an observer's worldline computes a trace over the states of the static patch, the region inside
-the observer's horizon, would need the opposite sign \cite{chenStanfordTangYang2026}. Three questions follow. Why does the
-sign flip? Why do an observer's empty surroundings read as de Sitter space at all? And why is the vacuum term that a late
-observer reads so small, with \(w=-1\) in its effective description? This paper answers them from one premise: the screen
-has a fixed, finite number of states, and its edge is the observer's horizon.
+positive energy delays the light that crosses it in flat space and around black holes \cite{gaoWald2000}. The advance in de
+Sitter space \cite{aalsmaShiu2020} goes the other way. Chen, Stanford, Tang and Yang turned this sign into a test: a
+proposal in which a path integral with an observer's worldline computes a trace over the states of the static patch, the
+region inside the observer's horizon, would need the opposite sign \cite{chenStanfordTangYang2026}. Three questions follow.
+Why does the sign flip? Why do an observer's empty surroundings read as de Sitter space at all? And why is the vacuum term
+that a late observer reads so small, with \(w=-1\) in its effective description? This paper answers the first and the third
+from one premise, that the screen has a fixed, finite number of states and is the observer's horizon, and takes the answer
+to the second from the spacetime paper~\cite{ophSpacetime}.
 
 \paragraph{Where it belongs in observer patch holography (OPH).} In this theory every observer reconstructs a ball of space
 around itself from records on a two-dimensional screen of fixed size, and observers who compare records agree on one
-causal order. This paper derives what a ball with an edge around the observer and a fixed finite screen imply for a signal
-that crosses the edge and for the vacuum term that a late observer reads from its horizon.
+causal order. This paper derives what a fixed finite screen around the observer implies for a signal that crosses its edge
+and for the vacuum term.
 
 \input{tex_fragments/THE_MODEL.tex}
 
-% TODO(refactor): the model page writes L for the size of the screen, and this paper writes L for the de Sitter radius.
-% The text says "the sphere of size 202" and never uses L for the size. The author decides whether one symbol changes.
 \paragraph{Where the executable model enters.} No payment of the repair law changes the number of homes or of hand
-positions. \tagModel\ The screen as horizon and entropy as area are premises. \tagSupplied\ In the sketch, on a bounded
-region of the sphere of size \(202\), a flat and a positive-\(\Lambda\) description both fit two surveys by four fixed
-stations, with a supplied collector and ruler (Section~\ref{sec:horizon}). \tagPrepared[R15]\ The static patch's ruler and
-clock unit are open. A sideways range, a light return timed between stations side by side, with an independently
-calibrated clock would supply them, and three echo delays would test the horizon (Section~\ref{sec:vacuum}). \tagOpen
+positions, so the rule itself keeps the count fixed. \tagModel\ The screen as horizon and entropy as area are premises.
+\tagSupplied\ Section~\ref{sec:horizon} says what the records of the law show about the geometry, and
+Section~\ref{sec:vacuum} gives a reading of three echoes that would test the horizon. From here on \(L\) is the de Sitter
+radius, and the size of a sphere is written as a number.
 
 \section{Sharing a fixed number of states}
 \label{sec:count}
@@ -238,8 +234,9 @@ One might expect the sign to come from the shape of the horizon's states, from h
 container decides what fits into it. The area term \(\mathcal A\) is such a shape: the mean size of the group a state belongs
 to. Drop the idea that the shape decides. Moving books from one shelf to another leaves the library as large as before. The
 largest entropy does not notice, and \(\mathcal A\) is smallest when the shelves are equal, never largest. Only when books
-leave the library do the two readings fall together. Proposition~\ref{prop:split} proves this, Lean checks the eigenvalues
-and the nonzero gradient, and the split \((8,2)\) below shows \(\mathcal A\) rising while the total falls.
+leave the library does the largest entropy fall, and \(\mathcal A\) falls by the same amount when every shelf loses the same
+share. Proposition~\ref{prop:split} proves this, Lean checks the eigenvalues and the nonzero gradient, and the split
+\((8,2)\) below shows \(\mathcal A\) rising while the total falls.
 \end{intuition}
 
 \begin{proof}
@@ -279,9 +276,9 @@ is written on the screen, so the edge of the ball it reconstructs is the edge of
 \tagSupplied\ The ball grows as records accumulate. With a ruler and a clock an empty ball is the static patch of de Sitter
 space, the vacuum case. Einstein's equation holds at the centre of every observer's ball under the premise of the
 spacetime paper that a region is at its entropy ceiling at fixed volume, with an area calibrated without the entropy
-count \cite{ophSpacetime}. Whether the ruler and the clock are the instruments' own is open, and so is the entropy premise
-on the repair law. \tagConditional\ The count of Section~\ref{sec:count} uses neither, so the sign is decided without these
-premises; the geometry below, which turns the sign into a time on the observer's clock, uses them.
+count \cite{ophSpacetime}. \tagConditional\ The records of the repair law do not establish it. \tagOpen\ The count of
+Section~\ref{sec:count} uses no ruler, no clock and no field equation, so the sign of the entropy change is decided without
+them. The geometry below turns it into a time on the observer's clock.
 
 \paragraph{What the records show.} The steps behind this reading are proved in the spacetime paper \cite{ophSpacetime}.
 A journal kept in versions, each of which reads the previous versions of its neighbours, holds exactly the cells within a
@@ -295,14 +292,11 @@ Fisher information of yes-or-no questions and a clock built from pairs of answer
 Sitter space, once they are read as proper length and proper time. \tagProved\ \tagSupplied\ On the law the records select
 neither a static patch nor expansion. In the sketch, on the bounded region of the sphere of size \(202\) that holds the
 \(3{,}226\) homes within \(50\) contacts of one home, four fixed stations survey one continuing history twice, and a flat
-and a positive-\(\Lambda\) Einstein description both fit their records \cite{ophExecutable}. \tagPrepared[R15]\ Every observer
-has a clock in its credits. In these readings its reference weights and the conversion of a tick into seconds fix every
-time in seconds, the instruments that write the originals fix what is delivered, and the collector with the ruler of the
-response fixes the surveyed lengths. \tagSupplied\ A sideways range with a clock that is calibrated independently of it
-would replace the ruler and the conversion, and it is open on the law (scorecard rows OPH-09 and OPH-10, elapsed time and
-a common metric). \tagOpen\ Clock rates together with
-light echoes leave only de Sitter space among empty static round regions. \tagProved\ A three-dimensional reconstruction
-with gravity is conditional, and holographic decoding into three dimensions is open.
+and a positive-\(\Lambda\) Einstein description both fit their records \cite{ophExecutable}. \tagPrepared[R15]\ Every observer has a clock in its credits. The length of its tick in seconds, the instruments that write the originals, the
+collector and the ruler of the surveyed lengths are supplied. \tagSupplied\ A sideways range, a light return timed between
+stations side by side, with a clock that is calibrated independently of it would replace the ruler and the length of the
+tick, and it is open on the law (scorecard rows OPH-09 and OPH-10, elapsed time and a common metric). \tagOpen\ Clock rates
+together with light echoes leave only de Sitter space among empty static round regions. \tagProved
 
 The spacetime paper counts what the boundary of a ball leaves open by its area, at one positive rate \(\eta\) that
 observers agree on as their unit, and Einstein's equation then has \(G=1/(4\eta)\) \cite{ophSpacetime}. We read the
@@ -336,7 +330,7 @@ wall. The horizon is where the outward pull of the vacuum, as this observer meas
 teams pull on a rope, the vacuum outwards and the observer's energy inwards, and the knot that marks the horizon sits where
 they balance. Add energy at the centre and the knot moves in. Less area means less entropy, and the price is the energy
 divided by the horizon's temperature, the first law of the de Sitter horizon of Gibbons and Hawking.
-Proposition~\ref{prop:horizon} proves it for every energy below the Nariai limit. Read backwards, an observer that gives its
+Proposition~\ref{prop:horizon} proves it for every energy below the Nariai limit \(E_{\max}\). Read backwards, an observer that gives its
 energy away returns the same entropy to the horizon.
 \end{intuition}
 
@@ -358,7 +352,7 @@ f=1-e^{S(E)-S(0)},\qquad \log(1-f)\simeq-\frac ET .
 \label{sec:advance}
 
 \begin{intuition}
-How can a pulse that carries a tiny share of the horizon's states change an arrival time by a whole span \(L\)? On a global
+How can a pulse that carries a tiny share of the horizon's entropy change an arrival time by a whole span \(L\)? On a global
 clock that runs alike everywhere, a small cause has a small effect. There is no such clock. Each observer reads time on its
 own clock, and on that clock light near the horizon hardly moves. It hovers, and every span \(L\) that a signal spends
 hovering means that it started closer to the edge by a factor of \(e\). A ball rolled up a hill that it almost climbs lingers
@@ -468,14 +462,14 @@ at radius \(r_0\) be on its way out to an observer at \(r_R\) when the pulse pas
 the metric is \eqref{eq:vaidya} with \(+2\,dv\,dr\), and the signal obeys \(dr/dv=+f/2\) with
 \(f=1-2Gm/r\) before and \(f=1-2G(m+E)/r\) after. The function \(f\) has become smaller, so the signal is delayed by
 \(\int_{r_0}^{r_R}\bigl(\frac2{f_{m+E}}-\frac2{f_m}\bigr)dr>0\), and for \(r_0\le2G(m+E)\) it never gets out. In both
-experiments the horizon grows. The observer's side decides the sign: spheres shrink from a de Sitter horizon towards the
-observer at its centre, and grow from a black-hole horizon towards an observer outside.
+experiments the horizon grows, and the observer's side of it decides the sign.
 
 \section{The advance in counts}
 \label{sec:counts}
 
 \begin{intuition}
-One joule is \(10^{-70}\) of the states of the horizon, and in a continuum picture a share that small is zero. Drop the
+One joule returns \(10^{-70}\) of the entropy of the horizon. In a continuum the entropy has no bound, and
+every share of it is zero. Drop the
 continuum. With a finite number of states every share is a definite number, and its effect can be followed. Compound interest
 is the picture: a tiny deposit grows by the factor \(e\) for every span \(L\), so a share that is negligible once becomes an
 advance of order \(L\) for a signal that would have waited long enough. With more states in the screen the same gift matters
@@ -503,8 +497,9 @@ It reaches \(L\log2\) for a signal that would have arrived at \(t_*=L\log\dfrac{
 \paragraph{An example.} The sphere of size \(202\) has \(20\cdot4^{202}\) homes, each of the area
 \(1.6309682414\,\ell_P^2\), the root of a declared chain for the electromagnetic coupling~\cite{ophAlpha}. Then
 \(\log M_0=3.37\times10^{122}\) and \(L/c=17.7\) billion years. A pulse of one joule gives back \(E/T=3.3\times10^{52}\) units
-of entropy, the fraction \(10^{-70}\) of the total. For an observer that is small compared with the horizon
-\(t_*=163\,L/c\). The numbers set the wait, and the sign does not depend on them.
+of entropy, the fraction \(10^{-70}\) of the total entropy. For an observer that is small compared with the horizon
+\(t_*=163\,L/c\). The numbers set the wait, and the sign does not depend on them. Entropy is the logarithm of the count, so
+\(f\) itself is close to one here, and \eqref{eq:counts} holds the ratio of the logarithms.
 
 \section{Pulses that are not round}
 \label{sec:shape}
@@ -515,8 +510,7 @@ the sign survive? It seems not if every ray of light carries its own sign in a f
 fixes the total, and the total is the average over all directions of the horizon. Pump more air into a beach ball that is pressed in at
 one spot, and it holds more air overall. Averaged over all directions the bulges cancel, and the positive total
 decides. Lemma~\ref{lem:mu2} proves, and Lean checks, that the shock mass is the same pure number for every radius, and
-Proposition~\ref{prop:mean} proves that the average is an advance. The shock equation itself is supplied from the
-literature.
+Proposition~\ref{prop:mean} proves that the average is an advance.
 \end{intuition}
 
 For a weak pulse that crosses the horizon of a \(d\)-dimensional de Sitter space in a pattern \(\mathcal T\ge0\) of directions
@@ -525,9 +519,10 @@ on the sphere \(S^{d-2}\), the jump \(X\) of a signal's horizon label solves the
 (-\nabla^2-\mu^2)X=8\pi G\,\mathcal T,\qquad \mu^2=\frac{d-2}2\,|f'(r_c)|\,r_c,
 \label{eq:shock}
 \end{equation}
-in which a negative \(X\) is an advance. This is the shock equation of Dray and 't~Hooft, carried to horizons with a
-cosmological constant by Hotta and Tanaka and by Sfetsos \cite{drayThooft1985,hottaTanaka1993,sfetsos1995}, in the form of
-Ref.~\cite{chenStanfordTangYang2026}, which includes the recoil of the observer. We take this equation as given.
+in which a negative \(X\) is an advance. We take it as given from Dray and 't~Hooft, with the cosmological constant of Hotta
+and Tanaka and of Sfetsos \cite{drayThooft1985,hottaTanaka1993,sfetsos1995}, in the form of
+Ref.~\cite{chenStanfordTangYang2026}, which includes the recoil of the observer. In four dimensions \(\mathcal T\) is the
+energy of the pulse per unit solid angle, which makes \(X\) a length.
 
 \begin{lemma}[The shock mass does not depend on the radius]
 \label{lem:mu2}
@@ -535,8 +530,7 @@ In de Sitter space of any radius \(L\),
 \[
 \mu^2=d-2=\lambda_{1}(S^{d-2}),
 \]
-the eigenvalue of \(-\nabla^2\) on the round patterns \(\ell=1\) of the sphere. So \(\mu^2\) does not depend on \(L\) or on the
-cosmological constant.
+the eigenvalue of \(-\nabla^2\) on the patterns \(\ell=1\) of the sphere.
 \end{lemma}
 
 \begin{proof}
@@ -559,6 +553,10 @@ The integral of \(\nabla^2X\) over the sphere vanishes, so averaging \eqref{eq:s
 \(-(d-2)\langle X\rangle=8\pi G\langle\mathcal T\rangle\).
 \end{proof}
 
+The average agrees with the round pulse of Section~\ref{sec:advance}. In four dimensions a pulse of total energy \(E\) has
+\(\langle\mathcal T\rangle=E/4\pi\), whatever its pattern, so \(\langle X\rangle=-GE\). This is the growth
+\(L-r_c(E)=GE+O(E^2)\) of the horizon radius in \eqref{eq:firstlaw}, with the sign of an advance.
+
 By Lemma~\ref{lem:mu2} the operator multiplies the pattern \(\ell\) by \(\ell(\ell+d-3)-(d-2)\). This is negative for the round
 part \(\ell=0\), zero for \(\ell=1\) and positive for all finer patterns. The patterns \(\ell=1\) are generated by symmetries of
 de Sitter space and change nothing that observers can compare \cite{chenStanfordTangYang2026}. The zero there means that a solution exists only if the pulse
@@ -574,22 +572,22 @@ such a graph. That worry assumes the cells sit inside a smooth sphere that is th
 itself. A drum with twelve pegs rings in a few tones, grouped by the symmetry of the icosahedron, and its round tone can be
 compared with the smooth one. The round tone sits at the smooth value \(-2\) for any scale, and under two stated premises the
 shifts sit at zero and every finer tone is positive, so the operator has the signs of the smooth one. Proposition~\ref{prop:spectrum} is proved given those
-premises, which no record of the law discharges, and Lemma~\ref{lem:linegraph} is proved for every regular graph.
+premises, and Lemma~\ref{lem:linegraph} is proved for every regular graph.
 \end{intuition}
 
-Each cell is an icosahedron with twelve ports. The Laplacian of this graph, which compares every vertex with its five
-neighbours, has the eigenvalues \(0\), \(5-\sqrt5\), \(6\) and \(5+\sqrt5\) with multiplicities \(1,3,5,3\). Its eigenspaces
+The Laplacian of the cell, which compares each of the twelve ports with its five neighbours on the icosahedron, has the
+eigenvalues \(0\), \(5-\sqrt5\), \(6\) and \(5+\sqrt5\) with multiplicities \(1,3,5,3\). Its eigenspaces
 carry the representations \(\mathbf1\oplus\mathbf3\oplus\mathbf5\oplus\mathbf3'\) of the rotation group of the icosahedron,
 the alternating group \(A_5\). The \(\mathbf3\) is spanned by the coordinates of the vertices, the counterpart of the patterns
 \(\ell=1\) that shift the whole picture. The graph does not say which operator carries the shock on one cell. Two premises
 connect it with Equation~\eqref{eq:shock} in four dimensions, where \(\mu^2=2\).
 \begin{itemize}
-\item[C1] \emph{Gauge zero modes.} The triplet \(\mathbf3\) generated by the rotations of the screen consists of exact zero
-modes of the discrete shock operator, as the patterns \(\ell=1\) are for the smooth one.
+\item[C1] \emph{Gauge zero modes.} The triplet \(\mathbf3\) of the vertex coordinates consists of exact zero
+modes of the discrete shock operator, as the patterns \(\ell=1\) do for the smooth one.
 \item[C2] \emph{Nearest neighbours.} The discrete shock operator is the Laplacian of the port graph, or of its edge graph,
 times one positive number, minus \(\mu^2\).
 \end{itemize}
-The two premises are independent. C1 fixes the number by placing the \(\mathbf3\) at \(\mu^2=2\), and C2 selects the operator.
+C1 fixes the number by placing the \(\mathbf3\) at \(\mu^2=2\), and C2 selects the operator.
 No record of the law discharges either.
 
 \begin{proposition}[The round mode on one cell]
@@ -614,10 +612,7 @@ Multiply the Laplacian by \(2/(5-\sqrt5)\), which puts the \(\mathbf3\) at \(2\)
 \(6\cdot2/(5-\sqrt5)=3+3/\sqrt5\) and \((5+\sqrt5)\cdot2/(5-\sqrt5)=3+\sqrt5\).
 \end{proof}
 
-So on one cell the operator has the signs of the smooth one: negative on the round part, zero on the shifts and positive on
-all finer patterns. The value \(-2\) is the smooth value and no enhancement; a comparison that leaves the scale free reads
-an artefact of the normalization. The logarithm of the sector size suggests an operator on edges rather than on ports. Its
-low spectrum is the same.
+One could also place the shock on the thirty edges between neighbouring ports. The low spectrum is the same.
 
 \begin{lemma}[The edge graph keeps the port spectrum]
 \label{lem:linegraph}
@@ -635,11 +630,10 @@ eigenvalues into Laplacian eigenvalues gives the claim.
 For the icosahedron \(k=5\), \(n=12\) and \(m=30\), so the edge spectrum is
 \(\{0^1,(5-\sqrt5)^3,6^5,(5+\sqrt5)^3,10^{18}\}\). The ratio \(\lambda_{\mathbf5}/\lambda_{\mathbf3}=6/(5-\sqrt5)=2.1708\)
 needs no normalization and is the same on ports and edges. On the graph of the dodecahedron it is \(\varphi^2=2.6180\),
-and on the smooth sphere \(\lambda_{\ell=2}/\lambda_{\ell=1}=3\). Lemma~\ref{lem:linegraph} settles ports against edges once
-C2 is accepted; it does not prove C2.
+and on the smooth sphere \(\lambda_{\ell=2}/\lambda_{\ell=1}=3\).
 
 \paragraph{Refined screens.} Each refinement splits every face into four triangles and keeps the twelve vertices with five
-neighbours, so the rotations of every refined screen, the sphere of size \(202\) included, are those of the icosahedron. Under them the
+neighbours, so the rotations of every refined screen are those of the icosahedron. Under them the
 smooth patterns \(\ell=2\) stay one block \(\mathbf5\), while those of \(\ell=3\) split into \(\mathbf3'\oplus\mathbf4\), and
 nothing in the refinement makes the two parts coincide. A rotationally exact spectrum of a refined screen needs a further
 premise, and Proposition~\ref{prop:spectrum} concerns one cell.
@@ -653,13 +647,12 @@ the microwave sky, about \(10^{-122}\) in Planck units, and the effective recons
 be constant. If the vacuum is something that fills a container, every field adds to it and so small a value needs an
 enormous cancellation. Drop the container. The vacuum term each observer infers is set by the size of its own horizon, and
 if the screen is that horizon, \(\Lambda\) is fixed by the area of the screen. A hard disk of fixed size keeps its
-capacity however many files are written, moved or deleted. With about \(10^{123}\) cells, \(\Lambda\) times the Planck area is
-\(12\pi\) over the number of cells times their area, \(2.8\times10^{-122}\), and one refinement more or fewer changes it by a
+capacity however many files are written, moved or deleted. With about \(10^{123}\) cells this gives
+\(2.8\times10^{-122}\). One refinement more or fewer changes it by a
 factor of four, so the only choice is the whole number of refinements, made to match the sky. Equation
-\eqref{eq:lambda} follows from the horizon premise and the two inputs of the model, Lean checks \(\Lambda\) from the
-area and \(w=-1\) from a fixed count, and Banks and
-Bousso read the same relation the other way. The value lies \(1.7\) percent below that of Planck's fit, and the comparisons
-below say where it disagrees with other fits.
+\eqref{eq:lambda} follows from the horizon premise and the two inputs of the model, and Lean checks \(\Lambda\) from the
+area and \(w=-1\) from a fixed count. Banks proposed that the number of states fixes \(\Lambda\), and here the sphere
+supplies the number.
 \end{intuition}
 
 Take the screen to be the horizon of a late observer, with a fixed area \(A\). In the vacuum case a static patch with a
@@ -673,20 +666,18 @@ paper's theorem \emph{The count fixes the vacuum}~\cite{ophVacuum}). The two
 inputs of the model, the size \(202\) and the area \(P\,\ell_P^2\) of one home with \(P=1.6309682414\), give
 \(A=20\cdot4^{202}\,P\,\ell_P^2=3.52057\times10^{53}\,\mathrm m^2\). Then
 \(L=1.67379\times10^{26}\,\mathrm m\), \(\Lambda=1.070823\times10^{-52}\,\mathrm m^{-2}\) and the vacuum rate is
-\(c/L=55.26745\) km\,s\(^{-1}\)\,Mpc\(^{-1}\) \cite{ophSpacetime,ophVacuum}. A screen of fixed area gives a vacuum density
-inversely proportional to its fixed count, so in the late observer's effective description the vacuum density does not
-change along the chart: the equation of state is \(w=-1\). A count that grew along the chart would give \(w>-1\), one that
-shrank \(w<-1\) \cite{ophVacuum}. Nothing in this chain can be changed alone:
-one refinement more multiplies the number of cells by four and divides \(\Lambda\) by four.
+\(c/L=55.26745\) km\,s\(^{-1}\)\,Mpc\(^{-1}\) \cite{ophSpacetime,ophVacuum}. The vacuum density is inversely proportional
+to the count, so a fixed count gives a constant density, \(w=-1\). A count that grew along the late observer's chart would
+give \(w>-1\), one that shrank \(w<-1\) \cite{ophVacuum}.
 
-\paragraph{Where it disagrees with fits of the standard model.} The size is a whole number, the one number of the model
+\paragraph{How it compares with fits of the standard model.} The size is a whole number, the one number of the model
 chosen to match observation, by one coarse comparison with the sky. Galaxy distances and the ages of galaxies put the
 vacuum rate between \(39.03\) and \(90.97\)
 km\,s\(^{-1}\)\,Mpc\(^{-1}\) at \(95\) percent confidence, the size \(202\) gives \(55.27\), and one subdivision more or
 fewer halves or doubles the rate \cite{ophVacuum}. Nothing continuous is fitted, so every finer comparison tests the
-hypothesis, and the comparison with fits of the standard cosmological model is not uniformly good. The central values of
+hypothesis. The central values of
 Planck's \(\Lambda\)CDM fit give \(\Lambda=1.089\times10^{-52}\,\mathrm m^{-2}\)
-\cite{planck2018}, and \(12\pi/A\) lies \(1.7\) percent below it. In the physical vacuum density the screen gives
+\cite{planck2018}, and \(12\pi/A\) lies \(1.7\) percent below it. The vacuum density of the screen is
 \(\Omega_\Lambda h^2=0.3054\), \(0.35\) standard deviations below the microwave sky alone in the chain released with
 the DESI analysis. A late observer who fits the
 matter share of a flat \(\Lambda\)CDM reconstruction to the microwave sky at this vacuum term concludes a share of \(31.98\)
@@ -698,19 +689,20 @@ ladder of Cepheids and supernovae wants a faster present expansion, \(73.04\pm1.
 its errors above \(67.02\) \cite{riess2022}. Fits that let \(w\) vary prefer a vacuum that changes \cite{desiDR2}. A fixed
 count allows none, and if that preference holds, a screen of fixed size is not the horizon of a late observer in our Universe. OPH does not
 claim to prove that we live on the sphere of size \(202\), only that the holographic world that emerges there would be
-indistinguishable, to its observers, from our Universe. These comparisons are where that claim can fail.
+indistinguishable, to its observers, from our Universe.
 
 In the vacuum case each observer reads this horizon on its own clock, without seeing it \cite{ophSpacetime}. A beacon at rest on a round shell
 of area \(A_s\) whose crests arrive with the period ratio \(q\) lies inside a horizon of area \(A_H=A_s/(1-q^2)\), and a prompt
 echo after the time \(T\) has \(q=\mathrm{sech}(cT/2L)\). The largest cross sections \(A_1,A_2\) of two causal diamonds of
-durations \(T\) and \(2T\) give \(A_H=A_1/(2\sqrt{A_1/A_2}-1)\). The same beacon shows the advance: after the observer has
-sent a pulse, the crests arrive ahead of the times computed from the earlier ones, and the lead grows by the factor \(e\)
-for every further span \(L\) until it is of order \(L\). Echoes after \(T\), \(2T\) and \(3T\) with the period
-ratios \(q_1,q_2,q_3\) give \(Q=q_1q_3/q_2^2\), in which the gain of the beacon's clock cancels. For an observer with
-constant acceleration \(a\) in flat space a beacon at rest on the side of its horizon has \(q=e^{-aT/2c}\), so \(Q=1\).
+durations \(T\) and \(2T\) give \(A_H=A_1/(2\sqrt{A_1/A_2}-1)\). A beacon close to the horizon shows the advance: after the
+observer has sent a pulse, the crests that were on their way arrive ahead of the times computed from the earlier ones. The
+lead grows by the factor \(e\) for every further span \(L\), and it reaches the order of \(L\) for a beacon within about
+\(GE\) of the horizon. Echoes after \(T\), \(2T\) and \(3T\) with the period
+ratios \(q_1,q_2,q_3\) give \(Q=q_1q_3/q_2^2\), in which the gain of the beacon's clock cancels. An observer with constant
+acceleration \(a\) in flat space reads \(q=e^{-aT/2c}\) from a beacon at rest on the side of its horizon, so \(Q=1\).
 Inside a horizon \(1-Q=(cT/2L)^2\) to leading order, and for the sphere of size \(202\) echoes after \(2\), \(4\) and \(6\)
-Planck times give \(1-Q=9.32\times10^{-123}\), with stationarity and proper clocks as premises. On the repair law this
-reading is open, and it needs echoes from three stationary ranges timed by proper clocks. \tagOpen
+Planck times give \(1-Q=9.32\times10^{-123}\). On the repair law this reading is open: it needs three stationary ranges and
+proper clocks. \tagOpen
 
 \section{Relation to established work}
 \label{sec:prior}
@@ -721,27 +713,29 @@ signals that cross a shock wave were found by different people with different to
 each is taken as a property of a geometry that exists first. Drop that order. The count comes first and gives the sign, and
 the geometry turns the sign into a time. One ledger read by several accountants gives reports that cannot disagree. This
 paper borrows each of these results and credits them below. It adds Theorem~\ref{thm:transfersign},
-Corollary~\ref{cor:count} and Equation~\eqref{eq:lambda}, which make them readings of one finite count.
+Corollary~\ref{cor:count} and the count of homes in Equation~\eqref{eq:lambda}, which make them readings of one finite count.
 \end{intuition}
 
 \paragraph{The horizon and its entropy.} Gibbons and Hawking found that an observer in de Sitter space sees a horizon with
 the temperature \(1/(2\pi L)\) and an entropy of a quarter of its area \cite{gibbonsHawking1977}. Banks argued that a universe
-that ends in de Sitter space has a finite number of states given by this entropy, with the cosmological constant an input
-fixed by that count \cite{banks2001}. Bousso bounded the entropy any observer can see there by \(3\pi/(G\Lambda)\), the
-entropy of empty de Sitter space \cite{bousso2000,bousso1999}. Chandrasekaran, Longo, Penington and Witten built the algebra
+that ends in de Sitter space has a finite number of states given by this entropy, so that the cosmological constant is an
+input fixed by that count \cite{banks2001}. Bousso bounded the entropy any observer can see there by \(3\pi/(G\Lambda)\), the
+entropy of empty de Sitter space, and noted that Banks's proposal leaves the size of the number, about \(10^{122}\),
+unexplained \cite{bousso2000,bousso1999}. Chandrasekaran, Longo, Penington and Witten built the algebra
 of a static patch dressed to an observer, and its state of maximal entropy is empty de Sitter space \cite{clpw2023}. Jacobson
 derived Einstein's equation from entropy proportional to area at every local horizon \cite{jacobson1995}.
 Theorem~\ref{thm:transfersign} is the finite count behind the maximum, with the maximum at the edge of the observer's share
-and the exact drop \(-\log(1-f)\). Equation~\eqref{eq:lambda} reads the relation of Banks and Bousso the other way: the
-screen is finite first, and \(\Lambda\) follows.
+and the exact drop \(-\log(1-f)\). Equation~\eqref{eq:lambda} is Banks's relation with the number given: it counts the homes
+of one sphere, \(20\cdot4^{202}\), so a number of order \(10^{122}\) comes from one whole number of refinements, the one
+chosen to match the sky.
 
 \paragraph{Static patches and holography.} Dyson, Kleban and Susskind described a universe with a cosmological constant by
 the causal patch of one observer and its finite entropy \cite{dysonKlebanSusskind2002}. Susskind developed holography for
 the static patch \cite{susskind2021}, and with Shaghoulian placed the holographic screens at its horizon
 \cite{shaghoulianSusskind2022}. Strominger proposed a dual conformal field theory at the infinite past or future of de
-Sitter space \cite{strominger2001}. Observer patch holography shares the observer at the centre and the screen at the
+Sitter space \cite{strominger2001}. OPH shares the observer at the centre and the screen at the
 horizon. Its screen is a finite sphere of cells that stores records, the static patch is the vacuum case of the geometry
-that each observer reconstructs from them \cite{ophSpacetime}, and nothing sits at a future boundary.
+that each observer reconstructs from them, and nothing sits at a future boundary.
 
 \paragraph{Shock waves and the sign.} Dray and 't~Hooft found the shock wave of a massless particle and its shift of signals
 at a black-hole horizon \cite{drayThooft1985}, and Hotta and Tanaka and Sfetsos carried it to a cosmological constant
@@ -749,15 +743,14 @@ at a black-hole horizon \cite{drayThooft1985}, and Hotta and Tanaka and Sfetsos 
 de Sitter space \cite{aalsmaShiu2020}. Gao and Wald proved that such matter makes the fastest paths of light avoid it, so
 that observers in a closed universe can eventually see all of it \cite{gaoWald2000}, and Leblond, Marolf and Myers drew from
 this that perturbed de Sitter spaces are ``tall'' \cite{leblondMarolfMyers2002}. Chen, Stanford, Tang and Yang turned the
-advance into a test of static-patch holography \cite{chenStanfordTangYang2026}. Here the sign and its size come from
-counting, before any geometry, and the same fixed count gives the late observer's \(\Lambda\) and \(w=-1\).
+advance into a test of static-patch holography \cite{chenStanfordTangYang2026}. Here the sign comes from counting.
 
 \section{What is proved and what is supplied}
 
 \begin{intuition}
-Is the argument circular? In observer patch holography Einstein's equation is itself derived from premises on the
+Is the argument circular? In this theory Einstein's equation is itself derived from premises on the
 observers' records, and the time advance uses it.
-It would be circular if the geometry came first, as a container in which the count is taken. Drop that. The count gives the
+It would be circular if the count were taken inside a geometry that came first. Drop that. The count gives the
 sign without any geometry, and the geometry only converts it into a time on the observer's clock. A receipt says how much
 was paid, and an exchange rate says what that is worth in another currency. Theorem~\ref{thm:transfersign} is the receipt,
 proved and checked in Lean. The geometry of the vacuum case is the rate, proved given a ruler and a clock, with entropy as
@@ -765,18 +758,17 @@ area supplied.
 \end{intuition}
 
 The count is proved, and so is the geometry in Einstein's theory. The vacuum term follows from the fixed count with one
-premise, that the screen is the late observer's horizon, and Section~\ref{sec:vacuum} states where it disagrees with fits
+premise, that the screen is the late observer's horizon, and Section~\ref{sec:vacuum} compares it with fits
 of the standard model. Entropy as a quarter of
-the area of the observer's own horizon is supplied, and only its sign enters the sign of the advance. On one cell of the
-screen the operator has the signs of the smooth one given the premises C1 and C2, which no record of the law discharges. One step is
+the area of the observer's own horizon is supplied, and only its sign enters the sign of the advance. One step is
 conditional, as in the spacetime paper: the static patch of the vacuum case is proved given a ruler and a clock, and whether
 these are the instruments' own, read on the same events, is open \cite{ophSpacetime}. \tagConditional\ The sign of the
 count does not use it; reading Theorem~\ref{thm:advance} as a time on an OPH observer's clock does. On the repair law the
-fixed count is read off the rule (Section~\ref{sec:count}). \tagModel\ A horizon read on an observer's own clock is open
-(Section~\ref{sec:vacuum}). \tagOpen
+fixed count is read off the rule. \tagModel\ A horizon read on an observer's own clock is open. \tagOpen
 
-The finite count does not evade the result of Chen, Stanford, Tang and Yang. A finite number of states is part of the
-proposal they test, and the time advance contradicts the positive trace there. Nothing in this paper supplies such a trace.
+The finite count does not evade the result of Chen, Stanford, Tang and Yang. They test a proposal that reads the path
+integral as a trace, over finitely many states when \(G\) is finite, and the time advance conflicts with the cyclicity and the
+positivity of that trace. Nothing in this paper supplies such a trace.
 
 \renewcommand{\Needspace}[1]{}
 \section*{Where to check each step}
