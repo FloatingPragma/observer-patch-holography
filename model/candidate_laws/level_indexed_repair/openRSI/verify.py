@@ -58,6 +58,10 @@ def main():
     run("clock/returns/bracket.py")
     run("clock/returns/deadline.py")
     run("clock/returns/radar.py")
+    run("clock/returns/oblique.py")
+    run("clock/returns/match5.py")
+    run("clock/returns/other5.py")
+    run("clock/returns/packets.py")
     run("next_trip/reports.py")
     if not args.offline:
         run("first_tick/direct.py")
