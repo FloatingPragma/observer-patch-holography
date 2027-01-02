@@ -13,7 +13,13 @@ HERE = Path(__file__).resolve().parent
 LAB = run_path(str(HERE.parent / "acquire.py"))
 
 
-def grants(n, neighbours):
+def grants(n, neighbours, withheld):
+    if withheld:
+        for i in range(0, n, 5):
+            yield i, i
+            yield i, (i+1) % n
+        yield (0, 13) if n == 38 else (7, 24)
+        return
     yield from ((u,) for u in range(n))
     if n == 38:
         yield from combinations_with_replacement(range(n), 2)
@@ -26,8 +32,8 @@ def grants(n, neighbours):
     yield tuple(sorted(neighbours))
 
 
-def run(level, flip, reverse):
-    opts = dict(level=level, seed=63457+level, placement=1, stock=4,
+def run(level, flip, reverse, withheld):
+    opts = dict(level=level, seed=63457+level+2*withheld, placement=1, stock=4,
                 reverse_priority=flip)
     a = LAB["prepare"](**opts)
     cold = LAB["Settlement"](a).advance(reverse=reverse)
@@ -37,7 +43,7 @@ def run(level, flip, reverse):
     initial = [cold.words(i).tobytes() for i in range(n)]
     graph = a.near[:n].tolist()
     trials = []
-    for buyers in grants(n, graph[0]):
+    for buyers in grants(n, graph[0], withheld):
         branch = LAB["reserve"](cold, buyers)
         LAB["advance_reserved"](branch, buyers, reverse=reverse)
         assert not branch.remaining and branch.settled and (branch.stock[:n] == 1).all()
@@ -57,17 +63,19 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="create archive if absent")
-    write = parser.parse_args().record
+    parser.add_argument("--withheld", action="store_true", help="new two-source readings")
+    args = parser.parse_args()
+    prefix = "withheld" if args.withheld else "level"
     for level in (0, 1):
         records = []
         for flip in (False, True):
-            data = run(level, flip, False)
-            assert data == run(level, flip, True)
+            data = run(level, flip, False, args.withheld)
+            assert data == run(level, flip, True, args.withheld)
             records.append(data)
             print(level, flip, len(data["trials"]), flush=True)
-        path = HERE / f"level{level}.json.xz"
+        path = HERE / f"{prefix}{level}.json.xz"
         raw = json.dumps(records, sort_keys=True, separators=(",", ":")).encode()
-        if write and not path.exists():
+        if args.record and not path.exists():
             with path.open("xb") as out:
                 out.write(lzma.compress(raw))
         assert raw == lzma.decompress(path.read_bytes())

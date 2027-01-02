@@ -39,6 +39,8 @@ class Reader:
 
     def __init__(self, chart, initial, taps, scale):
         self.n = n = len(chart)
+        if len(initial) != n or any(v not in (0, 1, 2) for v in initial):
+            raise ValueError("One calibrated door per worker required")
         self.initial = initial
         self.chart = chart
         self.scale = scale
@@ -75,6 +77,8 @@ class Reader:
         remainder = {}
         debits, credits = [], []
         for u, (a, b) in enumerate(zip(self.initial, last, strict=True)):
+            if b not in (0, 1, 2):
+                raise ValueError("Invalid door")
             if a == b:
                 continue
             r = (b-a) % 3
@@ -112,6 +116,33 @@ class Reader:
             return None, self.count(observation, (), ())
         src, dst = self.moves[key]
         return (src, dst), self.count(observation, src, dst)
+
+    def tickets(self, observation, grants, outstanding, payer, recipient):
+        """Multiplicity on one registered direction, from the two end readings."""
+        total = (self.count(observation, grants, outstanding, payer)
+                 +grants.count(payer)-outstanding.count(payer))
+        turns, remainder = divmod(total, 3)
+        offset = (self.chart[payer].index(recipient)-self.initial[payer]-1) % 3
+        return turns+int(offset < remainder)
+
+    def incoming(self, reports, grants, u):
+        """Two releases. Return every payer's contribution and the number of fits."""
+        if reports[u] is not None or len(grants) != 2:
+            raise ValueError("Two launch sites and a missing receiver required")
+        last = list(reports)
+        solutions = []
+        wanted = self.signature(grants)
+        for door in range(3):
+            last[u] = door
+            obs = self.observe(last)
+            active = self.pairs.get(self.subtract(wanted, obs[0]), ())
+            if u in active:
+                row = {v: self.tickets(obs, grants, active, v, u)
+                       for v in self.chart[u] if v < self.n}
+                solutions.append(row)
+        if not solutions or not all(row == solutions[0] for row in solutions):
+            raise ValueError("No common incoming counts")
+        return solutions[0], len(solutions)
 
     def hidden(self, reports, source, receiver):
         """Withhold even the new door at the receiving station."""

@@ -18,9 +18,14 @@ SHA = ("b8ea849660dda30a67da21d47ab62fe687c786491eb14d8d585477bc69361141",
        "049125d36ee8f26bcf21c58b024c97a67b68550fa8f43aa5c3c7dcdc7383e0e6")
 
 
-def load(level):
-    raw = lzma.decompress((HERE / f"level{level}.json.xz").read_bytes())
-    assert sha256(raw).hexdigest() == SHA[level]
+EXTRA = ("a320b4765cc67d04f9cc147d0dddf4998e922a3a4b9c267924bc84558957f869",
+         "c293e3e824f586330fe6721e7155f79edc08129c7b19e03094571c1186b3bb26")
+
+
+def load(level, withheld=False):
+    prefix = "withheld" if withheld else "level"
+    raw = lzma.decompress((HERE / f"{prefix}{level}.json.xz").read_bytes())
+    assert sha256(raw).hexdigest() == (EXTRA if withheld else SHA)[level]
     return json.loads(raw)
 
 
@@ -28,10 +33,10 @@ def tape(trial):
     return [bytes.fromhex(w) for w in trial["tape"]]
 
 
-def prepare(d, level, flip):
+def prepare(d, level, flip, withheld=False):
     n = (38, 158)[level]
     assert d["law"] == "level_indexed_repair/0.1"
-    assert d["options"] == dict(level=level, seed=63457+level, placement=1, stock=4,
+    assert d["options"] == dict(level=level, seed=63457+level+2*withheld, placement=1, stock=4,
                                 reverse_priority=flip)
     assert d["names"] == [[str(u//2), u % 2] for u in range(n)]
     words = tape(d)
@@ -68,6 +73,7 @@ def one(d, words, r, source, counts):
     ends = list(r.initial)
     local = Counter()
     crossed = Counter()
+    stamps = [[] for _ in words]
     for length, (u, door, v) in enumerate(B["chain"](d, words, source), 1):
         ends[u] = door
         if v >= r.n:
@@ -91,7 +97,14 @@ def one(d, words, r, source, counts):
         # working contact of this trajectory. Compare at each receipt.
         edge = next(iter(crossed))
         counts["repeated"] += int(crossed[edge] > 1)
-        assert length+crossed[edge] > length
+        src, dst = pair if pair else ((), ())
+        extra = r.tickets(obs, src, dst, *edge)
+        assert extra == crossed[edge]
+        stamps[v].append((length, length+extra))
+    for readings in stamps:
+        for a, b, c in zip(readings, readings[1:], readings[2:]):
+            if (b[0]-a[0])*(c[1]-b[1]) != (c[0]-b[0])*(b[1]-a[1]):
+                counts["changed ratios"] += 1
 
 
 def two(d, words, r, grants, incoming, counts):
@@ -107,6 +120,10 @@ def two(d, words, r, grants, incoming, counts):
             assert result == active
             assert pending[u] == 0
             assert r.count(obs, grants, result, u) == credit
+            ends[u] = None
+            predicted, fits = r.incoming(ends, grants, u)
+            assert Counter(predicted) == Counter(v for _, v, _ in row[:credit])
+            counts["multiple"] += int(fits > 1)
             counts["pair cuts"] += 1
             counts["in flight"] += sum(pending.values())
             counts["double"] += int(active == (u, u))
