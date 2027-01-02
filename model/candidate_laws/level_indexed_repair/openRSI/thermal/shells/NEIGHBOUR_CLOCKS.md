@@ -18,6 +18,20 @@ $$
 
 when the first station's i precedes the second's j and the first station's s follows the second's t. Adding the two positive gaps removes the translation. For both tables below these comparisons are **direct transfers** in opposite directions. Each row was selected after reading the archive. We verify inequalities by taking each of the 101 uniform balls separately at each station. These cover every radius on the patch. The inequalities then hold for all the stated mixtures.
 
+## A test that can change clock weights between releases
+
+Observer **4300** can test a weaker hypothesis. On releases 3892 and 3894 it receives exactly the same signed postings and incoming packets at each priority. So does B. Take the local ratio X at 4300 of the interval **373 to 374** divided by **371 to 373**. Allow any positive affine comparison with B on each release separately. Even B's radial profile can change arbitrarily between the two. No radial hypothesis is used at 4300.
+
+| h | 4300's first five new receipts in chain order | B's first six |
+|---:|---|---|
+| 3892 | 56, 58, 60, 166, 168 | 8, 18, 52, 86, 106, 162 |
+| 3894 | 2, 50, 52, 66, 154 | 6, 16, 46, 70, 98, 150 |
+
+* On 3892 the numerator strictly contains Q and the denominator lies strictly inside P. Each ball at B gives $Q\ge2P$, hence $X_{3892}>2$.
+* On 3894 the numerator lies strictly inside P and the denominator contains B's interval from 330 to 332. On every ball P is at most 8/13 of that interval. Hence $X_{3894}<8/13$.
+
+The ratio must change by a factor **greater than 13/4**. If all four independent phase increments have relative error at most 14%, a repeating ratio gives an observed factor at most $(57/43)^2<1.8$. The prediction gives more than $(13/4)(43/57)^2>1.8$. This presupposes positive increments proportional to duration within each copy. Computing them from the repeated inputs alone would repeat X. The books establish both containments. They lack this independent phase reading.
+
 ## Four returns via 4509
 
 Use B first and 4509 second, starting at credit 345 there. Form

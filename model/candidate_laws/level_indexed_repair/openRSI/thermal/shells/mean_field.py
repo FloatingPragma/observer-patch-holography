@@ -92,7 +92,8 @@ def compare(R, b, M, lam, u, v):
             abs(n(r) - n(R) - m * (1 / R - 1 / r) + uniform * (r * r - R * R) / 2)
             <= 2 * delta * (1 / R - 1 / r) + tol
         )
-    assert abs(R**2 * (8 * a(R) - 4 * a(T)) / 7 - m) <= 18 * delta / 7 + tol
+    estimate = R**2 * (8 * a(R) - 4 * a(T)) / 7 - m
+    assert -17 * delta / 21 - tol <= estimate <= 31 * delta / 21 + tol
     p = R / sqrt(2)
 
     def bearing(r):
@@ -110,10 +111,8 @@ def compare(R, b, M, lam, u, v):
     assert (
         abs(E - ecoef * m - 11 * uniform * R**3 / 3) <= (4 - 2 * log(2)) * delta + tol
     )
-    assert (
-        abs(C - q * E / R - (ccoef - q * ecoef) * m / R)
-        <= (bound + q * (4 - 2 * log(2))) * delta / R + tol
-    )
+    residual = R * C - q * E - (ccoef - q * ecoef) * m
+    assert -tol <= residual <= (ccoef - q * ecoef) * delta / 3 + tol
     return ccoef - q * ecoef
 
 

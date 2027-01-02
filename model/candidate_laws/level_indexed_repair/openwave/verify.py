@@ -762,6 +762,7 @@ def run():
         "../openRSI/thermal/shells/aperture.py",
         "../openRSI/thermal/shells/third_grant.py",
         "../openRSI/thermal/shells/mean_field.py",
+        "../openRSI/thermal/shells/light_bands.py",
         "../openRSI/thermal/shells/paired_release.py",
         "../openRSI/thermal/shells/four_brackets.py",
         "../openRSI/thermal/shells/first_signs.py",
