@@ -57,6 +57,7 @@ The preparations differ. Only the three single-release comparisons at R, V and J
 * For PC-91359 a [shared assignment inequality](COUPLING.md) shows why optimizing each pair separately can underestimate the required number of reversals. The [exact six-setting construction](SIX.md) attains the joint minimum on a continuous family with any additional Alice directions.
 * [PC-91359](PLANES.md) has a [construction across arbitrarily many scales](SCALES.md) on both lists provided each nonaxial direction clears a gap proportional to the weak coefficient. An [exact four-setting test](EXTENDED.md) shows why extending that construction to an interior angle requires new correlations. It also admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
 * [PC-11629](BILOCAL.md) has an exact independent-source test for a relay with failures and a proposed experiment with a success threshold of 39/41. A physical trial closing the three loopholes remains open.
+  [Four settings](SETTINGS.md) give a two-source threshold of one in three and an [exact noise threshold](FOUR.md). A [finite test](MATCHING.md) allows memory when the pairing is hidden and random.
   [Any number of sources](STAR.md) has an exact test for the full correlations and a bound on the success rate for quantum sources.
 
 These theorems concern the stated experimental probability tables. The reference law has yet to supply those apparatuses and probabilities.
@@ -137,6 +138,9 @@ python3 -IBS feedback/blocks.py
 python3 -IBS feedback/blocks_selection.py
 python3 -IBS bilocal.py
 python3 -IBS star.py
+python3 -IBS settings.py
+python3 -IBS four.py
+python3 -IBS matching.py
 python3 -IB order.py
 ```
 

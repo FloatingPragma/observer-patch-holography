@@ -1,0 +1,18 @@
+"""Independent-source relay comparisons and a finite protocol with local memory."""
+
+from pathlib import Path
+from runpy import run_path
+
+HERE = Path(__file__).parent / "openRSI/community"
+
+
+def test_settings():
+    run_path(str(HERE / "settings.py"))["check"]()
+
+
+def test_four():
+    run_path(str(HERE / "four.py"))["check"]()
+
+
+def test_matching():
+    run_path(str(HERE / "matching.py"))["check"]()
