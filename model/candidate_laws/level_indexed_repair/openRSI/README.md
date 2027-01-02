@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How much does a mass raise the entropy of a wave packet in a ball?** Observers inside a ball compare a wave packet of a free field with the vacuum. [Two bounds for every mass](ball/README.md) hold for the relative entropy of the two states. The lower one is the massless formula with the mass term added to the energy density. A packet of energy E that starts inside the radius ρ has an entropy between π(R² − ρ²)E/R and 2πRE in a ball of radius R, with ħ = c = 1. Theorems on a free scalar field in flat spacetime. Whether level-indexed repair has such a field is open.
+
 **When does comparison beat the local clock?** At 19 and 40 the [matched payment histories](thermal/PAST_93.md) first differ at receipt 94. The carried mark first differs at 96. Earlier readings at 8 test a proposed clock calibration and give a conditional release bound at 19.
 
 **Can a local repair stop, forget the order of its updates and still remove errors?** [A rule with seven states per cell does](correction/README.md) on an n × n grid that closes up at its borders. It comes to rest for every pattern of bits, with the same end for every order, and corrects every pattern with fewer than n wrong bits. Under every rule with constant memory that corrects rare errors of both kinds in every order, the number of times a cell can change its answer has no bound that holds for all n. Conditional theorem on a grid of bits. It makes no claim that level-indexed repair corrects errors.
