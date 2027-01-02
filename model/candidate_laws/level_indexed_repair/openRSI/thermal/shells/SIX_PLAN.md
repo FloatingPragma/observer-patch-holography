@@ -1,0 +1,7 @@
+# Six shifts and one count
+
+**2a and 2b · OW-26 and OW-27.** Follow-up to the [first exit forecast](EXIT_PLAN.md). The two vertical shifts and the centre are already known. Add the four remaining second neighbours of 1338 as centres, with the same 256 trials, low's initial door calibration and radius 13. For 1739 and 1574 predict the central mean minus the six-centre mean to be positive at 256 and **exactly three** in the limit. For 1350 and 1852 two shifts already exclude the launch. Count zero there. Predict a negative contrast at 256 and a limit near −2.15824. No physical units. Check both priorities and traversals.
+
+For a test without a long run, use just the central disk at radius 15. For each of the same four sites compare nine launches there against three there then one at each of its six second neighbours in increasing station order. Carry paid door advances, resetting rim vacancies after each unit. Predict exactly **18** additional receipts, identical final door settings and identical counts delivered to every rim observer. Reverse the order in the second arm too. Move just one of those six grants back to the launch site as a control. Check the full vector of differences. No prediction that this control has a particular total.
+
+The payment identities and contact graph informed the design. The last experiment moves grants within one apparatus. The first moves the apparatus while leaving the grant fixed.

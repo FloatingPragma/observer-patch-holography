@@ -247,3 +247,16 @@ def test_work_areas_and_pulse_returns():
         "mixed_phase.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_price_exits_and_route_support():
+    for name in (
+        "fourth_price.py",
+        "joint_disks.py",
+        "exit_work.py",
+        "exit_pairs.py",
+        "six_exits.py",
+        "carried_exits.py",
+        "incidence.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
