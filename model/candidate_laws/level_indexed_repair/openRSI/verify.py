@@ -377,6 +377,7 @@ def main():
     run("phase_marks/doors.py")
     run("phase_marks/many.py")
     run("phase_marks/fall.py")
+    run("phase_marks/parity_work.py")
     run("phase_marks/resets.py")
     run("phase_marks/sampling.py")
     run("phase_marks/enclosed.py")
