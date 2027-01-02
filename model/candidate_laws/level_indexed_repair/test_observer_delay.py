@@ -209,3 +209,8 @@ def test_boundary_partition():
 def test_unmarked_regional_flight():
     base = Path(__file__).parent / "experiments/cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/environment/flight"
     run_path(str(base / "read.py"))["check"]()
+
+
+def test_independent_trip_response():
+    base = Path(__file__).parent / "experiments/cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/environment/flight"
+    run_path(str(base / "separate.py"))["check"]()
