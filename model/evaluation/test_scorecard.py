@@ -11,6 +11,10 @@ from model.evaluation import evaluate, scorecard as sc
 def test_shared_template_and_live_cards(monkeypatch):
     monkeypatch.setattr(sys, "argv", ["scorecard", "--check"])
     sc.main()
+    proof_map = re.search(r"\[OPH proof map\]\(([^)]+)\)", (sc.LAWS / "REQUIREMENTS.md").read_text())[1]
+    paper, line = proof_map.split("#L")
+    assert (sc.LAWS / paper).read_text().splitlines()[int(line) - 1] == r"\section*{Where to check each step}"
+    assert f"[paper’s proof map]({proof_map})" in sc.template()
     sources = set()
     for card in [sc.LAWS / "SCORECARD.md", *sc.cards()]:
         text = card.read_text(encoding="utf-8")

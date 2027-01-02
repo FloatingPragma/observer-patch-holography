@@ -16,7 +16,7 @@ Record one law and version. Link its executable and memory rule. Name the prepar
 
 [Requirements and evidence guide](REQUIREMENTS.md) · OpenWave is deferred until every OPH row closes on this law.
 
-**Start with [A1–A3](../../docs/BASIS.md#the-three-premises).** Read the [paper’s proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2423) and the [Lean hypotheses](../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. Work back from the observer’s prediction to the first unproved hypotheses. Identify which of them the same primitive repair can establish together. In the last column cite a proof about the actual repair or a named observer’s delivered records on a settled sphere. Mark a result conditional when it relies on a supplied input the law must derive, including quantum probabilities and updates.
+**Start with [A1–A3](../../docs/BASIS.md#the-three-premises).** Read the [paper’s proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2452) and the [Lean hypotheses](../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. Work back from the observer’s prediction to the first unproved hypotheses. Identify which of them the same primitive repair can establish together. In the last column cite a proof about the actual repair or a named observer’s delivered records on a settled sphere. Mark a result conditional when it relies on a supplied input the law must derive, including quantum probabilities and updates.
 
 | ID | What the law must establish | Status | Evidence or first open premise |
 |---|---|---|---|

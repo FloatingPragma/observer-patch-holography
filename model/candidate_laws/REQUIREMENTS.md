@@ -12,7 +12,7 @@ Pair each experimental record with the exact premise it establishes on that law 
 
 [Candidate search](README.md) · [Default scorecard](SCORECARD.md) · [Create or check a scorecard](../evaluation/README.md#one-scorecard-for-every-law)
 
-**Before designing or scoring a law**, read the [OPH foundations](../../docs/BASIS.md), trace the intended observation through the [synthesis paper](../../flagship/from_observer_consensus_to_standard_physics.tex#L2423) and read the corresponding [Lean hypotheses](../../Lean/README.md#what-a-law-has-to-establish). Be able to name the observer, the comparison, the theorem and the first hypothesis that still needs evidence on this law.
+**Before designing or scoring a law**, read the [OPH foundations](../../docs/BASIS.md), trace the intended observation through the [synthesis paper](../../flagship/from_observer_consensus_to_standard_physics.tex#L2452) and read the corresponding [Lean hypotheses](../../Lean/README.md#what-a-law-has-to-establish). Be able to name the observer, the comparison, the theorem and the first hypothesis that still needs evidence on this law.
 
 ## What OPH already proves
 
@@ -99,7 +99,7 @@ Pair each experimental record with the exact premise it establishes on that law 
 
 ## How to read a result
 
-These notes explain why the requirements matter. [OPH proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2423) · [Observer definitions](../../docs/INTERPRETATION_AND_TERMS.md)
+These notes explain why the requirements matter. [OPH proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2452) · [Observer definitions](../../docs/INTERPRETATION_AND_TERMS.md)
 
 **What Lean settles.** [CoreAxioms](../../Lean/ObserverPatchHolography/CoreAxioms.lean#L8) formalizes parts of the basis as structures. It checks the cell geometry and [states the A3 minimizer conditions](../../Lean/ObserverPatchHolography/CoreAxioms.lean#L163). Each theorem lists its own inputs. A3 selects a feasible family under constraints. It does not by itself choose the transition law, supply every joint measurement or identify physical area. If a proof derives a later row from the first three on this construction, cite it once. No second experiment is necessary.
 

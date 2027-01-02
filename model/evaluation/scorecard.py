@@ -46,6 +46,11 @@ def section(assessments=None, *, template=False, archived=False, reference_law=F
     if unknown:
         raise ValueError(f"Unknown requirements: {sorted(unknown)}")
     ready = reference_law or all(assessments.get(key, ["Open"])[0] == "Closed" for key in OPH)
+    # Keep generated cards in sync when the paper and its line links move.
+    source = (LAWS / "REQUIREMENTS.md").read_text(encoding="utf-8")
+    proof_map = re.search(r"\[OPH proof map\]\(([^)]+)\)", source)
+    if not proof_map:
+        raise ValueError("Missing OPH proof map in REQUIREMENTS.md")
     prefix = "" if template else "../"
     guide = "../../candidate_laws/" if archived else prefix
     decision = ("Assess all 31 OpenWave readings on this same law." if ready else
@@ -57,7 +62,7 @@ def section(assessments=None, *, template=False, archived=False, reference_law=F
         f"[Requirements and evidence guide]({guide}REQUIREMENTS.md) · {decision}",
         "",
         f"**Start with [A1–A3]({prefix}../../docs/BASIS.md#the-three-premises).** "
-        f"Read the [paper’s proof map]({prefix}../../flagship/from_observer_consensus_to_standard_physics.tex#L2427) "
+        f"Read the [paper’s proof map]({prefix}{proof_map[1]}) "
         f"and the [Lean hypotheses]({prefix}../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. "
         "Work back from the observer’s prediction to the first unproved hypotheses. "
         "Identify which of them the same primitive repair can establish together. "
