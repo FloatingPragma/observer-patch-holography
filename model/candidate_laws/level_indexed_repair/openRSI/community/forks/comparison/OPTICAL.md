@@ -8,6 +8,8 @@ A separate test rules out one candidate for the incoming bearings. Taking them a
 
 [Exact replay](optical.py) · [Single receiver](COLOURS.md) · [Two observers' records](FRAMES.md#three-readings) · [F and A47](DENSE.md#the-two-measurements) · [Reference law](../../../../SPEC.md)
 
+[Seven surveys at one work volume](SEVEN.md) test the changing conversion beyond the four settings of this fit. With opposite signals even arbitrary conversions fail on that larger comparison. [A change of the shared signal angle](BEND.md) and [changing local bearings](TICKS.md) give separate controls.
+
 ## What the two observers compare
 
 Use the seventeen workers after settlement at Level 2, seed 1492, with 14 million extra at 58. One surplus starts at 33 per trial. The first two schedules differ in their replacements at 37. Each observer counts its own turns of three issues. At 33 this includes one call to 38, and at 38 one issue to 33. Write $A=33$, $B=38$. Over a closed comparison the ratio $r$ of B's turns to A's turns is also the fraction of calls to B that return. The [child counts and balance](FRAMES.md#restoring-agreement-at-unchanged-rates) give

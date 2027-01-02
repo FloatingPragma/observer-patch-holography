@@ -251,6 +251,7 @@ def run():
         "../openRSI/community/forks/comparison/local.py",
         "../openRSI/community/forks/comparison/together.py",
         "../openRSI/community/forks/comparison/optical.py",
+        "../openRSI/community/forks/comparison/seven.py",
         "../openRSI/community/forks/comparison/colours.py",
         "../openRSI/community/forks/comparison/memory.py",
         "../openRSI/community/forks/comparison/calls.py",
