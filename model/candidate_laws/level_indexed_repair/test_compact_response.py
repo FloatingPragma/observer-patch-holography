@@ -126,6 +126,17 @@ def test_transfer_gravity_clocks():
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
 
+def test_local_work_and_pulse_transfer():
+    for name in (
+        "local_bill.py",
+        "grant_pair.py",
+        "cross_dates.py",
+        "bill_pulses.py",
+        "ten_turns.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
 def test_crossed_clocks_and_source():
     for name in ("crossed.py", "positive_source.py", "seventh_date.py"):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()

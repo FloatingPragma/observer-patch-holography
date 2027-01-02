@@ -1,0 +1,9 @@
+# What can one credit buy between receipts?
+
+**2a and 2b · OW-26 and OW-27.** Forecast before native acquisition. We studied these questions on the service recurrence first. Use fresh copies from first clearance on bounded Level 202 opening 1486, command, route and shift zero, thresholds 113 and 118, both priorities and traversals. Fund (3,10,8,23) in that order of entries. On each separate test give q credits immediately after a named observer's own specified receipt. Count that observer's issues before its next receipt, without a carried timestamp.
+
+* **One observer.** At 19 after receipt 1 test q from 0 to 6. Expect min(1+q,6) for A=(520,520,0,0) and C=(536,424,0,80). Expect min(1+q,3) for B=(0,0,182,858) and D=(532,428,1,79). C and D should agree on the two endpoint counts 156 and 180 and every preparation should give the same increments in all directed counts at clearance for a given q.
+* **How long can two choices agree?** For (0,0,156,884) and its reflection expect 144 and 480 receipts or the reverse. Test q from 0 to 3 at 19 or 40 separately after receipt 93 or 94. Expect at most three issues after receipt 93. Three additional units after 94 should buy four issues at 19 on the first preparation and at 40 on the second. Three issues should be the limit at the opposite end with the same grant.
+* **Two observers.** Give three to each end just after its own first receipt. Expect (4,4) precisely on the eleven complete splits paying only 3 and 10. Also test B, C, D, the two reflected purchases and both extremes paying only 8 or 23. On (420,580,40,0), (500,500,20,20), (580,420,0,40) expect (3,4), (3,3) and (4,3). On (2,98,1,939), (0,480,2,558) and (0,760,1,279) expect (4,3). Expect one extra receipt at each end by clearance on all these complete preparations.
+
+Compare the active tests with the original purchases. The interpretation as local energy is a separate question.
