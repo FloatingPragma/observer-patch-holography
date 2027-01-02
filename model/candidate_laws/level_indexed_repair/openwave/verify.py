@@ -35,6 +35,7 @@ def run():
         "anchor_test/full_opening/exits/rhythm/frequency/local/transfer/read.py",
         "anchor_test/full_opening/exits/rhythm/frequency/local/transfer/triples.py",
         "anchor_test/full_opening/exits/rhythm/frequency/local/transfer/prompt.py",
+        "anchor_test/full_opening/exits/rhythm/frequency/local/transfer/reserves.py",
         "anchor_test/full_opening/exits/rhythm/frequency/local/transfer/balance.py",
         "anchor_test/full_opening/exits/lattice/spatial_reading/read.py",
         "anchor_test/full_opening/exits/rhythm/frequency/local/coherence/check.py",
