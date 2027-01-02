@@ -24,6 +24,8 @@
 
 **How many levels fit a shorter observation interval?** [The thermal comparison](thermal/CROSSOVER.md) gives a sharp change near twice the logarithm of the sample count. At the transition [the error budget](thermal/RESOLUTION.md) affects even the leading fraction.
 
+**Can 40 put a price on 10’s clock?** [Four windows in two cycles](thermal/SOURCE_WINDOWS.md) give a conditional energy bound and a prediction for a release at 19 without using equal tick lengths. A separately measured pulse cost and interference contrast can bound excitation even when dimension and temperature are unknown.
+
 **How much can a repeat measurement add?** [One Hamiltonian for many probes](thermal/JOINT.md) gives an exact finite test for PC-008733. At 10 all pair correlations on a 20-position cycle need only seven levels. [An immediate repeat and a delayed retest](thermal/REPEAT.md) can certify twenty.
 
 **Can observers date events just by who paid them?** [Two opposed orders](phase_marks/CATCH_UP.md) constrain the clocks even with unequal flights. [A registration delay](phase_marks/REGISTRATION.md) defeats a proposed time bound if only flights repeat. Two units at 10 give a separate test of the time bound.
