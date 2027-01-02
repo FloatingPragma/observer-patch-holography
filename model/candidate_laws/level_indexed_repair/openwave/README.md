@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can a blind operator select a second measurement (OW-03/30)?** [A delivered clock mark](anchor_test/full_opening/exits/switch/RELAY.md) lets observer 9 read an individual choice or the relative timing of two choices. All 42 signed entries at 9 stay the same. [The timing bounds](anchor_test/full_opening/exits/free_clock/BOUNDS.md) limit which calibrations could carry the next free flight. No rest frequency or massive dispersion has been inferred.
+
 **Can two stationary changes buy three receipts elsewhere (OW-02)?** [Worker 16](anchor_test/full_opening/exits/README.md) gives an exact 2,1,1,0 price table on one of 19 eligible pairs in the primary test and 33 of 665 in the wider survey. [Free interruptions](anchor_test/full_opening/exits/SURVEY.md) preserve the local response away from the two sites. The pilot failed a competing bid.
 
 **What can be inferred from the other observers (OW-01, 03, 29, 30)?** [One independent pair](charge/separation_audit/README.md) can propagate sharpness to five correlated pairs. [Three pulse crests](dispersion_check/README.md) keep their blank dates under fixed local delays. [One paid comparison](../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/comparison/README.md) loses a relative sign before either outer sign disappears.

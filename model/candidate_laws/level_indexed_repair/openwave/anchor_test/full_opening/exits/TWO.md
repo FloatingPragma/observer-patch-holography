@@ -4,6 +4,8 @@
 
 [Plan fixed before the runs](https://github.com/FloatingPragma/observer-patch-holography/blob/a7f4e93141d18ccedf8873846ca9b571abec84d1/model/candidate_laws/level_indexed_repair/openwave/anchor_test/full_opening/exits/TWO_PLAN.md) · [Signed records](two.json.gz) · [Independent replay](two.py) · [Native acquisition](acquire_two.py) · [Why these observers](OTHERS.md)
 
+[One flight covering all 108 directions](lattice/README.md) · [Two priced echoes](range/README.md) · [Return periods](free_clock/README.md) · [Timing limits for all 38](free_clock/BOUNDS.md) · [A blind operator and a second measurement](switch/BLIND.md)
+
 ## What the listeners agreed on
 
 Give every worker four units, placement 1, ordinary priority. Allow ordinary settlement. At opening **1744**, sites 34 and 37 each have one unit and their next payment goes to collection. A single grant at either pays out immediately, leaves that site's balance unchanged and advances its next response by one door. There is no extra traffic anywhere during that preparation. Its record is a terminal debit. The two sites have separate working neighbours, 23 and 29 at 34, 30 and 26 at 37.
