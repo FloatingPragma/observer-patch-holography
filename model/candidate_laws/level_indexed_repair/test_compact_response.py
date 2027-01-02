@@ -126,6 +126,10 @@ def test_transfer_gravity_clocks():
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
 
+def test_local_prefix_clock():
+    run_path(str(LAW / "openRSI/thermal/shells/next_gap.py"))["check"]()
+
+
 def test_local_gravity_comparisons():
     for name in (
         "reserve.py",
