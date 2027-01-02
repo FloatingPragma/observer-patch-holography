@@ -29,6 +29,8 @@ Use a single preparation for each claimed chain. In particular,
 
 ## OW-19 excess gravity
 
+[One independent exterior payment](../cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/environment/README.md) adds source-dependent information on all four openings. Across 2,560 native trials, each opening admits an equal-funding comparison with a negative middle entropy change and nonnegative neighbours. If that alone measures corrected area, the inferred joint motion and lensing strength changes in opposite directions in the two bands for every positive conversion. A compact common exterior change would give equal means. The geometry and the payment’s own possible gravitational effect remain open.
+
 [One return at 6](../cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/README.md) measures the change in classical interior entropy at opening 1524 by counting hits across preparations. The same detector fails on the other three openings. A retrospective calibration of observer 1’s first 25 incoming slots separates the completion counts at three boundaries on all 64 settings.
 
 [Three larger groups](../cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/EXTERIOR.md) distinguish all 256 preparations on the wider archive. Their common classical entropy response alone cannot yield equal nonzero exterior strengths for the joint motion and lensing test with a fixed entropy per area. The proof gives the additional conditional entropy comparison required. Contact depth supplies no measured radius. These runs do not establish the galactic source, its normalization or its profile.

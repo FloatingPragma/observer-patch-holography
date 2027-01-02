@@ -175,3 +175,11 @@ def test_overlap_and_arrival_panels():
     )
     for name in ("read.py", "local.py", "exterior.py"):
         run_path(str(base / name))["check"]()
+
+
+def test_independent_exterior_payment():
+    base = Path(__file__).parent / (
+        "experiments/cut_variance/nested_sources/annular_balance/"
+        "regional_algebra/stock/reference/sector/free_arrival/overlap/environment"
+    )
+    run_path(str(base / "read.py"))["check"]()
