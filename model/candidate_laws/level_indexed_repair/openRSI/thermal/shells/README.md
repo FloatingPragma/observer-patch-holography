@@ -1,0 +1,69 @@
+# What can three clocks predict about gravity?
+
+**OW-26 and OW-27 · 2a and 2b · bounded Level 202 opening 1486.** Observers 8 and 23 can recover four purchases. Their reports predicted the receipt totals at other stations in **192 of 192** new comparisons. A static spherical interpretation of those totals gives an independent test for light and free fall. It gives no unique bending angle or mass. Two examples below even predict opposite changes of angle along the same outward trip.
+
+[Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
+
+## What the observers actually measured
+
+Call the amounts admitted on the left and right $X,Y$, with $X+Y=1040$. Of X units move H from 3 to 21. Of Y move K from 10 to 38. Each move takes none or all of its side. Test six mixes, four placements, joint and interrupted service, two initial commands and two priorities. Both worker traversals agree. These are deterministic tests. The [earlier three programs](../pulses/README.md) informed the choice of clocks.
+
+Each observer counts its own receipts between the supplied cuts. Put $z=(X-Y)/1040$. In the table the middle row is the earlier balanced comparison. The other rows are new.
+
+| z | X | Receipts at 19 | At 40 | At 38 with H = K = 0 | Sum at 38 and 10 |
+|---|---:|---:|---:|---:|---:|
+| −4/5 | 104 | 108 | 204 | 270 | 696 |
+| 0 | 520 | 156 | 156 | 234 | 728 |
+| 4/5 | 936 | 204 | 108 | 198 | 760 |
+
+In **every** placement the two end readings are $156\pm60z$ and the last sum is $728+40z$. At 38 alone the reading is $234-45z+(3H+K)/8$. At the last mix, moving only X changes 38 from 198 to 549 without funding 38. Its partner 10 loses exactly 351 receipts. This is why the sum matters.
+
+**How 8 and 23 make the prediction.** Every worker regains its initial balance and door. Write A and B for one third of the respective counts at 8 and 23. One complete turn pays each contact once. By [counting the payments](../PROFILE.md), $X=6A-8B/3$ and $Y=6B-8A/3$. To see this, 19 supplies $A/3$ of the $3A$ receipts at 8. The two left donors therefore pay $8A/3$ to 8, giving $8A$ issues in total. Their inputs are $2A$ from 8 and $8B/3$ from the opposite pair. Subtraction gives X, and reflection gives Y.
+
+Set $C=(9A+3B)/8$ and $D=(3A+9B)/8$. Subtract C and D from three times the counts from 21 to 8 and 38 to 23 respectively, giving U and V. The two issuer balances give $H=U-V/3$ and $K=V-U/3$. The reader compares the four predictions with the donors' own issues minus receipts. The dependent counts follow by the same balance. The inputs to this calculation include neither the 19 and 40 clocks nor a fit to a force. No second detector independent of the same payments is claimed.
+
+## A test of the clocks
+
+Suppose these composite and individual readings describe stationary observers in the [same spherical vacuum band](../../../experiments/tidal_shape/WEAK.md), at fixed areal radii $r_i$ with one common $\lambda=\Lambda/3$. Use light-speed units. Let $N_i(z)$ be a receipt count or the stated pair sum. Try a mean duration per full exposure $k_i N_i(z)^p$ with fixed positive station gains and one exponent $p>0$. The comparison assumes repeatable exposures with negligible boundary errors in the mean. It concerns whole exposures of fixed size. Taking a power of the cumulative book through successive exposures would generally violate additivity.
+
+The static description requires, at each setting,
+
+$$
+ k_i^2 N_i(z)^{2p}=D(z)^2 F_i(z)^2,\qquad
+ F_i^2=1-2M(z)/r_i-\lambda r_i^2>0 .
+$$
+
+D is a free common normalization of that exposure in the comparison. No observer reads D. The columns of squared durations lie in the span of two vectors with entries $1-\lambda r_i^2$ and $1/r_i$. Unknown gains, arbitrary masses and changes of common units preserve the rank bound of two.
+
+**Only $p=1/2$ survives in this family** at 19, 40 and the 38/10 sum. Their normalized counts have distinct slopes $a_i=5/13,-5/13,5/91$ in $1+a_i z$. Put $q=2p$. Divide each column by the first normalized count raised to q. The resulting three rows are $1,t^q,(a+bt)^q$ where t is the ratio of the second normalized count to the first and $ab\ne0$. For $q\ne1$ the slope of the third against the second is $b(b+a/t)^{q-1}$, strictly monotone. Three distinct t values give rank three. At $q=1$ the rank is two. This argument also excludes any fixed additive pricing of contacts with three distinct normalized affine responses. It leaves other clock functions open.
+
+**Control.** Substitute 38 alone. For any positive power, moving X at fixed mix changes only the third reading. A second mix gives a different end ratio, hence rank three. For a numerical check, if a nonsingular three by three table L admits relative changes of size e per entry making it singular, then $1\le e\|\,|L^{-1}|\,|L|\,\|_\infty$ by applying the inverse to a null vector. The reader gives lower bounds of $432/128725$ for the squared raw table at the three displayed mixes, and $624/4391$ for the 38-only table at $p=1/2$ using both extreme mixes and the last X transfer. These refer to errors in the table entries.
+
+## What to test with light and a released probe
+
+These predictions require the clock interpretation, radii and band above. They were deduced after the count test. They can be checked without assigning an absolute clock origin.
+
+* **Light.** Send two identified pulses from 40 to 19 on a stationary path with repeatable delays. Compare their spacing at 19 to that at 40. The ratio $F_{19}/F_{40}$ must grow by **17/9** from $z=-4/5$ to $4/5$. For a direct nonradial ray compare the sines of the two local angles from the radial direction. The [angular relation](../../../experiments/tidal_shape/ONE_RAY.md) gives $s_{19}/s_{40}=(F_{19}/F_{40})r_{40}/r_{19}$. This ratio must grow by the same factor. Constant gains and radii cancel.
+* **Free fall.** Release from rest at a fixed station. Compare the signed inward areal acceleration $g_i=-d^2r/d\tau^2=M/r_i^2-\lambda r_i$ on the probe's own proper clock. Take the two successive changes from the first row to the middle row and from the middle to the last. The signs must agree. The larger absolute change must exceed the smaller by **more than 17/9**. A constant price per grant, even with different fixed prices for the two donors and an arbitrary baseline mass, fails this test for fixed placement.
+
+**Why the inequality follows.** The two independent rows force both $D^2$ and $D^2M$ to be affine in z. Thus
+
+$$
+ D^2=D(0)^2(1+B_*z),\qquad
+ M=M(0)+\frac{Lz}{1+B_*z},\qquad
+ a_i=B_*-\frac{2L}{r_i F_i(0)^2}.
+$$
+
+Distinct slopes imply $L\ne0$. The last equation forces $B_*$ and L to have the same sign, with $5/13<|B_*|<5/4$ by positivity at the endpoints. The mass is strictly concave in z. The ratio of changes is $(1+4|B_*|/5)/(1-4|B_*|/5)>17/9$. The same bound holds at every station. Moreover increasing mass reduces both end factors F. To change their ratio by 17/9 one of them must fall by a factor greater than 17/9 when going from the smaller to the larger mass. If $\lambda\ge0$ at least one $F_i^2$ then falls below $81/289$. **A uniformly weak field cannot account for the entire scan on this calibration.**
+
+## Two accounts of the same clocks
+
+To exhibit the ambiguity use $\lambda=0$ only as a control. Put $u=z+2$ and divide the four counts at 19, 40, the 38/10 pair and the 21/3 pair by 36, 276, 648 and 808 respectively. This fixes the same gains in both examples. The squared durations now read $1+b_i u$ with $b_i$ equal to $5/3,-5/23,5/81,-5/101$. For either $c=2$ or $3$ choose a common length unit and set
+
+$$
+ D^2=1+cu,\qquad M=u/(1+cu),\qquad r_i=2/(c-b_i).
+$$
+
+Both descriptions give the measured counts at all nine mixes. At the balanced mix an outward ray leaving shell 40 with sine $1/5$ can reach shell 19 in each example. Along that ray $F\le1$ and $F_{40}>1/5$, so there is no turn before the outer shell. The predicted squared sine ratios are $12167/70227$ and $48668/36963$, on opposite sides of one. The two predictions for $r_{19}g_{19}$ are $1/15$ and $4/21$. One measured angle comparison could distinguish these examples. Neither choice is forced.
+
+Run `python3 -IBS headline.py` to replay [the archive](records.json.gz) using standard Python. Run `python -B acquire.py` in the repository environment for the [native check](acquire.py). The signed books establish the count comparisons. They supply no common proper duration for 38 and 10, freely travelling optical ray, areal survey, measured source mass or release. General relativity enters here as a proposed description of records.

@@ -1,5 +1,9 @@
 # Measuring fall, clock rates and pulse directions
 
+[Three clocks across 192 comparisons](../openRSI/thermal/shells/README.md) test a common static spherical description. The calibration using a pair of observers passes the count test. It predicts a factor of 17/9 between two pulse ratios and between two angular comparisons, with a larger contrast in successive release changes. Two examples agree on the clocks and predict opposite changes in the angle along the ray. A free optical measurement could distinguish them.
+
+[One update from 40](../openRSI/thermal/pulses/REVERSAL.md) distinguishes orders invisible in the payment books alone. [Two signed entries at 10](../openRSI/thermal/REAL_COST.md) identify a clock event without grant labels and give a conditional cost using only real pair differences. [Five successive contributions](../openRSI/thermal/pulses/COVARIANCE.md) have additive variance with no extra interventions. The sixth fails.
+
 [One receiver](../openRSI/thermal/pulses/METER.md) bounds two donors’ combined purchases to within 164/9 units between clearances. Both work meters agree exactly on complete turns. A clock comparison that passes on every direct contact fails on longer paths in 20 of 24 programs.
 
 [Observers 21 and 38](../openRSI/thermal/pulses/README.md) receive the predicted dominant frequencies on every short repeating program. Grouping the same purchases preserves the counts but changes 18 of 24 peaks. In every unequal program one gap on each receipt clock contains two gaps of the other. Even allowing variable delivery delays, neither a fixed conversion between the two counts nor the strongest frequency suffices to calibrate elapsed time.

@@ -84,3 +84,13 @@ def test_transfer_clocks_and_directions():
         "whole_pair.py",
     ):
         run_path(str(LAW / "openRSI/thermal" / name))["check"]()
+
+
+def test_relative_source_clocks():
+    for name in (
+        "real_cost.py",
+        "pulses/covariance.py",
+        "pulses/reversal.py",
+        "shells/headline.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal" / name))["check"]()

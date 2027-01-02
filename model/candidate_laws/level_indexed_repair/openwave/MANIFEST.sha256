@@ -3968,7 +3968,7 @@ b74c083dc3a5baffe91c130d8b7c6d09b4c994e56b83c65c5263c0ac4e90fc89  ../experiments
 35e489f104d834cb99d6fde094c94a600a015e82106d1d91139e056f1f9c5134  ../openRSI/thermal/rate_transfer.py
 4dc8b7358987ade11f71b8ea7ee9d80aa84b5dbe5ac743add1a0787f458ea358  ../openRSI/thermal/acquire_split_rates.py
 a66c0690eddd0a380a69e12bb584e84ea52a4d0c38715bee3eb79c39e58c0eda  ../openRSI/thermal/split_rates.json.gz
-226a57d11bf5d478065c9298032cfa3a204144a1d196dd3499e2b8dd4de2127f  ../test_compact_response.py
+c2f02a51ab4604ed9f09939a4dbe6629834eda315b67d090d108216baae37d8d  ../test_compact_response.py
 5770596cc53c92fb048cc5594d7d2cac611a1bd0d4e62f65fd2d8a4dc8ab029e  free_persistence/batches/README.md
 f2912b4fa3d9b58fdcc0b5cb7fc7610f12cc06ac9bebaa5e41740443a7be8fb7  free_persistence/batches/PLAN.md
 76d91f2eb02d58f7e64454f6cedca02ef52b5d33f61713e7f4391bfb517d76b2  free_persistence/batches/read.py
@@ -4028,3 +4028,17 @@ fc09e41a4ca771d2fb823cffc46fc585127ad9e0cb20c2a9d817505412aae5fb  ../openRSI/the
 d8e46d63d7e180c2c35cf8921dd5d4e57a01a81041826573d11da36bf37411d7  ../openRSI/thermal/two_signals/PLAN.md
 7ef3d803512115a95312f155a79935ac34a69931e0fadae57ddddd4ce2e16552  ../openRSI/thermal/two_signals/PREREG.json
 d41ebd9ad207f72eb705b3cbc0375a3f06edee329e7ae4af62169fd9ac79dd15  ../openRSI/thermal/two_signals/README.md
+74fad521a0a96aeb674a7ac9737af9143a70969a901cce145cbe10b470e498dc  ../openRSI/thermal/REAL_COST.md
+8c3734da312f0cb8e43dac0e969817982a838af8e30fff2d3d1d207d7bf51454  ../openRSI/thermal/real_cost.py
+db336ec30be21c8421832bb866909db5684a0fadf79bf020ff27ab5174459d03  ../openRSI/thermal/pulses/COVARIANCE.md
+f23bac971708bdcade5473dd6898e342146fad4abb55ac6b0f1c36f6fde8c57d  ../openRSI/thermal/pulses/covariance.py
+ebac81a01559f20f848dbe15a82f38ba847a4d31a5370b400e906e2964543e3f  ../openRSI/thermal/pulses/REVERSAL.md
+7369bf1b082043a70533b7014bb3605bfeb3c59ff3839841f962af5bc7e50808  ../openRSI/thermal/pulses/reversal.py
+21fe4ae6fb286ceca6a1fb86c15745096f950f8eaa3e8ad0cab79a85f6d341b7  ../openRSI/thermal/pulses/acquire_reversal.py
+a86faf9fc40cda4ba92974ca9f967e0e2d26ac619e51883e9f52f54907b6ab8c  ../openRSI/thermal/pulses/reversal.json.gz
+6feb5f2d2810222db97da2503fcf331dedb28ae7e8d4f09e2c2e0ba5611a12d3  ../openRSI/thermal/shells/PLAN.md
+703e50697495e36414b9cff0cf4d0a0560a0ec180dff0efd7287ea17e005013a  ../openRSI/thermal/shells/PREREG.json
+8b7d48479d37224c6d5ce9ab828a587c8afe19de643f98d46848467a0ba6c38a  ../openRSI/thermal/shells/acquire.py
+9790fc9a25927365c1ef75135226a5f1605eb82aade47faf5005f6a372f96667  ../openRSI/thermal/shells/records.json.gz
+ac8a3eda29c17866d844e1c47e9f5dc682216fcaa398a46e4064f9c6a073681c  ../openRSI/thermal/shells/headline.py
+25334ffd4d75a1f87445ad32b26c66e70cddda923446d44f7a29423f8fb386bf  ../openRSI/thermal/shells/README.md
