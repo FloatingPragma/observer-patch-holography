@@ -14,14 +14,16 @@ DIGEST = "d3c35f80f8013376a4f4a38ada4fc356f36f0ce5637e9e55a2ef74a18e24001d"
 TOTALS = [(23, 18), (41, 26), (52, 39), (60, 56), (77, 65)]
 
 
-def replay(key, opening, cases):
+def replay(key, opening, cases, batches=None, totals=TOTALS):
     plan = run_path(str(HERE / "acquire.py"))
-    assert [tuple(g) for g, _, _ in cases] == plan["PATHS"]
+    if batches is None:
+        batches = plan["PATHS"]
+    assert [tuple(g) for g, _, _ in cases] == batches
     r = A["W"]["Replay"](opening, key[0], 21, 0, 38, 0)
-    for (grants, words, marks), counts in zip(cases, TOTALS, strict=True):
+    for (grants, words, marks), counts in zip(cases, totals, strict=True):
         before = [len(w) for w in r.words.values()]
         lo = list(map(len, r.raw))
-        for peer, amount in zip(plan["WORKERS"][:5], grants, strict=True):
+        for peer, amount in zip(plan["WORKERS"][:len(grants)], grants, strict=True):
             r.stock[peer] += amount
         r.finish()
         assert tuple(map(len, r.raw)) == counts

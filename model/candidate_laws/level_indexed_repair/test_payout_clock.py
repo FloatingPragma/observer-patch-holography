@@ -73,3 +73,11 @@ def test_two_prices_and_three_station_assignments():
 def test_relay_at_four_comparable_paths():
     paths = run_path(str(HERE / "paths.py"))
     assert paths["check"]() == [5, 2, 5, 2]
+
+
+def test_reversed_intervals_on_identical_endpoint_books():
+    cross = run_path(str(HERE / "cross.py"))
+    assert cross["check"]() == [
+        (Q(10, 31), Q(8, 21)),
+        (Q(23, 61), Q(10, 31)),
+    ]

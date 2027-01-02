@@ -25,11 +25,13 @@ RATES = [(0, 0, 0, 0, left, 0, right, 0) for n in (1950, 3900)
 SHORT = [(0, 0, 0, 0, 9, 0, 0, 0), (0, 0, 4, 0, 14, 0, 0, 0)]
 PATHS = [(30, 24, 39, 0, 20), (16, 13, 5, 15, 19), (4, 16, 41, 23, 1),
          (0, 40, 40, 0, 0), (17, 12, 11, 4, 20)]
+CROSS = [(0, 1, 6, 5), (0, 0, 3, 11), (0, 2, 10, 0),
+         (7, 3, 0, 2), (0, 1, 12, 1), (0, 0, 0, 12)]
 PANELS = {"purchases": BATCHES, "twins": TWINS, "single": SINGLE, "rates": RATES,
-          "short": SHORT, "paths": PATHS}
+          "short": SHORT, "paths": PATHS, "cross": CROSS}
 
 
-def capture(batches, successive=False):
+def capture(batches, sequence_length=1):
     peers = WORKERS[:len(batches[0])]
     for path, digest in SOURCE["PLAN"]["sha256"].items():
         assert sha256((SOURCE["LAW"] / path).read_bytes()).hexdigest() == digest
@@ -62,9 +64,13 @@ def capture(batches, successive=False):
         lo = [int(bank.credit[u]) for u in ends]
         start = [lo, bank.known[homes, ::-1].tolist(), bank.hand[homes].tolist(),
                  int(bank.progress[0]) % 2, [u % 2 for u in homes]]
-        offset = cuts(bank)
+        parent = bank
         records = [key, start]
-        for grants in batches:
+        for number, grants in enumerate(batches):
+            if number % sequence_length == 0:
+                bank = parent
+            offset = cuts(bank)
+            lo = [int(bank.credit[u]) for u in ends]
             batch = {int(idx[u]): n for u, n in zip(peers, grants, strict=True)}
             trial = reserve(bank, batch)
             advance_reserved(trial, batch, reverse=reverse)
@@ -72,10 +78,7 @@ def capture(batches, successive=False):
             marks = [trial.front[1 - i, lo[i]:int(trial.credit[u])].tolist()
                      for i, u in enumerate(ends)]
             records.append([grants, read(trial, offset), marks])
-            if successive:
-                bank = trial
-                offset = cuts(bank)
-                lo = [int(bank.credit[u]) for u in ends]
+            bank = trial
         if reverse:
             assert results[key] == records
         else:
@@ -93,13 +96,14 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = ArgumentParser(description=__doc__)
     panels = parser.add_mutually_exclusive_group()
-    for name in ("twins", "single", "rates", "short", "paths"):
+    for name in ("twins", "single", "rates", "short", "paths", "cross"):
         panels.add_argument("--" + name, action="store_const", const=name, dest="panel")
     parser.set_defaults(panel="purchases")
     parser.add_argument("--record", action="store_true")
     args = parser.parse_args()
     target = HERE / (args.panel + ".json.gz")
-    raw = json.dumps(capture(PANELS[args.panel], args.panel == 'paths'), separators=(",", ":")).encode()
+    length = {"paths": len(PATHS), "cross": 3}.get(args.panel, 1)
+    raw = json.dumps(capture(PANELS[args.panel], length), separators=(",", ":")).encode()
     if args.record:
         with target.open("xb") as f:
             f.write(compress(raw, mtime=0))

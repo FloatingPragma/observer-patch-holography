@@ -16,6 +16,15 @@ law remains open.
 [Clock bounds](CONVERSION.md) · [Detector proof](SPECTRUM.md) ·
 [Four identical books](TWINS.md) · [Finite memory](MEMORY.md) · [Two endpoint clocks](RATES.md)
 
+## Which comparison needs more than the endpoint books?
+
+The [two-sender test](CROSS.md) uses just 38 units per preparation.
+The two receivers keep identical signed books and marks, yet the
+order between the senders reverses three times. This forces the
+opposite ranking of two interval fractions under stationary
+conversion. A local calculation with two extra bits per interior
+transfer recovers those orders. The tag is a proposed supplement.
+
 ## 2b · What the two observers agree on
 
 Use command one, zero shift and route, thresholds 113 and 118, after the
@@ -145,6 +154,7 @@ python -IBS twins.py
 python -IBS memory.py
 python -IBS rates.py
 python -IBS paths.py
+python -IBS cross.py
 ```
 
 [Acquisition](acquire.py) uses the [same service and opening](../../openRSI/thermal/shells/EXTRA_TEN.md)
