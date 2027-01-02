@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can 19 use recent reports as a clock (OW-26 and OW-27)?** At six marks on 1486 a [candidate counter](../openRSI/phase_marks/FIVE.md) passes the fifth date but misses the sixth on 176 trials. For ordered plane profiles with a strict excess, a reader using only the latest reports needs a window of at least 60 across the matched trials. [Six flights](../openRSI/phase_marks/FLIGHTS.md) would predict a seventh with a calibrated pilot and free probes. Neither proper dates nor these flights were measured.
+
 **Does keeping both payers help (OW-03)?** On the eighteenth grant, [P’s 48 pairs](../openRSI/five_states/RECORDS.md) have probability at most $1/4096$ under any autonomous, homogeneous classical source with six states. An eight-step cycle works. These clocks have no external input after preparation.
 
 **Who reaches 52 first (OW-26 and OW-27)?** The [earlier grant](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/race/reserve_clock/README.md) puts 33 before 35 on all nine settings. With equal flight times and matching prompt responses, the two trigger delays differ by at least one flight. Allowing 35 extra handling reopens the inference.
