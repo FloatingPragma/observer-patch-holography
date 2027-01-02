@@ -23,6 +23,9 @@ sphere, observers 5357 and 5521 cannot date even their own receipts
 by stationary comparison from all the books within two contacts.
 A report from 5530 distinguishes two orders of twelve receipts
 when the completed books match. Used early it can be wrong.
+With [one source label](LABELS.md), 5357 can predict the fourth
+order on all 107 continuing trials from its first receipt. Neither
+fourth arrives in 48 others.
 
 ## Which comparison needs more than the endpoint books?
 

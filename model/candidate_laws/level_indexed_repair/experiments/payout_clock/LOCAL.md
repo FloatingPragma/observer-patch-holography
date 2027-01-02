@@ -23,7 +23,7 @@ order without a date for the grant or a duration per payment.
 
 On the complete Level 4 sphere compare A at 5357 and B at 5521.
 Give the unit to 5181 on X and 5541 on Y. Number the payments
-starting at one. Read down each column on its own copy.
+starting at one. Read each row on its own copy.
 
 | Copy | A receives on payments | B receives on payments |
 |---|---|---|
@@ -168,6 +168,9 @@ fourth pair, with the opposite order at the third. This uses
 a comparison of the earlier paths. It is not a forecast of the
 existence of a fourth pair or an independent validation of a new
 rule.
+
+A [follow-up with a native label](LABELS.md) brings the earlier
+distinction to A on its very first receipt.
 
 Run `python -IBS local.py` here. With the native service repeat
 `python -IB acquire_local.py`. The decompressed SHA-256 is

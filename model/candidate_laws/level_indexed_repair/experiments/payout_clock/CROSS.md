@@ -54,6 +54,8 @@ r_S=\frac{S_4-S_2}{S_6-S_2}.
 
 Assume positive affine conversions into common units over these
 three stops, separately for each preparation, respecting the paths.
+The stops lie in three purchases. The conversion must hold through
+both intervening clearances. Independent resets remove the constraint.
 In A the first interval on W lies strictly inside the first on U.
 The second on U lies strictly inside the second on W. Therefore
 $r_W<r_U$ in A and, by reversal, $r_W>r_U$ in B. Each fraction is

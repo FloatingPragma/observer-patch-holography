@@ -86,3 +86,10 @@ def test_reversed_intervals_on_identical_endpoint_books():
 def test_complete_local_books_on_one_pulse():
     local = run_path(str(HERE / "local.py"))
     assert local["check"]() == [(40, 208), (16, 94), (4, 22)]
+
+
+def test_native_label_at_the_first_receipt():
+    labels = run_path(str(HERE / "labels.py"))
+    assert labels["check"]() == {
+        (True, True): 51, (True, False): 13, (False, True): 56, (False, False): 35,
+    }
