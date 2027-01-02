@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can a clock be read from the contacts alone?** [The exact ambiguity](thermal/ANYTIME.md#the-exact-ambiguity-over-any-number-of-turns) lets one funding program mark issue 6 alone on arbitrarily long repeated contact records and another mark none. For a separately certified sharp thermal clock (PC-008733), [the energy minimum](thermal/HEAT.md) predicts a half-step reading and [purity bounds](thermal/ENTROPY.md) can force a larger dimension.
+
 **How hard is a real thermal record (PC-008733)?** On n equally spaced dates, n at least three, [the worst case](thermal/REAL.md) needs exactly ⌊n/2⌋ + 2 levels. The [zero-correlation test](thermal/VISIBILITY.md) at 177 dates needs 20 levels, rising to 178 with the stated temperature and range information. [At 10](thermal/PAYMENTS.md) seven levels reproduce a scalar correlation for which a binary projector needs 20.
 
 **What survives fresh control on every receipt?** [Eight parity changes at 10](phase_marks/RESETS.md) still constrain a release at 19 under short passive intervals and the same optical tests. Unrestricted hidden switching can remove the mean-energy bound.

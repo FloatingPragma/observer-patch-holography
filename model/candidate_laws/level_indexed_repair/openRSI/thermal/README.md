@@ -18,6 +18,12 @@ Use the **unsymmetrized** correlation. A real target requires the imaginary quad
 | What if a signal range is also certified? | [For any fixed positive variance fraction below one](VISIBILITY.md#a-lower-bound-with-visibility) the same zero test costs asymptotically $(2\pi\beta\hbar/T)n/\log n$. At $2\pi\beta\hbar/T=900$ and fraction at least one half, 177 dates require exactly 178. |
 | Which comparison can an observer on the repair law actually make? | [At 10](PAYMENTS.md), one reading in 20 commands agrees with a seven-level scalar thermal model. A genuine binary projector reproducing its mean and correlations needs 20 levels. On 10's own issue count the corresponding minima are 10 and 39. |
 
+## Which clock did the observers measure?
+
+* [Single release and repeated funding](BURSTS.md) separate two predictions from 23 to 8 on their own receipts. [The minimum number of interventions](ANYTIME.md) still leaves exactly 11k−1 independent grant bits on 39k issues at 10 on preparation 0.
+* [One sharp hit](HEAT.md) gives a sharp energy cost for a projective measurement and an off-grid prediction at the minimum. [Independent entropy or purity](ENTROPY.md) can raise the necessary dimension. Both tests need the stated thermal calibration.
+* [Two donors at 19](GRANTS.md) give a count variance different from that of independent starts. [An unobserved grant program](ANYTIME.md#a-control-for-inferring-a-variance) can also supply a linear variance while holding all eight ordered contact words fixed.
+
 ## A positive-frequency test on arbitrary dates
 
 Let $K_{jk}=C(t_j-t_k)$ at n dates. In an energy basis the probability mass at angular frequency $\omega$ sums $\rho_i|A_{il}|^2$ over $E_l-E_i=\hbar\omega$. Write $v_\omega=(e^{-i\omega t_j})_j$. Then $K=\sum_\omega p_\omega v_\omega v_\omega^*$ and $p_{-\omega}=e^{-\beta\hbar\omega}p_\omega$ for $\omega>0$. Form the auxiliary matrix
@@ -59,6 +65,13 @@ python3 -IBS real.py
 python3 -IBS visibility.py
 python3 -IBS books.py
 python3 -IBS sharp.py
+python3 -IBS bursts.py
+python3 -IBS anytime.py
+python3 -IBS heat.py
+python3 -IBS entropy.py
+python3 -IBS grants.py
 ~~~
+
+Use **python3 -IB gather.py** in the reference environment for the [single releases and funding controls](gather.py). [Two-donor acquisition](GRANTS.md#reproduce) has its own replay.
 
 The [native acquisition](acquire.py) runs with the reference environment using `python3 -IB acquire.py`. It checks both original preparations, both priority orders and both loop orders against the archive. The [reading protocol](PAYMENTS.md) distinguishes externally scheduled commands from readings on the local issue clock. These comparisons do not assume a thermal origin of either sequence or a physical temperature for the repair law.
