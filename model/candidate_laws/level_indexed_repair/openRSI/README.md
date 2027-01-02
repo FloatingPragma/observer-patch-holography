@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can a local sector test determine fringe contrast (PC-015017)?** At 6118 [two stops at the same credit](thermal/shells/FIVE_RINGS.md) separate candidate clocks. [A private change at 6369](thermal/shells/SECOND_DIAL.md) changes 13 answers on identical prior local records. Inferring two zero contrasts requires that the clock alone answer the prepared instrument at the echo dates. The fringe measurement remains open.
+
 **Can a second transition protect the clock comparison (PC-015017)?** With [four simultaneous probes](thermal/shells/TRACE_CLOCK.md) the phase survives arbitrary common mixing of two excited levels with a fixed trace. Three binary detections can give identical results for opposite phases. An uncontrolled scalar shift still imitates a gravitational delay.
 
 **Which new reading could decide between clocks?** At 4720 a [single paid answer on 3508](thermal/shells/PRICE_LIMIT.md) separates two predictions for the last share of credits 330–335 on 4947. The answer and the chains are recorded. The duration fraction needs a separate probe. [Adding observer 4097](thermal/shells/EQUAL_STOPS.md) fixes the common scale up to units in one clock family and gives three equal waits with three sector readings at 5170.
