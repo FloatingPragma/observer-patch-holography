@@ -94,6 +94,8 @@
 
 **What would 38 have to record for a static line (OW-27 calibration)?** With the [serial intake model](../openRSI/relay_work/SERIAL.md), arrival for entry 10 must precede issue 9 by more than three fine units. Giving collector payments a separate transmitter defeats the bound.
 
+**Which angle does 33 predict at D (OW-26 and OW-27 calibration)?** [An entropy bound at fixed volume](../openRSI/community/forks/comparison/DIRECT.md) forces an acute angle between 96 and 0. The squared work distance agrees exactly. The ruler, boundary and bound still need a physical test.
+
 **What would falsify the range calibration at 33 (OW-26 and OW-27 calibration)?** Under the work lengths at common speed, [96 must spend over 5.0859%](../openRSI/community/forks/comparison/NESTED.md) of the indicated C echoes handling the payment. [An angle at 33](../openRSI/community/forks/comparison/HULL.md) would decide between two opposite surface changes under the stated geometric assumptions. [Local schedules](../openRSI/community/forks/comparison/CALLS.md) show why the physical restrictions on entropy variations still matter.
 
 **How much does the work surface constrain entropy (OW-26 and OW-27 calibration)?** [Twenty purchases](../openRSI/community/forks/comparison/ADVANCE.md) test the neighbour reports at 33. Four settings at the same work volume distinguish two proposed area measures and isolate the relative report weights against a bias fixed across settings. The leaf advances are controlled inputs. A physical area measurement and the coupling to motion remain open.

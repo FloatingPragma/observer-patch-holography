@@ -264,6 +264,8 @@ def main():
     run("community/forks/comparison/calls.py")
     run("community/forks/comparison/nested.py")
     run("community/forks/comparison/hull.py")
+    run("community/forks/comparison/direct.py")
+    run("community/forks/comparison/sixth.py")
     run("community/forks/price.py")
     run("community/forks/source_price.py")
     run("community/forks/mixtures.py")

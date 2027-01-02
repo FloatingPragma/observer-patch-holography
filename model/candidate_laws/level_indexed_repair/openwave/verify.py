@@ -240,6 +240,8 @@ def run():
         "../openRSI/community/forks/comparison/clock.py",
         "../openRSI/community/forks/comparison/masks.py",
         "../openRSI/community/forks/comparison/advance.py",
+        "../openRSI/community/forks/comparison/sixth.py",
+        "../openRSI/community/forks/comparison/direct.py",
         "../openRSI/community/forks/comparison/calls.py",
         "../openRSI/community/forks/comparison/nested.py",
         "../openRSI/community/forks/comparison/hull.py",

@@ -9,6 +9,8 @@
 
 [Local funding at 33](CALLS.md) gives four matching comparisons with equal counts. It also gives a two-sided change of entropy at fixed work and fixed triple frequency. [A timing bound](NESTED.md) and [a missing angle](HULL.md) test whether the work lengths can serve as physical ranges.
 
+[One entropy comparison](DIRECT.md) forces an acute angle at 33 between 96 and 0 at D2 if the fixed-volume entropy and surface bound is attained at A2 and applies to D2. [Two pooling tests](SIXTH.md) predict the same choice of angle on the mask surveys. The held work comparisons agree. The physical ruler and boundary remain open.
+
 [Law](../../../../SPEC.md) · [Original purchases](../PRICE.md) · [Signed books](../price.gz) · [Three new placements](acquire.py) · [Exact reader](read.py)
 
 ## What a comparison means
@@ -69,6 +71,6 @@ These are exact consequences on a work chart and specified information sets. The
 
 ## Verification
 
-From this directory run `python3 -IBS read.py`, `python3 -IBS clock.py` and `python3 -IBS masks.py`. In the reference environment `python3 -IB acquire.py` repeats the three relocated releases and the purchases. `python3 -IB masks.py --acquire` repeats the separate purchases at 33. The original archives and their acquisitions remain in the parent directory.
+From this directory run `python3 -IBS read.py`, `python3 -IBS clock.py` and `python3 -IBS masks.py`. Run `python3 -IBS direct.py` and `python3 -IBS sixth.py` for the angle comparisons. In the reference environment `python3 -IB acquire.py` repeats the three relocated releases and the purchases. `python3 -IB masks.py --acquire` repeats the separate purchases at 33. The original archives and their acquisitions remain in the parent directory.
 
 In each relocated test the [listed purchases](acquire.py) use separate copies of the settled release, in order 129, 64, 134, 96, then the inlet if different. As in [PRICE](../PRICE.md#equal-volume-with-a-live-feeder), every feeder return adds to the measured inlet funding. The additional turns at each worker restore every hand. One unit less at 129 in the first purchase breaks closure. The signed responses, including all sixteen panel entries, agree under relocation within each core. The full-tree work convention in the survey of 33 is specified separately.
