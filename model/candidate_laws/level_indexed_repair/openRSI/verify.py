@@ -553,6 +553,8 @@ def main():
     run("community/four.py")
     run("community/matching.py")
     run("community/parity.py")
+    run("community/common_command.py")
+    run("community/universal_pair.py")
     run("community/positive.py")
     run("community/rare.py")
     run("community/rare_limit.py")
