@@ -46,6 +46,7 @@ def run():
         "../openRSI/phase_marks/coherent.py",
         "../openRSI/clock/returns/collapse.py",
         "../openRSI/clock/returns/tail_meter.py",
+        "../openRSI/clock/returns/radar.py",
         "../openRSI/clock/burst/read.py",
         "../openRSI/clock/threshold/read.py",
         "../openRSI/clock/threshold/bounds.py",

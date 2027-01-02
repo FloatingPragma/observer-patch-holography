@@ -59,3 +59,7 @@ def test_two_way_registration():
 
 def test_coherent_arrivals_at_10():
     run_path(str(HERE / "coherent.py"))["check"]()
+
+
+def test_two_free_echoes_after_the_pulse():
+    run_path(str(HERE.parent / "clock/returns/radar.py"))["check"]()
