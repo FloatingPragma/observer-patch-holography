@@ -27,6 +27,13 @@ def main():
         out = args.export or Path(tmp) / "examples"
         run("cuts/verify.py", *opts, "--export", out)
         run("cuts/audit.py", out)
+    run("complexity_five/two.py")
+    run("complexity_five/tick.py")
+    run("complexity_five/three.py")
+    run("complexity_five/records.py")
+    run("clock/returns/read.py")
+    run("community/injections/full.py")
+    run("community/injections/spare.py")
     run("first_tick/check.py")
     run("first_tick/sharp.py")
     run("clock/burst/read.py")

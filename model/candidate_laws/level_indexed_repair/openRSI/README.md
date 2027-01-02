@@ -8,6 +8,12 @@
 
 **Which return arrives first?** [The six-observer cycle](phase_marks/ORDER.md) has 524,832 complete comparisons, all compatible with stationary and freely separating flat fits. A three-probe prediction uses only local order. With common wavefront labels [two probes](phase_marks/PILOT.md) can distinguish the sign of a plane profile under the stated hypotheses.
 
+**Is one tick easiest at complexity five (PC-005056)?** [Yes, for every smaller memory](complexity_five/README.md). The bounds are 256/3125, 4/27, 1/4 and 1024/3125. A [three-level quantum predictor](complexity_five/PREDICTORS.md) beats the four-state classical ceiling on six answers at P and then favors the wrong seventh answer.
+
+**Can 19 keep slowing?** [Four returns](clock/returns/README.md) fix one interval even with unequal directed flights. On [352 matched comparisons](clock/returns/MATCHED.md) changing the tag preserves both relay books. Indexed delays that transfer between preparations forbid a new extreme of relative delay. A [later comparison at 23](clock/returns/PLANE.md) tests the proposed pulse across the whole apparatus.
+
+**How far below joint detection (PC-91725)?** The [spare-label estimate](community/injections/SPARE.md) and [permutation estimate](community/injections/FULL.md) strengthen the explicit gap for separable detectors. At three labels, full length and overlap one half the gap exceeds 0.000046.
+
 **What can four states do (PC-005056)?** [The sharp ceiling](four_states/sharp/README.md) is 1024/3125 on every binary word that needs at least five states for certainty. A single tick on use five attains it. [Exact interval checks](four_states/sharp/INTERVAL.md) finish the last two words.
 
 **When is one tick easiest (PC-005056)?** The sharp dimension bound holds for [a long gap anywhere](first_tick/SHARP.md) and [all words with at most two changes](first_tick/SWITCH.md#every-binary-record-with-at-most-three-runs). This settles the comparison at complexity d plus one for those families. On all 704 settings [observer 19](first_tick/BOOK.md) records a test at complexity 19.

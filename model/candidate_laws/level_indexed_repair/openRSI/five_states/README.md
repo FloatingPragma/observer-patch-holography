@@ -27,7 +27,7 @@ $$
 q_i=T_{w_i}\cdots T_{w_{n-1}}\mathbf 1,\qquad q_n=\mathbf 1,\qquad
 M_i=\max_z q_i(z).
 $$
-Thus $q_i(z)$ is the probability of the entire suffix $w[i:]$ from $z$, and $M_i\le M_{i+1}$. Suppose $M_0>x=4/11$ for some machine. A strict counterexample persists on an open set, so we may work with positive kernels and a unique maximizing state $h_i$ for each nonempty suffix, called its owner. The [perturbation argument](../four_states/README.md#who-owns-each-suffix) applies unchanged. It suffices to test pure starting states since a mixed starting distribution gives an average.
+Thus $q_i(z)$ is the probability of the entire suffix $w[i:]$ from $z$, and $M_i\le M_{i+1}$. Suppose $M_0>x=4/11$ for some machine. Mix the two matrices with the positive kernel $T_0=T_1=\mathbf 1\mathbf 1^\top/10$ at sufficiently small positive weight. The strict inequality persists by continuity. For each nonempty suffix choose any maximizing state $h_i$ as its owner and keep that choice fixed, breaking ties arbitrarily. It suffices to test pure starting states since a mixed starting distribution gives an average.
 
 Here are the shared facts we use from the [finite reduction](../four_states/README.md#the-finite-list).
 
@@ -172,7 +172,7 @@ The spare $z$ witnesses both pairs. Put $a=q_3(z)>3/11$, $b=q_4(z)$, $c=q_7(z)=P
 
 Put $t=M_4$. If $h_2$ witnesses $(0,3)$, then $q_2(h_2)\le M_4(1-q_3(h_2))<8t/11$ by the mismatch at offset one. The spare witnesses $(1,4)$ and satisfies $q_2\le M_3(1-q_4)<8t/11$. Apply the common linear bound for $(1,4)$ with $r=1$, $c=1/4$, $R=(t-c)/x$. At $h_5$ use the early mismatch, at paired owners a disjoint charge $x$, at $h_2$ or the spare a charge $3/11$ and $8t/11\le c+3R/11$.
 
-Otherwise the spare $z$ witnesses both pairs, and $q_3(z)>x$ because $q_4(z)>3/11$ is disjoint from 3 and 6. Opposite labels give $q_3(z)\le t(1-q_4(z))<8t/11$, hence $t>1/2$. Apply the common linear bound to $(1,4)$ with $r=2$, $c=3/11$, $R=(t-c)/x$. At $h_2$ we may assume $q_3\le3/11$. Otherwise use the next paragraph's proof for 012034 with $s=M_3$ and a spare in addition. Reset $c=m(1-m)$ and $R$ to the displayed maximum in that argument. At the spare $q_4>3/11$ charges the sum and $q_2<8s/11\le c+3R/11$ since $R\ge(s-c)/x$. At $h_5$, $q_3\le1/4$. The paired owners pay $x$, and at $z$ use $8t/11\le c+3R/11$ and $q_4>3/11$.
+Otherwise the spare $z$ witnesses both pairs, and $q_3(z)>x$ because $q_4(z)>3/11$ is disjoint from 3 and 6. Opposite labels give $q_3(z)\le t(1-q_4(z))<8t/11$, hence $t>1/2$. First exclude $q_3(h_2)>3/11$. In that case shift $(0,3)$ by two as in the next paragraph for 012034 with $s=M_3$ and a spare in addition. Reset $c=m(1-m)$ and $R$ to the displayed maximum in that argument. At the spare $q_4>3/11$ charges the sum and $q_2<8s/11\le c+3R/11$ since $R\ge(s-c)/x$. This excludes that case. Now $q_3(h_2)\le3/11$. Resume the shift of $(1,4)$ by two with $c=3/11$ and $R=(t-c)/x$. At $h_5$, $q_3\le1/4$. The paired owners pay $x$, and at $z$ use $8t/11\le c+3R/11$ and $q_4>3/11$.
 
 ### 01001000 with owners 012034
 

@@ -20,6 +20,13 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
+        "../openRSI/complexity_five/two.py",
+        "../openRSI/complexity_five/tick.py",
+        "../openRSI/complexity_five/three.py",
+        "../openRSI/complexity_five/records.py",
+        "../openRSI/clock/returns/read.py",
+        "../openRSI/community/injections/full.py",
+        "../openRSI/community/injections/spare.py",
         "../openRSI/first_tick/check.py",
         "../openRSI/first_tick/sharp.py",
         "../openRSI/clock/burst/read.py",
