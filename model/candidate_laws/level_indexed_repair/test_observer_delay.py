@@ -126,3 +126,18 @@ def test_sponsor_recovery_and_proper_time():
         "transfer/list/click/arms/twins/exchange/pulse_clock"
     )
     run_path(str(pulse / "read.py"))["check"]()
+
+
+def test_price_mode_and_flight_cycles():
+    panel = Path(__file__).parent / (
+        "experiments/collective_current/phase_transport/half_rate/independent_time/flight"
+    )
+    for name in ("read.py", "jobs.py"):
+        run_path(str(panel / name))["check"]()
+
+
+def test_three_echo_prices_and_recoil():
+    work = next(p for p in RACE.parents if p.name == "work_chart")
+    base = work / "turnaround/interval_clocks/carried_source/exterior_balance"
+    for path in ("recoil/nested/read.py", "three_readers/range/read.py"):
+        run_path(str(base / path))["check"]()
