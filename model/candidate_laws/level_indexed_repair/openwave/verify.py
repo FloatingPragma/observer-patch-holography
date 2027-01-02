@@ -22,6 +22,7 @@ def run():
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "clock_crossing/headline.py")], check=True)
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "free_persistence/headline.py"), "--check"], check=True)
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/collision.py")], check=True)
+    subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/restoration.py")], check=True)
     for script in (
         "quiet_doors/read.py",
         "quiet_doors/history.py",

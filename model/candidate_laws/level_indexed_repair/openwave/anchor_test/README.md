@@ -42,6 +42,8 @@ After the first successful job give one grant to each initially empty trap still
 
 Audit equality of each holding, next issue door and next lane with the corresponding blank. With the vacancy condition both controls leave exactly M's door different on the pair, and preserve both singles. On a fresh copy give M one grant. The next issue and its matching receipt separate all three cases as shown. Without the vacancy condition even the singles fail the endpoint audit. In the forward version the blank's next payment reaches 32674328 while each single reaches W. A single later payment need not detect all door differences. No inference of nonadditive stored energy follows when restoration fails.
 
+[Can extra spending repair the discrepancy?](RESTORATION.md) Neither guarded change can restore the blank endpoint and deliver both of W’s receipts under any further nonnegative funding. Keeping only W’s outgoing ticket makes both pass.
+
 ## Reproduction and limits
 
 Run `python3 -IBS collision.py` here and check the proof with `lean +leanprover/lean4:v4.29.1 JobPrice.lean`. The replay needs only the Python standard library and the compressed original input above. It independently reconstructs unmarked issue and receipt directions from the stored openings, checks every ordinary flight, probe and bid through the closing job, and checks the ordinary successful compensation branch. It rejects any transfer outside the enrolled contacts or failure to clear within the bound. The additional payment stops after the first issuing half-service. Altered rules and that final challenge are calculations on the openings. They were absent from the original archive. No native calls or coherent amplitudes enter this reconstruction.

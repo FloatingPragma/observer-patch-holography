@@ -1,0 +1,57 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Free persistence after settlement | Reproduce the single-job response at every launch site on level-indexed repair. Keep Interval Echo pinned pending a separate decision. | Task registration |
+
+ ## STATUS AT A GLANCE (2026-11-25)
+
+@@ -105,3 +106,5 @@
+ the cell. The maintainers' recompute reads one data file of the authors' and runs none
+ of their code; it reproduces the numbers to nine digits and checks the seam law's
+ switch-off exactly. The backlog is empty: the next row is the authors' to create.
++
++2027-01-02. [M10.5](tasks/m10_5_task_details.md) proposed for reproduction on a different repair law. The column pin and scores remain unchanged.
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,35 @@
++# M10.5 · Can the settled observations predict every free release?
++
++Please register a **reproduction** for [row 4](../../../../../MODELS.md#simplest-test-per-criterion), “the particle state persists in free evolution”. This proposal leaves the current Interval Echo pin and score intact. The proposed source for a later decision is [level-indexed repair at f4ef9ef1ab](https://github.com/FloatingPragma/observer-patch-holography/blob/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair/SPEC.md). It changes the update, memory, excitation and detector together. No earlier column result carries over.
++
++## Object and observation
++
++Each observer counts receipts locally. Matches use the sender, door and ordinal. On copies stopped at a transfer, ask each station for a job, then fund one more and repeat. The localized excitation is a single extra job available at one place. Between issue and receipt follow the outstanding ticket. At the absorbing boundary the sender writes its outgoing ticket and there is no receiving observer. Require one continuing response until that event, allowing motion. No identification with an electron, home-return probability, time scale or minimum distance is proposed.
++
++## Why repeat this
++
++[M10.3](../findings/m10_3_maintainer_review.md) used a chosen coupling. [M10.4](../findings/m10_4_maintainer_review.md) used a prepared seam pattern. The new experiment takes every start on a cleared, unmodified opening and retains immediate exits. Its argument must cover arbitrary starting hands. The law retains one unit at every working site. Whether that provision and the excitation definition independently justify the requested reading is a question for review.
++
++The prior [contact study](https://github.com/FloatingPragma/observer-patch-holography/blob/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair/openwave/charge/coverage/signed_exits/arrival/README.md), [probe study](https://github.com/FloatingPragma/observer-patch-holography/blob/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair/openwave/charge/coverage/signed_exits/README.md) and [bounded replay](https://github.com/FloatingPragma/observer-patch-holography/blob/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair/openwave/free_persistence/README.md) are public. The paths, counts and control outcomes below were known during design. The authors knew the stability target. The proposed run checks reproducibility and physical interpretation. It supplies no blind sample or evidence for how commonly this preparation occurs.
++
++## Inputs fixed for reproduction
++
++Use [this exact tree](https://github.com/FloatingPragma/observer-patch-holography/tree/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair), a whole Level 0 sphere, placement 1, seed 5007, four units per working register, ordinary priority, collector home 19. Begin with ordinary settlement and keep all hands and messages. Use a fresh copy per release. Grant one unit to exactly one register, all 38 starts in ascending order. Admit no further grants on the track. Reproduce the complete and interrupted native trajectories, including reversed traversal on the interrupted runs. Probe only separate copies from launches 0 and 1. Use all archived interior triple deposits 0 through 19 followed by challenges at 0 and 37 on the same original settlement. Keep every record, failure and timeout.
++
++## Gates before any task run
++
++1. Rebuild the graph and seed draws. Require 3,132 working pairs and 114 collector issues during settlement, one resident and mask 31 at every site. A credit, one debit at balance two and a credit must witness each of 114 doors. Require exactly 598 such triples, 558 with working recipients.
++2. Predict each itinerary from those triples and the cleared hands before comparing to the later books. Every issue must use its predicted door. Require 1,841 matching receipts and 38 terminal issues, zero unmatched working tickets, no second issue ahead of the required receipt, no loss and no unexplained funding. Require agreement with the archived local dates and ordinals.
++3. Across the 103 panels with 38 independent job tests each, require exactly one worker able to issue without funding on each of 101 live panels, zero on both terminal panels. Every funded test must succeed once. Require all 40 earlier-deposit challenges, including immediate collection for 37 after deposits at seven of the twenty sites.
++4. Change only the outgoing batch at balance two to spend both units after the same settlement. Require rejection for all 38 starts, with 34 first splits to distinct working receivers. Also require darkness with no grant and rejection of each doubled launch and each deleted first receipt. These are explicit computations on the projected service.
++5. Verify the finite [proof](https://github.com/FloatingPragma/observer-patch-holography/blob/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair/openwave/free_persistence/Single.lean) for all hands and the correspondence to debit, receipt and collector. A second active site, premature silence, a substituted guide, or a response imposed by the decoder defeats the proposed interpretation. Any discrepancy or exceeded bound blocks a successful reproduction. No replacement seeds or tuned gates.
++
++## How to decide
++
++Read the first complete attempt, with every arm starting from its specified fresh copy. No adaptive retry or second scored pass. A missing copy, unreadable ticket, unmatched input hash or timeout makes the reproduction incomplete. An intact run disagreeing with any target fails reproduction. A detector that cannot reject a doubled or damaged track invalidates the measurement. A loss or split in the original free service falsifies persistence. An intact match on all gates supports the bounded observation. Whether it warrants a mark remains a separate judgment.
++
++The [current cell](../../../../../MODELS.md#oph-m10) concerns a pair remaining at home. A moving excitation is a different proposal for the same row. We do not reproduce the earlier pair probability. The source's three-door symmetry fixes neither one eligible worker nor collection time. The settled background and the single deposit alone fix the initial excess. The question is whether it survives each subsequent payment.
++
++## Run and review
++
++Pending registration. The authors will run the [native acquisitions and offline check](https://github.com/FloatingPragma/observer-patch-holography/blob/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair/openwave/free_persistence/README.md#reproduce) on their own compute. Require exact integer comparisons and a byte-identical [receipt](https://github.com/FloatingPragma/observer-patch-holography/blob/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair/openwave/free_persistence/RECEIPT.json). The offline check must finish in under 60 seconds, with the existing 10,000-step guards. Archive the complete execution record including deviations at an immutable revision. Bring a headless check, receipt, method note, adversarial review and explicit candidate comparison for a separate decision. Any change of pin needs its own pull request containing neither a task nor a score change. A results review would consider the evidence separately.

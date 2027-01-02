@@ -1,0 +1,7 @@
+# Which model would this test?
+
+The [published column](https://github.com/openwave-labs/openwave/blob/3cb321c0dd9043a0a992f0fa19955de76ae9b6f5/MODELS.md?plain=1#L440) at 2 January 2027 gives OW-04 partial credit on [Interval Echo at 09f062f7](https://github.com/FloatingPragma/observer-patch-holography/blob/09f062f77f7f540f2783f128ae6314c5d8b818ea/README.md). That test reads home persistence of a pair with eleven written seam records.
+
+The proposed reproduction uses [level-indexed repair at f4ef9ef1ab62459e72512c3aae33247c9ddab0c3](https://github.com/FloatingPragma/observer-patch-holography/blob/f4ef9ef1ab62459e72512c3aae33247c9ddab0c3/model/candidate_laws/level_indexed_repair/SPEC.md). It replaces the dynamics, memory, preparation and reading. Ordinary payments turn a hand, propagate records to a neighbour and, after arrival, advance the recipient's clock. After ordinary settlement one grant creates a mobile excitation. The reader follows its extra job. No weight, seam pattern or result is transferred from Interval Echo.
+
+This registration leaves the official pin untouched. A future change of candidate would require its own owner decision and [standalone pull request](https://github.com/openwave-labs/openwave/blob/3cb321c0dd9043a0a992f0fa19955de76ae9b6f5/dev_docs/SCORECARD_GUIDE.md#5-from-plan-to-cell-the-pull-requests) with no task and no score change. Reassess every affected result on the proposed law. The evidence for this row makes no request concerning the other 30.
