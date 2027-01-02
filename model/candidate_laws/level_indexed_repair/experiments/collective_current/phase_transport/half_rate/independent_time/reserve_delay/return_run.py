@@ -14,7 +14,7 @@ LAB = run_path(str(HERE.parent / "passive_run.py"))
 BOOKS = run_path(str(HERE.parent / "passive.py"))
 
 
-def collect():
+def collect(gate=False):
     amounts, doors = LAB["openings"]()[84]
     data = {}
     for level, reverse in ((5, False), (202, False), (202, True)):
@@ -25,12 +25,19 @@ def collect():
         start = LAB["FULL"]["launch"](base, nodes, units, amounts, local)
         sites = {at[u]: nodes[at[u]] for u in (1937, 2032, 2039, 1993, 1576, 1583, 1942)}
         a, d, c, q, x, _, w = sites.values()
+        if gate:
+            sites[at[1941]] = s = nodes[at[1941]]
+            assert start.a.stock[s] == 1
         assert all(start.a.stock[u] == 1 for u in (c, q, d))
         assert set(start.a.priority[d]) == {a, c, q}
         assert set(start.a.priority[a]) == {x, d, w}
         for index, order in enumerate(permutations((x, d, w))):
             for resident, left, right in product(range(2), range(3), range(3)):
+                if gate and (resident or left != right or left == 2):
+                    continue
                 stock, hand = start.a.stock.copy(), start.a.hand.copy()
+                if gate:
+                    stock[s] = 0
                 stock[d] = resident
                 for u, setting in ((c, left), (q, right)):
                     if setting == 1:
@@ -52,16 +59,18 @@ def collect():
                 assert law.settled
                 key = f"{prefix}/{index}/{resident}/{left}/{right}"
                 data[key] = {u: law.words(i)[:32].tobytes().hex() for u, i in sites.items()}
-            print(prefix, index, "18 settled", flush=True)
+            print(prefix, index, 2 if gate else 18, "settled", flush=True)
     return json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Use assertions. --record creates a missing archive.")
-    raw = collect()
-    path = HERE / "returns.json.gz"
-    if sys.argv[1:]:
+    flags = sys.argv[1:]
+    if not __debug__ or set(flags) - {"--record", "--gate"}:
+        raise SystemExit("Use assertions. --gate selects the control. --record creates a missing archive.")
+    gate = "--gate" in flags
+    raw = collect(gate)
+    path = HERE / ("gate.json.gz" if gate else "returns.json.gz")
+    if "--record" in flags:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(path.read_bytes()) == raw
