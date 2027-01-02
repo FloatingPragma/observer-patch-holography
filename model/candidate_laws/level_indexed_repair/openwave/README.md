@@ -86,6 +86,8 @@
 
 **Can fixed flight times calibrate a single relay (OW-26 and OW-27)?** On [complete Level 4](../openRSI/thermal/shells/REISSUE_TIMES.md) any strictly increasing dates on one book extend after an overall dilation, even with every flight prescribed. Two specific relay waits at 25 can take any positive lengths in common flight units. The joint lower bound on the spread remains in force.
 
+**Does a different rule for the two purchases still test the clock (OW-03, OW-26 and OW-27)?** The [change of payer on 5401](../openRSI/thermal/shells/PRIORITY_TIE.md) forces a 5 to 9 timing ratio if priority enters only to break the late tie. A freely running three-level clock at those stops has a positive error floor. An independent echo calibration gives the same ratio under group timing and transfer assumptions.
+
 **Can one purchase at 4720 distinguish clocks (OW-03, OW-26 and OW-27)?** On 3508 the early payer differs from 4505. [Using the proposed prices for pairs of sectors](../openRSI/thermal/shells/PRICE_LIMIT.md) to explain that answer puts the last share of credits 330–335 on 4947 below 115/403. [Contact counts and local exchange prices](../openRSI/thermal/shells/THREE_STATIONS.md) predict 11/34. An independent measurement of the share remains open.
 
 **Does elapsed time alone give the installed sectors?** On three releases [5170 sees the same first packet and waits the same calibrated time](../openRSI/thermal/shells/EQUAL_STOPS.md), yet the sectors differ. This tests a common autonomous response under explicit timing assumptions. Counting the intervening receipts still works.

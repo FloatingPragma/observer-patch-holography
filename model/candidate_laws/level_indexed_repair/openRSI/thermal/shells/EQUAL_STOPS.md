@@ -15,6 +15,8 @@ Use the [520 single releases](COMMON_RATES.md) at opening 1477, bounded Level 20
 
 **Consequence.** For **all 3,414 consecutive gaps at A, B and W** the elapsed reading in comparison units must equal a common positive constant times the number of payments. The same holds by addition for longer intervals between these new receipts. Choose that constant as one. The fit exists, by taking every step at unit cost and a ball covering all arrivals at each station. The theorem fixes the indicated readings. It does not fix the individual step prices, assign a universal time, or prove the two assumptions. In particular the fourth station need only meet the comparisons used in the proof.
 
+The [echo comparison](../../../openwave/anchor_test/full_opening/exits/rhythm/second_choice/echoes/README.md) gives the same counts up to units by an independent route if groups have one effective date and directed durations transfer. Under that calibration the three stops below each take 54 round trips. The arguments can be tested separately.
+
 ## Cancellation on thirteen releases
 
 At each station number new receipts from one. For a gap g let $M_g$ count triples $(u,v,w)$ with multiplicities and $N_{gr}$ be its count at radius r. At station x write its coefficients as $a_{xr}$. Apply the [40 signed integer multipliers](equal_stops.py) to the equations

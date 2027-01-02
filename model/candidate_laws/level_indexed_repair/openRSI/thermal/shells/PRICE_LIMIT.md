@@ -71,6 +71,8 @@ The ratio of the two second fractions therefore exceeds $43/38$ and the smaller 
 
 **A prediction that can already be checked.** Reverse the argument. Require a repeatable second fraction on identical books at 5170 and the same relative sector prices for both observers. Then $X=Y$, so $17c-21d>5(X+Z)$ on 3508 in common units. The proposed rule predicts **4505** at 4720's credit 333 after the early purchase. The signed receipt gives **4509**. Even allowing a difference of up to $5/76$ in the two fractions still forces the wrong payer. This excludes that combination of assumptions using the present records. An independent timing probe would help locate which assumption fails.
 
+[Changing the rule](PRIORITY_TIE.md) allows equal fractions while getting every original purchased pair right with payment counts. On a changed preparation even this second rule fails.
+
 ## How many paid answers can one table explain?
 
 Require **both answers** on each of the 43 releases. The exact maxima are **40** at ordinary priority and **41** at reversed priority. The same table $(6,2,28,4,6,20,2,34,6)$ attains both. It misses 3323 and 4294 on both and also 5401 on ordinary priority. This includes getting all eleven original pairs right. Each price has the required sector residue $j-i$ modulo three for the [sharp clock](SECTOR_PAIRS.md#a-counter-and-a-clock-hypothesis).

@@ -759,6 +759,7 @@ def run():
         "../openRSI/thermal/shells/one_vote.py",
         "../openRSI/thermal/shells/common_rates.py",
         "../openRSI/thermal/shells/relative_gain.py",
+        "../openRSI/thermal/shells/priority_tie.py",
         "../openRSI/thermal/shells/three_stations.py",
         "../openRSI/thermal/shells/equal_stops.py",
         "../openRSI/thermal/shells/sector_pairs.py",
