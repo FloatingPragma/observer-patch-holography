@@ -1,5 +1,9 @@
 # Can the buyers remove a clock ambiguity themselves?
 
+[A prediction at 81](MEETING.md) uses reports from 14 on an ordinary purchase to determine who meets an extra payment on a changed copy. After 32 correct answers in 36 tests on B, the revised rule got the exact close and ordered payers in all 77 reserved tests on A.
+
+[A two-unit reply at 233](ANSWER.md) lets 186 compare two intervals with all timing equations touching 233 removed. A forecast of the payment route succeeded on 45 purchases. The four-round prediction failed on all 21 where the external comparison determined a duration.
+
 **2a and 2b · Level-indexed repair v0.1, bounded Level 202.** A and B can each spend the original 84 units among the original twelve buyers so that **every successive intake gap at 0 and 5 is fixed in local round units** and the round at 110 through 83 has the same price as the one at 0 through 5. This result uses a separate calibration for each purchase. The only assumption about prices within a purchase is a constant positive duration for each directed contact from one intake close to the next as defined below.
 
 | Opening | Change from seven units each | Gaps at 0 | Gaps at 5 | Price through 83 in rounds |

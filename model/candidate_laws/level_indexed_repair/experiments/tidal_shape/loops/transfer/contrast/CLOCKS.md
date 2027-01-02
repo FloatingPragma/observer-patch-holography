@@ -46,6 +46,10 @@ On the [first fifty purchases](RETURNS.md) at ordinary priority, check three int
 
 Suppose each start resets a clock from just the station, last payer, intake width and next door. Give it any autonomous evolution and one fixed final measurement. It receives no further inputs or information about which interval is being checked. Equal initial preparations and equal durations give one distribution over next payees. The three required answers are different. Their probabilities sum to at most one. **The worst success is at most one third**, attained by a uniform guess. This extends the question in the [three-level test](../../../../../openRSI/switch/transit/intake/dial/HAND.md) to arbitrary reset clocks on a different observer. A perfect autonomous prediction here needs at least three distinguishable preparations even inside this one launch sector. Continuous running with retained memory, a clock driven by incoming payments or different duration assignments are separate hypotheses. The test does not identify any gateway with proper time.
 
+[Counting receipt groups at 50](TICKS.md) gives both ratios from marks on the two paths. This also tests what happens on doubling a single buyer. Giving both units to 71 breaks the forecast from 77 while retaining the two endpoint counts.
+
+[The middle stop at 233](MIDDLE.md) tests whether an identical signed book determines a duration fraction and how far its calibration can drift.
+
 ## How a detour defeats another clock proposal
 
 The [earlier comparison](OFFSETS.md) used the change in 54's mark at 79 to predict the length of a return. Keep the same opening B and the transfer from 46 to 14. With these extra grants the observed marks at 79's receipts 29, 30 and 31 give the following control. Register 79 with 54 and with 52 on matched copies.
