@@ -1,0 +1,9 @@
+# Keep one counter fixed while two others exchange counts
+
+**2a and 2b · OW-26 and OW-27.** A follow-up to the [pair experiment](WINDOW_PLAN.md). The first native trial has run. Inspection of the half-exposure replica suggested a test of arbitrary increasing functions of each station's own count.
+
+Use the same [four cleared starts and input files](PREREG.json), both worker traversals. Make P a simultaneous purchase of 156 at 3 and 364 at 10. For Q buy 316 at 3, 48 at 21 and 156 at 10. Clear after each purchase. Admit the sequence PPQQ repeated 201 times. Keep each signed word and check the balances, doors and the payment replica. Expect the receipt triples at 19, 40 and 38 to be (66,90,126) for P and (90,66,126) for Q. Check whether the two payer witnesses identify all boundaries.
+
+For every consecutive pair use the same observer cut at a shared boundary, and any positive duration function at each station depending only on the number of receipts there. Test whether the squared durations have rank at most two across the three settings PP, PQ and QQ, as necessary in the [fixed-radius comparison](README.md). No synchronization of the three stations is used to add durations on one book. The rank test presumes one stationary comparison for each pair, with the same stations and cosmological term. Granting that hypothesis makes this a test of simultaneous compatibility, not a way to infer it.
+
+Predict that **both** end stations cannot assign a duration ratio of at least the square root of 15/11 to 180 versus 132 receipts. This would include the proposed pricing. Overlap makes each balanced duration at most slightly larger than the mean of the two pure durations. The fixed third duration would require two points and their near midpoint on the same ellipse. Check the finite margin and give a control.
