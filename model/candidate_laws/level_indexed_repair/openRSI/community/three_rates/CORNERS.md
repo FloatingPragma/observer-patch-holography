@@ -88,6 +88,8 @@ $$
 $$
 For instance, two failures allow activation of just the successful copy, either pair containing it, or the full set. The check includes all these totals and the zero moments of every nonconstant product choosing one of $1,U_h,U_hR_h$ at each failed slot. This gives exactly the conditional laws used above. [Optional search](find_corners.py) with NumPy and SciPy can regenerate witnesses by `python3 -B find_corners.py NEW.json.gz`. No numerical solver is used to verify the certificates.
 
+[Simulating the flag law directly](FLAG_LAWS.md) goes beyond the following restriction and improves both rates.
+
 ## A limit of this argument
 
 Suppose we retain $H$ on half the masks, use a single nonnegative symmetric activation distribution $B$ supporting all the compressed lists on one quarter and another $G$ supporting all lists with two constant demands on the remaining quarter. This demands more than actual policy execution. In this class the rate above cannot be improved.

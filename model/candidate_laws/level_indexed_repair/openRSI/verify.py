@@ -631,6 +631,8 @@ def main():
     run("community/three_rates/compressed.py")
     run("community/three_rates/corners.py")
     run("community/three_rates/any_indices.py")
+    run("community/three_rates/deletion.py")
+    run("community/three_rates/flag_laws.py")
     run("community/feedback/three_menus.py")
     run("community/feedback/second_test.py")
     run("community/feedback/cylinders.py")

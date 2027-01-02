@@ -32,6 +32,8 @@ For the second bound, align **either** $i$ or $j$ on three successes. Together w
 
 No alignment here requires a copy to satisfy two possibly conflicting words on different flag branches.
 
+[Two more deletion events](DELETION.md) raise the half-success mass to at least one quarter even with four possible questions. [Direct flag simulation](FLAG_LAWS.md) then raises the uniform guarantee further.
+
 ## Exact mixtures
 
 Use $R$ for the product experiment at $22/49$ on every reduced list, as [verified earlier](COMPRESSED.md#exhaustion-and-integer-replay). Write it as the distribution over subsets with independent activation probability $44/49$. The record probabilities agree by the affine dependence on each success rate. Use $B_0,G_0,G_1,G_2$ from [the integer transports](CORNERS.md#what-the-verifier-checks). The following are unconditional weights.

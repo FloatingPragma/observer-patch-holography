@@ -56,6 +56,8 @@
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
 
+**Can one simulate the actual flags directly (PC-004369)?** [Decreasing flag probabilities](community/three_rates/FLAG_LAWS.md) and [two more ways to remove a sign call](community/three_rates/DELETION.md) guarantee Bell locality through 0.4771786398 at two indices and 0.4638911241 at any finite index count for three copies. The exact limits of this construction leave room for other simulations.
+
 **Can the order of the sign calls raise the locality guarantee (PC-004369)?** [A second split](community/three_rates/CORNERS.md) gives 0.4760369624 for two indices. [The same certificates](community/three_rates/ANY_INDICES.md) give 25/54 for three and 16/35 for any finite number. The exact three-copy threshold stays open.
 
 **Where must a three-copy test still be local?** For PC-004369 the [integer certificates](community/three_rates/COMPRESSED.md) guarantee locality through 9/19 at two indices and 22/49 at any finite number of indices. An [analytic construction and mixture theorem](community/three_rates/THREE_LOWER.md) extend the improvement to every finite budget of at least three. [An adaptive replay](community/three_rates/three_paths.py) checks every joint outcome on one policy.
