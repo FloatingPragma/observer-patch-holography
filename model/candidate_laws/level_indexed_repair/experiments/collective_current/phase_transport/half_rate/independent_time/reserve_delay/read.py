@@ -1,0 +1,256 @@
+"""What the first three payers can establish from their registered responses."""
+
+from collections import Counter, defaultdict, deque
+from fractions import Fraction
+import gzip
+from hashlib import sha256
+from itertools import groupby
+import json
+from pathlib import Path
+from runpy import run_path
+
+HERE = Path(__file__).resolve().parent
+DOORS = run_path(str(HERE.parent / "doors.py"))
+LAB = DOORS["M"]["LAB"]
+A, D, C, Q, U = 1937, 2032, 2039, 1993, 2034
+CUT = 24
+EXTENDED = 40
+DIGEST = '351ffd146288f93ca0395b0859ed37d57943eb6d182b0fe222d0ae560c6fd8a4'
+
+
+def records(raw, mount, flip, resident, turn):
+    chart, at = LAB["layout"](int(mount.split("/")[0]), flip)
+    data = raw[f"{mount}/{flip}/{resident}/{turn}"]
+    books = {int(u): bytes.fromhex(w) for u, w in data.items()}
+    names = {at[u]: u for u in at if at[u] in books}
+    assert set(names) == set(books) and len(books) == 166
+    if mount.startswith("202"):
+        assert [at[u] for u in (A, D, C, Q, U)] == [65173, 65178, 65183, 65163, 65180]
+    panel = set(DOORS["LOW"])
+    for _ in range(2):
+        panel.update({names[v] for u in panel for v in chart[at[u]][0] if v in names})
+    assert len(panel) == 41
+
+    sent, heard, payers, groups = {}, {}, {}, {}
+    for u in sorted(panel):
+        count = Counter()
+        i = 0
+        for inc, g in groupby(books[at[u]], lambda x: x % 8 >= 3):
+            ops = list(g)
+            i += inc
+            slots = [x % 8 - 3 * inc for x in ops]
+            assert len(set(slots)) == len(ops) and set(slots) <= {0, 1, 2}
+            peers = [chart[at[u]][int(inc)][s] for s in slots]
+            assert min(peers) >= 0
+            others = tuple(names.get(v, -1 - v) for v in peers)
+            if inc:
+                payers[u, i] = others
+            elif i:
+                short = int(u == D and i == 1 and not resident)
+                assert len(ops) == len(payers[u, i]) - short
+            groups[u, i, inc] = others
+            for x, v in zip(ops, others, strict=True):
+                count[x % 8] += 1
+                if v not in panel:
+                    continue
+                if inc:
+                    heard[v, u, count[x % 8]] = i, x // 8
+                else:
+                    sent[u, v, count[x % 8]] = i, x // 8
+        assert i >= EXTENDED and (u, EXTENDED, False) in groups
+    assert sent.keys() == heard.keys()
+    edges = {}
+    for k, (i, mark) in sent.items():
+        j, value = heard[k]
+        assert value == mark
+        if max(i, j) <= EXTENDED:
+            edges[k] = (i, j)
+    return books[at[D]], groups, edges, {k: tuple(sorted(g)) for k, g in payers.items()}
+
+
+def date(run, u, i):
+    return (1, run, u, i)
+
+
+def reading(run, row, edge, mode):
+    (u, v, _), (i, j) = edge
+    kind = () if mode == "link" else row[3][v, j]
+    return {date(run, v, j): 1, date(run, u, i): -1, (0, u, v, kind): -1}
+
+
+def basis(rows, runs, mode, cut, initial):
+    pivots = {}
+    for run in runs:
+        row = rows[run]
+        for edge in sorted(row[2].items(), key=lambda item: max(item[1])):
+            (_, v, _), (i, j) = edge
+            if (not i and not initial) or max(i, j) > cut:
+                continue
+            if v == D and j == 1 and run[0] == 0:
+                continue
+            residual = DOORS["reduce"](reading(run, row, edge, mode), pivots)
+            if residual:
+                pivots[max(residual)] = residual
+    return pivots
+
+
+def span(run, u, i=1):
+    return Counter({date(run, u, i + 1): 1, date(run, u, i): -1})
+
+
+def forced(diff, pivots):
+    return not DOORS["reduce"]({q: v for q, v in diff.items() if v}, pivots)
+
+
+def tests(row, run, mode, pivots):
+    """A one means the predicted equality follows, in payer order A, C, Q."""
+    result = {}
+    for edge in row[2].items():
+        (u, v, _), (i, j) = edge
+        if v != D or j != 1:
+            continue
+        assert i == (1 + run[1] if u == A else 2)
+        diff = Counter(reading(run, row, edge, mode))
+        if u == A and not run[1]:
+            diff.subtract(span(run, U))
+        result[u] = forced(diff, pivots)
+    return "".join(str(int(result[x])) for x in (A, C, Q))
+
+
+def fixed_length(row, run):
+    # Exhibit a positive assignment on every retained contact. Delay the
+    # original payment from A into empty D by two passage lengths.
+    adj = defaultdict(list)
+    for (u, v, _), (i, j) in row[2].items():
+        held = run == (0, 0) and (u, v, j) == (A, D, 1)
+        cost = 192 if held else 64
+        adj[u, i].append(((v, j), cost))
+        adj[v, j].append(((u, i), -cost))
+    for u, i in row[3]:
+        if i <= EXTENDED:
+            adj[u, i - 1].append(((u, i), 32))
+    times = Counter()
+    todo = deque(adj)
+    while todo:
+        x = todo.popleft()
+        for y, cost in adj[x]:
+            if times[y] < times[x] + cost:
+                times[y] = times[x] + cost
+                assert times[y] <= 192 * (2 * len(adj))
+                todo.append(y)
+    assert times[U, 2] - times[U, 1] == 128
+    return times
+
+
+def compare_priorities(rows, flipped, mount):
+    """Check all paired runs, including the failed ordered prediction."""
+    small = mount == "5/0"
+    for run, row in rows.items():
+        resident, turn = run
+        _, groups, edges, sets = row
+        _, alt, other_edges, other_sets = flipped[run]
+        assert edges == other_edges and sets == other_sets
+        assert groups.keys() == alt.keys()
+        for key, group in groups.items():
+            reverse = group[::-1] if key[2] else group
+            if run == (0, 0) and key == (D, 1, True):
+                reverse = (A, Q, C)
+            assert alt[key] == reverse
+        first = (C, Q, A) if small else (C, A, Q)
+        if not turn:
+            first = (A,) if resident else (A, C, Q)
+        assert groups[D, 1, True] == first
+        assert groups[D, 1, False] == (A, C, Q)[:len(first) - (1 - resident)]
+        if resident and not turn:
+            assert groups[D, 2, True] == (C, Q)
+    x, y = (flipped[0, turn][0][:5] for turn in (0, 1))
+    assert (x == y) == small
+    assert tuple(x) == ((35, 4, 5, 32, 33) if small else (36, 3, 5, 32, 33))
+    if not small:
+        assert tuple(y) == (3, 36, 5, 32, 33)
+    print(mount, "reversed prefix", tuple(x), tuple(y))
+
+
+def certificate(row, run, terms):
+    """Verify a bound using rational combinations of the retained equations."""
+    available = {}
+    for edge in row[2].items():
+        (u, v, _), (i, j) = edge
+        if max(i, j) <= CUT:
+            assert (u, i, v, j) not in available
+            available[u, i, v, j] = reading(run, row, edge, "link")
+    residual = Counter(available[A, 1 + run[1], D, 1])
+    if not run[1]:
+        residual.subtract(span(run, U))
+    norm = 0
+    for u, i, v, j, a, b in terms:
+        assert (v, j) != (D, 1)
+        weight = Fraction(a, b)
+        norm += abs(weight)
+        for key, value in available[u, i, v, j].items():
+            residual[key] -= weight * value
+    assert not any(residual.values()) and norm <= 56
+    return norm
+
+
+def compare_gaps(run, pivots):
+    # Check the first two intervals at A independently of the omitted links.
+    for i in (1, 2):
+        diff = span(run, A, i)
+        for key, value in span(run, U).items():
+            diff[key] -= (2 - run[1]) * value
+        assert forced(diff, pivots)
+
+
+def check(raw, certificates, mount):
+    runs = [(r, t) for r in range(2) for t in range(2)]
+    rows, flipped = ({x: records(raw, mount, f, *x) for x in runs} for f in (0, 1))
+    compare_priorities(rows, flipped, mount)
+    for run, row in rows.items():
+        fixed_length(row, run)
+        # A first response and the full D payer set single out precisely the
+        # delayed edge. The positive assignment therefore also fits a model
+        # with just one extra sender bit and no separate hold.
+        for (u, v, _), (i, j) in row[2].items():
+            if (u, v) == (A, D) and max(i, j) <= EXTENDED:
+                special = i == 1 and row[3][v, j] == tuple(sorted((A, C, Q)))
+                assert special == (run == (0, 0) and j == 1)
+        if run[0]:
+            continue
+        turn = run[1]
+        links = basis(rows, [run], "link", CUT, True)
+        assert tests(row, run, "link", links) == "111"
+        compare_gaps(run, links)
+        norm = certificate(row, run, certificates[f"{mount}/{turn}"])
+        assert norm == (14 if turn else (54 if mount == "5/0" else Fraction(887, 16)))
+        later = basis(rows, [run], "link", CUT, False)
+        assert tests(row, run, "link", later) == ("111" if turn else "011")
+        single = basis(rows, [run], "group", CUT, True)
+        assert tests(row, run, "group", single) == ("101" if turn else "000")
+        if not turn:
+            assert all(len(row[3][D, i]) < 3 for i in range(2, CUT + 1))
+        print(mount, "turn", turn, "certificate norm", norm)
+    for cut in (CUT, EXTENDED):
+        shared = basis(rows, runs, "group", cut, False)
+        target = "011" if cut == CUT and mount != "5/0" else "111"
+        for run in runs:
+            diff = span(run, U)
+            diff.subtract(span((0, 0), U))
+            assert forced(diff, shared)
+            if not run[0]:
+                assert tests(rows[run], run, "group", shared) == ("111" if run[1] else target)
+                if cut == EXTENDED:
+                    compare_gaps(run, shared)
+        print(mount, "pooled", cut, "unturned A,C,Q", target, "turned 111")
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Run with assertions enabled.")
+    payload = gzip.decompress((HERE / "books.json.gz").read_bytes())
+    assert sha256(payload).hexdigest() == DIGEST
+    archive = json.loads(payload)
+    proofs = json.loads((HERE / "certificates.json").read_bytes())
+    assert len(archive) == 24 and len(proofs) == 6
+    for place in ("5/0", "202/0", "202/1"):
+        check(archive, proofs, place)
