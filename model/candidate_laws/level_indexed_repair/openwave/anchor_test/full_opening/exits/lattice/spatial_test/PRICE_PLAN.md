@@ -1,0 +1,16 @@
+# Can 11 predict the work of the same preparation?
+
+**2a · OW-02 and OW-03.** Use the [seven-gap apparatus](PILOT.md) and its 856 starts. Opening 1744 is a complete Level 0 with stock four and placement one. Clear each unit separately in preparation order. At launch give 300 at 1. Give 300 at 0 when it reaches two new receipts and two at 32 when it reaches 54. Use whole intakes. Clear. Restore by giving two each at 33 through 37 together and clear. On a fresh copy for each bid list use the [same job](../../rhythm/frequency/local/transfer/BALANCE.md). Clear each bid separately. On a last single grant at 26, observers 13 and 16 must each receive at least three times. The price is the shortest winning list among all workers.
+
+## What we inspected
+
+We know the signed payments and the candidate prices. The seven gaps alone cannot determine the price. Even the entire sign and contact record at 11 agrees for (17,27) and (17,36), but the prices are one and two. On (31) and (31,33) the signed entries agree and so do all the changes in 0's credit on direct payments during the pilot. Inspection of the expanded journal on ordinary priority found one differing report at posting 1702 of 11. The prices are three and two. Earlier work checked the probe on selected starts and found price changes under altered reserve loads.
+
+## Freeze the inference before the new native tests
+
+1. The proposed measurement at 11 consists of signed contacts and the latest credit of 0 at every receipt. Use these records from launch, keeping the same launch convention for all starts. Do not supply the preparation, the earlier funding history, or the post-probe book. Reconstruct the set of compatible starts by the law. If they give the same minimum and a common winning list, predict that price, list and both resulting probe counts where the latter agree. Keep unresolved alternatives. Use the lexicographically first minimum list for comparison. Try the prefix through pilot 134 and then the complete discharge and restoration. Report the cost of discarding the foreign credit.
+2. On the 856 listed starts predict that the full measurement suffices. Test both priorities. Also try adding the signed contacts of 18 available at the earlier comparison. Check whether the single differing report on (31) versus (31,33) recurs under reversed priority. Test a control where the additional grant really is on the later probe path.
+3. Test on new native copies with the preparation withheld from the reader. Compare the actual buying lists and the two listeners' counts. Check minimality by all shorter multisets under the [order theorem](../../../../../charge/coverage/all_sites/README.md). This is an inverse calculation over the stated finite preparation menu. It is not a formula giving energy from a frequency.
+4. As a challenge, try allowing all sorted triples. Look first for a pair that the measurements cannot separate, and report whether the earlier calibration would fail. A separate challenge may change the funding schedule, which is fixed in the main test.
+
+Winning a job is an operational work comparison. To infer an excitation energy one must independently establish that the measured work belongs to that excitation.
