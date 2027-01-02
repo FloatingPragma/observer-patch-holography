@@ -96,3 +96,7 @@ def test_one_grant_energy():
 
 def test_normal_source_return_and_angles():
     run_path(str(HERE.parent / "clock/returns/apex.py"))["check"]()
+
+
+def test_long_passive_period():
+    run_path(str(HERE / "period.py"))["check"]()

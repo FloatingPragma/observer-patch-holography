@@ -34,7 +34,7 @@ The difference starts at zero and is strictly positive after a positive addition
 Set $D=Y_0+Y_{ij}-Y_i-Y_j$. The source increments cancel, including any jumps, leaving
 $$
  D'=a(Y_0,Y_i)D+
- [a(Y_0,Y_i)-a(Y_j,Y_{ij})](Y_j-Y_{ij}).
+ \bigl(a(Y_0,Y_i)-a(Y_j,Y_{ij})\bigr)\,(Y_j-Y_{ij}).
 $$
 The last product is nonnegative and strictly positive in the empty gap after both additions. Hence $D>0$ at I. Squaring also gives $F_0^2+F_{ij}^2>F_i^2+F_j^2$ since $F_0-F_i>F_j-F_{ij}>0$ and $F_0+F_i>F_j+F_{ij}$. Thus
 $$

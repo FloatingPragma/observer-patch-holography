@@ -10,6 +10,8 @@
 
 **When must a probe come back to 19?** A [normal launch](clock/returns/APEX.md) turns a partial field measurement into a return deadline on one clock. In a static comparison two angles at different speeds can also predict a clock ratio. All the surveyed planar links together can miss this response.
 
+**Which model gets U's next P reading right?** [The longer record](phase_marks/PERIOD.md) excludes every minimum passive fit to P5 through P15 on Level 202 when U reads 1 on occupied 54 at P16. Through the last repeated P comparison the exact joint minimum is 18 dimensions, or 19 with a one-grant mean difference. The S16 check needs a stronger timing assumption.
+
 **What does the bill at Y tell U about the energy of a quantum clock?** [Five binary readings](phase_marks/ENERGY.md) on two directly probed openings exclude a common one-grant mean energy under passive sampling at a common S fraction. The bound allows arbitrary harmonics. A payer-dependent detector fits both words at the old price.
 
 **Which clocks must vary, and what would light from 19 tell 8?** On 124 preparations [three receipt lists](clock/returns/THREE_RATES.md) can be regular two at a time. The interval from 60 to 61 at 8 would put a number on the joint failure. On [six directed links](clock/returns/RECEIVER.md) across all 992 settings, compare first light with registration. A [frequency sweep](clock/returns/SWEEP.md) can test the integrated source even with varying registration waits. The physical readings remain to be taken.
