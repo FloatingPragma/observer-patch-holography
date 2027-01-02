@@ -1,6 +1,7 @@
 """Check seven comparisons of returns. See RETURN_DIFFERENCE.md."""
 
 from collections import Counter
+from fractions import Fraction
 from gzip import decompress
 from hashlib import sha256
 from itertools import product
@@ -83,6 +84,60 @@ def compare(rev, h, extra, late, test, plain, contacts, state, heads, cycle=Fals
     return m, j, late, result
 
 
+def predict(x10, x8, y10, y8, y4):
+    """Return the first/second odds for the missing short interval."""
+    assert x10 > x8 > 0 and y10 > y8 > 0 and y4 > 0
+    lam = x10 - x8
+    r = (y8 - y4) / (y10 - y8)
+    second = 1 + (2 - r) * lam
+    assert second > 0 and x8 > 2 * lam
+    return (x8 - 2 * lam) / second
+
+
+def nested(reference, links, slots):
+    # Untreated copies only. The keys include both signed histories,
+    # carrying the masks of the actual labelled placement.
+    waits = run_path(str(HERE / "loop_waits.py"))
+    unpack = S["L"]["unpack"]
+    rev, muted, _, low, pre, series = reference
+    assert not muted
+    start = [unpack(low), *map(unpack, pre)]
+    groups, books = {}, {}
+    counts = Counter()
+    for h, step, tests in series:
+        assert tests[0][0] == 0
+        posts = unpack(tests[0][2])
+        streams = {u: iter(w) for u, w in S["contacts"](posts, links, slots).items()}
+        path = [2893]
+        while (v := next(streams[path[-1]], None)) is not None:
+            assert v > 0 and next(streams[v]) == -path[-1]
+            path.append(v)
+        assert path[-1] == 3422 and all(next(w, None) is None for w in streams.values())
+        windows = waits["compare"](path, [*start, unpack(step)], posts, books)
+        key = len(path) - 1
+        counts[key] += 1
+        assert groups.setdefault(key, windows) == windows
+    assert counts == {91: 43, 89: 3, 81: 90}
+    example = []
+    for n in (91, 89, 81):
+        a, b, c, d, e, f = [Counter(row[1:] for row in win) for win in groups[n]]
+        assert c + d > a + b and e > c + d
+        margins = c + d - a - b, e - c - d, d, f
+        if n == 91:
+            fixed = margins
+            second = b
+        assert fixed == margins
+        if n == 89:
+            assert b == second
+        example.append(
+            tuple(Fraction(x.total(), y.total()) for x, y in ((a, b), (c, d), (e, f)))
+        )
+    x, y, z = zip(*example, strict=True)
+    for witness in (y, z):
+        assert predict(x[0], x[1], *witness) == x[2] == Fraction(2, 29)
+    print(rev, counts, "labelled nesting, both count examples verified")
+
+
 def check():
     if not __debug__:
         raise SystemExit("Enable assertions.")
@@ -110,6 +165,7 @@ def check():
             u: [-v for v in row] + sorted((v for v in row if v in links), reverse=rev)
             for u, row in links.items()
         }
+        nested(reference, links, {u: q[3:] for u, q in contacts.items()})
         labels = dict(zip(sites, [1, 2, 4, 8, 16], strict=True))
         start = {u: (0, labels.get(u, 0), (0,) * 10) for u in links}
         for rows in [low, *pre]:

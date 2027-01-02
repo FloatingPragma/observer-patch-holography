@@ -48,4 +48,18 @@ Only differences are fixed. Applying this result to the untreated first gaps req
 
 **Matched input.** If the calibration also transfers by route across the delivered panel, the [two matched lotteries](DONOR_PRICE.md) predict a difference of about **2.639764 L** in mean first interval. Relative to route 10 each route 4 saves three lags and each route 8 saves one. The [exact calculation](donor_price.py) subtracts the weighted sums. This last comparison needs a common scale. Neither a physical light delay nor the response to a mass follows from the timing experiment alone.
 
+## A prediction between observers without a shared clock unit
+
+**Withhold one split.** Use the untreated labelled copies only. Index the main paths by 10, 8 and 4, for example from 4230, 3633 and 1350. At 3251 call the ratio of the two durations across credits 18, 19, 20 $X_i$. For $Y_i$ use a separate observer's corresponding ratios, either 3070 at 17, 18, 19 or 2897 at 15, 16, 17. Measure $X_{10},X_8$ and all three $Y$ values. Predict $X_4$ **before** measuring that ratio. Each ratio permits a different origin and gain, constant across its two gaps.
+
+Take the timing result above, including transfer to the untreated first gaps, and the [additive history hypothesis](LOOP_WAITS.md#a-prediction-even-with-ordered-histories) on those unaltered chains. The [replay](return_difference.py) checks the required nesting again on placement 496677, both priorities, all 135 delivered donors and blank. It keeps the payloads in each ordered signed prefix. Thus, in common comparison units before applying local gains, the witness's first interval equals 3251's total plus a fixed offset, its second interval is fixed, and 3251's second interval agrees between 10 and 8.
+
+Write $\lambda=X_{10}-X_8$ and $r=(Y_8-Y_4)/(Y_{10}-Y_8)$. Normalize the common second interval at 3251 on 10 and 8 to one. The increases proved above give first interval $X_8-2\lambda$ on 4. By nesting, the change in total from 4 to 8 is $r$ times the change from 8 to 10, hence $r\lambda$. Subtracting gives
+
+$$
+ X_4=\frac{X_8-2\lambda}{1+(2-r)\lambda}.
+$$
+
+The test requires $X_{10}>X_8$, $Y_{10}>Y_8$ and positive numerator and denominator. If errors leave the witness difference consistent with zero, the division is unresolved. Both witnesses must give the same prediction. Unit prices per transfer illustrate the arithmetic with $r=4$, $\lambda=1/31$, giving $X_4=2/29$ or first fraction $2/31$. Those counts are a check of the formula. Independent duration readings are still missing.
+
 Run `python3 -IBS return_difference.py` here. With law dependencies, `python3 -IB acquire_pair_mark.py --difference` and `python3 -IB acquire_pair_mark.py --cycle` repeat the acquisitions and compare their archives.
