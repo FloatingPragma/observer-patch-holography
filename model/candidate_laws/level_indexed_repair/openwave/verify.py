@@ -581,6 +581,8 @@ def run():
         "../openRSI/thermal/shells/ingress.py",
         "../openRSI/thermal/shells/reports.py",
         "../openRSI/thermal/shells/next_pair.py",
+        "../openRSI/thermal/shells/first_period.py",
+        "../openRSI/thermal/shells/tail_clock.py",
         "../openRSI/thermal/shells/launch_clock.py",
         "../openRSI/thermal/shells/two_gaps.py",
         "../openRSI/thermal/shells/first_gap.py",

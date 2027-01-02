@@ -417,6 +417,8 @@ def main():
     run("thermal/shells/ingress.py")
     run("thermal/shells/reports.py")
     run("thermal/shells/next_pair.py")
+    run("thermal/shells/first_period.py")
+    run("thermal/shells/tail_clock.py")
     run("thermal/shells/launch_clock.py")
     run("thermal/shells/two_gaps.py")
     run("thermal/shells/first_gap.py")

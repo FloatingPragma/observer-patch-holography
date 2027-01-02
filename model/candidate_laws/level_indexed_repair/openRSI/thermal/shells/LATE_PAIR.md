@@ -4,6 +4,8 @@
 
 Use the original balanced purchase of 40, 60, 80 or a larger multiple of 20 each at 21 and 38, command one after first clearance, zero shift and route, thresholds 113 and 118. Either priority works. Require the [fixed passive detector](NEXT_PAIR.md#the-prediction-from-the-first-six) on identical independently stopped copies with certain answers, ordered reproducible dates and finite mean excitation $E$ including all power, memory and control. The instrument receives no index or timing information. This question requires individual posting stops even inside an update.
 
+**Which stops matter?** Every limit below uses the individual entries. On the balanced purchase, posting 37 is inside an intake from 10 and 38, posting 39 inside a payout to 40 and 10. [Both priorities](first_period.py) give completed ends at postings 33, 34, 35, 36, 38 and 40 in this segment. An instrument restricted to completed updates can use [four signed answers](FOUR_CYCLES.md) or [payout sizes](FIRST_PERIOD.md). Neither requires either interior stop. The cost here is for the entire apparatus needed to give the answers at 23, wherever its energy is held.
+
 ## Three sharp limits
 
 Use the elapsed span $T$ at 23 from posting 33 through 38 and the sum $S\ge T$ of the three directed delay widths in [the comparison with 19 and 40](TRIADS.md#a-sharp-test-using-two-pairs-of-endpoints). Use consistent affine conversions and energy conjugate to that clock. Put

@@ -21,6 +21,8 @@ def test_three_observers():
         "thermal/shells/ingress.py",
         "thermal/shells/reports.py",
         "thermal/shells/next_pair.py",
+        "thermal/shells/first_period.py",
+        "thermal/shells/tail_clock.py",
         "thermal/shells/launch_clock.py",
         "thermal/shells/two_gaps.py",
         "thermal/shells/first_gap.py",
