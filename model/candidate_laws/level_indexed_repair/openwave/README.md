@@ -2,6 +2,8 @@
 
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
+**Can W distinguish an issue from a receipt (OW-03)?** [The intervening payments](anchor_test/full_opening/release/early/ISSUES.md) distinguish all 25 contacts on bid 3. Two additional comparisons at W's 30th issue rule out treating it as simultaneous with either adjacent receipt under the common autonomous interpretation. Even the early questions alone now require ET > 6πℏ.
+
 **Whose clock is W reading (OW-03)?** On 5007, [six earlier reports from 22 and 28](anchor_test/full_opening/release/early/PAYERS.md) identify 36 early responses. [One extra issue at W](anchor_test/full_opening/release/detector/README.md) can erase the period of one bit while five bits still resolve six positions. On the original bid 3 a [later reading](../openRSI/phase_marks/SPLIT.md) separates three visits to the same early position and gives a conditional probability test between receipts.
 
 **How many positions can one receiver distinguish (OW-03)?** On [whole opening 5007](anchor_test/full_opening/release/early/README.md), W hears two alternating payers. Its response to a single probe has least period six in receipt counts. Five grouping bits with six possible delays distinguish 36 positions even at fixed remaining receipt count. A later question rules out an exact return and strengthens the [clock cost](../openRSI/phase_marks/SIX_GAPS.md).
