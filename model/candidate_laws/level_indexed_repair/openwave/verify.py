@@ -50,6 +50,7 @@ def run():
         "anchor_test/full_opening/exits/lattice/spatial_reading/read.py",
         "anchor_test/full_opening/exits/rhythm/frequency/local/coherence/check.py",
         "anchor_test/full_opening/exits/rhythm/work_scale/read.py",
+        "anchor_test/full_opening/exits/rhythm/work_scale/first_bid/read.py",
         "anchor_test/full_opening/exits/rhythm/frequency/local/read.py",
         "anchor_test/full_opening/exits/rhythm/frequency/local/start.py",
         "anchor_test/full_opening/exits/rhythm/second_flow/read.py",

@@ -31,6 +31,10 @@ We also allowed **any test on the complete signed books of the probe alone** at 
 
 This is a retrospective test. The first comparison replays native records. The receipt proof adds [one native preparation](extra.json.gz) at both priorities, checked in both traversal directions. Alternative probes, bids and the larger set of starts are finite calculations under the same repair. Run `python3 -IBS read.py` here and, with the simulator dependencies installed, `python3 -IB acquire.py` to reproduce the additional record.
 
+## Further test
+
+[Every possible first bid](first_bid/README.md) extends the exclusion to jobs with arbitrarily many probes chosen from the fresh results. Starting 11 and 18 together shows why the first funded site matters.
+
 ## Scope
 
 The price on the original preparations survives a complete release. That establishes a repeatable capacity to perform a particular job. It does not identify conserved energy of the pulse. The exclusion concerns one fixed probe, its own postings, the stated unit prices and identifying all signals by rate alone. It leaves open richer work protocols, mixtures of jobs and physically distinct signals of the same rate. A useful next test would let a load absorb a pulse and check independently for both a gain in work at the load and a corresponding loss at the source.

@@ -4,6 +4,8 @@
 
 **Can the clock comparison change at fixed cost (OW-03/27)?** [Observer 18](anchor_test/full_opening/exits/rhythm/second_flow/README.md) predicts the counts of 38 workers on repeating blocks. [Moving the same funding](anchor_test/full_opening/exits/rhythm/second_flow/FUEL.md) changes both clock readings between marked payments while preserving every directed total. A separate [loop test](anchor_test/full_opening/exits/lattice/repeat/README.md) shows how a choice of detector can give any of 64 exact frequency fits on six patterns and fail on every transfer.
 
+**Can longer work tests recover a pulse rate (OW-03/30)?** [All 38 first bids](anchor_test/full_opening/exits/rhythm/work_scale/first_bid/README.md) rule out a common positive price below silence for any job on fresh probe records starting at one site. Starting 11 and 18 together distinguishes two histories with the same pulse readings.
+
 **Can 14 predict the timing and price before seeing either (OW-03/30)?** [After 80 signs](anchor_test/full_opening/exits/rhythm/frequency/third/forecast/README.md), 14 can bracket emission and arrival by two of its own payments and predict the bid count. The templates recognize seven of 1,483 starts. [Follow 26 through the first timing miss](https://ldc.floatingpragma.ai/?view=openwave&experiment=lasting) on a separate release.
 
 **Can 18 read a memory at 30 (OW-03)?** [Posting ten](anchor_test/full_opening/exits/rhythm/frequency/recall/README.md) changes sign at fixed total counts and restored work. A local instrument selects a payer. The simultaneous restart control changes frequency by changing which side first pays. [Replay the four payments](https://ldc.floatingpragma.ai/?view=openwave&experiment=recall).
