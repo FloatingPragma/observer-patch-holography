@@ -14,6 +14,8 @@
 
 **What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The equality test](../openRSI/first_tick/peak/HALF.md) resolves the quarter band. [A bound on the remaining outputs](../openRSI/first_tick/peak/REMAINDER.md) adds 60 strict cases, bringing the total to 670 strict, six exact ties and 233 open pairs. The records themselves are driven by payments from 8.
 
+**Can a relay be prompt even with an uneven clock (OW-27)?** On the [wider grant square](../openRSI/clock/returns/EXPANDED.md), a reversal at 8 rules this out under the stated local timing assumptions. [The two current records](../openRSI/clock/returns/CURRENT_WORDS.md) identify the trials. An independently calibrated [source and early range](../openRSI/clock/returns/RETURN_HOLD.md) would bound the return without a bearing.
+
 **How can 19 check the exposure limit (OW-27)?** [Time a different round trip](../openRSI/clock/returns/LOOPLIGHT.md) and subtract the local hold at 8. The two first-light frequency ratios then bound the exposure even if 8 changes transmitters. Reserve a final round trip and the two payments from 21. First-light readings are open.
 
 **Which two payments test the same time and direction prediction (OW-27)?** With [a calibrated range and exposure](../openRSI/clock/returns/MARGIN.md), 21 can predict [the interval between two returns](../openRSI/clock/returns/PAID_PAIR.md) on 19's clock without reading a time at 8. Direct light on the longer leg adds a bearing test. The calibrations remain open.

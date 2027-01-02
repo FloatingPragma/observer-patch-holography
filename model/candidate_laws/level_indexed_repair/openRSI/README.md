@@ -38,6 +38,8 @@
 
 **When is the first tick most likely (PC-005056)?** For d states and use N, the [exact optimum](first_tick/peak/README.md) is known through twice d. Beyond that the peak is strictly below one quarter. The [full 100-bit records at 19](first_tick/peak/RECORDS.md) satisfy the conjectured comparison strictly for every memory size through 18. These results extend the [earlier submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/19571).
 
+**What can 8 predict at 40?** The [next entry at 8](clock/returns/RELAY_SQUARE.md) settles a binary report on 1,004 earlier records and a 512-setting square. [Two current increments and one earlier bit](clock/returns/CURRENT_WORDS.md) recover both raw sponsor reports. On one pair [a whole round trip](clock/returns/EXPANDED.md) must fit inside the change of registration delay under a common calibration.
+
 **Can other payments replace the exposure ceiling?** [First light on three round trips](clock/returns/LOOPLIGHT.md) gives a slope test at 19 with a waiting relay and independent frequency units. A small enough measured slope would predict a frequency change on a different paid path from 21. The signed records fix all five paths.
 
 **Can 21 predict the interval between two returns at 19?** [Two pairs of signed payments](clock/returns/PAID_PAIR.md) give a narrow joint clock and direction test. [One dating rule](clock/returns/MARGIN.md) realizes the sharp exposure threshold as a limit on all eight signed books with causal waits. [Unequal receipt intervals](clock/returns/RATIO.md) give a separate accelerometer bound.
