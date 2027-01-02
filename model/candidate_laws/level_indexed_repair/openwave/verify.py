@@ -27,6 +27,7 @@ def run():
         "two_receipts/read.py",
         "quiet_doors/read.py",
         "quiet_doors/history.py",
+        "quiet_doors/unbatched.py",
         "../openRSI/complexity_five/two.py",
         "../openRSI/complexity_five/tick.py",
         "../openRSI/complexity_five/three.py",
