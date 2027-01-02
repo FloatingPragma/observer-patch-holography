@@ -26,7 +26,7 @@ def digest(entries):
     return h.hexdigest()
 
 
-def capture(prepared, ids, code, reverse, paired):
+def capture(prepared, ids, code, reverse, paired, readers=READERS, expanded=True):
     opening = K["Settlement"](prepared).advance(reverse=reverse)
     assert opening.settled and (opening.stock[:38] == 1).all()
     prefix = [opening.words(i).tobytes().hex() for i in ids]
@@ -44,9 +44,11 @@ def capture(prepared, ids, code, reverse, paired):
     if not paired:
         return prefix, cuts, tape
     columns = [bank.front[j, :LAB["measured"](bank.words(ids[u]).tobytes())].tolist()
-               for j, u in enumerate(READERS)]
-    return dict(code=code, tape=tape, cuts=cuts, columns=columns, digest=bank.fingerprint(),
-                ordinary=[digest(bank.journal(i)) for i in ids])
+               for j, u in enumerate(readers)]
+    result = dict(code=code, tape=tape, cuts=cuts, columns=columns, digest=bank.fingerprint())
+    if expanded:
+        result["ordinary"] = [digest(bank.journal(i)) for i in ids]
+    return result
 
 
 def run(flip, reverse):

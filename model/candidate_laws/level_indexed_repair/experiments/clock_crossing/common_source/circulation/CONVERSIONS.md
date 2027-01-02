@@ -1,0 +1,7 @@
+# The two conversions before the long continuation
+
+**Level-indexed repair v0.1 · 2b · Complete Level 0.** The final law remains open. Use the first blocks of AAA and BBB in the [original experiment](PLAN.md) as the two calibration records. [The calculation](common_dates.py) assigns a common date to each transfer before expanding it into an issue and a receipt. It uses no service number.
+
+[The new continuation](ORDER_PLAN.md) should take 1,192 units per block at ordinary priority, 1,136 at reverse priority under this convention. In each block 4, 17 and 26 should date their first receipts 1, 3 and 5 on A or 17, 19 and 21 on B relative to the block start. Each makes its first issue one unit later. At 19 the first three receipts should have dates 11, 49 and 163 on either order. These are assigned dates. We predict that every measured contact in the new words will advance by one under these local conversions.
+
+**Competing calibrations.** Compare two other conventions with the same period as each other, twice that of the first one. Stretch the assigned dates starting with 19's second receipt or starting with its third, on all books together. The same contacts must still advance by one under both conversions. The first two intervals at 19 become 1,230 and 114 or 38 and 1,306 under ordinary priority. With reversed priority the alternatives are 1,174 and 114 or 38 and 1,250. Every measured mark should be consistent with either choice.
