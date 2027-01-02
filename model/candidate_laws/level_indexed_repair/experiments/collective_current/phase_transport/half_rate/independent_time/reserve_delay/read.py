@@ -209,10 +209,46 @@ def compare_gaps(run, pivots):
         assert forced(diff, pivots)
 
 
-def check(raw, certificates, mount):
+def local_unit(row, run, mount, pairs):
+    """Two sums with disjoint supports locate the only possible single exception."""
+    assert row[2][A, D, 1] == (1, 1) and row[2][A, D, 2] == (2, 2)
+    target = Counter(reading(run, row, ((A, D, 1), (1, 1)), "link"))
+    target.subtract(span(run, D))
+    for initial in (False, True):
+        for cut in (13, 14):
+            pivots = basis({run: row}, [run], "link", cut, initial)
+            assert forced(target, pivots) == (cut == 14)
+    used = set()
+    edges = {(u, i, v, j) for (u, v, _), (i, j) in row[2].items() if max(i, j) <= CUT}
+    for terms, bound in zip(pairs[mount.split("/")[0]], (39, 67), strict=True):
+        diff = target.copy()
+        norm = 0
+        for u, i, v, j, a, b in terms:
+            match = u, i, v, j
+            assert match in edges and match not in used
+            assert (u, v, j) != (A, D, 1)
+            if bound == 39:
+                assert i and (v, j) != (D, 1)
+            used.add(match)
+            w = Fraction(a, b)
+            norm += abs(w)
+            diff[date(run, v, j)] -= w
+            diff[date(run, u, i)] += w
+            diff[0, u, v, ()] += w
+        assert norm == bound and not any(diff.values())
+
+
+def check(raw, certificates, pairs, mount):
     runs = [(r, t) for r in range(2) for t in range(2)]
     rows, flipped = ({x: records(raw, mount, f, *x) for x in runs} for f in (0, 1))
     compare_priorities(rows, flipped, mount)
+    local_unit(rows[0, 0], (0, 0), mount, pairs)
+    for flip, panel in enumerate((rows, flipped)):
+        slots = tuple(b % 8 - 3 for b in panel[0, 0][0][:3])
+        if mount == "5/0":
+            assert slots == ((0, 1, 2) if flip else (2, 0, 1))
+        else:
+            assert slots == (1, 0, 2)
     for run, row in rows.items():
         fixed_length(row, run)
         # A first response and the full D payer set single out precisely the
@@ -351,9 +387,10 @@ if __name__ == "__main__":
     assert sha256(payload).hexdigest() == DIGEST
     archive = json.loads(payload)
     proofs = json.loads((HERE / "certificates.json").read_bytes())
+    pairs = json.loads(gzip.decompress((HERE / "disjoint.json.gz").read_bytes()))
     assert len(archive) == 24 and len(proofs) == 6
     for place in ("5/0", "202/0", "202/1"):
-        check(archive, proofs, place)
+        check(archive, proofs, pairs, place)
     paired_data = gzip.decompress((HERE / "matched.json.gz").read_bytes())
     assert sha256(paired_data).hexdigest() == "1bdfbce995d04ce2c5b28b1e44a8c30ae6ebdc8c35a52b1c908769d795227334"
     paired_archive = json.loads(paired_data)

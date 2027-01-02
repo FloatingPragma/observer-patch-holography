@@ -14,7 +14,9 @@ LAB = run_path(str(HERE.parent / "passive_run.py"))
 BOOKS = run_path(str(HERE.parent / "passive.py"))
 
 
-def collect(gate=False):
+def collect(gate=False, test=False):
+    if test and not gate:
+        raise ValueError("The test extends the empty S control.")
     amounts, doors = LAB["openings"]()[84]
     data = {}
     for level, reverse in ((5, False), (202, False), (202, True)):
@@ -33,7 +35,8 @@ def collect(gate=False):
         assert set(start.a.priority[a]) == {x, d, w}
         for index, order in enumerate(permutations((x, d, w))):
             for resident, left, right in product(range(2), range(3), range(3)):
-                if gate and (resident or left != right or left == 2):
+                calibration = not resident and left == right and left != 2
+                if gate and calibration == test:
                     continue
                 stock, hand = start.a.stock.copy(), start.a.hand.copy()
                 if gate:
@@ -59,17 +62,17 @@ def collect(gate=False):
                 assert law.settled
                 key = f"{prefix}/{index}/{resident}/{left}/{right}"
                 data[key] = {u: law.words(i)[:32].tobytes().hex() for u, i in sites.items()}
-            print(prefix, index, 2 if gate else 18, "settled", flush=True)
+            print(prefix, index, 16 if test else 2 if gate else 18, "settled", flush=True)
     return json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
 
 
 if __name__ == "__main__":
     flags = sys.argv[1:]
-    if not __debug__ or set(flags) - {"--record", "--gate"}:
-        raise SystemExit("Use assertions. --gate selects the control. --record creates a missing archive.")
-    gate = "--gate" in flags
-    raw = collect(gate)
-    path = HERE / ("gate.json.gz" if gate else "returns.json.gz")
+    modes = set(flags) - {"--record"}
+    if not __debug__ or modes not in (set(), {"--gate"}, {"--test"}):
+        raise SystemExit("Use assertions. Select --gate or --test. --record creates a missing archive.")
+    raw = collect(bool(modes), "--test" in modes)
+    path = HERE / ("test.json.gz" if "--test" in modes else "gate.json.gz" if modes else "returns.json.gz")
     if "--record" in flags:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))

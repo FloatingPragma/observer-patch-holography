@@ -1,6 +1,6 @@
 # Can another observer tell that D waited?
 
-**Level-indexed repair v0.1 · 2a and 2b.** D needs three receipts to pay twice. In one preparation A pays D before the other two payers. In another all three pay together. Reversing the receiving priority separates those cases. A comparison with U gives the extra wait as **one U interval** if each directed contact has a repeatable response delay. One bit of sender history can absorb the entire difference. Proper time remains open. The final law has not been found.
+**Level-indexed repair v0.1 · 2a and 2b.** D needs three receipts to pay twice. In one preparation A pays D before the other two payers. In another all three pay together. Reversing the receiving priority separates those cases. If directed response delays repeat except on one payment, the books identify the payment and give its excess as **D's own first gap**. No opening payments enter the gap calculation. The final law and proper time remain open.
 
 [Plan](PLAN.md) · [Native releases](acquire.py) · [Settled books](books.json.gz) · [Exact reader](read.py) · [Error certificates](certificates.json)
 
@@ -20,6 +20,8 @@ The [plan](PLAN.md) names the five observers on each mount. Read a maximal run o
 
 Under [ordinary service](../../../../../../SPEC.md#opening-and-service), D keeps its last unit. One receipt into an empty D leaves nothing to pay. Two or three receipts in a visit make D answer at the next opportunity. In each subsequent exchange at most three units arrive and D can pay them all. Reversing priority within each visit preserves the set received and the outgoing payments here. The reader verifies all paired matches and payer sets in the panel. Among those intakes only the original empty D's first intake fails to reverse as a whole. A stays first while C and Q exchange places. Thus A paid in a separate, earlier visit. The full reversal after the turn puts all three in one visit. A silent visit leaves no book entry. Counting idle visits or assigning them elapsed time requires more information.
 
+In five of the six original empty releases D can see two visits from its own book alone. Its first three incoming slots are 2, 0, 1 on Level 5 under ordinary priority and 1, 0, 2 under both priorities on both patches. A single visit lists slots in increasing order. The reversed Level 5 order 0, 1, 2 shows the converse fails.
+
 ## 2b · Timing without a shared start
 
 Use the [response comparison](../RESPONSE_CLOCK.md) on the 41 stations in the plan. Match each payment to its receipt by directed contact, ordinal and label mask. Keep matches within the first 24 intakes at both ends, including opening payments where present. Keep outside payers in each intake. Use the paired priorities once. Let $B(u,i)$ date the first payment in response $i$ at $u$ and use index zero for an opening payment group. Give each directed contact an unknown positive duration $L_{uv}$. For a payment from group $i$ received in intake $j$, write
@@ -35,7 +37,17 @@ Omit all three matches into the empty D's first intake. Assume $r=0$ on the othe
 | Original | $T,0,0$ | $2T$ |
 | Turned | $0,0,0$ | $T$ |
 
-The residual prediction transferred. The gaps at A are a further check selected after inspection. Since $T>0$, one constant duration per contact cannot fit all the original payments. With opening groups excluded, the original A equality no longer follows in a single release. Both C and Q equalities and all three turned equalities survive.
+The residual prediction transferred. The gaps at A are a further check selected after inspection. Since $T>0$, one constant duration per contact cannot fit all the original payments. With opening groups excluded, the original A equality **in U intervals** no longer follows in one release. Both C and Q equalities and all three turned equalities survive.
+
+### D can use its own gap
+
+Write $G_u=B(u,2)-B(u,1)$. In the original empty release A's second payment to D goes from A's second response to D's second intake. If this later payment has the ordinary delay, subtraction gives $r_A=G_A-G_D$. The retained matches imply $G_A=2G_D$. Thus **$r_A=G_D$** even without opening payments. The reader tests this at cutoffs 13 and 14, with and without opening payments, keeping the three original omissions. It first follows at 14 on every mount. Earlier windows contain subsets of the same equations. This is a relative comparison internal to one release.
+
+### Which match is exceptional?
+
+Suppose at most one match may have a different duration among all contacts through intake 24, including opening groups. No one needs to specify the location. Two [signed sums](disjoint.json.gz) each express $r_A-G_D$ using **disjoint sets** of other residuals. The reader verifies both by exact fractions. The first uses no opening group and no match into D's first intake. The second may use both. If the exception lay anywhere else, at least one sum would vanish, and $r_A$ would vanish too. This would give $G_D=0$, contrary to strict order. The assignment below attains the single exception at A's first payment into D. The proof of uniqueness uses the larger window and permits opening groups.
+
+The two sums have absolute coefficient totals 39 and 67. If every ordinary match has discrepancy at most $\epsilon$ and at most one match is exempt, an exemption elsewhere requires $G_D\le 68\epsilon$. For the preselected three omissions the first sum alone gives $|r_A-G_D|\le39\epsilon$. These bounds require a common unit and a bound on response variability. They do not measure that variability.
 
 **Positive realization.** Give the original empty A to D match into intake one a length of 192 and all other matches 64. The reader assigns local dates with at least 32 between consecutive responses and $T=128$ through 40 intakes. Place later payments in a response one and two units after its start. Place each intake in order within the preceding three units. Every matched payment precedes its receipt. This is a feasibility witness in arbitrary units on the retained panel. Its strict slack also allows a small perturbation along any direction left free by the equations.
 
@@ -50,6 +62,8 @@ In an exploratory comparison share those durations across the four preparations 
 **A counterexample on the same records.** Allow the A to D duration for a full three-payer intake to depend on whether A is making its first response. Only the original empty target has this combination in the four preparations through 40 groups. Set that duration to 192 and every other duration to 64. The same positive dates now fit with zero extra residual everywhere. The observed separation of visits survives. A physical duration needs an independent calibration of this case.
 
 The [matched first-response test](MATCHED.md) gives A and D the same two prefixes while changing when C and Q pay. It checks which comparison survives when every sender gets its own first-response delay.
+
+The [two-witness comparison](RETURNS.md) then drops all duration assumptions and predicts which reply A records first from two neighbouring books.
 
 ## Reproduce
 
