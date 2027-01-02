@@ -30,6 +30,8 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 
 [A finite energy ceiling at 19](REPORTS.md) gives exact delay tolerances for needing four, three or one possible reports at 40. [The six readings at 23](INGRESS.md) add 42 signed entries to the first reading’s past. Their single incoming payment comes from 23 itself.
 
+[Payouts at 23](LAUNCH_CLOCK.md) distinguish purchases with identical endpoint books. [Nine payments](TWO_GAPS.md) exclude a single exceptional gap for two detectors with at most six occupied energies each. [The first receipt gap at 40](FIRST_GAP.md) gives a [sharp spectral test](TWO_TURNS.md) even with unknown spacings.
+
 [Four local answers](LOCAL_PAST.md) and [a predicted intervention](LOCAL_PROBE_PLAN.md) give a [direct comparison at three further observers](LOCAL_PROBE.md). A [frequency comparison](SOURCE_LINE.md) on the original purchases has a [four-reading version with errors](FOUR_CYCLES.md).
 
 [Two work contrasts](DELAYED_TURN.md) test a material generator on its own. [An unread sign](OUTSIDE.md) gives the sharp price with a measured outside coupling limit. On the autonomous task [two late answers](LATE_PAIR.md) can cost less when their separation grows.
