@@ -3996,7 +3996,7 @@ b74c083dc3a5baffe91c130d8b7c6d09b4c994e56b83c65c5263c0ac4e90fc89  ../experiments
 35e489f104d834cb99d6fde094c94a600a015e82106d1d91139e056f1f9c5134  ../openRSI/thermal/rate_transfer.py
 4dc8b7358987ade11f71b8ea7ee9d80aa84b5dbe5ac743add1a0787f458ea358  ../openRSI/thermal/acquire_split_rates.py
 a66c0690eddd0a380a69e12bb584e84ea52a4d0c38715bee3eb79c39e58c0eda  ../openRSI/thermal/split_rates.json.gz
-82ebb6161c266fcb6eb3bd0469d8aa303be43dd2140a44839cc935c21dddb97d  ../test_compact_response.py
+bf96e045155c08dd66e8d23e99bc11e4804b279df659e89bfe61af2dcb3f8c3e  ../test_compact_response.py
 5770596cc53c92fb048cc5594d7d2cac611a1bd0d4e62f65fd2d8a4dc8ab029e  free_persistence/batches/README.md
 f2912b4fa3d9b58fdcc0b5cb7fc7610f12cc06ac9bebaa5e41740443a7be8fb7  free_persistence/batches/PLAN.md
 76d91f2eb02d58f7e64454f6cedca02ef52b5d33f61713e7f4391bfb517d76b2  free_persistence/batches/read.py
@@ -4862,3 +4862,15 @@ d37c39eab51eadb243bdaca6a12586cbec062f20e7e229783f3b51025d87f547  anchor_test/fu
 cd6dd83f9fef39f42c9d750b9e6cfcc18fbaac6eb16f4e398fbcc7bb3e62269a  anchor_test/full_opening/exits/rhythm/frequency/local/transfer/balance.json.gz
 3a0d674d3366fbd41ce015a8f47337e52da9c0be8e4030898ae4bc99eed56c73  anchor_test/full_opening/exits/rhythm/frequency/local/transfer/books.json.gz
 98c9667f7e84492c13454b1d4800ab76537141823b0858467778abf4ca2b9efd  anchor_test/full_opening/exits/rhythm/frequency/local/transfer/late.json.gz
+876d658029c982bc87f07723c5dcc4c1c27dad79863c9c3029e1f70eaf29ef1d  ../openRSI/thermal/shells/REVERSALS.md
+48e69e37dcad38334f699728d9e25ebfdb3e2deaeb49f34495152714dcd73dca  ../openRSI/thermal/shells/acquire_reversal.py
+e2c07a57ea31cb1ee962703f427ced0981b6c3dc5ab88ce5ca9f634650bb0f47  ../openRSI/thermal/shells/reversal.py
+e72dd89fefdc42e3849cfe2287459de538f370e7cbfae866200a233f87a6c024  ../openRSI/thermal/shells/reversal.json.gz
+a988676e290c068ec503ac3049f06a0f7111f1a5e5a75d7f198f9164a7e6e045  ../openRSI/thermal/shells/WORK_LOAD.md
+361baf63c73f18f1e6acb249d74e51c4661ff66b9ccda068ce993d60706b5624  ../openRSI/thermal/shells/acquire_load.py
+bec32c0e4d785cc83e0945bbf74fd25dffc19f1f29d2680b1e25ae11f4945c7b  ../openRSI/thermal/shells/load.py
+ec1265d31061e85ce3273ef04b53a29ad5b714481db71b2684750e385ec1ac62  ../openRSI/thermal/shells/load.json.gz
+942da59934a420b1526b868a611ff5f4fa8dd4e682320d57c5da52904cef49f1  ../openRSI/thermal/shells/INTERVENING.md
+e411b1f0fea7454fa066ae31857ef1c221e4621324b37adf115d260abba95802  ../openRSI/thermal/shells/acquire_intervening.py
+17d8b9948a99437638e7efa65b73402f7ad5b7604d2854e0d47e39e8a68457a9  ../openRSI/thermal/shells/intervening.py
+3512d5f46a1eace8e9ffdee9d903fe4bee510d6e19ea3e57366b35e66a206b3e  ../openRSI/thermal/shells/intervening.json.gz
