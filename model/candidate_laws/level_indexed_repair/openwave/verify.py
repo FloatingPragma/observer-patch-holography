@@ -24,6 +24,8 @@ def run():
         "../openRSI/complexity_five/tick.py",
         "../openRSI/complexity_five/three.py",
         "../openRSI/complexity_five/records.py",
+        "../openRSI/clock/returns/menu.py",
+        "../openRSI/clock/returns/echo.py",
         "../openRSI/clock/returns/read.py",
         "../openRSI/community/injections/full.py",
         "../openRSI/community/injections/spare.py",

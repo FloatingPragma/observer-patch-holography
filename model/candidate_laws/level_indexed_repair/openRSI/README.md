@@ -12,6 +12,8 @@
 
 **Is one tick easiest at complexity five (PC-005056)?** [Yes, for every smaller memory](complexity_five/README.md). The bounds are 256/3125, 4/27, 1/4 and 1024/3125. A [three-level quantum predictor](complexity_five/PREDICTORS.md) beats the four-state classical ceiling on six answers at P and then favors the wrong seventh answer.
 
+**Can the registered payments hide a delay?** [A change of delivery time](clock/returns/ECHO.md) can preserve all proper intervals in the books. Comparing first light with registration at 8 and 21 would distinguish the two specified accounts. [288 further settings](clock/returns/MENU.md) retain the required pair of sends, with a tighter bound on 21’s recovery in 128.
+
 **Can 19 keep slowing?** [Four returns](clock/returns/README.md) fix one interval even with unequal directed flights. On [352 matched comparisons](clock/returns/MATCHED.md) changing the tag preserves both relay books. Indexed delays that transfer between preparations forbid a new extreme of relative delay. A [later comparison at 23](clock/returns/PLANE.md) tests the proposed pulse across the whole apparatus. With **both** sponsors on proper time, [the two orders at 8 and 23](clock/returns/DIRECTIONS.md) exclude every propagation direction in the proposed unit laboratory.
 
 **How far below joint detection (PC-91725)?** The [spare-label estimate](community/injections/SPARE.md) and [permutation estimate](community/injections/FULL.md) strengthen the explicit gap for separable detectors. At three labels, full length and overlap one half the gap exceeds 0.000046.

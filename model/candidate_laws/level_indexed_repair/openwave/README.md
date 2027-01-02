@@ -10,6 +10,8 @@
 
 **What does the seventh answer test (OW-03)?** In [36 windows](../openRSI/complexity_five/PREDICTORS.md) at P a supplied three-level predictor beats the [four-state classical bound](../openRSI/complexity_five/README.md) on the first six and then favors 0. P records 1. The predictor takes no further input while P receives fresh payments.
 
+**Which two arrivals test the flight calibration (OW-26 and OW-27)?** At 8 and 21 use [one send each way](../openRSI/clock/returns/ECHO.md), also identified on [288 threshold settings](../openRSI/clock/returns/MENU.md). With adjustable delivery times even proper intervals on every existing entry can agree. The missing reading is the local gap from first light to registration.
+
 **Does a funded burst measure a proper period?** [Returns through 8 and 21](../openRSI/clock/returns/README.md) constrain one interval at 19. [Comparing settings](../openRSI/clock/returns/MATCHED.md) permits changing relay times when the corresponding offsets transfer. [The order at 23](../openRSI/clock/returns/PLANE.md) tests the proposed plane with a proper clock at 40. With both sponsors on proper time, [one sponsor must arrive late](../openRSI/clock/returns/DIRECTIONS.md) for every direction in the proposed unit laboratory. Pilot control and a flat account remain possible.
 
 **Which payer is predictable with four states (OW-03)?** At both placements P uses seven answers to identify a phase. The [sharp clock theorem](../openRSI/four_states/sharp/README.md#what-changes-for-observer-p) gives a probability below 0.000406 for all 57 subsequent S answers on each measured phase. Four states can reproduce the F answers with certainty.

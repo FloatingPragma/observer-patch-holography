@@ -31,6 +31,8 @@ def main():
     run("complexity_five/tick.py")
     run("complexity_five/three.py")
     run("complexity_five/records.py")
+    run("clock/returns/menu.py")
+    run("clock/returns/echo.py")
     run("clock/returns/read.py")
     run("community/injections/full.py")
     run("community/injections/spare.py")
