@@ -32,7 +32,7 @@ def infer(ratios, anchor=1):
         21: p[21]*a[21] - p[65] - i[65] - d,
         65: p[65]*a[65] - p[3] - i[3] - d,
     }
-    out = (*p.values(), i[21], i[3], i[65], f[3], f[21], f[65], d)
+    out = (p[21], p[3], p[65], i[21], i[3], i[65], f[3], f[21], f[65], d)
     if min(out) <= 0:
         raise ValueError("Nonpositive group cost")
     return out
@@ -66,13 +66,13 @@ def price(terms, costs):
     return sum(a*b for a, b in zip(terms, costs, strict=True))
 
 
-def calibrate():
+def calibrate(who=8):
     menu = F["load"](F["RACE"] / "rotation/launches.json.gz",
                      "8a170cc0169558e9b8ac793250f877b07ab849ce2d49ffbf9d254661a43c1534")
     _, sites, roster, shots = menu[F["A"]]
     roster = {int(k): v for k, v in roster.items()}
     graph = {u: roster[u][0] for u in sites}
-    meters = [F["Grid"](F["Meter"](graph, v), 9) for v in (None, 8)]
+    meters = [F["Grid"](F["Meter"](graph, v), 9) for v in (None, who)]
     raw = {u: {} for u in ROLES}
     for launch in ROOTS:
         readings = F["snapshots"](launch, shots[str(launch)][0], roster, meters)
@@ -85,7 +85,7 @@ def calibrate():
                 leg = path[x:y+1]
                 plain, extra = [m.closed(series[y][k] - series[x][k])
                                 for k, m in enumerate(meters)]
-                assert plain == y-x and extra == leg.count(8)
+                assert plain == y-x and extra == leg[1:].count(who)
                 reports = sum(v in SIX for v in leg[1:])
                 wait = 2*sum(t == (40, 23, 38) for t in zip(leg, leg[1:], leg[2:]))
                 intervals.append((plain, plain + extra, 1, reports, plain + wait, leg))
@@ -101,7 +101,7 @@ def calibrate():
     costs = []
     for j in (0, 1):
         table = infer(ratios(j), raw[21][8][0][j])
-        assert table == tuple(sum(1 + j*int(v == 8) for v, _ in g) for g in GROUPS)
+        assert table == tuple(sum(1 + j*int(v == who) for v, _ in g) for g in GROUPS)
         for panel in raw.values():
             for intervals in panel.values():
                 for interval in intervals:
