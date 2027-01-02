@@ -600,6 +600,8 @@ def run():
         "../openRSI/thermal/shells/first_period.py",
         "../openRSI/thermal/shells/tail_clock.py",
         "../openRSI/thermal/shells/single_lags.py",
+        "../openRSI/thermal/shells/return_prices.py",
+        "../openRSI/thermal/shells/relay_mark.py",
         "../openRSI/thermal/shells/launch_clock.py",
         "../openRSI/thermal/shells/two_gaps.py",
         "../openRSI/thermal/shells/first_gap.py",

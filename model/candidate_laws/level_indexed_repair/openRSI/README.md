@@ -20,6 +20,8 @@
 
 **How much slack lets 40 do without a report?** A finite detector energy ceiling at 19 gives [two exact thresholds](thermal/shells/REPORTS.md) between four, three and one choices at 40. Without that ceiling any positive slack suffices. On the separate six readings at 23, [42 additional entries](thermal/shells/INGRESS.md) have only one payment in, from 23’s own earlier book.
 
+**Which information must a third clock use?** On command one the [return to 23](thermal/shells/RETURN_PRICES.md) excludes two price rules at 40 if 23 just counts receipts. [Pricing the mark from 19 at 23](thermal/shells/RELAY_MARK.md) admits both rules on all twenty records. The position of launch 7 between launches 4 and 10 distinguishes alternatives that require different quantum clocks.
+
 **Can 23 test the transfer delay?** [Three single payouts](thermal/shells/SINGLE_LAGS.md) leave a double payout for a check. Their replies identify the round trips to time. The two proposed clocks at 40 separate under much looser timing bounds than a test of the number of occupied energies requires.
 
 **Does one old mark affect the clock test?** [Every third receipt](thermal/shells/FIRST_PERIOD.md) at 40 can require two, four or eleven occupied energies at 23 under different timing assumptions. With a measured spectral width, [a separate test with errors](thermal/shells/TAIL_CLOCK.md) predicts how far the first six gaps must depart from the later timing.

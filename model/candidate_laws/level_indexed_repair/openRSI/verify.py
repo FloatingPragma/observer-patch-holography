@@ -420,6 +420,8 @@ def main():
     run("thermal/shells/first_period.py")
     run("thermal/shells/tail_clock.py")
     run("thermal/shells/single_lags.py")
+    run("thermal/shells/return_prices.py")
+    run("thermal/shells/relay_mark.py")
     run("thermal/shells/launch_clock.py")
     run("thermal/shells/two_gaps.py")
     run("thermal/shells/first_gap.py")
