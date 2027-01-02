@@ -2,7 +2,7 @@
 
 **2a and 2b · [Opening 1744, setting two](../README.md).** Observer 32 marks posting 4 and every twelfth posting thereafter, counting both signs from release. In the repeating stretch **exactly nine payments by 25** separate successive marks. Three go to 8, three to 26 and three to 32. Worker 25 can keep time using only payments to 8. No constant duration, common origin or bound on handling enters this count.
 
-There is a separate test of signal delay. Give 37 an extra grant when its intake reaches receipt 77. Before 32 first reports a different sign, 25 pays 26 **three or four times on the blank, exactly five times after A**. This separates the two delays on a third worker’s clock even if each handling time is free.
+There is a separate test of signal delay. Give 37 an extra grant when its intake reaches receipt 77. Before 32 first reports a different sign, 25 pays 26 **three or four times on the blank, exactly five times after A**. This separates the two delays on a third worker’s clock at receipt 77 even if each handling time is free. At 73, 75 and 78 the bounds meet or overlap.
 
 ## What the comparisons use
 
@@ -70,7 +70,7 @@ Use the [arrival comparisons](../ARRIVAL.md) and the first different sign at 32 
 | Blank | 162 | 113–115 | 123–125 | 8–12 | 3–4 |
 | A | 170 | 113–115 | 129 | 14–16 | 5 |
 
-At the grant 25 has already paid 26 exactly 38 times in either case. Even four workers suffice for the separation. Write $I_j$ for the $j$th issue of 25. On the blank $I_{113}$ precedes the grant by the path through 26 to 37. The change precedes $I_{126}$ via the payment back from 32. With A the grant precedes $I_{116}$ via 26, while $I_{129}$ precedes the change via 32. As a control, at actual receipt 75 the full issue intervals overlap at 14 and 15.
+At the grant 25 has already paid 26 exactly 38 times in either case. Even four workers suffice for the separation. Write $I_j$ for the $j$th issue of 25. On the blank $I_{113}$ precedes the grant by the path through 26 to 37. The change precedes $I_{126}$ via the payment back from 32. With A the grant precedes $I_{116}$ via 26, while $I_{129}$ precedes the change via 32. At actual receipt 75 the full issue intervals overlap at 14 and 15. Counting only issues to 26 gives 3–5 on blank and 5–6 after A. At actual receipts 73 and 78 those counts are 1–3 and 3–4. The strict separation is specific to 77 among these matched admissions.
 
 **What would force a longer elapsed delay?** In a strict common dating the blank delay lies inside $I_{113}→I_{126}$, while the A delay contains $I_{116}→I_{129}$. Hence a single independent comparison suffices. If the second span lasts at least as long as the first, the A delay is strictly longer. The two spans have the same sequence of 14 outgoing recipients, four repetitions of $(26,32,8)$ and then $(26,32)$. A stable additive duration per outgoing contact would suffice, even with unequal contact weights. The books leave this calibration open. With free waits one can stretch either run inside its delay without changing any count or limiting ratio. The delay includes local handling and the response of the chosen detector.
 

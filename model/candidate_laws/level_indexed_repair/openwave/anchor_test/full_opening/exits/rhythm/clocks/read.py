@@ -240,6 +240,10 @@ def signal():
                 c, d = g.bounds(after, 25, ticks)
                 return c - b, d - a
 
+            if q in (73, 78):
+                assert span(g.sent[25][26]) == ((3, 4) if p else (1, 3))
+            if q == 75:
+                assert span(g.sent[25][26]) == ((5, 6) if p else (3, 5))
             if q == 77:
                 assert i == 152 and y in (76, 77)
                 assert t == (170 if p else 162)
