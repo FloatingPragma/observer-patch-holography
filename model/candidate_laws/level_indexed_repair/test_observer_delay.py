@@ -112,3 +112,17 @@ def test_crossed_payments_and_foreign_credit():
 
 def test_funded_past_and_enabled_issue():
     run_path(str(RACE / "parallel/read.py"))["check"]()
+
+
+def test_isolated_recoil_at_measured_balance():
+    work = next(p for p in RACE.parents if p.name == "work_chart")
+    src = work / "turnaround/interval_clocks/carried_source"
+    run_path(str(src / "exterior_balance/recoil/read.py"))["check"]()
+
+
+def test_sponsor_recovery_and_proper_time():
+    pulse = Path(__file__).parent / (
+        "experiments/tidal_shape/reply_area/three/echo/ring/pitch/"
+        "transfer/list/click/arms/twins/exchange/pulse_clock"
+    )
+    run_path(str(pulse / "read.py"))["check"]()
