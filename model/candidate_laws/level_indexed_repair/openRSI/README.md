@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How often must a relay succeed when it joins many sources (PC-011629)?** For n independent quantum sources and a relay that fails without information, [a success rate of at most 2^(−n/2)](community/STAR.md) leaves the full correlations explainable by independent classical sources whenever shared classical randomness explains them. A test with three conditions decides this for any number of sources with two settings and two outcomes at each outer laboratory. Conditional theorem. The sources and the relay are supplied.
+
 **Which of the earlier records must be the most accurate (PC-014213)?** In a merged history [each record has its own weight](persistent/UNEQUAL.md), the number of its answers times the later numbers of answers without the largest one. Ten answers, then a thousand, then yes or no: a guarantee for every experiment allows the second record an error fifty times smaller than the first, up to constant factors. Conditional on records that commute with each other and with everything later. No measurement on the law.
 
 **How many hidden histories can fail (PC-001823)?** [Sharp error and tail bounds](memory/SHARP.md) use independent control rates under an explicit condition on late inputs. [A laboratory at 22](../openwave/anchor_test/full_opening/release/late/DUAL.md) can make W repeat or invert a reading with identical pairwise control tables. [Three records together](../openwave/anchor_test/full_opening/release/late/FRONT.md#which-records-bound-a-natural-return) determine the joint return on this driven experiment.
