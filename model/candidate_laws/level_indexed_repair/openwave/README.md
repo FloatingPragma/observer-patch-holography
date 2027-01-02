@@ -1,5 +1,9 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can two stationary changes buy three receipts elsewhere (OW-02)?** [Worker 16](anchor_test/full_opening/exits/README.md) gives an exact 2,1,1,0 price table on one of 19 eligible pairs in the primary test and 33 of 665 in the wider survey. [Free interruptions](anchor_test/full_opening/exits/SURVEY.md) preserve the local response away from the two sites. The pilot failed a competing bid.
+
+**What can be inferred from the other observers (OW-01, 03, 29, 30)?** [One independent pair](charge/separation_audit/README.md) can propagate sharpness to five correlated pairs. [Three pulse crests](dispersion_check/README.md) keep their blank dates under fixed local delays. [One paid comparison](../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/mixer/comparison/README.md) loses a relative sign before either outer sign disappears.
+
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
 **Can an instrument at 23 constrain free motion at both ends (OW-26 and OW-27)?** A [two-station test](../openRSI/thermal/shells/TWO_FALLS.md) uses local changes in transverse separation and the compared clock rates. If a spherical source covers the instrument, the release at 19 predicts an independent reading at 40. Source coverage and physical measurements remain open.

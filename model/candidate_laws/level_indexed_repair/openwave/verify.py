@@ -24,6 +24,11 @@ def run():
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/collision.py")], check=True)
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/restoration.py")], check=True)
     for script in (
+        "anchor_test/full_opening/exits/read.py",
+        "anchor_test/full_opening/exits/hold.py",
+        "anchor_test/full_opening/exits/remote.py",
+        "dispersion_check/read.py",
+        "charge/separation_audit/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/priced/flight/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/priced/locality/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/forecast/transfer/balance/euclidean/pair/read.py",
