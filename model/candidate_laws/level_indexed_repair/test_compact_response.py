@@ -285,3 +285,14 @@ def test_local_return_comparisons():
         "return_difference.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_pilot_and_job_readings():
+    for name in (
+        "ballast.py",
+        "front_axis.py",
+        "pilot_report.py",
+        "axis_report.py",
+        "stored_order.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
