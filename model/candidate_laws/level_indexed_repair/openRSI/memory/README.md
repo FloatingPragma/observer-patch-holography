@@ -8,6 +8,11 @@ Three earlier measurements suffice to justify the squared-probability lower boun
 * [Two detectors on the same contact clock](experiment.md). The independent physical reason that the early readings constrain the return, the preparations and the adverse control.
 * [Replay](check.py). Run `python3 -IBS check.py` in this directory with Python 3.10 or later. It uses two existing local archives and integer or rational arithmetic.
 
+## Other ways to check a natural return
+
+* [A stop at receipt 88](LATE.md) predicts whether W's receipt 89 comes alone, independently of 29 workers' other readings. On this separate whole opening the two marginal frequencies can stay at one half while the joint probability varies from zero to one half.
+* [Two separated readouts](PORTS.md) use other pairs of terminal settings. For the proposed apparatus a local model with the correct visible Markov rule and a quantum alternative have identical control statistics. Their predictions at the scored settings differ. Terminal locality is an added premise.
+
 ## What the test licenses
 
 Let X and Y indicate returns at one and two lags with the launch label fixed. Write p for the probability of X, r for the probability of Y and J for the probability of both. The part of the Markov argument used by the witness is J = p². For its lower bound it suffices that J ≥ p². In particular r ≥ J. A floor J ≥ p² − κ licenses r ≥ p² − κ. The controls test the **naturally arriving population with its actual weights**. Full Markov behavior would also make predictions for other histories, labels and lags.

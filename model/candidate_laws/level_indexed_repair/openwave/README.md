@@ -2,6 +2,8 @@
 
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
+**Can a choice after W's probe change a late answer (OW-03)?** [One later unit at 0](anchor_test/full_opening/release/late/README.md) changes W's 89th receipt on all 25 starts, while the same unit at 1 leaves it unchanged. [Nine workers](../openRSI/memory/LATE.md) can predict the result from a stop at 88. [Two recent entries](../openRSI/phase_marks/SIDE.md) already give the early phase on bid 3. Identifying the energy of a body requires controlling information from outside the instrument.
+
 **Can W distinguish an issue from a receipt (OW-03)?** [The intervening payments](anchor_test/full_opening/release/early/ISSUES.md) distinguish all 25 contacts on bid 3. Two additional comparisons at W's 30th issue rule out treating it as simultaneous with either adjacent receipt under the common autonomous interpretation. Even the early questions alone now require ET > 6πℏ.
 
 **Whose clock is W reading (OW-03)?** On 5007, [six earlier reports from 22 and 28](anchor_test/full_opening/release/early/PAYERS.md) identify 36 early responses. [One extra issue at W](anchor_test/full_opening/release/detector/README.md) can erase the period of one bit while five bits still resolve six positions. On the original bid 3 a [later reading](../openRSI/phase_marks/SPLIT.md) separates three visits to the same early position and gives a conditional probability test between receipts.

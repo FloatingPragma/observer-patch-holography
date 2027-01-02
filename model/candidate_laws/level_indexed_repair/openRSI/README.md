@@ -2,6 +2,10 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Which records justify a Markov return bound (PC-001823)?** [A stop before the last receipt](memory/LATE.md) gives three different joint probabilities at identical marginal return rates. On a separate laboratory design [two separated readouts](memory/PORTS.md) bound the natural transition error including hidden histories, conditional on local responses and the specified fresh input. A quantum alternative matches the control settings and fails the return bound.
+
+**Who supplies W's date?** [Different access to the local book](phase_marks/SIDE.md) changes the sharp residual clock costs. [Choices made after the first five replies](../openwave/anchor_test/full_opening/release/late/README.md) can switch the late reading or reduce the 25 distinctions to twelve under a date-dependent funding policy.
+
 **Does the minimum survive an extra observation?** [Fourteen new interventions](../openwave/anchor_test/full_opening/release/early/ISSUES.md) after W's own payments exclude the minimum for the original early answers under common instruments. At equal spacing the cheapest full description and the cheapest early clock require different energy assignments on the same 25 starts.
 
 **How much of the clock can the questions detect?** At W [seven distinguishable dates](phase_marks/SEVEN.md) require ET ≥ 36πℏ/7, strictly more with the eighth recorded distinction. [Calibrated resets](phase_marks/RESET_COST.md) would separate that cost from unrelated excitation. [A third visit at 37](phase_marks/SPLIT.md) excludes the cheapest two-visit explanation at the early minimum and gives a test between receipts under an additional timing calibration.

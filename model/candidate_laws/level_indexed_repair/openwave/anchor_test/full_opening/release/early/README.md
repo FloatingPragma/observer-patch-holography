@@ -6,7 +6,7 @@ The free payers repeat every two receipts. The six-date response can distinguish
 
 [New records](books.json.gz) · [Acquisition](acquire.py) · [Equal remaining counts](matched.json.gz) · [Second acquisition](matched.py) · [Replay and proof checks](read.py) · [Earlier free reports](../CONTROL.md) · [Earlier grants](../whole/README.md)
 
-[Interventions after W issues](ISSUES.md) · [Six bits from W's payers](PAYERS.md) · [Change W's next payment](../detector/README.md) · [Three visits at W](../../../../../openRSI/phase_marks/SPLIT.md)
+[The past through 87](PAST.md) · [A choice after the probe](../late/README.md) · [Interventions after W issues](ISSUES.md) · [Six bits from W's payers](PAYERS.md) · [Change W's next payment](../detector/README.md) · [Three visits at W](../../../../../openRSI/phase_marks/SPLIT.md)
 
 ## One question at W
 
