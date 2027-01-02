@@ -2,6 +2,8 @@
 
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
+**Which clock would contradict an energy budget (OW-26 and OW-27)?** [Observer 19](../openRSI/phase_marks/ENCLOSED.md) would need more than 69% of its interval from receipts 1 to 10 for receipts 2 to 8. Fixed signed-door prices give two thirds. The bound requires passive resolution of the funded contacts and a separate excitation limit.
+
 **Would an extra payment split the free flight (OW-04)?** [Worker 25 at credit 77](quiet_doors/README.md) is the only decision that all 703 two-site releases together miss when workers remember their received packets. A three-site test closes it. These observations force all 38 single flights through collection on one opening.
 
 **Which clock marks must agree (OW-03 and OW-27 calibration)?** [C predicts U's later answers](../openRSI/commands/MARKS.md) from a local order and a delivered V mark. Fixed dates for the matching C records and strictly increasing dates for V's departures require [different transit delays](../openRSI/commands/MARKS.md#what-difference-one-tick-makes). No proper duration has been measured here.
