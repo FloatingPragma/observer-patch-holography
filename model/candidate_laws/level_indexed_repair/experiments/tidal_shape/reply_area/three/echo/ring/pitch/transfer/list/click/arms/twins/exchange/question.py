@@ -48,38 +48,41 @@ def short(turns):
     return next((i for i in range(1, len(turns)) if turns[i] - turns[i - 1] == 1), None)
 
 
+def stop(meter, r, idx, u):
+    """Only u may issue on this copy. Record the first refusal."""
+    import ctypes
+    import numpy as np
+
+    ids = {v: int(idx[v]) for v in U}
+    h = ids[u]
+    cp = meter["clone"](r, ids, space=1000, roster=U)
+    cp.front = np.pad(cp.front, ((0, 0), (0, 1000)))
+    lab = meter["Lab"](cp, ids)
+    request = np.array([h], dtype=np.int32)
+    at = len(cp.words(h))
+    for count in range(1000):
+        rc = lab.engine.mounted(
+            ctypes.byref(lab.view),
+            cp.a.sink,
+            cp.a.bea,
+            cp.front.shape[1],
+            request.ctypes.data,
+            1,
+        )
+        if rc == 8:
+            break
+        assert rc == 0
+    else:
+        raise AssertionError("No refusal")
+    word = cp.words(h).tobytes()[at:]
+    assert len(word) == count
+    return [at, word.hex(), rc]
+
+
 def acquire(local):
     tools = run_path(str(HERE / "acquire.py"))
     A = tools["A"]
     meter = tools["S"]["M"]
-    import numpy as np
-    import ctypes
-
-    def stop(r, idx, u):
-        ids = {v: int(idx[v]) for v in U}
-        h = ids[u]
-        cp = meter["clone"](r, ids, space=1000, roster=U)
-        cp.front = np.pad(cp.front, ((0, 0), (0, 1000)))
-        lab = meter["Lab"](cp, ids)
-        request = np.array([h], dtype=np.int32)
-        at = len(cp.words(h))
-        for count in range(1000):
-            rc = lab.engine.mounted(
-                ctypes.byref(lab.view),
-                cp.a.sink,
-                cp.a.bea,
-                cp.front.shape[1],
-                request.ctypes.data,
-                1,
-            )
-            if rc == 8:
-                break
-            assert rc == 0
-        else:
-            raise AssertionError("No refusal")
-        word = cp.words(h).tobytes()[at:]
-        assert len(word) == count
-        return [at, word.hex(), rc]
 
     menu, _ = S["F"]["read"]("fresh")
     lead, _, _, opts = menu[CASE]
@@ -137,7 +140,7 @@ def acquire(local):
                 base = start + 1
             cut = int(r.credit[x]) - base + 21
             if cut in (44, 49) and cut not in bills:
-                bills[cut] = stop(r, idx, 19)
+                bills[cut] = stop(meter, r, idx, 19)
             if not unknown and not any(schedule.values()) and len(bills) == 2:
                 break
         assert i < 320 and len(log) == 4 + bool(n) and base == 21 + 2 * s

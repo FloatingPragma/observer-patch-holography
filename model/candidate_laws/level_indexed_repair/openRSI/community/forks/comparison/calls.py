@@ -117,7 +117,7 @@ def subtree(u, parent):
     return [u] + [a for v in D[u] if v not in (parent, 136) for a in subtree(v, u)]
 
 
-def read(name, periods, start, peers, raw, choose=policy):
+def read(name, periods, start, peers, raw, choose=policy, rates=None):
     orders, lines = raw
     suffix = dict(zip(SITES, map(bytes.fromhex, lines), strict=True))
     hand = start.copy()
@@ -184,7 +184,7 @@ def read(name, periods, start, peers, raw, choose=policy):
             break
     assert fresh and k + 1 >= stop and next(funds, None) is None
     assert all(at[u] == len(w) for u, w in suffix.items())
-    g = A["RATES"]["ABCD".index(name[0])]
+    g = A["RATES"]["ABCD".index(name[0])] if rates is None else rates
     assert tuple(F(paid[u][1], paid[u][0]) for u in LEAVES) == g
     # Read again at the centre alone.
     h = 0

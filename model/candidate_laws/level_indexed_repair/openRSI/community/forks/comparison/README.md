@@ -7,10 +7,14 @@
 * [Three neighbour answers](MASKS.md) ask a different question. How much information must a message retain to give stationarity on an open family of work surveys? At 33 a controlled comparison rejects 876 of 877 deterministic groupings. An analytic argument treats fixed finite noisy messages. We supply the weights of the comparisons.
 * [Direct purchases at one volume](ADVANCE.md) replace the pooled work panels with actual grants at three leaves. A fourth equal-volume comparison at 33 excludes a counting bias that fits all three earlier pair and triple totals.
 
+* [Two local frames](FRAMES.md) asks for 33's mean count given a mark at 38. The spatial area rule misses even when all 31 contact probabilities match work. At unchanged mean rates the shortest exact repair of D2 uses 47 base periods.
+* [The signal comparison](COLOURS.md) tests frequency ratios under a change of frame. [The memory test](MEMORY.md) measures what an autonomous predictor must retain and how much 33 can supply with its own clock.
 * [Moving the grant](CROSS.md) fixes the sign of the transfer between 96 and 0 after four primary grants. A direct range still has to connect it to a spatial angle.
 * [The next report](NEXT.md) shows exactly when one extra door bit is needed for a single Gaussian prediction. [Longer comparisons](HISTORY.md) distinguish 144 sequences at the same twelve trial frequencies. Even complete 36-turn windows can agree.
 
 [Local funding at 33](CALLS.md) gives four matching comparisons with equal counts. It also gives a two-sided change of entropy at fixed work and fixed triple frequency. [A timing bound](NESTED.md) and [a missing angle](HULL.md) test whether the work lengths can serve as physical ranges.
+
+[One gain determined at A](CAP.md) passes the three other area bounds. Requiring equality in all four is impossible even with a different choice of angle at each setting. Run `python3 -IBS cap.py` for the exact bounds.
 
 [One entropy comparison](DIRECT.md) forces an acute angle at 33 between 96 and 0 at D2 if the fixed-volume entropy and surface bound is attained at A2 and applies to D2. [Two pooling tests](SIXTH.md) predict the same choice of angle on the mask surveys. The held work comparisons agree. The physical ruler and boundary remain open.
 

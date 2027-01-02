@@ -76,27 +76,45 @@ show why we study level 202 and where it conflicts with other measurements.
 
 ## Spacetime is not a container that observers inhabit
 
-This is one of the main facts OPH demonstrates. Physics usually starts with a
-spacetime and puts observers in it, like tenants in a house that would stand
-there empty. In OPH you can read the whole program and find no house. It loads a
-list of who neighbours whom, and each cell works with what it holds and what it
-has written down. The [rule](model/candidate_laws/level_indexed_repair/SPEC.md)
-contains no coordinates, no distances and no clock that all cells share.
+**What we think of as the fundamental universe, spacetime, is not fundamental.**
+Observers come first, on a randomly initialized substrate. They compare records,
+negotiate what the data mean, fix their disagreements and compete for survival.
+The laws of physics and spacetime itself emerge from what they agree on.
 
-Observers have only their records. Whenever they compare them, they find the
-same order of cause and effect. That order holds no duration, no distance, no
-dimension and no curvature. Spacetime is how observers describe it, each from
-its own point of view and on its own clock. A family tree works the same way: it
-says who descends from whom, and nobody lives inside it.
+**At the bottom there is a network and one simple rule.** You can read the whole
+program and find no space in it and no particles. It holds primitive observers,
+the cells of a holographic screen, and a list of who neighbours whom. Each cell
+keeps its own records, counts its own clock and settles accounts with its
+neighbours by the same [rule](model/candidate_laws/level_indexed_repair/SPEC.md),
+which contains no coordinates, no distances and no clock that all cells share.
 
-The description can be as rich as the one in the textbooks. Under their stated
-conditions, the theorems below take observers from their records to light cones,
-three directions of space and Einstein’s equation. General relativity stays
-right, as an account of what observers measure and agree on. On the repair law a
-curved spacetime fits the shared order, and so do other geometries. Finding the
-ruler and the clock that single out ours is work in progress.
+**Larger observers grow out of that network.** A patch of many cells can act as
+one observer, and the patterns that hold together are the ones that last.
+Molecules, animals and people are such composite observers, processes running on
+the screen, each with its own perspective and its own clock. The larger ones form
+more complex ideas about reality, and they can depart from the consensus in more
+complex ways. Working out those differences is how the system keeps evolving,
+while the rule underneath stays the same.
+
+**Objective reality is the description they agree on.** What really exists is
+subjective views in constant negotiation. What survives every comparison is a
+shared fact, and observers who compare their records find one order of cause and
+effect. That order holds no duration, no distance, no dimension and no curvature.
+Space, and even the time we perceive, come in when observers describe it. A
+family tree works the same way: it says who descends from whom, and nobody lives
+inside it.
+
+**How much of this is shown?** The program runs, and its primitive observers end
+with one shared order of events. Under their stated conditions, the theorems
+below lead from records to light cones, three directions of space and Einstein’s
+equation, so general relativity stays right as an account of what observers
+measure. On the repair law a curved spacetime fits the shared order, and so do
+other geometries. Finding the ruler and the clock that single out ours is work in
+progress. That stars, life and minds grow on such a screen is our hypothesis.
+A sphere of 10¹²² cells is beyond simulation.
 [The shared order](#one-history-from-many-observers) ·
 [Space and time](#space-and-time) · [Gravity](#gravity) ·
+[The whole story](#the-story) ·
 [In everyday words](https://floatingpragma.ai/faq/is-spacetime-a-container/)
 
 ## What OPH claims

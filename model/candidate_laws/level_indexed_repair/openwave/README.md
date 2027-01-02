@@ -96,7 +96,11 @@
 
 **What would 38 have to record for a static line (OW-27 calibration)?** With the [serial intake model](../openRSI/relay_work/SERIAL.md), arrival for entry 10 must precede issue 9 by more than three fine units. Giving collector payments a separate transmitter defeats the bound.
 
+**How far does the work calibration transfer (OW-26 and OW-27 calibration)?** [One gain at 33](../openRSI/community/forks/comparison/CAP.md) predicts the other three angles given the two variations at A. No gain saturates one common ceiling everywhere on that panel. The physical variations and boundary remain open.
+
 **Which angle does 33 predict at D (OW-26 and OW-27 calibration)?** [An entropy bound at fixed volume](../openRSI/community/forks/comparison/DIRECT.md) forces an acute angle between 96 and 0. The squared work distance agrees exactly. The ruler, boundary and bound still need a physical test.
+
+**Do contact frequencies measure spatial areas between observers (OW-26 and OW-27 calibration)?** [Three counts shared by 33 and 38](../openRSI/community/forks/comparison/FRAMES.md) exclude one proposed calibration even if the observer frames rotate differently on every comparison. The exclusion survives an exact match of all 31 work minors. [The change of signal rates](../openRSI/community/forks/comparison/COLOURS.md) tests a separate interpretation of those directions. A [receipt count](../openRSI/community/forks/comparison/MEMORY.md) and a turn count leave different uncertainties in future readings.
 
 **What does a grant at 96 tell 33 about 0 (OW-26 and OW-27 calibration)?** [Moving four grants](../openRSI/community/forks/comparison/CROSS.md) reduces the net payment to 0 by one. The reverse comparison gives the same decrease. The work response has a positive cross term. A spatial bearing still needs an independent relation to that reading. Even with all single-trial frequencies matched, [the next report](../openRSI/community/forks/comparison/NEXT.md) and [longer reply sequences](../openRSI/community/forks/comparison/HISTORY.md) constrain what a common description must retain.
 

@@ -80,31 +80,51 @@ d’autres mesures.
 
 ## L’espace-temps n’est pas un contenant que les observateurs habitent
 
-C’est l’un des principaux faits que démontre OPH. La physique part d’ordinaire
-d’un espace-temps et y place des observateurs, comme les locataires d’une maison
-qui resterait debout sans eux. Dans OPH, on peut lire tout le programme sans y
-trouver de maison. Il charge une liste qui dit quelle cellule est voisine de
-quelle autre, et chaque cellule travaille avec ce qu’elle détient et ce qu’elle a
-noté. La [règle](model/candidate_laws/level_indexed_repair/SPEC.md) ne contient
-ni coordonnées, ni distances, ni horloge commune à toutes les cellules.
+**Ce que nous prenons pour l’univers fondamental, l’espace-temps, n’est pas
+fondamental.** Les observateurs viennent d’abord, sur un substrat initialisé au
+hasard. Ils comparent leurs registres, négocient le sens des données, corrigent
+leurs désaccords et luttent pour leur survie. Les lois de la physique et
+l’espace-temps lui-même émergent de ce sur quoi ils s’accordent.
 
-Ce que les observateurs possèdent, ce sont des registres. Chaque fois qu’ils les
-comparent, ils trouvent le même ordre de causes et d’effets. Cet ordre ne contient
-ni durée, ni distance, ni dimension, ni courbure. L’espace-temps est la façon dont
-les observateurs le décrivent, chacun de son point de vue et sur sa propre
-horloge. Un arbre généalogique fonctionne de la même façon : il dit qui descend de
-qui, et personne n’habite dedans.
+**À la base, il y a un réseau et une seule règle simple.** On peut lire tout le
+programme sans y trouver ni espace ni particules. Il contient des observateurs
+primitifs, les cellules d’un écran holographique, et une liste qui dit quelle
+cellule est voisine de quelle autre. Chaque cellule tient ses propres registres,
+compte sa propre horloge et règle ses comptes avec ses voisines selon la même
+[règle](model/candidate_laws/level_indexed_repair/SPEC.md), qui ne contient ni
+coordonnées, ni distances, ni horloge commune à toutes les cellules.
 
-Cette description peut être aussi riche que celle des manuels. Sous leurs
-conditions énoncées, les théorèmes ci-dessous mènent les observateurs de leurs
-registres aux cônes de lumière, aux trois directions d’espace et à l’équation
-d’Einstein. La relativité générale reste juste, comme compte rendu de ce que les
-observateurs mesurent et de ce sur quoi ils s’accordent. Sur la loi de réparation,
-un espace-temps courbe s’ajuste à l’ordre partagé, et d’autres géométries aussi.
-Trouver la règle graduée et l’horloge qui désignent la nôtre est un travail en
-cours.
+**De plus grands observateurs naissent de ce réseau.** Une parcelle de nombreuses
+cellules peut agir comme un seul observateur, et les motifs qui tiennent ensemble
+sont ceux qui durent. Les molécules, les animaux et les humains sont de tels
+observateurs composites, des processus qui s’exécutent sur l’écran, chacun avec sa
+propre perspective et sa propre horloge. Les plus grands se font des idées plus
+complexes de la réalité, et ils peuvent s’écarter du consensus de façons plus
+complexes. C’est en réglant ces différences que le système continue d’évoluer,
+tandis que la règle sous-jacente reste la même.
+
+**La réalité objective est la description sur laquelle ils s’accordent.** Ce qui
+existe vraiment, ce sont des points de vue subjectifs en négociation constante. Ce
+qui survit à toutes les comparaisons est un fait partagé, et les observateurs qui
+comparent leurs registres trouvent un seul ordre de causes et d’effets. Cet ordre
+ne contient ni durée, ni distance, ni dimension, ni courbure. L’espace, et même le
+temps que nous percevons, apparaissent quand des observateurs le décrivent. Un
+arbre généalogique fonctionne de la même façon : il dit qui descend de qui, et
+personne n’habite dedans.
+
+**Qu’est-ce qui est établi ?** Le programme s’exécute, et ses observateurs
+primitifs finissent avec un seul ordre partagé des événements. Sous leurs
+conditions énoncées, les théorèmes ci-dessous mènent des registres aux cônes de
+lumière, aux trois directions d’espace et à l’équation d’Einstein, et la
+relativité générale reste donc juste, comme compte rendu de ce que les
+observateurs mesurent. Sur la loi de réparation, un espace-temps courbe s’ajuste à
+l’ordre partagé, et d’autres géométries aussi. Trouver la règle graduée et
+l’horloge qui désignent la nôtre est un travail en cours. Que des étoiles, la vie
+et des esprits naissent sur un tel écran est notre hypothèse. Une sphère de
+10¹²² cellules est hors de portée de toute simulation.
 [L’ordre partagé](#une-seule-histoire-pour-de-nombreux-observateurs) ·
 [Espace et temps](#espace-et-temps) · [Gravitation](#gravitation) ·
+[L’histoire entière](#lhistoire) ·
 [En mots de tous les jours (en anglais)](https://floatingpragma.ai/faq/is-spacetime-a-container/)
 
 ## Ce que revendique OPH

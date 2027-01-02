@@ -64,7 +64,12 @@ def test_funded_leaf_reports():
 
 
 def test_feedback_and_geometry():
-    for script in ("calls.py", "nested.py", "hull.py", "sixth.py", "direct.py"):
+    for script in ("calls.py", "nested.py", "hull.py", "sixth.py", "direct.py", "cap.py"):
+        run_path(str(FORKS / "comparison" / script))["check"]()
+
+
+def test_two_local_frames():
+    for script in ("frames.py", "colours.py", "memory.py"):
         run_path(str(FORKS / "comparison" / script))["check"]()
 
 
