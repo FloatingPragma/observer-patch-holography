@@ -76,3 +76,7 @@ def test_peer_registration_glues_the_full_record():
 
 def test_clock_table_on_all_short_releases():
     run_path(str(RACE / "peer/short.py"))["check"](RACE)
+
+
+def test_independent_turn_threshold():
+    run_path(str(ARRIVAL / "turn_limits.py"))["check"]()
