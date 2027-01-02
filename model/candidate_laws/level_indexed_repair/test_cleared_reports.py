@@ -91,3 +91,20 @@ def test_tangent_launch_on_complete_blocks():
 
 def test_intervals_across_repeated_clearances():
     run_path(str(THERMAL / "shells/renew.py"))["check"]()
+
+
+def test_two_funding_lines_and_four_releases():
+    run_path(str(THERMAL / "shells/wide.py"))["check"]()
+
+
+def test_three_reports_on_seven_grants():
+    run_path(str(THERMAL / "shells/seven.py"))["check"]()
+
+
+def test_delivered_counts_and_held_out_fringe():
+    run_path(str(THERMAL / "shells/news.py"))["check"]()
+    run_path(str(THERMAL / "shells/fringe.py"))["check"]()
+
+
+def test_three_reply_budget():
+    run_path(str(THERMAL / "shells/minimal.py"), run_name="__main__")

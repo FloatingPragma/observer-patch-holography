@@ -4,6 +4,10 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[Two local readings](SIX_CUTS.md) give 3 both endpoint totals on fixed repeated funding. With an issue bound, 3 can also recover their ratio without knowing where purchases end. The signed histories alone can agree forever at different ratios.
+
+[Receipt 28 at 3](SEVEN.md) predicts the final count at 40 on seven allocations that give 3 identical signed books. With the signs alone, a [reply costing 23](MINIMAL.md) supplies the distinction. [Two local turns](FRINGE.md) on those preparations predict a held-out clock fringe. [Two ways to fund the stations](WIDE.md) double the counts at both ends while preserving the predicted release.
+
 [A tangent launch and a release](TANGENT.md) on matched blocks distinguish the two source assignments. One endpoint must see an initially departing ray turn away from the opposite sphere. [Four shorter intervals](RENEW.md) require extra information if stationary rates apply within those blocks.
 
 [One extra payment](HIDDEN.md) lets 19 distinguish 520 from 521 after identical endpoint records. [Two tidal ratios](TWO_READINGS.md) would predict the other 86 on the original eleven purchases. [Three extra purchases](CANCEL.md) already exclude strictly increasing count clocks under the same geometry. The [order test](BOUNDARIES.md) requires an extra distinction under simultaneous starts. [The mark at 8](EARLY.md) meets both forecast thresholds. On [eighteen purchases](SMALL.md) two marks suffice for the clock using counts corrected for partial turns.
