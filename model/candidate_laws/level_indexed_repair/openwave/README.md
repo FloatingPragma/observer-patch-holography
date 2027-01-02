@@ -4,6 +4,8 @@
 
 **Can an instrument at 23 constrain free motion at both ends (OW-26 and OW-27)?** A [two-station test](../openRSI/thermal/shells/TWO_FALLS.md) uses local changes in transverse separation and the compared clock rates. If a spherical source covers the instrument, the release at 19 predicts an independent reading at 40. Source coverage and physical measurements remain open.
 
+**Does a small timing error erase the need for information (OW-26 and OW-27)?** The [number of reports needed at 40](../openRSI/thermal/shells/REPORTS.md) drops from four to three to one under a finite detector budget. [Tracing the six readings at 23](../openRSI/thermal/shells/INGRESS.md) identifies one incoming and one outgoing payment across the additional past. Neither a calibrated budget nor physical energy coverage follows from these counts.
+
 **Which clock comparison needs three observers (OW-26 and OW-27)?** In seven of eight balanced cases from 60 units per donor, [two paths through the same books](../openRSI/thermal/shells/TRIADS.md) force total delay variation. Timing the individual payments still admits one common travel time. An autonomous detector at 23 would face a higher energy cost at minimum variation. [A separate reading at 19](../openRSI/thermal/shells/TRIT.md) uses just the endpoint delays. Physical energy and geometry remain open.
 
 **Can an observer see a relay delay change in advance (OW-27 and OW-26)?** At 23 [two signs predict both endpoints](../openRSI/thermal/shells/WARNING.md) on balanced exposures of 40, 60, 80 and every further multiple of 20 per side. An intake after payment 90 on the 347 and 300 trial warns before 40 sees its first different mark on 92. This predicts receipt order. Elapsed time and gravity remain open.

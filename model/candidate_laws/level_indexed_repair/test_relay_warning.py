@@ -15,6 +15,8 @@ def test_three_observers():
         "phase_marks/six_readings.py",
         "thermal/shells/split.py",
         "thermal/shells/two_falls.py",
+        "thermal/shells/ingress.py",
+        "thermal/shells/reports.py",
         "thermal/shells/triads.py",
         "thermal/shells/trit.py",
     ):

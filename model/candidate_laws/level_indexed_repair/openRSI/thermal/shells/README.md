@@ -18,6 +18,8 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 
 [Two local releases](TWO_FALLS.md) transfer the six-reading bound at 23 to 19 and 40 under source coverage. Their local clock and transverse measurements suffice without a supplied radius.
 
+[A finite energy ceiling at 19](REPORTS.md) gives exact delay tolerances for needing four, three or one possible reports at 40. [The six readings at 23](INGRESS.md) add 42 signed entries to the first reading’s past. Their single incoming payment comes from 23 itself.
+
 [Three observers](TRIADS.md) test six fixed total delays at once, with a control that keeps every elementary payment duration constant. A [four-reading bound](SPLIT.md) gives the sharp cost of a five-reading detector at minimum delay variation. [Five readings at 19](TRIT.md) give a separate bound from two gaps at 40.
 
 [Two signs at 23](WARNING.md) predict the advance pattern at both endpoints on command one for all equal grants of 40, 60, 80 and larger multiples of 20. A third sign can warn before 40 sees a change on unequal grants.
