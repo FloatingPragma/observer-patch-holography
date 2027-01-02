@@ -267,3 +267,31 @@ def test_closed_voltage_response():
 def test_enclosed_destinations():
     base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
     run_path(str(base / "triple.py"))["check"]()
+
+
+def test_clock_comparison_on_reordered_grants():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky/clocks"
+    run_path(str(base / "read.py"))["check"]()
+
+
+def test_clock_comparison_controls():
+    import pytest
+
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky/clocks"
+    read = run_path(str(base / "read.py"))
+    order = read["Order"]
+    with pytest.raises(AssertionError):
+        order({19: (-8,), 8: ()})  # lost receipt
+    with pytest.raises(AssertionError, match="cycle"):
+        order({19: (8, -8), 8: (19, -19)})
+    graph = order({19: (-8, 8), 8: (19, -19)})
+    assert graph.windows([0, 1]) == [(0, 0), (1, 1), (0, 1), (0, 1)]
+    with pytest.raises(AssertionError, match="inconsistent order"):
+        graph.extend({0: 1, 3: 1})
+    linear = [(2 * i, 2 * i + 2) for i in range(10)]
+    assert not read["incompatible"](linear)
+    assert not read["descending"](linear, 2, 1)
+    with pytest.raises(AssertionError, match="dense run"):
+        read["dense"](linear)
+    with pytest.raises(AssertionError, match="transverse slope"):
+        run_path(str(base / "duration.py"))["duration"]([(0, 1), (190, 191)])
