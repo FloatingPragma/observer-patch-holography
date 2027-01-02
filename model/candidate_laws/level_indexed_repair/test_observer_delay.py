@@ -204,3 +204,8 @@ def test_paired_local_entropy():
 def test_boundary_partition():
     base = Path(__file__).parent / "experiments/cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/environment/rim"
     run_path(str(base / "read.py"))["check"]()
+
+
+def test_unmarked_regional_flight():
+    base = Path(__file__).parent / "experiments/cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/environment/flight"
+    run_path(str(base / "read.py"))["check"]()
