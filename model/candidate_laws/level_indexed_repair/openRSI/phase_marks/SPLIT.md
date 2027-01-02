@@ -2,6 +2,8 @@
 
 **2a and 2b · OW-03 calibration · whole Level 0 opening 5007.** The ordinary release with bid 3 and 96 units per donor separates two questions about the same clock. How much mean excitation is needed to track six positions? How much more is needed to distinguish successive visits to one of them? The records give a third visit at receipt **37**. That visit excludes the cheapest explanation of the first two when the early clock is at its minimum.
 
+**Follow-up on this very release.** [Interventions at the intervening issues](../../openwave/anchor_test/full_opening/release/early/ISSUES.md) exclude the early minimum when the same instruments work at those contacts. The minima below concern the original receipt questions alone.
+
 * Call the physical time from W's receipt 25 to receipt 31 **T**. With the autonomous measurement assumptions below, the full questions cost $E_f T>36\pi\hbar/7$.
 * If the early questions alone attain $E_e T=5\pi\hbar$, the full questions cost **strictly more than** $11\pi\hbar/2$. The later reading at 37 makes the inequality strict.
 * If receipt 37 is also independently timed at $2T$ from 25, the sharp full cost under that same early minimum is **$17\pi\hbar/3$**. At both minima a new probe at $11T/12$ from 25 predicts a probability **between 0.452 and 0.470** for company at the 58th new receipt. Another autonomous device gives zero there and agrees on all the marked readings.

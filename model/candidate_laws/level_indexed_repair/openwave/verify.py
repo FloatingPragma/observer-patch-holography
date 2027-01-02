@@ -52,6 +52,7 @@ def run():
         "anchor_test/full_opening/cycles.py",
         "../experiments/collective_current/lattice_comparison/read.py",
         "../experiments/collective_current/lattice_comparison/harmonics/modes.py",
+        "anchor_test/full_opening/release/early/issues.py",
         "anchor_test/full_opening/release/early/payers.py",
         "anchor_test/full_opening/release/detector/read.py",
         "anchor_test/full_opening/release/early/read.py",
