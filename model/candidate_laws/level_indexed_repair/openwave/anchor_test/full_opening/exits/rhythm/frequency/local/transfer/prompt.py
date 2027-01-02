@@ -20,18 +20,17 @@ BIDS = [()] + [
 PREPS = ((), (34,), (37,), (34, 37))
 
 
-def replay(initial, slots, lane, zero, prep, bids):
+def replay(initial, slots, lane, zero, prep, bids, *, total=675, finish=False):
     h, paid, _ = X["RUN"](D, slots, initial, prep)
     if paid:
         lane = paid[-1][0]
-    stock = [0, 675 - zero] + [0] * 36
+    stock = [0, total - zero] + [0] * 36
     credit = [0] * 38
     issued = [0] * 38
     rows = [bytearray() for _ in V]
     loads = {0: (2, zero), 32: (54, 2)}
     reports, cuts = [], []
-    while issued[18] < 330:
-        assert any(stock)
+    while any(stock) and (finish or issued[18] < 330):
         incoming = [set() for _ in range(39)]
         for u in range(lane, 38, 2):
             for _ in range(min(stock[u], 3)):
@@ -55,13 +54,18 @@ def replay(initial, slots, lane, zero, prep, bids):
             if v == 11 and incoming[v] and issued[v] in bids:
                 cuts.append([issued[v], credit[v]])
                 stock[v] += 1
+    assert finish or issued[18] >= 330
     assert not loads
-    return [
+    result = [
         [page for _, page in paid],
         {str(u): rows[u].hex() for u in V},
         reports,
         cuts,
     ]
+    if finish:
+        assert len(cuts) == len(bids) <= 1
+        result.append({} if bids else X["replay"](h, slots, [11], lane)[2])
+    return result
 
 
 def burst(book, n):
