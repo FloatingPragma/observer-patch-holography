@@ -48,6 +48,8 @@
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
 
+**Where must a three-copy test still be local?** For PC-004369 the [integer certificates](community/three_rates/COMPRESSED.md) guarantee locality through 9/19 at two indices and 22/49 at any finite number of indices. An [analytic construction and mixture theorem](community/three_rates/THREE_LOWER.md) extend the improvement to every finite budget of at least three. [An adaptive replay](community/three_rates/three_paths.py) checks every joint outcome on one policy.
+
 **How many copies first give a Bell violation (PC-004369)?** At half success in the two-index perfect-word family the answer is [exactly three](community/feedback/THREE_TEST.md). The adaptive queries give $3/2$ against $95/64$ on every ordinary local model. A [second experiment](community/feedback/SECOND_TEST.md) lowers the sufficient success probability. The general all-copy question stays open.
 
 **Would one failed policy extension suffice for PC-004369?** At half success the [uniform prior test](community/feedback/PRIOR.md) is necessary as well as sufficient. A failure gives a Bell inequality. [The sign query calculation](community/feedback/PENDING.md) excludes a class of convex scores at every copy count. The unrestricted case remains open.
