@@ -2,6 +2,8 @@
 
 **2a · Partial result for [Physics Commons PC-4369](https://openrsi.foundation/openrsi-physics/commons/p/PC-004369/) · [Record probabilities](blocks_selection.py) · [Influence graphs](blocks.py)**
 
+[Mutual influence at arbitrary copy number](INSERTION.md) · [Failure records and a five-copy example](CYLINDERS.md)
+
 Suppose that Bob can use an earlier answer to change a later question. How many copies of the experiment must influence each other before Alice and Bob can record a Bell violation?
 
 Take [Titov’s word experiment](https://github.com/DTitovAI/physics-commons-research/blob/cff1292a442a4bbcc01730b22a27619b3090fbe2/pc-4369-locality-cutoff/proof.md) with two coordinates. Write the success probability as $p=1/4+\epsilon$, with $0<\epsilon\le1/4$. Under the compatible-demand condition below, a violation requires **more than $1+1/(4\epsilon)$ copies in one strongly connected component** of some Bob policy. For example at $p=3/8$ a component must have at least four copies. Any number of groups of size at most three, with arbitrary influence between groups in one direction, still gives a local test.

@@ -621,6 +621,8 @@ def main():
     run("community/planes_pair.py")
     run("community/planes.py")
     run("community/feedback/blocks.py")
+    run("community/feedback/insertion.py")
+    run("community/feedback/cylinders.py")
     run("community/feedback/blocks_selection.py")
     run("community/bilocal.py")
     run("community/star.py")
