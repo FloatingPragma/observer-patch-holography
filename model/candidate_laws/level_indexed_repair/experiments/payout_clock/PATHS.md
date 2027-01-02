@@ -4,7 +4,8 @@
 An equal price per receipt and per carried advance worked at
 [observers 19 and 40](RATES.md). At 23 it is tempting to date a
 payment by what 40 will read, less a constant delay. **No common
-nonnegative price at 19 and that relay works on this sequence.**
+nonnegative price at 19 and that relay works with one conversion
+across the sequence.** Even a small reset changes the result.
 Changing the price at one end or using the last reply actually
 received can restore order. Neither supplies a proper clock.
 The final law remains open.
@@ -68,6 +69,23 @@ units between successive purchases cannot help. This adds the same
 amount to numerator and denominator of each affected ratio.
 Station-dependent gaps, a change of gain or a reset of the relative
 origin are different hypotheses.
+
+## How much reset would rescue the common price?
+
+**Arbitrarily little**, if the stations can also allow equal waits
+between purchases. At price one use $V_j=j+y_j$, $Y_j=V_j+1/2$ and
+$X_i=i+x_i+1\pm\epsilon$. Use plus on grants one and three and
+minus elsewhere. Add two units per completed grant at all stations.
+This control was chosen after seeing the paths.
+
+At $\epsilon=1/2$ the reader verifies strict order on all signed
+paths. Within each grant all dates are in half units, so any strict
+gap is at least half a unit. Reducing $\epsilon$ towards zero moves
+the X dates together by less than half a unit for any $\epsilon>0$.
+Between successive grants the smallest gap starts at one unit and
+can shrink by less than one. Thus all $0<\epsilon\le1/2$ work.
+At zero the four comparisons tie. A claim about physical clocks
+would need independent limits on resets and transit times.
 
 ## Which unequal prices survive?
 

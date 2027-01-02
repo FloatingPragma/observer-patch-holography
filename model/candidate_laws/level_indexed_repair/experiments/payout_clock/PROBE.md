@@ -44,6 +44,15 @@ signed prediction. A change in B rules out the marked prediction.
 Both can fail. Equal distributions can arise from an insensitive
 or periodic detector.
 
+A detector with a strictly increasing mean response over the
+relevant range would suffice. Signed prices predict $I_4>I_5$
+and $I_2=I_6$. The marked rule predicts $I_4=I_5$ and $I_2<I_6$.
+The response curve need not be known to test those orders, but
+finite errors can hide them. A difference in start or stop latency
+between otherwise equal intervals can also imitate a duration
+difference. Check the triggers independently before interpreting
+either comparison.
+
 ## Why the signed dates separate in B
 
 Use the [three-stop proof](CONVERSION.md#three-stops-with-no-supplied-mark-reference)

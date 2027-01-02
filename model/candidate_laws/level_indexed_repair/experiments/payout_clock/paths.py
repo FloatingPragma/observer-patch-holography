@@ -87,6 +87,22 @@ def paths(words, raw, rev):
         unequal[e] = 2 * (j + 2 * y[j])
         unequal[f] = unequal[e] - 1
     assert RATES["possible"](graph, order, unequal)
+    # A reset of just one relative origin changes the conclusion.
+    # Work in halves, with a two-unit gap after each grant.
+    reset = {}
+    left = right = 0
+    for g, ((i, j), offset) in enumerate(zip(TOTALS, (3, 1, 3, 1, 1), strict=True)):
+        for k in range(left + 1, i + 1):
+            reset[X[k - 1]] = 2 * (k + x[k]) + offset + 4 * g
+        for k in range(right + 1, j + 1):
+            reset[V[k - 1]] = 2 * (k + y[k]) + 4 * g
+            reset[Y[k - 1]] = reset[V[k - 1]] + 1
+        segment = [reset[e] for e in X[left:i] + Y[right:j] + V[right:j]]
+        if g:
+            assert min(segment) - previous >= 2
+        previous = max(segment)
+        left, right = i, j
+    assert RATES["possible"](graph, order, reset)
     # With a reported barrier after each purchase, every earlier dated
     # posting also has to precede every later one. Work in quarter units.
     delays = []
