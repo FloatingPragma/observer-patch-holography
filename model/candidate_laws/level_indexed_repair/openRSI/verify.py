@@ -68,9 +68,11 @@ def main():
     run("next_trip/post.py")
     run("next_trip/bounds.py")
     run("next_trip/delivery.py")
+    run("next_trip/direct.py")
     if not args.offline:
         run("next_trip/mail.py")
         run("next_trip/mail.py", "--short")
+        run("next_trip/stages.py")
     if not args.offline:
         run("first_tick/direct.py")
         run("phase_marks/sponsors.py", "--journals")

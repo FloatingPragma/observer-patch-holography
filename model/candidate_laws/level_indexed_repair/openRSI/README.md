@@ -8,6 +8,8 @@
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 
+**Can 226 and 389 each predict the trip from their own receipts?** [One local bit and an eleven-value report](next_trip/DIRECT.md) suffice for all 17 answers on 640 settings of 1522. The proof gives the minimum summary size. Native purchases reproduced one example of each answer. The laboratory supplies the reporting apparatus.
+
 **Can those reports reach 226 and 389 without spoiling the trip?** [Three fixed reporters](next_trip/POST.md) deliver two bits by receipts six and seven. With the previous interior description these suffice on all 640 settings. [Four full turns](next_trip/BOUNDS.md) cover even the wider orders of service. Withholding one payment at 707 changes six of 44 answers.
 
 **Who needs to report before the next trip?** [A choice of listeners on opening 1522](next_trip/README.md) gives exactly 606 distinguishable descriptions for the depth-eight history and the next trip at 226 and 389. Of 640 preparations, 596 need no extra report. In the other 44 a single positive receipt report suffices.

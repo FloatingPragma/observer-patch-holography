@@ -61,6 +61,7 @@ def run():
         "../openRSI/next_trip/post.py",
         "../openRSI/next_trip/bounds.py",
         "../openRSI/next_trip/delivery.py",
+        "../openRSI/next_trip/direct.py",
         "../openRSI/clock/burst/read.py",
         "../openRSI/clock/threshold/read.py",
         "../openRSI/clock/threshold/bounds.py",
