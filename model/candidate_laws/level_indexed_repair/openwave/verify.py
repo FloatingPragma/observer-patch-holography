@@ -24,6 +24,9 @@ def run():
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/collision.py")], check=True)
     subprocess.run([sys.executable, "-I", "-B", "-S", str(HERE / "anchor_test/restoration.py")], check=True)
     for script in (
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/bound.py",
+        "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/extended/reference/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/capital/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/suppliers/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/alias/correlation/read.py",

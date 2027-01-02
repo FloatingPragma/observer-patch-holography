@@ -1,0 +1,11 @@
+# What does an unlaunched reference cost?
+
+**2a · OW-03 and OW-30 · 2 January 2027.** Local forecast before inspecting either reference at the new purchase cuts, computing its grant requirements or running its offers. The [earlier clock table](../../../../../independent_time/README.md) is public. We know that the central and outer readers give a primary companion bit of one for no launch (---) and zero for both launches (bbb). The [extended orders](../README.md) were chosen and tested on first and opposite launches. Freeze that same policy and workload without retuning.
+
+Use both original scans on bounded Level 202 and complete Level 5. For each reference stop after the service delivering the centre's kth primary receipt, at P1 through P6 and P1 through P4 respectively. Use separate copies for each arm and appointment. This gives (6 + 4) × 2 scans × 2 references × 2 arms = 80 scheduled purchases. Keep every one.
+
+On each copy suspend ordinary service, with all others receiving only. Use the same A, B, W roles as in the [original plan](../PLAN.md). Buy 20, 4 and 8 issues respectively. Ask A 18 times, B once, W six times, A twice, B twice and W once. Try W's eighth payment. If refused defer it. Buy B's fourth payment, then retry W if pending. Fund one grant on each refusal and retry immediately except on the deferred eighth attempt. If the final W retry refuses, record the failure of the fixed policy and any separate cost to finish. No launch labels enter the controller.
+
+The main prediction is that **the actual primary bits** x and y at each pair still predict the exact bill and the global minimum by 17 minus xy. Thus expect 16 on every arm for --- and 17 for bbb. Check success, each delivered payment and global minimality separately. Over two arms and two successive marks predict totals of 64 and 68 respectively. Keep every exception and report overlapping adjacent pairs separately from disjoint ones.
+
+Also compare the simpler rule 66 plus the number of disagreements between adjacent primary bits, which predicts 66 for both references. For the launch trials the derivation used complementation on the next mark. Neither reference has that property. Do not assume that either reference defines the physical energy zero.
