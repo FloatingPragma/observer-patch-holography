@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How much of the clock can the questions detect?** At W [seven distinguishable dates](phase_marks/SEVEN.md) require ET ≥ 36πℏ/7, strictly more with the eighth recorded distinction. [Calibrated resets](phase_marks/RESET_COST.md) would separate that cost from unrelated excitation. [A third visit at 37](phase_marks/SPLIT.md) excludes the cheapest two-visit explanation at the early minimum and gives a test between receipts under an additional timing calibration.
+
 **What do six successive gaps cost?** [The sharp bound](phase_marks/SIX_GAPS.md) for a closed autonomous clock is ET ≥ 5πℏ, with equality only for equal intervals. A [late comparison at W](../openwave/anchor_test/full_opening/release/early/README.md#does-w-actually-return-to-the-first-position) excludes equality for the whole release even though the early reading repeats.
 
 **Do opposite inputs force an energy cost?** [Seven paired flips at 10](phase_marks/COMPLEMENT.md) give a sharp bound under full occupation and one common drive. A single unused level defeats even complete knowledge of the final unitary. The absolute balance readings exclude full occupation on that same device. [A delayed unit](phase_marks/LAST_UNIT.md) also shows why 19 needs a report from 3 to locate the last source event.
