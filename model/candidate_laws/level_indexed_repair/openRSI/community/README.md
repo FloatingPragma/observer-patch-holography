@@ -58,6 +58,7 @@ The preparations differ. Only the three single-release comparisons at R, V and J
 * [PC-91359](PLANES.md) has a [construction across arbitrarily many scales](SCALES.md) on both lists provided each nonaxial direction clears a gap proportional to the weak coefficient. An [exact four-setting test](EXTENDED.md) shows why extending that construction to an interior angle requires new correlations. It also admits [arbitrarily many directions in two sectors](SECTORS.md) on one side. A [fixed number of monotone sign lists](PARTITIONS.md) cannot cover all cases. The problem also has a finite local construction near either principal axis. The [one-direction theorem](CHORDS.md) removes a restriction on how close the first setting can be. The [two-direction certificate](PAIR.md) works on a nine-setting list where all single removals fail the perimeter test.
 * [PC-11629](BILOCAL.md) has an exact independent-source test for a relay with failures and a proposed experiment with a success threshold of 39/41. A physical trial closing the three loopholes remains open.
   [Four settings](SETTINGS.md) give a two-source threshold of one in three and an [exact noise threshold](FOUR.md). A [finite test](MATCHING.md) allows memory when the pairing is hidden and random.
+  For complete shared-local tables with independent outer readings the sharp guarantee is [$(7-3\sqrt5)/2$ at three wings](SHARP_THREE.md) and [$2^{-n}$ from four on](FOUR_MASKS.md). A [binary report](BIASED_MASKS.md) suffices. For [independent quantum targets](ODD_STAR.md) a separate family gives limiting upper bounds at every size from three on.
   With independent outer readings and shared locality, [one third](UNIVERSAL_PAIR.md) is sharp for two wings when the classical sources can adapt to the table. For any number of wings [the two measured frequencies](MARGINS.md) give an improved bound at unequal rates, asymptotically attained by [independent quantum pairs](COMMON_COMMAND.md).
   For complete tables with biased signs, [fixed response distributions](POSITIVE.md) suffice at one half per binary laboratory. A [rare report](RARE.md) separates the complete table from the full correlations at 28% success on three sources. The [sharp threshold for a family](RARE_LIMIT.md) gives examples for every larger star. A [finite test](BATCH.md) allows memory with two concealed permutations.
   With [three independent sources](THREE_SOURCES.md), [opposite parities](PARITY.md) and a quantum example bound the universal success threshold between 4/9 and 0.447051 for the specified full correlations, counting the failures as well.
@@ -144,6 +145,10 @@ python3 -IBS feedback/blocks.py
 python3 -IBS feedback/blocks_selection.py
 python3 -IBS bilocal.py
 python3 -IBS parity.py
+python3 -IBS sharp_three.py
+python3 -IBS biased_masks.py
+python3 -IBS four_masks.py
+python3 -IBS odd_star.py
 python3 -IBS common_command.py
 python3 -IBS universal_pair.py
 python3 -IBS positive.py
