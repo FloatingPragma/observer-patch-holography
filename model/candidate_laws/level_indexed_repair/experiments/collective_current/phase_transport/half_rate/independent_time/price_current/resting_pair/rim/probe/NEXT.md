@@ -1,0 +1,7 @@
+# Predict U’s next receipt from two ordinary requests at D
+
+**2a · OW-03/30 · 2 January 2027.** The [first test](PLAN.md) of the seven requests made 22 errors on 744 stops. Inspecting the same stops suggested a much shorter experiment. On a copy at U's P intake, offer D two chances to pay. Predict that U will receive from C alongside **the very next S** if and only if D pays C on either chance. This was correct on all 744 in development. Compare with one chance, second chance alone, and the untouched resting forecast. Keep the companion bit at the current P for the [local phase](../PHASE.md). A further forecast for the subsequent P, from DDCXDCD, is that C as final recipient means 0 to 1, Y means 1 to 0, refusal means no change. This gave 740/744 in development.
+
+Repeat both tests at P5 through P10 on all 120 releases of the [six-grant test](../relay/STRESS.md) without changing the detector or using the grant location to predict the answer. The free histories are being acquired separately. I have not inspected their answers. Read U's later marks only on the free copy. Count absent marks as failures and report the number of pairs of equally prepared histories (same captures and opening) in which U's entire local record through P is the same and the next S result differs. No new inference of an independent random preparation from pooled counts.
+
+Allow a physically supplied stop and a separate free copy. This is a prediction across preparations. It does not require U to hear the answer from D before S.
