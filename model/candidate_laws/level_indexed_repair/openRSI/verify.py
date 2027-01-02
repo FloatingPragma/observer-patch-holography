@@ -49,6 +49,8 @@ def main():
     run("first_tick/peak/records.py")
     run("first_tick/peak/weighted.py")
     run("first_tick/peak/attain.py")
+    run("first_tick/peak/four.py")
+    run("first_tick/peak/half.py")
     run("first_tick/peak/cuts.py")
     run("first_tick/peak/high.py")
     run("first_tick/device.py")

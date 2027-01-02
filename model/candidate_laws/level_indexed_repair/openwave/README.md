@@ -12,7 +12,7 @@
 
 **Can U keep its prediction with an earlier payment (OW-03)?** [The eager controller](../openRSI/commands/eager/README.md) uses two delivered marks on the installed lanes and keeps U’s 1,152 later answers. It requires a preset program. H and V can distinguish the schedules.
 
-**What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The first cut](../openRSI/first_tick/peak/CUTS.md) and [the second cut](../openRSI/first_tick/peak/HIGH.md) bring the comparison to 616 of 909 word and memory pairs. The records themselves are driven by payments from 8.
+**What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The equality test](../openRSI/first_tick/peak/HALF.md) resolves the quarter band, bringing the total to 610 strict cases, six exact ties and 293 open pairs. The records themselves are driven by payments from 8.
 
 **Which two payments test the same time and direction prediction (OW-27)?** With [a calibrated range and exposure](../openRSI/clock/returns/MARGIN.md), 21 can predict [the interval between two returns](../openRSI/clock/returns/PAID_PAIR.md) on 19's clock without reading a time at 8. Direct light on the longer leg adds a bearing test. The calibrations remain open.
 
