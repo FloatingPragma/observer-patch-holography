@@ -259,6 +259,7 @@ def run():
         "../openRSI/phase_marks/levels.py",
         "../openRSI/phase_marks/five.py",
         "../openRSI/phase_marks/flights.py",
+        "../openRSI/phase_marks/order.py",
         "../openRSI/community/forks/comparison/colours.py",
         "../openRSI/community/forks/comparison/memory.py",
         "../openRSI/community/forks/comparison/calls.py",

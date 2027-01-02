@@ -16,3 +16,9 @@ def test_six_marks():
 
 def test_flight_controls():
     run_path(str(HERE / "flights.py"))["check"]()
+
+
+def test_order_on_ring_and_free_paths():
+    functions = run_path(str(HERE / "order.py"))
+    functions["probes"]()
+    functions["ring"]()

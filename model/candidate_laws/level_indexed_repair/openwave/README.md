@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**What if the observers move apart (OW-26 and OW-27)?** [A free launch and a stationary fit](../openRSI/phase_marks/ORDER.md) give the same 704 sets of contacts on 1486. One independent clock on three issues at 19 would distinguish their gap ratios. A proposed free triangle can instead use six local orders.
+
 **Can 19 use recent reports as a clock (OW-26 and OW-27)?** At six marks on 1486 a [candidate counter](../openRSI/phase_marks/FIVE.md) passes the fifth date but misses the sixth on 176 trials. For ordered plane profiles with a strict excess, a reader using only the latest reports needs a window of at least 60 across the matched trials. [Six flights](../openRSI/phase_marks/FLIGHTS.md) would predict a seventh with a calibrated pilot and free probes. Neither proper dates nor these flights were measured.
 
 **Does keeping both payers help (OW-03)?** On the eighteenth grant, [P’s 48 pairs](../openRSI/five_states/RECORDS.md) have probability at most $1/4096$ under any autonomous, homogeneous classical source with six states. An eight-step cycle works. These clocks have no external input after preparation.

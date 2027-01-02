@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Which return arrives first?** [The six-observer cycle](phase_marks/ORDER.md) has 524,832 complete comparisons, all compatible with stationary and freely separating flat fits. A three-probe prediction uses only local order. With common wavefront labels [two probes](phase_marks/PILOT.md) can distinguish the sign of a plane profile under the stated hypotheses.
+
 **What do 19 and 40 lose by keeping only two bits (PC-005650)?** On 1486 the [fixed measurement](phase_marks/LEVELS.md) needs three quantum levels for the bits and four when 40 keeps the original count. An unrestricted classical side record defeats both bounds. On a separate preparation [six marks at 19](phase_marks/FIVE.md) test a clock against the response at 23.
 
 **Who reaches 52 first?** The [earlier grant](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/race/reserve_clock/README.md) puts 33 before 35 on all nine settings. With equal flight times and matching prompt responses, the two trigger delays differ by at least one flight. Allowing 35 extra handling reopens the inference.

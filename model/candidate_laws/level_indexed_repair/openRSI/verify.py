@@ -289,6 +289,7 @@ def main():
     run("phase_marks/levels.py")
     run("phase_marks/five.py")
     run("phase_marks/flights.py")
+    run("phase_marks/order.py")
     run("community/forks/comparison/colours.py")
     run("community/forks/comparison/memory.py")
     run("community/forks/comparison/calls.py")
