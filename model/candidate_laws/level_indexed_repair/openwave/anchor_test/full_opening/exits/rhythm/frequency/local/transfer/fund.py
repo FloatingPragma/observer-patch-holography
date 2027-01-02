@@ -14,9 +14,14 @@ A, LAB = Q["A"], Q["LAB"]
 PLAN = "ef48170d045b7a7e34fa3d659ce63693df4184141eb1036210a1dab0088ea04f"
 
 
-def trial(base, zero, prep, bids, flip, reverse):
+def trial(base, zero, prep, bids, flip, reverse, *, total=675, finish=False):
     b = LAB["reserve"](
-        base, list(prep) + [0] * zero + [1] * (675 - zero) + [32, 32] + [11] * len(bids)
+        base,
+        list(prep)
+        + [0] * zero
+        + [1] * (total - zero)
+        + [32, 32]
+        + [11] * (1 if finish else len(bids)),
     )
 
     def pay(batch=(), limit=-1):
@@ -33,9 +38,8 @@ def trial(base, zero, prep, bids, flip, reverse):
     c0, d0 = b.credit.copy(), b.debit.copy()
     reports, cuts = [], []
     schedule = {0: (2, zero), 32: (54, 2)}
-    pay({1: 675 - zero}, 0)
-    while int(b.debit[18] - d0[18]) < 330:
-        assert not b.settled
+    pay({1: total - zero}, 0)
+    while not b.settled and (finish or int(b.debit[18] - d0[18]) < 330):
         prev, at18 = int(b.credit[11]), int(b.credit[18])
         pay((), 1)
         if b.credit[18] != at18:
@@ -51,7 +55,16 @@ def trial(base, zero, prep, bids, flip, reverse):
         if b.credit[11] != prev and int(b.debit[11] - d0[11]) in bids:
             cuts.append([int(b.debit[11] - d0[11]), int(b.credit[11] - c0[11])])
             pay([11], 0)
-    return [setup, A["since"](b, mark), reports, cuts]
+    assert finish or int(b.debit[18] - d0[18]) >= 330
+    result = [setup, A["since"](b, mark), reports, cuts]
+    if finish:
+        assert not schedule and len(cuts) == len(bids) <= 1
+        mark = A["cut"](b)
+        if not bids:
+            pay([11])
+        assert b.settled and not b.remaining
+        result.append(A["since"](b, mark))
+    return result
 
 
 def run():
