@@ -10,6 +10,8 @@ This answers the [question about biased outcomes](STAR.md#what-is-open) for two 
 
 Across all shared-local quantum examples with these settings and outcomes, the infimum of the thresholds is between $1/4$ and $2\sqrt5-4\simeq0.472136$. The lower bound holds without quantum theory. The upper bound comes from a family with six success labels.
 
+[Different measurements](ASYMMETRIC.md) improve the upper bound to about 0.381966 and allow larger errors in a separate half-success test.
+
 ## What the three observers compare
 
 The observers give each attempt an identifier before Bob can select it. Alice and Charlie draw independent settings $x,z\in\lbrace 0,1\rbrace$ independent of the sources, record signs $A,C$ and keep every attempt. Bob reports $b$. The observers match their own books by identifier. The probabilities $P(A,b,C\mid x,z)$ include the frequencies of the reports. In the target experiment a coin independent of all measurements retains Bob's report at rate $\eta$ and otherwise replaces it with $\varnothing$. In particular

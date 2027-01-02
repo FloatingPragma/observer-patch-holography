@@ -60,6 +60,7 @@ The preparations differ. Only the three single-release comparisons at R, V and J
   [Four settings](SETTINGS.md) give a two-source threshold of one in three and an [exact noise threshold](FOUR.md). A [finite test](MATCHING.md) allows memory when the pairing is hidden and random.
   For complete tables with biased signs, [fixed response distributions](POSITIVE.md) suffice at one half per binary laboratory. A [rare report](RARE.md) separates the complete table from the full correlations at 28% success on three sources. The [sharp threshold for a family](RARE_LIMIT.md) gives examples for every larger star. A [finite test](BATCH.md) allows memory with two concealed permutations.
   With [three independent sources](THREE_SOURCES.md), [opposite parities](PARITY.md) and a quantum example bound the universal success threshold between 4/9 and 0.447051 for the specified full correlations, counting the failures as well.
+  [Unequal negative rates](ASYMMETRIC.md) lower the upper bound on universal two-source success to about 38.2%.
   [Two sources with biased signs](FLAGS.md) give an exact threshold below half for the complete table.
   [Any number of sources](STAR.md) has an exact test for the full correlations and a bound on the success rate for quantum sources.
 
@@ -147,6 +148,7 @@ python3 -IBS rare_limit.py
 python3 -IBS rare_batch.py
 python3 -IBS three_sources.py
 python3 -IBS star.py
+python3 -IBS asymmetric.py
 python3 -IBS flags.py
 python3 -IBS settings.py
 python3 -IBS four.py

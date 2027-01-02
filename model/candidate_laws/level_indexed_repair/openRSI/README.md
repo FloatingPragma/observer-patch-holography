@@ -38,6 +38,8 @@
 
 **What changes when the last test has few answers (PC-014213)?** For sufficiently many repetitions of consecutive sizes [the sharp scale can fall from N to N/a](persistent/ALPHABETS.md). This answers the first question in the previous unequal-size note. [Alternating observers with redundant records](persistent/FRAGMENTS.md) can still see a large discrepancy even with a conditional accuracy guarantee for every label.
 
+**How far below half can two sources go (PC-011629)?** Giving Alice [different negative rates at her two settings](community/ASYMMETRIC.md) yields a critical relay success rate of 6125/13584. Varying Charlie’s rates as well gives thresholds approaching 38.197% (rounded). These are theoretical limits for those preparations.
+
 **What can a count of negative signs reveal (PC-011629)?** At half relay success, [two quantum sources with biased signs](community/FLAGS.md) admit an independent classical explanation for the full correlations. The complete table, including each observer’s own frequencies and every failure, rules it out above 47.498646% (rounded). The physical experiment remains open.
 
 **How often must a relay succeed when it joins many sources (PC-011629)?** For n independent quantum sources and a relay that fails without information, [a success rate of at most 2^(−n/2)](community/STAR.md) leaves the full correlations explainable by independent classical sources whenever shared classical randomness explains them. A test with three conditions decides this for any number of sources with two settings and two outcomes at each outer laboratory. Conditional theorem. The sources and the relay are supplied.

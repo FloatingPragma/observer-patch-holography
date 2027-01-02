@@ -20,3 +20,7 @@ def test_matching():
 
 def test_biased_sources():
     run_path(str(HERE / "flags.py"), run_name="__main__")
+
+
+def test_asymmetric():
+    run_path(str(HERE / "asymmetric.py"))["check"]()
