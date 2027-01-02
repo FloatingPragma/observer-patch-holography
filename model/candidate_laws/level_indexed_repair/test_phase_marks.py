@@ -108,3 +108,7 @@ def test_five_counts_time_the_four_gaps():
 
 def test_decode_the_cleared_reports_at_ten():
     run_path(str(HERE / "doors.py"))["check"]()
+
+
+def test_predict_the_return_at_p():
+    run_path(str(HERE / "echo.py"))["check"]()
