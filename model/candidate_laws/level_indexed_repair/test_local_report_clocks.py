@@ -22,6 +22,7 @@ CLOCKS = HERE / "openwave/anchor_test/full_opening/exits/rhythm/clocks"
         CLOCKS / "rays/old_flow.py",
         CLOCKS / "rays/optics.py",
         CLOCKS / "rays/join.py",
+        HERE / "openRSI/thermal/shells/triad_cycles.py",
         HERE / "openRSI/community/feedback/insertion.py",
         HERE / "openRSI/community/feedback/cylinders.py",
     ),
