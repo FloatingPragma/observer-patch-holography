@@ -6,6 +6,11 @@ A needs a stable local clock and a calibrated sky. To find the axis without bein
 
 Two independent checks address that link. [A’s source readings](PULSE.md) bound the fitted date even if the pulse shape is unknown. When A is observer 8, [two return deadlines](LIMIT.md) impose a second bound on that date in units of the gap between two receipts on 8’s clock.
 
+In [a different comparison on opening 1486](clocks/README.md), two sponsors change
+the order of equal grants. The resulting records constrain the durations of seven
+runs under a specified motion model and test a minimum energy clock at 8.
+A calibrated period at 19 remains an independent input.
+
 ## What A fits
 
 Use the [null and bearing equations](BEARING.md#the-direction-as-seen-by-a) for two initially comoving free stations. In units with light speed one, write $L>0$ for their early transverse separation, $d$ for their signed longitudinal separation and $b>0$ for the late slope. First take $d\ne0$. A measures unit directions toward B. In the plane containing the longitudinal axis and B, write $k=\ell_x/(1+\ell_z)$ with positive transverse direction toward B. Let $\tau$ be A’s local reading and $T$ an unknown additive reference on that same clock. Define
