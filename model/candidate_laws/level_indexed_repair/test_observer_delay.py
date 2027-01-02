@@ -256,3 +256,8 @@ def test_three_clock_joint():
 def test_prompt_normal_release():
     base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
     run_path(str(base / "normal.py"))["check"]()
+
+
+def test_closed_voltage_response():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "voltage.py"))["check"]()

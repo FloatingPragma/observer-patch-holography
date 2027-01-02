@@ -66,3 +66,5 @@ This also bounds the log sine ratio under the same area sign condition. A zero s
 **Check on the curved example.** At $k=1$ a static electric component $\sqrt\kappa E_z=1/(2a^2)$ has constant flux per planar coordinate area. Its contribution $1/(4a^4)$ stays below $1-\tan^2 z$, leaving positive residual B. The residual stress is allowed in this example. At $r=0,s=1/10,L=1/5$ one can use $J=1/20$. The lower bounds are $1/40$ and $1/400$ respectively. This exercise supplies the component to test the implication. The signed transfer books contain no such integral.
 
 Run **python3 -IBS normal.py**. The open test is to record B or bound it over this same segment, establish the static symmetry and Einstein balance from the observers’ comparisons, and check a normal return or a release. A bound at the centre alone cannot certify a finite segment. This test gives no inverse-square exterior, unfitted coupling or calibrated astronomical deflection.
+
+[A planar measurement](VOLTAGE.md#what-a-voltage-in-the-plane-could-predict) also suffices under two stress bounds. A new probe distinguishes a lasting response from a difference in past payments.

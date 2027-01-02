@@ -53,7 +53,7 @@ def target(s, n, i):
     return 42 + 2 * s + 2 * n * i
 
 
-def acquire(work=False, jobs=None, orders=plan, stop_at=target):
+def acquire(work=False, jobs=None, orders=plan, stop_at=target, after=None):
     tools = run_path(str(HERE / "acquire.py"))
     A, meter = tools["A"], tools["S"]["M"]
     fund = A["FUND"]
@@ -106,7 +106,10 @@ def acquire(work=False, jobs=None, orders=plan, stop_at=target):
         assert r.debit[x] == r.debit[y] == 600 and not r.remaining
         assert all(r.funding_log[int(idx[u]), j] == (g,) for u, j, g in log)
         raw = [r.words(int(idx[u])).tobytes().hex() for u in U]
-        return [log, raw, D["stamp"](r, x, None), D["stamp"](r, y, None), bills]
+        reading = [log, raw, D["stamp"](r, x, None), D["stamp"](r, y, None), bills]
+        if after is not None:
+            after(key, r, idx, reverse)
+        return reading
 
     if jobs is None:
         jobs = work_cases() if work else cases()
