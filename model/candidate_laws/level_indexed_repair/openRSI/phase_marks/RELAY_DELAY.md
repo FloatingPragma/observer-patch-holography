@@ -67,6 +67,8 @@ This needs a positive total margin. Repetition of C would instead give $G_H-G_L=
 
 For finite precision let $|\Delta C|\le c$, $|\Delta(d+s)|\le b$ and $|\Delta(E-W)|\le f$. Then $|\tau-\Delta G|\le c$ and $\Delta W\ge\tau-c-b-f$. Use the lower end of the measured interval for $\Delta G$ in the direct bound $\Delta W\ge\Delta G-b-f$. Absolute flight times and equal full service periods are unnecessary. A common issue count or equal payment words cannot certify any of these error budgets.
 
+**Control.** [One wait at 23](REGISTRATION.md) keeps all flights and the timing at 38 fixed yet gives a 33-unit extra triple against a 28-unit wait. Check registration independently. The [two-unit comparison](REGISTRATION.md#check-one-exit-at-3) tests a separate bound by enclosing 3 with 10.
+
 ## A conditional prediction for release at 19
 
 One can use the shorter-gap calibration without assuming repeated end delays. Suppose the first part from receipt 24 to posting 114 takes the same time in both arms, as it does for a deterministic clock using the identical history up to that decision. In L time the remaining wait Q from 114 until receipt 25. Then **the entire H interval from 114 to 117 is shorter than Q**. More generally let a bound the absolute change of the first part, b bound $|\Delta(d+s)|$, f bound the absolute change of the summed return travel and registration delays, and w bound $|\Delta W|$. The identity above gives $\tau\le Q+a+b+f+w$. Take all these bounds in the same transferred units.

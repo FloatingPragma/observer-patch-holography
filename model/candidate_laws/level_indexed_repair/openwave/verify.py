@@ -393,6 +393,8 @@ def run():
         "../openRSI/phase_marks/doors.py",
         "../openRSI/phase_marks/many.py",
         "../openRSI/phase_marks/fall.py",
+        "../openRSI/phase_marks/catch_up.py",
+        "../openRSI/phase_marks/registration.py",
         "../openRSI/phase_marks/relay_delay.py",
         "../openRSI/phase_marks/pooled.py",
         "../openRSI/phase_marks/leaf_distance.py",
