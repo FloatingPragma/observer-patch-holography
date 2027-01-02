@@ -260,3 +260,16 @@ def test_price_exits_and_route_support():
         "incidence.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_held_jobs_and_returns():
+    for name in (
+        "load_echo.py",
+        "crossing_return.py",
+        "return_split.py",
+        "original.py",
+        "price_bounds.py",
+        "rim_jobs.py",
+        "exposure_pair.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
