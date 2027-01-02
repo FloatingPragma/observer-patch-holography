@@ -103,7 +103,8 @@ def verify(laps, x, start, rev):
             run.lane,
             run.sides.values(),
         )
-    assert returns == list(range(MENU[x], 105, MENU[x]))
+    period = 104 // gcd(104, x)
+    assert returns == list(range(period, 105, period))
     assert (n, paid) == predict(x)
     return first
 

@@ -83,3 +83,11 @@ def test_clock_marks_on_eighteen_purchases():
 
 def test_two_local_tidal_ratios():
     run_path(str(THERMAL / "shells/two_readings.py"))["main"]()
+
+
+def test_tangent_launch_on_complete_blocks():
+    run_path(str(THERMAL / "shells/tangent.py"))["check"]()
+
+
+def test_intervals_across_repeated_clearances():
+    run_path(str(THERMAL / "shells/renew.py"))["check"]()

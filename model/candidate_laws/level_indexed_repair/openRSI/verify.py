@@ -438,6 +438,8 @@ def main():
     run("thermal/shells/small.py")
     run("thermal/shells/two_readings.py")
     run("thermal/shells/hidden.py")
+    run("thermal/shells/tangent.py")
+    run("thermal/shells/renew.py")
     run("thermal/pulses/admissions.py")
     run("thermal/pacing.py")
     run("thermal/past_93.py")
