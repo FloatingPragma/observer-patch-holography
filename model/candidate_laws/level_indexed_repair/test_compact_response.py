@@ -126,6 +126,11 @@ def test_transfer_gravity_clocks():
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
 
+def test_crossed_clocks_and_source():
+    for name in ("crossed.py", "positive_source.py", "seventh_date.py"):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
 def test_clock_memory():
     run_path(str(LAW / "openRSI/thermal/shells/six_bits.py"))["check"]()
 
