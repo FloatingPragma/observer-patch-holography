@@ -109,9 +109,66 @@ def total(u, v):
     return w
 
 
+def four_dates(marks, left, middle, right):
+    # Give 40[3] date zero. Put the phase centre inside the middle.
+    delta = Q - 1
+    low = max(0, middle - right / delta)
+    high = min(middle, left / delta)
+    if low >= high:
+        return False
+    centre = (low + high) / 2
+    t = [left]
+    position = F(0)
+    # The next 28 gaps approach the centre. The 29th crosses it.
+    for _ in range(28):
+        end = centre - (centre - position) / (2 * Q)
+        t.append(end - position)
+        position = end
+    t.extend((middle - position, right))
+    assert sum(t[1:-1]) == middle and len(t) == 31
+    return extend(marks, t, Q)
+
+
+def joint(epsilon):
+    t = [1 / Q]
+    for k in range(1, 16):
+        z = max(1 if k % 2 else 1 / Q, (Q - 1) * sum(t) / 2) + epsilon
+        t = [z] + t + [z]
+    return t, [max(g) / min(g) for g in (t[::2], t[1::2])]
+
+
+def controls(marks):
+    past = run_path(str(P["HERE"].parent / "past_93.py"))["common_past"]
+    for key, *rows in P["FR"]["read"]():
+        if key[3]:
+            continue
+        shared = past(rows[3][2][0], rows[7][2][0], key[0])
+        assert all(sum(k > 0 for k in shared[u]) == 93 for u in (19, 40))
+
+    for error in (F(77, 13), F(77, 13) + F(1, 1000)):
+        ok = four_dates(marks, 2 + 2 * error, 88 - 2 * error, 2 + 2 * error)
+        assert ok == (error > F(77, 13))
+    assert four_dates(marks, F(1), F(30), F(10))
+    # Mirror sums alone do not enforce individual travel floors.
+    narrow = [F(3, 2)] * 31
+    assert 2 * min(narrow) > 2
+    assert not extend(marks, narrow, F(1), (0, 0, 2, 0))
+    equal = [F(1), F(14, 15)] * 15 + [F(1)]
+    assert not extend(marks, equal, F(15, 14))
+    assert extend(marks, equal, F(15, 14) - F(1, 10**6))
+    sharp = F(107256972656250, 3138428376721)
+    t, spreads = joint(F(0))
+    assert spreads == [sharp, sharp] and not extend(marks, t, Q)
+    t, spreads = joint(F(1, 10**10))
+    assert all(sharp < s < F(3417538, 100000) for s in spreads)
+    assert extend(marks, t, Q)
+    print("Four-date boundary 4/11, equal-trip limit 15/14, joint spread", sharp)
+
+
 def check():
     marks = P["histories"]()
     advances(marks)
+    controls(marks)
     uniform = {i: F(i) for i in range(1, 94)}
     assert (Q - 1) * (C[-1] - E[0]) - (E[0] - C[0]) - (E[-1] - C[-1]) == 28
     assert 28 / (2 * (1 + Q)) == F(77, 13)

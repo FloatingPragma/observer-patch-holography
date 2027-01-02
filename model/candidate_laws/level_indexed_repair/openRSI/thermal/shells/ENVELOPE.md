@@ -1,12 +1,12 @@
 # What can 40 decide with its own clock?
 
-**OW-26 and OW-27 · 2a and 2b · bounded opening 1486.** There is an exact test of stationary rate contrasts using the dates of 40's receipts and the two books of carried marks. **No dates from 19 are needed.** On command zero at 312 and 728 the answer is an interval. If 40's receipt gaps are uniform the contrast must be below $23/22$. If the gaps are unknown the measured order alone still permits $15/11$.
+**OW-26 and OW-27 · 2a and 2b · bounded opening 1486.** There is an exact test of stationary rate contrasts using the dates of 40's receipts and the two books of carried marks. **No dates from 19 are needed.** Its clock must give equal elapsed readings on the shared prefixes. On command zero at 312 and 728 the answer is an interval. If 40's receipt gaps are uniform the contrast must be below $23/22$. If the gaps are unknown the measured order alone still permits $15/11$.
 
 [Records](fronts.json.gz) · [Preparation and clock assumptions](PILOTS.md#what-was-compared) · [Earlier duration bounds](ACKNOWLEDGEMENTS.md) · [Exact reader](envelope.py)
 
 ## A decision from 40's dates
 
-On the first lap, match the signed histories through receipt 93 at both ends, separately for each priority. Give each observer the same local elapsed readings on the identical prefixes. Use strictly increasing dates and one conversion factor per trial. In 40's units, the date of a receipt at 19 is s in one trial and $qs-\phi$ in the other. Origins are free and $q\ge1$. For the square-root proposal, the first trial is 728 and the other 312. Then $q=15/11$.
+On the first lap, match the signed histories through receipt 93 at both ends, separately for each priority. The [common signed past](../past_93.py) includes both endpoints through receipt 93, even when every matched issue in the other six books is traced back. This comparison omits private grant logs. The rate contrast is an extra premise. Give each observer the same local elapsed readings on the identical prefixes. Use strictly increasing dates and one conversion factor per trial. In 40's units, the date of a receipt at 19 is s in one trial and $qs-\phi$ in the other. Origins are free and $q\ge1$. For the square-root proposal, the first trial is 728 and the other 312. Then $q=15/11$.
 
 Allow waits on every path. A mark covering a receipt must have had time to travel from that receipt. Earlier versions can be delayed or included with later ones. We test precisely the causal comparisons on the **two endpoint books**. No constant processing times or independently dated intermediate events enter. Use nonnegative lower times $l,r$ for 40 to 19 and back in the first trial, $L,R$ in the other. Write $V=l+r$ and $U=L+R$. First require strict room beyond each lower time. This includes positive travel with no specified floor.
 
@@ -45,7 +45,7 @@ After checking the widths, such an $s_i$ exists exactly when
 q(c_i+l)-e_i+R<\phi<q(e_i-r)-c_i-L.
 ```
 
-Take the largest lower and smallest upper endpoint. A lower endpoint from j and an upper from i give the displayed pair test. The reverse order and the same index follow from the widths. For instance the same-index slack is $(q+1)w_i-U-qV$, and for a reversed pair the additional separation helps. Choose any interior phase and take the midpoint of each intersection. The dates are already ordered. Insert 19[1] just before the first, and all other 19 receipts just after the preceding chosen one, retaining the strict margins. All 186 reports then fit. One may deliver each advancing number at its first covering cut, delaying skipped versions until covered. This constructs an endpoint comparison with waits.
+Take the largest lower and smallest upper endpoint. A lower endpoint from j and an upper from i give the displayed pair test. The reverse order and the same index follow from the widths. For instance the same-index slack is $(q+1)w_i-U-qV$, and for a reversed pair the additional separation helps. Choose any interior phase and take the midpoint of each intersection. The dates are already ordered. Insert 19[1] just before the first, and all other 19 receipts just after the preceding chosen one, retaining the strict margins. All 186 reports then fit. One may deliver each advancing number at its first covering cut, delaying skipped versions until covered. This constructs an endpoint comparison with waits. With zero floors the remaining postings in each trial can be dated as well. The marks give the order induced on the two endpoint receipt lists. Insert the other postings in a linear extension consistent with the chosen endpoint dates, breaking ties only among incomparable postings. Equivalently, take the latest assigned endpoint date in each posting's past and add a small increasing offset along the remaining order. Use a common earlier bound for an empty past, and offsets below the smallest positive gap among distinct endpoint dates. This extension gives no shared timing rule across trials at the other six stations.
 
 If a known floor can be attained, use weak inequalities throughout provided both directions are positive and the dates remain strictly ordered. The strict version avoids this convention. The lower bounds below also hold for weak travel inequalities by reducing the floors and passing to the limit.
 
@@ -59,7 +59,13 @@ t_i>\max(U,V),\qquad t_i+t_j>U+qV+(q-1)\sum_{i<k<j}t_k\quad(i<j).
 
 Indeed replacing $c_i$ by the earlier first acknowledgement can only help. Conversely place each later start arbitrarily close to this earlier date and fill in the remaining receipts in order. A finite set of strict margins survives. Thus no extra dates have been assumed.
 
-For symmetric durations about the middle trip, the inequalities comparing mirrored trips suffice. To see this, centre the dates of 40 on the middle of that trip, using the first-acknowledgement dates as starts. Subtract the constant offset $(ql+R-qr-L)/2$ from the phase bounds above. Under reflection the lower bounds become the negatives of the upper bounds. If every mirrored pair passes, zero lies in every shifted interval.
+For durations symmetric about the middle trip, keep **both the individual bounds and the comparisons of mirrored trips**. The pair tests alone can miss a travel floor. For example take $q=1$, $U=2$, $V=0$ and all trips of length $3/2$. Each pair sums to more than two and every individual trip is too short. With the individual bounds included, the mirror tests suffice. To see this, centre the dates of 40 on the middle of that trip, using the first-acknowledgement dates as starts. Subtract the constant offset $(ql+R-qr-L)/2$ from the phase bounds above. Under reflection the lower bounds become the negatives of the upper bounds. If every mirrored pair passes, zero lies in every shifted interval.
+
+### Exactly four dates
+
+With no specified floors, let a and b be the lengths of 40[1] to 40[3] and 40[91] to 40[93]. Let W be the time from 40[3] to 40[91]. The four readings by themselves exclude $q=15/11$ **exactly when** $(a+b)/W\le4/11$. Origin and common clock units cancel.
+
+The outer pair proves necessity of $a+b\gt(q-1)W$ for a fit. To see sufficiency set 40[3] at zero. Choose a point p strictly between zero and W with $(q-1)p\lt a$ and $(q-1)(W-p)\lt b$. Such a point exists by the strict sum inequality. Use $\phi=(q-1)p$ in the phase test for the 31 consecutive trip intervals above. Both outer intervals pass. Inside the middle interval start at zero and move 28 times toward p, each time dividing the remaining distance to p by $2q$. Each resulting interval from x to y satisfies $qx-y\lt\phi\lt qy-x$. The final interval straddles p and also passes. The reconstruction above inserts all other dates. In particular, for any error allowance above $77/13$ the four readings can move just beyond the limiting errors in the helpful directions, giving a fit.
 
 ### Sharp spread tests on one clock
 
@@ -76,6 +82,24 @@ z_{15}=m_{15},\qquad z_{15\pm k}=\max\left(m_{15+k},\ \frac{q-1}{2}\sum_{15-k<i<
 | 15 odd, starting at 40[3], 40[9], …, 40[87] | 19.52528… |
 
 To prove necessity, average each duration list with its reversal. The linear inequalities, group lower bounds and group upper bounds survive. The resulting durations must dominate the recursion. Conversely the recursion passes the mirrored comparisons weakly. Add a positive amount to the middle and just beyond the maximum at each successive pair, then let those amounts tend to zero. This approaches the displayed values on the complete pair of books. Strict comparisons exclude equality since the largest compared pair in each row is forced by the inner sum. The 16 even trips have the [matching outward payer groups](LATENCY.md#which-messages). The spread on outward travel alone is a [different comparison](ACKNOWLEDGEMENTS.md#keep-all-the-order-information-when-comparing-the-16-identical-intakes).
+
+### Two groups together
+
+Suppose the even trips all have duration one and the odd ones all have duration h after choosing units. For zero floors the longest comparisons of each parity require
+
+```math
+(q-1)(14+15h)\lt2,\qquad (q-1)(14+13h)\lt2h.
+```
+
+At $h=14/15$ both bounds on q are $15/14$. Decreasing h tightens the second, increasing h tightens the first. This is sharp because shorter mirrored pairs of a given parity enclose less time. Thus equal durations within each group already exclude $15/11$.
+
+More generally at $q=15/11$ take the larger of the two within-group spreads. Its sharp infimum is
+
+```math
+\frac{107256972656250}{3138428376721}=34.1753769\ldots
+```
+
+Normalize the minimum even duration to one and call the minimum odd duration h. Use the same averaging and recursion with floors 1 and h respectively. The outer even bound is nondecreasing with h. The outer odd bound divided by h is nonincreasing, by scaling the recursion to floors $1/h$ and 1. At $h=11/15$ the last two pairs both take the inner sum branch, so the last duration is q times the preceding one. The two normalized bounds coincide and give the displayed fraction. The recursive values increase outwards within each group and attain the floors at the centre and its neighbours. Adding strict margins as above approaches the bound. Equality is excluded by strictness on the last pairs. The two groups need no common price. No clock measurement establishing either spread is assumed.
 
 ## A stronger prediction for a free release
 
