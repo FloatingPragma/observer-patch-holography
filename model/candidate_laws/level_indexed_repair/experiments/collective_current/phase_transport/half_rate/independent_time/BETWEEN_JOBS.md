@@ -16,7 +16,7 @@ Take the [same releases and clocks](EXTERIOR_CHANGE.md). On each of 204 releases
 
 The [service rule](../../../../../SPEC.md#opening-and-service) leaves one resident. The first group spends the opening surplus of one or two. Each subsequent group of at most three receipts buys exactly that many outgoing payments. There is no further funding at U on the original. Thus the spare copy can pay the smaller of two and the unspent surplus, which is fixed by U's book. This gives certainty conditional on the prepared history. One sample alone could never exclude a positive probability.
 
-**Results.** Before extra grants U could buy two jobs on 800 intakes and one on 832. All 1,632 post-payment copies required both grants. There are 6,528 successful tickets including retries. The acquisition selects completed service groups. No one reads elapsed time from a service step. If a physical apparatus can only ask at intakes, the earlier result on that domain stands.
+**Results.** Before extra grants U could buy two jobs on 800 intakes and one on 832. All 1,632 copies after a completed payment group required both grants. The service rule already forces this result because U retains one resident and has spent the surplus. There are 6,528 successful tickets including retries. The acquisition selects completed service groups. No one reads elapsed time from a service step. If a physical apparatus can only ask at intakes, the earlier result on that domain stands.
 
 ## Why retiming the refusal cannot rescue either example
 
@@ -27,7 +27,7 @@ Use the same autonomous evolution, fixed second-job question and midpoint S cloc
 | Original | $(1+c^3+s^3)/2$ | $(2+\sqrt2)/4$ |
 | Raised | $(1+(c+s)(1-cs-4c^2s^2))/2$ | $(2-\sqrt2)/4$ |
 
-In this quadrant $c^3+s^3\ge 1/\sqrt2$, $cs\le1/2$ and $c+s\le\sqrt2$. Both minima occur at the midpoint of this arc. U's entry 29 lies strictly inside it and the law fixes the chance there at zero. This excludes those extensions even without a quarter-period timestamp. A detector that changes when the funds are spent evades the test.
+In this quadrant $c^3+s^3\ge 1/\sqrt2$, $cs\le1/2$ and $c+s\le\sqrt2$. Both minima occur at the midpoint of this arc. U's entry 29 lies strictly inside it and the law fixes the chance there at zero. The refusal rules out these extensions because both give a positive chance of two jobs throughout this interval. It supplies no timestamp inside the interval. A detector that changes when the funds are spent evades the test.
 
 ## A clock that can fit the short record
 

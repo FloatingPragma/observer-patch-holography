@@ -53,7 +53,17 @@ Four-mark words repeat three times. The last line gives all twelve marks. Clock 
 
 **Direct checks.** On openings 1, 2 and 3 let G make its full turn. Measure a saving of one grant on a separate purchase at Y. Use untouched copies for release. On both Level 202 patches U reads 1010 on the three blanks and **1100, 0101 and 1010** with the capture. The first and third comparisons are in the [earlier experiment](CAUGHT_SIGNAL.md). We selected opening 2 from this table and then ran the [preparation and probe](second_start.json.gz) with both receipt priorities. On the complete Level 5 sphere the new comparison holds for P5, S5, P6 and S6. The response there changes in the next pair.
 
-Under the [earlier timing convention](LATE_CAPTURE.md), keep S at a fixed position inside each period $T$ of P. Count the lowest positive frequency of the signed difference. Opening 1 then gives $\pi/T$ and opening 2 gives $2\pi/T$. No common change of units makes these equal. Opening 3 has no contrast on this detector. This excludes using the resting purchase alone to predict this signal. The second rhythm could reflect which payer C accompanies. The measurement leaves open whether a common underlying oscillation has different harmonics or visibility on the three preparations.
+Under the [earlier timing convention](LATE_CAPTURE.md), keep S at a fixed position inside each period $T$ of P. Count the lowest positive frequency of the signed difference. Opening 1 then gives $\pi/T$ and opening 2 gives $2\pi/T$. No common change of units makes these equal. Opening 3 has no contrast at U in this comparison. The resting purchase alone fails to predict this signal.
+
+**What a neighbour can see.** On each of the seven books separately, compare occupied and vacant copies at local entries 31 through 60 in ordinary priority. Record one if the direction or slot differs and zero otherwise. The [comparison](price_current/choice_at_six/contrast.py) gives the shortest exact repeat in entries on both patches. A dash means no differences.
+
+| Opening | U | C | X | H | V | Y | D |
+|---|---|---|---|---|---|---|---|
+| 1 | 12 | 12 | 12 | 12 | 12 | 12 | 12 |
+| 2 | 6 | 6 | 6 | — | 1 | 1 | 6 |
+| 3 | — | — | 6 | 6 | 6 | 6 | 6 |
+
+At 2, V and Y always distinguish the copies in this window. No one sees a fundamental twelve-entry repeat there. At 3, five neighbours distinguish copies even when U and C cannot. An entry is an issue or receipt on that station's own book. The comparison assigns no duration to it.
 
 **What can Y and U tell each other?** On occupied openings 29 and 93 Y's entire unlabelled book agrees within each mounting. Both workloads are flat. U nevertheless reads 1010 on 29 and 0101 on 93. For this archive one more question suffices. When Y's table gives a flat workload, check U's eighth entry from release, before P5. An issue gives 0101 and a receipt gives 1010. This separates the 54 and 37 flat cases respectively. The 42 and 24 workloads give 1100 and 0011.
 

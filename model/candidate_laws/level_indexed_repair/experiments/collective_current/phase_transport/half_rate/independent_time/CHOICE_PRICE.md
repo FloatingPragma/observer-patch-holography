@@ -18,7 +18,7 @@ Keep the two C tickets at the P appointments in X. The first always sends C's is
 | Paid 6 | 00 | 15 | No payment |
 | Blank 3 | 01 | 14 | 65176, 17, 17 |
 
-All five have the same exterior clock comparison and U's passive work word 2010 four times. The table repeats on the second patch. Both placements use related preparations. Out of the other three blanks, 0 keeps the work word but loses the timing comparison. Blanks 5 and 6 change both. All three give 01. They are excluded from the common timing claim.
+All five have the same exterior clock comparison and U's passive work word 2010 four times. The two placements give the same five reports. Count the preparations once. Out of the other three blanks, 0 keeps the work word but loses the timing comparison. Blanks 5 and 6 change both. All three give 01. They are excluded from the common timing claim.
 
 ## What happened to the phase prediction?
 
@@ -30,7 +30,7 @@ In four dimensions any blank with both answers certain would have to occupy the 
 
 ## Exact size on the short comparison
 
-At P5 the five starts above require five orthogonal directions when a fixed measurement must also predict the two tickets. Under a common quarter-period step, the [translate argument](BETWEEN_JOBS.md#what-the-new-readings-require) requires four mutually orthogonal translates of this span. Occupied 1 with passive 20201010 contributes eight more orthogonal directions. Thus **at least 28 dimensions** are needed for these readings. This uses only the first eight passive marks and the active answers starting at P5.
+At P5 the five starts above require five orthogonal directions when a fixed measurement must also predict the two tickets. Under one common reversible quarter-period step, the [translate argument](BETWEEN_JOBS.md#what-the-new-readings-require) requires four mutually orthogonal translates of this span. Occupied 1 with passive 20201010 contributes eight more orthogonal directions. This reversible model needs **at least 28 dimensions**. The [later test at P6](price_current/choice_at_six/README.md) obtains the same lower bound for a complete autonomous model using only forward steps and more records. This uses only the first eight passive marks and the active answers starting at P5.
 
 For these comparisons 28 suffice. Take four copies of the paid four-step group in the [passive fit](BETWEEN_JOBS.md), one blank four-step group and one paid eight-step group. Use the same passive detector on all copies. For each P5 test, project onto the distinct groups and report the corresponding row. That last assignment stores the table. It gives no prediction for a new operation. It also explains why a classical label remains possible. The earlier 16-dimensional model still fits the specified short passive readings.
 
