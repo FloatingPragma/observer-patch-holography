@@ -222,6 +222,7 @@ def test_outside_work_and_mean_gravity():
         "aperture.py",
         "third_grant.py",
         "mean_field.py",
+        "light_bands.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 

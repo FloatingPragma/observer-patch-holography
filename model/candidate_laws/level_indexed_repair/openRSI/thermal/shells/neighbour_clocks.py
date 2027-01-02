@@ -63,7 +63,11 @@ def check_inputs(paths, book):
         trials = {
             h: {u: (word, packets) for u, word, packets in words} for h, words in panel
         }
-        for h, k, workers in ((3142, 5873, (B, V, 4947, 4726)), (4949, 4728, (B, U))):
+        for h, k, workers in (
+            (3142, 5873, (B, V, 4947, 4726)),
+            (4949, 4728, (B, U)),
+            (3892, 3894, (B, 4300)),
+        ):
             for u in workers:
                 assert u not in (h, k)
                 assert trials[h][u] == trials[k][u]
@@ -97,6 +101,27 @@ def check():
 
     def width(left, right, w, z):
         return min(C["window"](left[h], right[h], w, z) for h in paths)
+
+    # A new radial profile is allowed on each of these two releases.
+    assert sum(book[4300][3:]) == 370
+    for h, positions, marks in (
+        (3892, [56, 58, 60, 166, 168], [8, 18, 52, 86, 106, 162]),
+        (3894, [2, 50, 52, 66, 154], [6, 16, 46, 70, 98, 150]),
+    ):
+        assert [j for j, u0 in enumerate(paths[h]) if u0 == 4300] == positions
+        assert list(b[h]) == marks
+        i, _, j, k, _ = positions
+        w, _, x, y, _, z = marks
+        if h == 3892:
+            assert x < i < j < y < z < k
+            assert min(t - 2 * s for s, t in zip(P(h), Q(h))) == 0
+        else:
+            assert i < w < x < j < k < y
+            assert min(8 * t - 13 * s for s, t in zip(P(h), span(h, 1, 3))) == 0
+    assert 5 * 57**2 < 9 * 43**2 and 13 * 5 * 43**2 > 9 * 4 * 57**2
+    print(
+        "4300 requires a ratio change above 13/4 with independent profiles on each copy."
+    )
 
     # Contact at both ends of each comparison. The sign needs no A readings.
     p = {h: P(h) for h in CHOICE}
