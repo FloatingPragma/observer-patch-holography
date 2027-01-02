@@ -497,6 +497,7 @@ def run():
         "../openRSI/thermal/shells/latency.py",
         "../openRSI/thermal/shells/boundary.py",
         "../openRSI/thermal/shells/pilot.py",
+        "../openRSI/thermal/shells/warning.py",
         "../openRSI/thermal/shells/both.py",
         "../openRSI/thermal/shells/cost.py",
         "../openRSI/thermal/shells/route.py",

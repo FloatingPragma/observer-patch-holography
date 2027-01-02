@@ -34,16 +34,20 @@ Assume that identical prefixes of local payments and carried marks from the same
 Start with an interval of 19. On H take the first receipt of 40 that knows its beginning and the last receipt of 40 known at its end. Do the reverse on L, now using that same interval of 40. The outer duration exceeds $R_H$ times the intermediate one, which itself exceeds the inner duration divided by $R_L$. Every pair of [enclosures](PAST_93.md#an-interval-test-with-no-assumed-dates-for-the-receipts) therefore costs a factor greater than q. Every step stays within the compared prefixes.
 
 **First test, original budget.** On the run of 26 purchases time fifteen intervals at 19 from receipt $2+6j$ to $8+6j$ for $0\le j<15$. Each runs from the second receipt of a block to the second of the next. Write I for the sum of the central three and O for the other twelve. Twelve pairs of enclosures take receipts 2–92 to 38–56. Consequently
-$$
- (O+I)/I>q^{12},\qquad
+
+```math
+(O+I)/I>q^{12},\qquad
  \frac{O/12}{I/3}>\frac{q^{12}-1}{4}>10.08\quad(q=15/11).
-$$
+```
+
 A repeatable period at this phase would give one. No clearance needs a timestamp. Only the original 1,040-unit trials use the assumed rate contrast.
 
 **Second test, enlarged budget.** On three ordinary balanced purchases time T from receipt 1 to 468 and d from 156 to 312 at 19. The two larger unbalanced histories give **51 pairs** of enclosures from 1–468 to 155–314. The last interval contains d. Hence
-$$
- T/d>q^{51}>7{,}406{,}742\quad(q=15/11).
-$$
+
+```math
+T/d>q^{51}>7{,}406{,}742\quad(q=15/11).
+```
+
 If the intervals between last receipts of consecutive purchases repeat, and the time from receipt 1 to 156 costs at most one such interval, then $T/d\le3$. Those readings require $q<3^{1/51}<1.0218$. This excludes the extrapolated contrast under those conditions. The original smaller pair remains a separate test.
 
 **Precision and control.** If durations on identical local prefixes can differ by a factor up to c in either direction, replace the k-pair factor by $q_{\min}^k/c^{2k+1}$. There are $2k-1$ internal transfers and one at each end. Use rate bounds valid on the actual intervals. Alternatively, assign each receipt its index plus the latest opposite count measured from the start and floored at zero. This preserves every causal comparison in the two books. All fifteen periods are 12 and $T/d=933/312$ in this equal-rate account. The records admit a choice of elapsed time.

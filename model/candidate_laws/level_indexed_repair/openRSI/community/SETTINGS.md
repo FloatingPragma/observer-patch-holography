@@ -9,37 +9,46 @@ Assign trial numbers before selection. Settings are chosen independently of each
 ## The target and the threshold
 
 Fix $d\ge2$ and positive weights $w_i$ summing to one. Settings x and z range independently over the sign rows of length d with first coordinate $+1$. Bob succeeds with probability $\eta$. On success he reports a sign vector b drawn uniformly from a set B. We use either all sign vectors, or for odd d the parity class specified below. Each coordinate is fair. The complete table is
-$$
- P(A,b,C\mid x,z)=\frac{\eta}{4|B|}\left(1+AC\sum_i w_i b_i x_i z_i\right),\qquad
+
+```math
+P(A,b,C\mid x,z)=\frac{\eta}{4|B|}\left(1+AC\sum_i w_i b_i x_i z_i\right),\qquad
  P(A,\varnothing,C\mid x,z)=\frac{1-\eta}{4}.
-$$
+```
+
 Thus both outer signs are fair even given each report. In the terminology of [Branciard et al.](https://arxiv.org/abs/1112.4502), the classical model with independent sources is bilocal.
 
 **Theorem.** This table is bilocal exactly when
-$$
- \eta\le\eta_*=\frac{1}{(\sum_i\sqrt{w_i})^2}.
-$$
+
+```math
+\eta\le\eta_\ast =\frac{1}{(\sum_i\sqrt{w_i})^2}.
+```
+
 The obstruction already holds for the label frequencies and the products of the two signs. Equal weights give $1/d$. Weights $(1,4,9)/14$ give $7/18$.
 
 **Necessity from measured products.** Average uniformly over settings. Put
-$$
- H_i=\mathbb E[1_{\rm success}\, b_i A C x_i z_i],\qquad
+
+```math
+H_i=\mathbb E[1_{\rm success}\, b_i A C x_i z_i],\qquad
  D=\eta-\sum_i H_i .
-$$
+```
+
 Failure contributes zero. Orthogonality of the setting columns gives $H_i=\eta w_i$ and $D=0$.
 
-In a bilocal account include the outer random coins in the respective source variables. On each draw the response functions are signs $f(x),g(z)$. Put $a_i=\mathbb E_x[x_i f(x)]$, $c_i=\mathbb E_z[z_i g(z)]$. The columns are orthonormal for the uniform measure, so $\|a\|,\|c\|\le1$. For every successful hidden draw including the relay coin,
-$$
- S=\sum_i b_i a_i c_i\le1 .
-$$
+In a bilocal account include the outer random coins in the respective source variables. On each draw the response functions are signs $f(x),g(z)$. Put $a_i=\mathbb E_x[x_i f(x)]$, $c_i=\mathbb E_z[z_i g(z)]$. The columns are orthonormal for the uniform measure, so $\Vert a\Vert ,\Vert c\Vert \le1$. For every successful hidden draw including the relay coin,
+
+```math
+S=\sum_i b_i a_i c_i\le1 .
+```
+
 The mean of $1_{\rm success}(1-S)$ equals D. Thus on almost every success $S=1$, forcing both norms to equal one and $c_i=b_i a_i$. In particular $f(x)=\sum_i a_i x_i$. Squaring gives the constant one. The functions $x_ix_j$ for $i<j$ are distinct nonconstant orthogonal characters, so $a_i a_j=0$ for every pair. Hence f is a signed coordinate, and g uses **that same coordinate**. This argument relies on settings being independent of the joint hidden draw. It permits dependence between source variables after selection.
 
 Let $p_i,q_i$ be the probabilities before selection of using coordinate i on each side, with either sign. Their sums are at most one. The mass of successes of type i is $H_i$, so independence gives
-$$
- \eta w_i\le p_iq_i,\qquad \sqrt\eta\sum_i\sqrt{w_i}\le\sum_i\sqrt{p_iq_i}\le1 .
-$$
 
-**Attainment and control.** Each source independently chooses coordinate i with probability proportional to $\sqrt{w_i}$ and an independent fair sign. Each wing returns its sign times its chosen coordinate of the setting. Bob succeeds if the coordinates agree. On a match at i choose b uniformly among labels with $b_i$ equal to the product of the two source signs. The match probability is $\eta_*$, and given a match the coordinate distribution is w, independent of the uniform b. Unequal coordinates give fair independent outer signs. Independent thinning of successes gives all smaller rates, with the same fair failure table. If shared randomness is allowed, agree on i with distribution w in advance and use the same sign rule. This works up to rate one.
+```math
+\eta w_i\le p_iq_i,\qquad \sqrt\eta\sum_i\sqrt{w_i}\le\sum_i\sqrt{p_iq_i}\le1 .
+```
+
+**Attainment and control.** Each source independently chooses coordinate i with probability proportional to $\sqrt{w_i}$ and an independent fair sign. Each wing returns its sign times its chosen coordinate of the setting. Bob succeeds if the coordinates agree. On a match at i choose b uniformly among labels with $b_i$ equal to the product of the two source signs. The match probability is $\eta_\ast$, and given a match the coordinate distribution is w, independent of the uniform b. Unequal coordinates give fair independent outer signs. Independent thinning of successes gives all smaller rates, with the same fair failure table. If shared randomness is allowed, agree on i with distribution w in advance and use the same sign rule. This works up to rate one.
 
 ## Two quantum sources attaining the target
 
@@ -58,9 +67,11 @@ The maximally entangled pair identity transfers a transposed outer observable to
 For the proof it suffices that both setting matrices have orthonormal columns under uniform sampling and that every sign in the column span on Alice's side is a signed column. Indeed $c_i=b_i a_i$ then forces Charlie's coordinate too. The attainment and the quantum calculation hold on any subset of rows.
 
 Let m be the smallest power of two at least d. Build a sign matrix by $U_1=[1]$ and
-$$
- U_{2k}=\begin{pmatrix}U_k&U_k\\-U_k^T&U_k^T\end{pmatrix}.
-$$
+
+```math
+U_{2k}=\begin{pmatrix}U_k&U_k\\-U_k^T&U_k^T\end{pmatrix}.
+```
+
 Multiplication gives $U_m U_m^T=mI$ and $U_m+U_m^T=2I$. Give Charlie the first d columns of $U_m$. Give Alice those columns from the stack of $U_m$ and $U_m-2I=-U_m^T$. In each matrix normalize each row by its first sign. Orthogonality is unchanged. A repeated row can be sampled with its multiplicity.
 
 Undo the row signs on Alice's response. If it is in the span with unit coefficient vector a, the first d paired rows differ in their responses by $2a_i$ at pair i. This is zero or $\pm2$. Hence only one coefficient is nonzero. This proves the threshold with $2m<4d$ and $m<2d$ labeled choices.
@@ -68,36 +79,48 @@ Undo the row signs on Alice's response. If it is in the span with unit coefficie
 ## A test that tolerates errors
 
 Return to the full sign rows. The following population inequality works without assuming a visibility model, conditional fairness or exact target probabilities. Put $K=4+\sqrt5$. For any nonnegative reference numbers $t_i$ a bilocal model must satisfy
-$$
- \sum_i\min(t_i,H_i) \ \le\ \sqrt{\max_i t_i}+K D .
-$$
+
+```math
+\sum_i\min(t_i,H_i) \ \le\ \sqrt{\max_i t_i}+K D .
+```
+
 In particular for $t_i=\eta/d$ and $H_i=\eta V/d$ this requires
-$$
- \eta[1-(5+\sqrt5)(1-V)]\le\sqrt{\eta/d}.
-$$
+
+```math
+\eta[1-(5+\sqrt5)(1-V)]\le\sqrt{\eta/d}.
+```
+
 This is a sufficient test for exclusion when violated. For $d=3$ the [four-setting test](FOUR.md) is sharper.
 
-**Proof.** Extend f oddly to the entire sign cube. This preserves the first coefficients a. Set $L=a\cdot x$, $s=\sum_i a_i^2$ and $Q=L^2-s$. Use the uniform cube norm. Then $\|f-L\|_2^2=1-s$ and
-$$
- \|Q\|_2^2=\mathbb E[Q(L-f)(L+f)]\le\sqrt{1-s}\,(\|LQ\|_2+\|Q\|_2).
-$$
-Write $Q=\sum_{i<j}q_{ij}x_ix_j$ and extend the coefficients symmetrically. A singleton coefficient of LQ is $\sum_{j\ne i}a_j q_{ij}$. The sum of their squares is at most $2s\|Q\|_2^2$ by Cauchy. Each triple coefficient is a sum of three terms. Bounding its square by three times the sum of their squares and adding gives at most $3s\|Q\|_2^2$. There are no other terms. Thus
-$$
- 1-\sum_i a_i^4=1-s^2+\|Q\|_2^2/2\le(5+\sqrt5)(1-s).
-$$
-Apply this also to c. Put $u=|a|$, $v=|c|$ componentwise and $y_i=u_i v_i$. Then
-$$
- 1-\sum_i y_i^2=\frac{2-\sum_i u_i^4-\sum_i v_i^4+\sum_i(u_i^2-v_i^2)^2}{2}
- \le (5+\sqrt5)(1-\sum_i y_i).
-$$
-Indeed the squared difference sum is at most $4\|u-v\|^2$ and $2(1-u\cdot v)=2-\|u\|^2-\|v\|^2+\|u-v\|^2$. It follows that $\sum_i(y_i-y_i^2)\le K(1-S)$.
+**Proof.** Extend f oddly to the entire sign cube. This preserves the first coefficients a. Set $L=a\cdot x$, $s=\sum_i a_i^2$ and $Q=L^2-s$. Use the uniform cube norm. Then $\Vert f-L\Vert_{2}^2=1-s$ and
 
-Now let $W_i=\mathbb E[1_{\rm success}a_i^2c_i^2]$. Independence before selection implies $\sum_i\sqrt{W_i}\le1$ by Cauchy. Also $\sum_i(H_i-W_i)_+\le KD$ by the last inequality. Finally $\min(t_i,H_i)\le\sqrt{t_iW_i}+(H_i-W_i)_+$. Summing proves the claim.
+```math
+\Vert Q\Vert_{2}^2=\mathbb E[Q(L-f)(L+f)]\le\sqrt{1-s}\,(\Vert LQ\Vert_{2}+\Vert Q\Vert_{2}).
+```
+
+Write $Q=\sum_{i<j}q_{ij}x_ix_j$ and extend the coefficients symmetrically. A singleton coefficient of LQ is $\sum_{j\ne i}a_j q_{ij}$. The sum of their squares is at most $2s\Vert Q\Vert_{2}^2$ by Cauchy. Each triple coefficient is a sum of three terms. Bounding its square by three times the sum of their squares and adding gives at most $3s\Vert Q\Vert_{2}^2$. There are no other terms. Thus
+
+```math
+1-\sum_i a_i^4=1-s^2+\Vert Q\Vert_{2}^2/2\le(5+\sqrt5)(1-s).
+```
+
+Apply this also to c. Put $u=|a|$, $v=|c|$ componentwise and $y_i=u_i v_i$. Then
+
+```math
+1-\sum_i y_i^2=\frac{2-\sum_i u_i^4-\sum_i v_i^4+\sum_i(u_i^2-v_i^2)^2}{2}
+ \le (5+\sqrt5)(1-\sum_i y_i).
+```
+
+Indeed the squared difference sum is at most $4\Vert u-v\Vert ^2$ and $2(1-u\cdot v)=2-\Vert u\Vert ^2-\Vert v\Vert ^2+\Vert u-v\Vert ^2$. It follows that $\sum_i(y_i-y_i^2)\le K(1-S)$.
+
+Now let $W_i=\mathbb E[1_{\rm success}a_i^2c_i^2]$. Independence before selection implies $\sum_i\sqrt{W_i}\le1$ by Cauchy. Also $\sum_i\max(0,H_i-W_i)\le KD$ by the last inequality. Finally $\min(t_i,H_i)\le\sqrt{t_iW_i}+\max(0,H_i-W_i)$. Summing proves the claim.
 
 For four settings one can also see directly that
-$$
- \sum_i\sqrt{(H_i-D)_+}\le1 .
-$$
+
+```math
+\sum_i\sqrt{(H_i-D)_{+}}\le1 .
+```
+
 A sign on the four rows is a signed column, a signed fourth character $x_2x_3$, or has all four Walsh coefficients of magnitude $1/2$. In every pairing $b_i a_i c_i$ is at most the indicator of a joint choice of coordinate i plus $1-S$. With two half-magnitude lists $S\le3/4$, and with only one $S\le1/2$. The other cases follow directly. Average and use independence as above.
 
 ## What this tests in OPH

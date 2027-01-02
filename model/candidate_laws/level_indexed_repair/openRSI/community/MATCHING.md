@@ -23,10 +23,12 @@ For the quantum prediction, permuting the incoming systems of the second source 
 On success set $Y_i=b_i AC x_i z_i$ for $i=1,2,3$ and $Y_4=Y_1Y_2Y_3$. On failure set all four scores to zero. Write $\widehat H_i$ for their averages over **all** $n$ attempts, $\widehat\eta$ for the successful fraction and $\widehat L$ for the average of $Y_1+Y_2+Y_3-Y_4$. Use actual counts, without dividing by the number of occurrences of each setting.
 
 Take any $r\ge0$ satisfying
-$$
- r^2\le\min_{1\le i\le3} \widehat H_i-2\epsilon,\qquad
+
+```math
+r^2\le\min_{1\le i\le3} \widehat H_i-2\epsilon,\qquad
  3r^2\le\widehat L-4\epsilon .
-$$
+```
+
 If there is none, the test is inconclusive. Reject the classical hypothesis if **any** of the following holds for such an $r$.
 
 * $\widehat\eta<3r^2$.
@@ -42,9 +44,11 @@ We use the following elementary bound. A conditionally centered increment $D$ wi
 ### Replacing the independent settings
 
 Fix the devices' randomness and the permutation, hence all of Bob's reports. For one matched pair, freeze the histories on both wings just before their respective choices. Write $f(x,z)$ for one of the four scores $Y_1,Y_2,Y_3,(Y_1+Y_2+Y_3-Y_4)/2$ as a function of the two fresh settings. Put $R(x)=\mathbb E_z f(x,z)$, $C(z)=\mathbb E_x f(x,z)$ and $\mu=\mathbb E_{x,z} f(x,z)$ using uniform averages. These are functions of the two histories. Decompose $f-\mu$ into
-$$
- D_X=(f-C+R-\mu)/2,\qquad D_Z=(f-R+C-\mu)/2.
-$$
+
+```math
+D_X=(f-C+R-\mu)/2,\qquad D_Z=(f-R+C-\mu)/2.
+```
+
 Conditional on Charlie's whole setting sequence, reveal Alice's choices in Alice's local order. Her past determines her current response list. Charlie's list and current choice are already fixed. Thus $D_X$ has conditional mean zero. Exchanging wings gives the same statement for $D_Z$ in Charlie's local order. These orders need not agree.
 
 For a success the two conditional range widths obey $w_X^2+w_Z^2\le9/2$ on every realized pair.
@@ -53,9 +57,11 @@ For a success the two conditional range widths obey $w_X^2+w_Z^2\le9/2$ on every
 * For the last score the table is a sign matrix with orthogonal rows. Indeed $f=AC(\sum_{i=1}^3 b_i x_i z_i-b_4 x_4 z_4)/2$ with fourth columns and label as in [the four comparisons](FOUR.md). Each entry is a sign. The four setting columns form a Hadamard matrix on each side, so multiplication gives $ff^T=4I$. Row means have squared sum one and are multiples of $1/2$. Thus either one has magnitude one with the others zero, or all have magnitude $1/2$. The same holds for columns. Each width is again at most $3/2$.
 
 On failure both widths vanish. Write $S_X,S_Z$ for the two sums and $V_X,V_Z$ for their sums of squared widths. The increment bound gives $\mathbb E\exp(2tS_X-t^2 V_X/2)\le1$ and likewise for $Z$, after removing the conditioning on the opposite sequence. Cauchy–Schwarz on the square roots and $V_X+V_Z\le9n/2$ give
-$$
- \mathbb E\exp(t(S_X+S_Z))\le\exp(9nt^2/8).
-$$
+
+```math
+\mathbb E\exp(t(S_X+S_Z))\le\exp(9nt^2/8).
+```
+
 Hence by exponential Markov with $t=2\epsilon/3$ the observed average exceeds the average of the frozen-history means $\mu$ by more than $3\epsilon/2$ with probability at most $\exp(-n\epsilon^2/2)$. Apply this four times. For the unscaled $\widehat L$ the penalty is $3\epsilon$.
 
 ### Replacing the pairing
@@ -63,9 +69,11 @@ Hence by exponential Markov with $t=2\epsilon/3$ the observed average exceeds th
 Now fix the devices' randomness and both complete setting sequences. This fixes both arrays of response lists, including the data-dependent lists, independently of the permutation. Bob's labels can change with the permutation. Use upper bounds that hold **for every** choice of these labels.
 
 Write $a_i,c_i$ for the four Walsh coefficients of the two lists on a pair. Each list is pure of type $i$ or mixed as in [the classification](FOUR.md#why-a-classical-relay-has-a-limit). Let $J$ indicate a pure match and $M$ indicate at least one mixed list. Use five functions of a proposed pair, all in $[0,1]$,
-$$
- |a_1c_1|,\quad |a_2c_2|,\quad |a_3c_3|,\quad J,\quad J+M/2 .
-$$
+
+```math
+|a_1c_1|,\quad |a_2c_2|,\quad |a_3c_3|,\quad J,\quad J+M/2 .
+```
+
 The first three bound the three frozen-history means. The unscaled fourth score combination has frozen-history mean at most both $(1_{\rm success}+J)/2$ and $J+M/2$, by the same classification.
 
 For any of the five functions, the expected average under random pairing equals the average over all cross pairs. Reveal partners successively. Completions for two choices of the next partner correspond by swapping the two assigned partners. This changes an average by at most $2/n$. For the first three functions it changes it by at most $1/n$, since the numerator change in a product factors as a product of two differences in $[-1,1]$. Thus the successive conditional expectations have increments of at most these range widths. The exponential bound gives an upper tail at most $\exp(-n\epsilon^2/2)$ for deviations $\epsilon/2$ on each product and $\epsilon$ on the last two functions.
@@ -73,18 +81,22 @@ For any of the five functions, the expected average under random pairing equals 
 ### Applying the exact boundary
 
 Let $p_i,q_i,h,k$ be the empirical proportions of pure and mixed lists on the two sides. Set $W=\sum_{i=1}^4 p_iq_i$. The five cross-pair averages are $(p_i+h/2)(q_i+k/2)$ for $i=1,2,3$, then $W$ and $W+(h+k-hk)/2$. Outside the nine exceptional events,
-$$
- \widehat H_i-2\epsilon\le(p_i+h/2)(q_i+k/2),\quad
- \widehat L-4\epsilon\le\min\{(\widehat\eta+W)/2,\ W+(h+k-hk)/2\}.
-$$
+
+```math
+\widehat H_i-2\epsilon\le(p_i+h/2)(q_i+k/2),\quad
+ \widehat L-4\epsilon\le\min\lbrace (\widehat\eta+W)/2,\ W+(h+k-hk)/2\rbrace .
+```
+
 The actual success fraction appears because the bound with $J$ counts the realized successes. No estimate of an underlying success probability is needed. In particular the second expression in the minimum is at most one. Also the frozen unscaled combination is at most one per success and zero otherwise, giving $\widehat L-3\epsilon\le\widehat\eta$. The [necessary inequalities](FOUR.md#eliminating-the-source-probabilities) now apply to these empirical proportions. The union bound proves the claim without any independence assumption between the nine events.
 
 ## Example with invented counts
 
-Use four Bell labels, $n=1\,536\,000$ and $\epsilon=3/1000$. For each choice of settings and outer signs enter 12,000 failures. For each such choice and each label enter
-$$
- 200\left(15+4AC\sum_{i=1}^3 b_i x_i z_i\right)
-$$
+Use four Bell labels, $n=1536000$ and $\epsilon=3/1000$. For each choice of settings and outer signs enter 12,000 failures. For each such choice and each label enter
+
+```math
+200\left(15+4AC\sum_{i=1}^3 b_i x_i z_i\right)
+```
+
 successes. These are the exact expected counts at success rate $1/2$ and visibility $4/5$. They give $\widehat H_1=\widehat H_2=\widehat H_3=2/15$, $\widehat H_4=0$ and $\widehat L=2/5$. Taking $r=89/250$ gives $F(r)>0.5207>1/2$. The test rejects, with false rejection probability under the stated protocol bounded by $9\exp(-6.912)<0.009$. This example tests the arithmetic. It gives no guarantee about power and contains no laboratory data.
 
 Run `python3 -IBS matching.py` here. The [replay](matching.py) checks both label alphabets, the memory bounds, the swap argument, the invented counts and controls. Counts cannot check timing isolation or assignment integrity. Those need independent records. There is no physical trial or reference-law realization here.

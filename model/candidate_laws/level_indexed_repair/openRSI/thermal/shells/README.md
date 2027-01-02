@@ -10,6 +10,8 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 
 [Two releases and two light signals](OPTICS.md) give a rejection test without choosing the inner station. [Complementary exposures](DOUBLE.md) put the third clock on one observer and give predictions from one balanced calibration.
 
+[Two signs at 23](WARNING.md) predict the advance pattern at both endpoints on command one for all equal grants of 40, 60, 80 and larger multiples of 20. A third sign can warn before 40 sees a change on unequal grants.
+
 ## What the observers actually measured
 
 Call the amounts admitted on the left and right $X,Y$, with $X+Y=1040$. Of X units move H from 3 to 21. Of Y move K from 10 to 38. Each move takes none or all of its side. Test six mixes, four placements, joint and interrupted service, two initial commands and two priorities. Both worker traversals agree. These are deterministic tests. The [earlier three programs](../pulses/README.md) informed the choice of clocks.
