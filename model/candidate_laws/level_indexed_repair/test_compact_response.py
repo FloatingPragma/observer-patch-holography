@@ -99,3 +99,8 @@ def test_relative_source_clocks():
 def test_two_station_gravity():
     for name in ("fronts.py", "grant.py"):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_overlapping_gravity_clocks():
+    for name in ("windows.py", "latency.py", "boundary.py", "pilot.py"):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
