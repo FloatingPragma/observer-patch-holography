@@ -1,0 +1,64 @@
+"""Check the exact observer comparisons without rerunning the large surveys."""
+
+from collections import defaultdict
+from pathlib import Path
+from runpy import run_path
+
+HERE = Path(__file__).parent / "experiments/tidal_shape"
+PATH = HERE / "reply_area/four/response"
+PRICE = HERE / "loops/transfer/contrast"
+
+
+def test_repeated_payments_and_distinct_sources():
+    run_path(str(PATH / "read.py"))["check"]()
+    run_path(str(PATH / "capacity.py"))["check"]()
+    run_path(str(PATH / "live/check_echo.py"))["run"]()
+    run_path(str(PATH / "live/corners.py"))["check"]()
+
+
+def test_extra_handling_and_pooled_intervals():
+    run_path(str(PRICE / "handling.py"))["main"]()
+    run_path(str(PRICE / "pooled.py"))["main"]()
+    fourth = run_path(str(PRICE / "fourth.py"))
+    for mode, name, *data in fourth["books"]():
+        if mode == "0" and name == "14":
+            fourth["check"](name, *data)
+            return
+    raise AssertionError("Missing purchase at 14")
+
+
+def test_later_reply_and_independent_prices():
+    script = run_path(str(PRICE / "exterior.py"))
+    lab = script["LAB"]
+    _, arm, tag, data, front = next(lab["trials"](2))
+    assert (arm, tag) == ("A", "0-0-0-0")
+    lab["forecast"](data, front, 2, False, defaultdict(list))
+    words, row = data
+    pred, _, rc, edges = lab["TEST"]["register"](data)
+    types = script["classify"](words, pred, [
+        (x, y) for x, y in edges if 215 not in (x[0], y[0])
+    ])
+    x, y = lab["interval"](words, row, 79, 34)
+    n = 1 if y[1] == x[1]+1 else 2
+    for handling in (False, True):
+        assert script["ratios"](words, types, rc, n, handling)[1]
+
+
+def test_three_marks_on_another_opening():
+    script = run_path(str(PRICE / "offsets.py"))
+    script["minimal"](script["archive"](False))
+    key, panel = next(script["other"](True))
+    m, answer, order, _, length, local, _, _, _, revised = script["read"](
+        panel, traces=script["archive"](True)[key]
+    )
+    assert order and revised and local and length == 2*m and answer in (35, 36)
+
+
+def test_two_clock_predictions_and_route_controls():
+    script = run_path(str(PRICE / "clocks.py"))
+    source, cases, controls = script["archive"]()
+    script["controls"](source, controls)
+    a, left = script["measure"](source, "0-5-50", cases["0-5-50"])
+    b, right = script["measure"](source, "0-5-71", cases["0-5-71"])
+    assert a == b
+    assert (left, right) == ((61, 17, 18, 10), (60, 18, 19, 11))
