@@ -56,6 +56,7 @@ def main():
     run("clock/returns/collapse.py")
     run("clock/returns/tail_meter.py")
     run("clock/returns/bracket.py")
+    run("clock/returns/deadline.py")
     run("clock/returns/radar.py")
     run("next_trip/reports.py")
     if not args.offline:

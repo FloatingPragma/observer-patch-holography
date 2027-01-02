@@ -49,6 +49,7 @@ def run():
         "../openRSI/clock/returns/collapse.py",
         "../openRSI/clock/returns/tail_meter.py",
         "../openRSI/clock/returns/bracket.py",
+        "../openRSI/clock/returns/deadline.py",
         "../openRSI/clock/returns/radar.py",
         "../openRSI/next_trip/reports.py",
         "../openRSI/clock/burst/read.py",
