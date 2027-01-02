@@ -14,6 +14,13 @@ load = R["load"]
 SEEDS = (1520, 1522, 1524, 1525)
 MARKERS = ((19, 25, 29), (6, 42, 48), (1, 65, 73))
 
+SHA = {
+    1520: "97ba5e5e8f0fbf1ad3c95b01078f004f0c9a84821dd582329d9cfc4e4309549f",
+    1522: "6cc40d74353eb414964738a7bf18d507359812ac939edd15a3b4866c42f994c6",
+    1524: "5e1aa6387051a51d357a5d298e826e796958147c9956ab9075b85112c3ab131a",
+    1525: "8477a2963cd2adff0f03049ae34ec2ffdce63cc11d978de5a1b04215a8ddfdaf",
+}
+
 
 def ledger(bank):
     tail = {}
@@ -96,12 +103,4 @@ if __name__ == "__main__":
     for seed in SEEDS:
         digest = sha256(raw(encode(predict(seed)))).hexdigest()
         print(seed, digest, flush=True)
-        assert (
-            digest
-            == {
-                1520: "97ba5e5e8f0fbf1ad3c95b01078f004f0c9a84821dd582329d9cfc4e4309549f",
-                1522: "6cc40d74353eb414964738a7bf18d507359812ac939edd15a3b4866c42f994c6",
-                1524: "5e1aa6387051a51d357a5d298e826e796958147c9956ab9075b85112c3ab131a",
-                1525: "8477a2963cd2adff0f03049ae34ec2ffdce63cc11d978de5a1b04215a8ddfdaf",
-            }[seed]
-        )
+        assert digest == SHA[seed]
