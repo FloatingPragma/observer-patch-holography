@@ -40,6 +40,8 @@ If the middle duration is an integer number of delays it must be congruent to **
 
 ## What can distinguish the explanations?
 
+**Follow-up.** [One fixed binary question](BIT.md) that includes a joint arrival gives a consistent reading at both marks and both priorities on the stated domain.
+
 * **An actual second question.** Grant one unit at 219 and ask if 4947 alone pays back first. The answer is no on 3142 and yes on 4947, at both priorities. These agree with the two different next-sector forecasts above if yes is read as 1. On the middle group yes selects the allowed position 0. This comparison was made after seeing the returns. Applying the same operation at 216 already gives different replies on 3142 and 4947, where the initial clock states must be identical. The grant also probes the route. It cannot be a fixed measurement of that clock alone. A separate isolated reading one delay after 219 remains an experiment.
 * **A common middle gap fails.** If that gap equals g on all releases, 220 on 4947 and 219 on 4513 occur at the same elapsed time $5L+g$ with different sectors. This excludes any clock using the stated information alone.
 * **The longer echo extension fails too.** Give every two transfers one L even through the middle interval. On 5403, 5172 and 4947 at $54L$ the three sectors differ, as in the [independent equal-exposure control](../../../../../../../../openRSI/thermal/shells/EXPOSURE_PAIR.md). A model receiving only elapsed time must err with probability at least 2/3 for an equal mix. A clock driven by actual receipts remains possible.

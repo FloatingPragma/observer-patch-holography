@@ -4,6 +4,8 @@
 
 **Can the clock comparison change at fixed cost (OW-03/27)?** [Observer 18](anchor_test/full_opening/exits/rhythm/second_flow/README.md) predicts the counts of 38 workers on repeating blocks. [Moving the same funding](anchor_test/full_opening/exits/rhythm/second_flow/FUEL.md) changes both clock readings between marked payments while preserving every directed total. A separate [loop test](anchor_test/full_opening/exits/lattice/repeat/README.md) shows how a choice of detector can give any of 64 exact frequency fits on six patterns and fail on every transfer.
 
+**Does sector zero hide two different answers (OW-03)?** [Ask whether 4947 replies](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/BIT.md) before 5170 next issues. The two answers distinguish equal-population clock states in a conditional fit. Both are also predicted by the route.
+
 **Can the same clock time both returns (OW-03/27)?** [The local comparisons](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/README.md) give a conditional [eight-state fit](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/SECTORS.md) at 5170. [A single bit](anchor_test/full_opening/exits/rhythm/second_choice/FRINGE.md) there limits the qubit description at 4720.
 
 **What travels with the pulses (OW-03/30)?** [Two directions](anchor_test/full_opening/exits/lattice/spatial_test/MODES.md) predict three later readings on the stated window. [Matching pulse records](anchor_test/full_opening/exits/rhythm/frequency/released/DETECTOR.md) can differ by three bids in the work test.

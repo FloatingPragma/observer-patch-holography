@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-03 and OW-27 calibration.** On the same input book, observer 4720 can make three different readings. One neighbour returns first, both return together, or the other returns first. At 5170 the same experiment with a variable return path gives six ties. They compare four lengths in units of one local delay. With repeatable timing they give a second interval **three times the first** on releases 4947 and 5172.
 
-[Initial prediction](PLAN.md) · [Delay prediction](STEPS_PLAN.md) · [Native runs](acquire.py) · [Offline replay](read.py) · [An eight-state clock test](SECTORS.md)
+[Initial prediction](PLAN.md) · [Delay prediction](STEPS_PLAN.md) · [Native runs](acquire.py) · [Offline replay](read.py) · [An eight-state clock test](SECTORS.md) · [A second measurement](BIT.md)
 
 ## A return that can lose to either side
 
