@@ -10,6 +10,8 @@ Three earlier measurements suffice to justify the squared-probability lower boun
 
 ## Other ways to check a natural return
 
+* [Sharp transition and tail bounds](SHARP.md) use a declared fresh input. Even perfect control of the joint return leaves the hidden conditional error open if that input could be known in advance.
+* [A choice after receipt 88](../../openwave/anchor_test/full_opening/release/late/FRONT.md) leaves every pair of the three control bits fair and allows every joint return mass from zero to one half. [A laboratory reading worker 22](../../openwave/anchor_test/full_opening/release/late/DUAL.md) realizes both endpoints on separate copies using a clock mark and one optional grant.
 * [A stop at receipt 88](LATE.md) predicts whether W's receipt 89 comes alone, independently of 29 workers' other readings. On this separate whole opening the two marginal frequencies can stay at one half while the joint probability varies from zero to one half.
 * [Two separated readouts](PORTS.md) use other pairs of terminal settings. For the proposed apparatus a local model with the correct visible Markov rule and a quantum alternative have identical control statistics. Their predictions at the scored settings differ. Terminal locality is an added premise.
 

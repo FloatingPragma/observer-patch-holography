@@ -6,6 +6,12 @@ The [original 25 distinctions](../early/ISSUES.md) apply with the original fixed
 
 [294 trials](books.json.gz) · [Acquisition](acquire.py) · [Comparison](read.py) · [Which earlier payment predicts the result?](PREDICT.md) · [Control for the Markov assumption](../../../../../openRSI/memory/LATE.md)
 
+## Can anyone use the clock report?
+
+* [Trace the report](PAID.md) in 306 archived programs. [Distinguish the changing payments](ROUTE.md) from those carrying the report to W.
+* [Read two delivered marks at W](FRONT.md). W can predict the next intake given the continuation. One later grant at 22 reverses the result.
+* [Register 22 to read worker 11](DUAL.md). A controller at 22 can select repetition or inversion of W's earlier answer before seeing the next intake. Removing the clock information makes that choice ambiguous. [The shortest recent window](FRESH.md) contains 133 entries.
+
 ## Choose after the reading has started
 
 Use worker 35, W. After clearance give one at 25, clear, then one at 3 and clear again. Give 96 each at 0 and 1 together. Number every worker's receipts and issues from that release on its own book. R25 means W's 25th receipt. I25 means its 25th issue. The free contacts alternate R25, I25, R26, I26 through R37. After one of these contacts on a copy, admit three at W. A company bit is one if the specified receipt shares an intake with another receipt. An issue closes the intake.

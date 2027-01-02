@@ -610,6 +610,7 @@ def main():
     run("memory/ports.py")
     run("memory/late_return.py")
     run("memory/score_return.py")
+    run("memory/sharp.py")
     run("memory/check.py")
     run("clock/test_clock.py")
     run("../openwave/clock_response/check.py")
