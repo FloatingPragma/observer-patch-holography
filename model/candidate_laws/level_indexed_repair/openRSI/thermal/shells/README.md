@@ -4,6 +4,8 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[Eight clocks across eleven purchases](SCAN.md) predict a factor 7/6 for pulse spacing from 21 to 38 and raise the sharp minimum speed of the 312 and 728 crossings to about 0.76527. Adding just the 208 and 832 clocks already excludes two successful crossings at 0.6.
+
 [Coasting between 19 and 40](TRANSIT.md) tests a release, a bearing and a delay against a flat accelerating control. The [sharp lower speed](COAST.md) for two crossings is about 0.57716 times light speed on the proposed contrast. [One bit from an independent clock](HALFTURNS.md) would test the duration of the 93-receipt prefix.
 
 [Four dates at 40](ENVELOPE.md) can exclude a proposed contrast even with arbitrary waits. The complete test constructs dates at 19 and strengthens the conditional release prediction.

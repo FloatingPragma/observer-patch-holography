@@ -6,6 +6,8 @@
 v>v_{\ast},\qquad 0.5771600568289<v_{\ast}<0.5771600568291.
 ```
 
+**Keep the calibration domain fixed.** [The wider comparison](SCAN.md) shows how the infimum rises to about 0.76527 when the same gains, radii and cosmological term must also fit the other purchases.
+
 Comparing only the endpoint rates gives $v\gt \sqrt{4/15}$, about 0.5164. A probe can have enough energy for each endpoint and still turn back between them. The speed 0.6 in the protocol allows both crossings in some bands. No pair in this class works at 0.55.
 
 [Count records](FRONTS.md) · [Clock and crossing assumptions](TRANSIT.md) · [Exact check](coast.py)

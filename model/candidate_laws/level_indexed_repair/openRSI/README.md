@@ -22,6 +22,8 @@
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
 
+**Which extra comparisons could change the prediction?** On 1486 the [same two launches under a wider calibration](thermal/shells/SCAN.md) require a speed above 0.76527 times light speed across all eleven settings. The eight recorded totals also fix the only common power within the stated clock family.
+
 **Will a moving probe reach the other station?** With the 312 and 728 clock contrast fixed, [a speed above 0.57716 times light speed](thermal/shells/COAST.md) is necessary for both radial crossings in the specified vacuum geometry. [Three launches per direction](thermal/shells/TRANSIT.md) compare each flight with light and predict a second bearing. A separate [one-bit clock test](thermal/shells/HALFTURNS.md) constrains the duration at 40.
 
 **What if only 40 can time the messages?** On the two 93-receipt prefixes [40 can compute the interval of stationary rate contrasts](thermal/shells/ENVELOPE.md) compatible with both books. A failing comparison can be reported with four dates.

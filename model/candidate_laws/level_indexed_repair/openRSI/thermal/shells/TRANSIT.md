@@ -2,6 +2,8 @@
 
 **2a and 2b · OW-26 and OW-27 · bounded opening 1486.** At 312 send from 19 to 40. At 728 reverse direction. Make the same two measurements on each trip. How much later does a freely moving probe arrive than a light pulse sent with it? Which way does a second probe initially move if released from rest at the sender?
 
+**Which purchases constrain the clocks?** The 0.6 test below uses only 312 and 728. [Adding 208 and 832](SCAN.md) already rules out two successful crossings at that speed. Across all eleven purchases use the [0.8 test](SCAN.md#a-flight-test-allowed-across-the-entire-scan).
+
 **Prediction for a launch at 0.6 times light speed.** Suppose both radial probes reach the receiver with nonzero speed. With the clocks and spherical vacuum assumptions below, **each** crossing must take more than **0.00158 light times longer** than in a flat, uniformly accelerating laboratory with the same rate ratio. At each sender the released probe initially accelerates back against the launch direction. Both signs and a lower bound on each magnitude follow without a fit to a release. An [independent calculation](COAST.md) gives the sharp threshold speed for two successful radial crossings.
 
 [Measured books](FRONTS.md) · [Three clocks and the two end rates](README.md) · [Stationary comparison with waits](ENVELOPE.md) · [Exact checks and controls](transit.py)

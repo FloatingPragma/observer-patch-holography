@@ -8,6 +8,8 @@
 
 **Can an observer see a relay delay change in advance (OW-27 and OW-26)?** At 23 [two signs predict both endpoints](../openRSI/thermal/shells/WARNING.md) on balanced exposures of 40, 60, 80 and every further multiple of 20 per side. An intake after payment 90 on the 347 and 300 trial warns before 40 sees its first different mark on 92. This predicts receipt order. Elapsed time and gravity remain open.
 
+**What changes if those clocks must fit every purchase (OW-26 and OW-27)?** The [eight-observer comparison](../openRSI/thermal/shells/SCAN.md) excludes two successful 0.6 crossings when 208 and 832 are included. Use 0.8 to test the predicted excess flight time on all eleven settings.
+
 **Can 19 and 40 distinguish the same redshift in two geometries (OW-26 and OW-27)?** At 0.6 times light speed, [two successful free crossings](../openRSI/thermal/shells/TRANSIT.md) in the proposed spherical vacuum predict a measurable delay relative to a flat accelerating laboratory. [The minimum speed](../openRSI/thermal/shells/COAST.md) depends on the entire path. [An isolated two-level clock](../openRSI/thermal/shells/HALFTURNS.md) gives a further check on the same two purchases.
 
 **How much can 40 learn without timing reports from 19 (OW-26 and OW-27)?** [An exact interval test](../openRSI/thermal/shells/ENVELOPE.md) fits all 93 receipts each or identifies the conflicting dates. It also strengthens the conditional release prediction to over 119.32 for the acceleration change times proper duration.
