@@ -2,6 +2,8 @@
 
 **[PC-011629](https://openrsi.foundation/openrsi-physics/commons/p/PC-011629/) · 2a · Conditional theorem and experimental design.** Alice and Charlie give each attempt an identifier before Bob can select it. They keep every local reading, including missing clicks. Bob reports a relay outcome or a failure on that same attempt. A relay seeing both sources can make them appear correlated on successful trials. In the asymmetric example below an independent-source classical model reproduces the whole table up to a relay success probability of **39/41**, inclusive. Above that value no such model fits. The problem asks for a physical experiment closing three loopholes together. That experiment remains open. The apparatus and measurement rules here are supplied. No measurement on the reference repair law enters the calculation.
 
+[How often must a relay succeed when it joins many sources?](STAR.md) extends the exact test to any number of sources and to full correlations with biased signs.
+
 [Huai-Ming Yu's challenge](https://github.com/OpenRSI-Foundation/physics-commons/issues/17818) gives a classical model for ideal swapping on half the attempts. [Branciard et al.](https://arxiv.org/abs/1112.4502), sections II and III, give the deterministic strategies, independence condition and two-correlation tests used here. [Boreiri, Brunner and Sekatski](https://arxiv.org/abs/2501.14027) give conditions under which discarding failures preserves independence. Here the relay may select arbitrarily on both inputs. We count failures and give a necessary and sufficient test on a family of complete outcome tables. The [fixed measurement comparison](../relay/README.md) asks a different question about entanglement of the relay measurement.
 
 ## The three records

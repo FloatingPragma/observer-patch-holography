@@ -517,6 +517,7 @@ def main():
     run("community/feedback/blocks.py")
     run("community/feedback/blocks_selection.py")
     run("community/bilocal.py")
+    run("community/star.py")
     run("community/triples.py")
     run("community/order.py")
     run("measurement/check.py")
