@@ -40,6 +40,7 @@ def run():
         "anchor_test/full_opening/exits/rhythm/second_choice/read.py",
         "anchor_test/full_opening/exits/rhythm/second_choice/dimensions.py",
         "anchor_test/full_opening/exits/rhythm/second_choice/three_clocks.py",
+        "anchor_test/full_opening/exits/rhythm/second_choice/relay.py",
         "anchor_test/full_opening/exits/rhythm/frequency/exchange/read.py",
         "anchor_test/full_opening/exits/lattice/spatial_test/read.py",
         "anchor_test/full_opening/exits/rhythm/frequency/third/forecast/read.py",
