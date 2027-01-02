@@ -1,0 +1,13 @@
+# Forecast seven clock gaps without the listener's book
+
+**2a and 2b · OW-03 and OW-30.** On the [two-direction apparatus](MODES.md) we inspected all 780 blank, single and sorted pair starts of the [transfer test](../../rhythm/frequency/local/transfer/README.md). We want to know when 11 records a payment from 14 or 18 among its pilot receipts from 0. The five previous readings miss a clock difference between blank and (2,10). On these 780 the following reconstruction already worked for both streams on block 18 from measurements around block 15. Check which required prefixes precede the target.
+
+## Test fixed before reading the new cases
+
+* Keep Level 0, seed 1744, placement one and stock four. Clear each preparation unit separately in the indicated order. Give 300 units at 1, then 300 at 0 on reaching its second new receipt and two units at 32 on reaching its 54th. Use whole intakes.
+* For each station from 0 to 37, append one unit there to (2,10) and separately to (34,37) during preparation. Keep all 76 ordered starts, including repeats, and both receipt priorities. Check the output against the native service.
+* Predict from signed records at 0 through 31 excluding 11, through 17 times each station's [issue count per turn](../../rhythm/clocks/read.py). At 0 and 1 start counting full groups of three issues at admission. Each ordinary intake leads to its next group. Match original payments across books. For a payment from one group into the intake of another, add one to the first group's index to get the second. Consecutive groups at one observer are at least two apart, exactly two at a continuously paying source. Set zero on the group at 0 sending pilot 106 to 11. Use no simulator date.
+* Require the bounds to fix the payments from 14 and 18 alongside pilots 106 through 112. Translate both streams by 21 pilots. Predict both seven-entry sequences at 11 on pilot receipts 127 through 133 and the seven issue counts between receipts 127 through 134. Score failures and incomplete forecasts separately. Check causal precedence of all input prefixes using the delivered books. Predict all three sequences on all cases where the inputs suffice.
+* As a control allow one extra unit at 18 on reaching its 212th new receipt after launch. Use the blank and (2,10) at both priorities. Expect at least one forecast failure if a new payment enters after the recorded preparation. Check that the relevant earlier readings agree before interpreting a failure.
+
+The index compares payment order under this service. The prediction assumes a repetition across the chosen windows. It neither assigns equal elapsed seconds to payments nor identifies a material frequency.
