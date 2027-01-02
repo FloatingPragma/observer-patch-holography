@@ -1,5 +1,7 @@
 # One flight pays every working contact
 
+[Can seventeen loop readings predict a frequency?](repeat/README.md)
+
 **1 and 2a · OW-02, OW-04 and a lattice test · Retrospective.** Release one unit at 26. Ask every worker to obtain a receipt from each working neighbour during that flight. The minimum extra bids are **2, 1, 1, 0** from neither, either or both prepared sites on openings **1744 and 519**. Seven individual listeners also give these prices on their third receipt.
 
 ## Predicting the flight from earlier books
