@@ -16,6 +16,10 @@ The mark first reaches 19 at $19[i+1]$. Following the reverse route from there, 
 
 For $i=1,7,13,\ldots,91$ the local entries from receipt through onward issue repeat byte for byte at each sending station, separately on each leg. Under reversed priority all 31 outward segments match this way. The intervening waits may differ.
 
+**What if the handler knows every payer?** On the 16 outward paths the full groups of incoming payments at 40, 23, 10, 3 and 8 are respectively (23), (10, 40), (3, 23), (8, 10) and (3) at ordinary priority. Reverse each pair at reversed priority. Each group is a maximal run of receipts. The next visit after any nonempty intake must issue at least once before another intake. The relay's onward issue is in the next run of issues. The other 15 paths add payer 21 at 8. Even at reversed priority, where the entries starting at the matched receipt agree, the full groups at 8 differ.
+
+Consequently a model pricing each directed flight and all handling by the incoming sender, ordered payer group and outgoing door gives the same total on those 16 paths within one stationary exposure. This assumes that these prices include the time to register the final receipt at 19. Different balances, earlier histories and extra waits can depart from this prediction. A signal's arrival before registration is a different measurement.
+
 ## A test on two local clocks
 
 Use $-$ for 312 and $+$ for 728. Assume each observer assigns identical elapsed readings to the matched prefixes across exposures. During each exposure let $R_\pm$ convert a duration at 40 to the corresponding stationary duration at 19. Allow arbitrary clock origins and station gains. The [square-root hypothesis](FRONTS.md#which-clocks-fail) gives $q=R_+/R_-=15/11$. The argument works for any measured $q>1$.

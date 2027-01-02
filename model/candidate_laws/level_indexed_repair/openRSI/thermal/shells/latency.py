@@ -12,13 +12,31 @@ ROUTE = (40, 23, 10, 3, 8, 19)
 PULSES = range(1, 92, 3)
 
 
-def relay(books, raw, route, i):
+def relay(books, raw, route, i, rev):
     """From receipt i follow the next issue on each link, matched by ordinal."""
     pos = 2 * (i - 1)
     assert books[route[0]][pos] > 0
     segments = []
     for u, v in pairwise(route):
         send = books[u].index(-v, pos + 1)
+        if route == ROUTE:
+            # Include the entire incoming group, even receipts preceding this mark.
+            start = pos
+            while start and books[u][start - 1] > 0:
+                start -= 1
+            end = pos + 1
+            while end < len(books[u]) and books[u][end] > 0:
+                end += 1
+            group = tuple(books[u][start:end])
+            expected = {
+                40: (23,),
+                23: (10, 40),
+                10: (3, 23),
+                3: (8, 10),
+                8: (3,) if i % 6 == 1 else (3, 21),
+            }
+            assert group == (expected[u][::-1] if rev else expected[u])
+            assert end <= send and all(k <= 0 for k in books[u][end : send + 1])
         segments.append(raw[u][pos : send + 1])
         rank = books[u][: send + 1].count(-v)
         arrivals = [j for j, src in enumerate(books[v]) if src == u]
@@ -56,8 +74,8 @@ def trial(row, rev):
         assert set(books[u][::2]) == {v} and max(books[u][1::2]) <= 0
     outgoing, reply = [], []
     for i in PULSES:
-        j, a = relay(books, raw, ROUTE, i)
-        k, b = relay(books, raw, ROUTE[::-1], j)
+        j, a = relay(books, raw, ROUTE, i, rev)
+        k, b = relay(books, raw, ROUTE[::-1], j, rev)
         assert len(a[0]) == len(b[0]) == 2
         assert j == i + 1 and f[0][j - 1] < i == f[0][j]
         assert k == i + 2 + (i % 6 == 4) and f[1][k - 1] < j == f[1][k]
