@@ -1,0 +1,11 @@
+# Try a fixed binary detector at both sector-zero marks
+
+**2a · OW-03.** On the [first 17 releases](SECTORS.md) the first intake at 216 is not itself a reading of a clock prepared identically at 216. The grant also tests the route. Try one fixed binary question. On a separate copy give 5170 one unit immediately on the selected receipt, before it issues. Ask **did 4947 pay before the next issue following the two departures?** Keep an arrival alongside 4945 as yes, at either priority.
+
+On the inspected trials this gives yes always at 216. It agrees with a single binary measurement of the eight-state clock at 219, with no when-to-switch rule inside the detector. Use position 0 for the middle group. On 3142 and 5636 at 219 the two payer orders change while totals by contact stay fixed. Check this on both priorities and count the other such pairs.
+
+## Transfer checks before inspecting additional paid readings
+
+* On the remaining 477 launches at opening 1477 in the 520-trial archive we have already seen the unprobed paths. Of these, 324 have separate interiors at 216. Predict yes on those 324 at either priority. Check all 477 to measure the effect of shared workers.
+* On the [changed clearances](../TRANSFER.md) take the 312 changed cases without reading any new paid replies at 5170. Count new receipts from the changed preparation. For the first and fourth receipt require the same two starting doors, six receipts in total or more, disjoint interiors and the reference route via 4945. Select cases with gap lengths in the two measured groups of triples, namely (1,3) then (1,3), (2,3) then (2,3), or (3,3) then (4,3) in the proposed delay unit. Use counts divided by two on the untouched copy for this selection. Predict yes at the first mark and yes, yes, no respectively at the fourth. Report empty groups. Keep changed cases outside these conditions separate. Verify the further predictions by the signed-contact replay, with direct native examples if available.
+* This tests whether a **single binary instrument** admits an effective phase reading on the stated menu. It cannot establish autonomous quantum evolution, settle the middle interval, require a unique interpretation or exclude a classical route comparison.
