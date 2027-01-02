@@ -376,6 +376,7 @@ def main():
     run("phase_marks/quarters.py")
     run("phase_marks/doors.py")
     run("phase_marks/many.py")
+    run("phase_marks/fall.py")
     run("phase_marks/enclosed.py")
     run("phase_marks/last.py")
     run("phase_marks/shared.py")

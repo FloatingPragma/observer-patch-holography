@@ -4,6 +4,8 @@
 
 **How hard is a real thermal record (PC-008733)?** On n equally spaced dates, n at least three, [the worst case](thermal/REAL.md) needs exactly ⌊n/2⌋ + 2 levels. The [zero-correlation test](thermal/VISIBILITY.md) at 177 dates needs 20 levels, rising to 178 with the stated temperature and range information. [At 10](thermal/PAYMENTS.md) seven levels reproduce a scalar correlation for which a binary projector needs 20.
 
+**What can 40 predict at 19?** [Seven trips through 10](phase_marks/FALL.md) on the 1486 comparison give a lower bound on the initial fall of a probe at 19 from a time interval at 40. The conditional test leaves mass, absolute radius and the cosmological term free.
+
 **When does a single detector cost 370 dimensions?** [Both intake orders](phase_marks/SHARED.md) on 1486 require 199 with free dates and 370 at fixed durations per signed peer. The other observers can keep every measured order in both descriptions.
 
 **How much memory do two repeated answers save?** [The final seven contacts at 10](phase_marks/LAST.md) cost at least 364 or 183 in units of πℏ at dimensions 183 or 184. Both bounds are attained. A 185-dimensional example costs less than 6. [A bound for uneven gaps](phase_marks/MANY.md) also limits [what 19 and 40 can enclose](phase_marks/ENCLOSED.md). Finite passive instruments only.

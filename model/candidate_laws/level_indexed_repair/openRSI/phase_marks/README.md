@@ -2,6 +2,8 @@
 
 **2 January 2027 · Bounded Level 202, seed 1486.** Two experiments use the same [repair law](../../SPEC.md) and opening with different choices of purchases. Keep the two sets of trials separate.
 
+* **2a and 2b.** [A release at 19](FALL.md) tests one clock at 40 and the energy needed for the answers at 10. The prediction uses seven separate exchanges, two optical tests and the same source under a static spherical comparison. Run `python3 -IBS fall.py`.
+
 * **2a and 2b.** [One detector for both priority orders at 10](SHARED.md) takes 199 to 370 dimensions depending on clock comparisons. Keeping every internal flight duration and all dates at 19 and 40 still permits three different final gap patterns.
 
 * **2a and 2b.** [What 40 encloses at 10](ENCLOSED.md) includes 177 distinct balance and peer readings. [A bound without equal gaps](MANY.md) gives a conditional lower limit on the excitation and predicts two interval ratios at 19 under a proposed budget. The [last two answers](LAST.md) separately test finite memory with two short clock comparisons at 10.
