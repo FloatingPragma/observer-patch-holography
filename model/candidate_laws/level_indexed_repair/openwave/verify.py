@@ -794,6 +794,7 @@ def run():
         "../openRSI/thermal/shells/fixed_suppliers.py",
         "../openRSI/thermal/shells/supplier_dates.py",
         "../openRSI/thermal/shells/supplier_transfer.py",
+        "../openRSI/thermal/shells/side_echo.py",
         "../openRSI/thermal/shells/second_pilot.py",
         "../openRSI/thermal/shells/three_stations.py",
         "../openRSI/thermal/shells/equal_stops.py",

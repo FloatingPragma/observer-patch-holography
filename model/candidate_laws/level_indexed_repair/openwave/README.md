@@ -14,6 +14,8 @@
 
 **Can the other books date the next seven intakes at 11 (OW-03/30)?** [A funded pilot](anchor_test/full_opening/exits/lattice/spatial_test/PILOT.md) gives exact forecasts for both incoming streams on 856 starts. The [proof](anchor_test/full_opening/exits/lattice/spatial_test/PILOT_PERIOD.md) carries them forward 21 ticks. A late intervention breaks the forecasts.
 
+**Do the same pilot dates imply the same return order (OW-26 and OW-27)?** [A sixth posting at 4429](../openRSI/thermal/shells/SIDE_ECHO.md) predicts an order change at 4433. One additional grouped intake prices the shorter echo in pilot units.
+
 **Can changing the emission times explain two reversed orders (OW-26 and OW-27)?** [Two signals](../openRSI/thermal/shells/TWO_ORDERS.md) trade places at both listeners. Even with [unchanged first suppliers](../openRSI/thermal/shells/FIXED_SUPPLIERS.md) the first payer at 4865 predicts the switch. [An earlier calibration](../openRSI/thermal/shells/SUPPLIER_TRANSFER.md) fixes changes in three signed gaps under a regular pilot and grouped dispatch. [Intervening waits](../openRSI/thermal/shells/SUPPLIER_DATES.md) account for the reversal.
 
 **Which parts of the earlier interval comparison depend on the clock (OW-03 and OW-27)?** [Two postings](../openRSI/thermal/shells/TWO_POSTINGS.md) predict both gaps. [Outgoing payments](../openRSI/thermal/shells/ISSUE_GAPS.md) give another comparison. A [phase check](../openRSI/thermal/shells/PHASE_GUARD.md) and a [bounded return test](../openRSI/thermal/shells/BOUNDED_SCAN.md) specify additional readings that would constrain the clock.

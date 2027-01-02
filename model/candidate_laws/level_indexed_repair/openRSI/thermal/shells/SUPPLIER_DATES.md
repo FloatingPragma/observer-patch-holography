@@ -2,6 +2,8 @@
 
 **2a and 2b · 1477 low, placement 533557.** On the [fixed first suppliers](FIXED_SUPPLIERS.md), 4650 and 4433 each separate their first S and T by **one turn of 4025**, in opposite directions. Under the grouping and pilot assumptions below this survives arbitrary positive fixed prices per directed contact, even fitted separately to each loading. At 4652 the same numerical gap needs more calibration. The local order at all three comes straight from their books.
 
+[Freeing the pilot dates](SIDE_ECHO.md#deriving-the-regular-pilot-and-its-common-unit) recovers the period from the round trip through 4224 on each loading, under the same contact and grouping hypotheses. The calculation below can therefore use it.
+
 ## Numerical check
 
 Use the same AC and BC, full signed matches and 30 triples of issues at K = 4025. The [reader](supplier_dates.py) replays the [archive](fixed_suppliers.json.bz2) through `fixed_suppliers.py`, including the controls. The unmuted traffic is identical between the two budgets and the distant control within each loading and priority. Both priorities give the following values.

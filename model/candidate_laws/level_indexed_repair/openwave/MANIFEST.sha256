@@ -4909,7 +4909,7 @@ a0eefb8b61d5bd20bcfb83b187cceab2d424aef78986b208544bc0b7bcb91678  ../openRSI/the
 0b733745aded000fe73d7eac1331010fecba512041e7a778b874bb41917601dd  ../openRSI/thermal/shells/two_pilots.py
 cac45f43ba491ca6adb26f7fe264e7e24c94328e8524149af846087a0c89e4a3  ../openRSI/thermal/shells/LISTENER.md
 e97f0e2827a95b9c6be5e45df0e79fb5bf5102ae74862230ef866f1f89a76621  ../openRSI/thermal/shells/LISTENER_PLAN.md
-2c305297ee558242820a5f0ba7d9b92dd3e40ce462a9ef0bc68da44e7feca93e  ../openRSI/thermal/shells/acquire_listener.py
+a8550ac17fca32faf6ce09a3a27894865d8673e8a0f7abd60b97e1aeddc730b7  ../openRSI/thermal/shells/acquire_listener.py
 9457bb98ac7b216e2a4ef4d97207acbcbb1bb59b61580ff5b6659fe9a03dae94  ../openRSI/thermal/shells/listener.json.bz2
 6ddac80bef0c832ea0a06f02da342c5e522c7a91ea7098e225a7904e7e6d315b  ../openRSI/thermal/shells/listener.py
 60a0f6f5c40b9b5abd944acb03de008e4e9d9b60e8d8fd40c363e77e62aa7868  ../openRSI/thermal/shells/BOUNDED_SCAN.md
@@ -4917,7 +4917,7 @@ e97f0e2827a95b9c6be5e45df0e79fb5bf5102ae74862230ef866f1f89a76621  ../openRSI/the
 00f42a6e6f39645ab0e7772496a3677d8648d2cccf3bb790e01c531484aba9f1  ../openRSI/thermal/shells/FIXED_SUPPLIERS_PLAN.md
 68a5386f2e4cb304f5ed39af461f6c542a65daf8c76d441b672124a51e2e23cd  ../openRSI/thermal/shells/ISSUE_GAPS.md
 539fc8e69ac9c3b51f62e6a18454c6390ec3e643e66640e5e6a2173b785e534a  ../openRSI/thermal/shells/PHASE_GUARD.md
-641c22832aca30c06ebf39b686423904eccc63d8d1147878f908e0dbeaecb1ae  ../openRSI/thermal/shells/SUPPLIER_DATES.md
+e229dc1d33bbe28c4b55e815eae90f635d3155fd5d9df4cbba5f9de31688577a  ../openRSI/thermal/shells/SUPPLIER_DATES.md
 6c3cf9fc231872bf5f7057d3da26e8ae910ac624c4e65a9a8ac9e4ae7557b91d  ../openRSI/thermal/shells/SUPPLIER_TRANSFER.md
 69c6eb057d2c7b55bdb7ea667b90ae21bc5f0f64329eb2f024c55e46976a4d56  ../openRSI/thermal/shells/TWO_ORDERS.md
 1ba899386dd36fe3d6ab05f4ac4b740a11f54433fe216b0c3ba42bf183be386d  ../openRSI/thermal/shells/TWO_ORDERS_NATIVE_PLAN.md
@@ -4930,11 +4930,16 @@ b1d5da51ea12f75ff8df3d0e4b0a59eb1be7d931a5126caf8672392b4b0a3859  ../openRSI/the
 4865fbf3f2d844f74055cf786b75c53025c72667e193e91e9eead3a07cfb81e8  ../openRSI/thermal/shells/issue_gaps.py
 8f3e76857dbb03d75426b91b939019464289d9a1a21bc929eaeee08678b7edf1  ../openRSI/thermal/shells/order_search.py
 5ffbfb03c264e0a819d9d7f9a68bf3082c74614820cc937ae971abfae910f9d9  ../openRSI/thermal/shells/phase_guard.py
-d53fec4108bc75edfc96a26890d3f1874414196b7609d3f6ce99349a1690aa26  ../openRSI/thermal/shells/supplier_dates.py
+cfe536fdbbb139e6d312c8001f102fd855e26b6fdcfe6373c74de9625b3c477e  ../openRSI/thermal/shells/supplier_dates.py
 672cb0d69a04fd0bb7912b7e25bbd20936e6dd1432d31c6899c1a83565003899  ../openRSI/thermal/shells/supplier_transfer.py
+4ab8bce0acf36e6b09d04e020ea144be513a76647843997de95c17a40b5793af  ../openRSI/thermal/shells/SIDE_ECHO.md
+f7f508d9f4b747527d81574c340b034769ac24918ba08ba77e7a3953d4bba555  ../openRSI/thermal/shells/SIDE_ECHO_PLAN.md
+83f80bf4289d51c07b6a3e1a66da8c25f3cce9cb09d412adae1f1346dc58c274  ../openRSI/thermal/shells/acquire_side_echo.py
+6fb16860b93ee35609f3846806173c270e725243f4a914ffd7578af5748e233c  ../openRSI/thermal/shells/side_echo.json.bz2
+b29b2f1a2092970d412597d8390b8d93cc4ed382b475f6db92ceeac259867b9a  ../openRSI/thermal/shells/side_echo.py
 7f4a937f07de76d35438dea086f237fcf34ebe90aa889f8f5e6d734ffdef8c49  ../openRSI/thermal/shells/two_orders.json.bz2
 ed2d4fffc5963d0f95ac6341416ce75f739657033f6b32e84fa96f2546a57095  ../openRSI/thermal/shells/two_orders.py
-5d48a7e84406bdf0ccd584201565d8c07d4a957bcccf1cd2b1c1faa59bfa8985  ../openRSI/thermal/shells/two_postings.py
+07fe6f36f4ee54670e99628dc10ba389a0aae125b2b03b26a6c168e9f80437e0  ../openRSI/thermal/shells/two_postings.py
 330344d748ad5332e4a3ce6abb1396f45b402e52f11653374d663c6d5d7f0334  ../openRSI/thermal/shells/sector_races.py
 75143e561bf8aa76058159ed6ec7bde4df469b4432382af0a8886cde0d940913  ../openRSI/thermal/shells/EQUAL_STOPS.md
 b272930f27e2ab4b050eea81ed56e331fc6a5928dcd876faa5dcbad13c8ce780  ../openRSI/thermal/shells/PRICE_LIMIT.md

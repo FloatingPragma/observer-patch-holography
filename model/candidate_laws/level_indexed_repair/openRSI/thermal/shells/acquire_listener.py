@@ -26,7 +26,7 @@ def settings():
                 yield n, list(arm)
 
 
-def acquire():
+def acquire(trials_to_run=settings):
     import numpy as np
 
     sys.path.insert(0, str(HERE.parents[2]))
@@ -75,7 +75,7 @@ def acquire():
                 vacant = {u for u in links if not base.stock[u]}
                 assert len(vacant) == 59 and not base.remaining
                 trials = []
-                for n, arm in settings():
+                for n, arm in trials_to_run():
                     t = reserve(base, arm + [K] * n)
                     assert not clear(t, arm)
                     advance_reserved(t, {K: n}, limit=1, reverse=back)

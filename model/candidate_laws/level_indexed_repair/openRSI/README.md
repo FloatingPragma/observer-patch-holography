@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**What does a second route tell the receiver?** [An echo at 4433](thermal/shells/SIDE_ECHO.md) shifts past a second send with four pilot dates unchanged. A comparison at 4429 predicts the order. Two extra trips account for the difference under grouped dispatch.
+
 **What changes when the routes agree?** [Two reversed arrival orders](thermal/shells/TWO_ORDERS.md) persist with [unchanged first suppliers](thermal/shells/FIXED_SUPPLIERS.md). An [earlier set of pilot comparisons](thermal/shells/SUPPLIER_TRANSFER.md) predicts the signed gaps on a new placement. A [bounded strength scan](thermal/shells/BOUNDED_SCAN.md) would test the relative duration of two intervals with additional apparatus (PC-015017).
 
 **How far does the paired Bell bound extend (PC-004369)?** The threshold is exact for [adaptive policies with fixed word parity](community/three_rates/WORD_PARITY.md). A [restriction on the remaining call orders](community/three_rates/ORDER_CASES.md) and [unequal flag probabilities](community/three_rates/UNEQUAL_FLAGS.md) raise the unrestricted two-index three-copy guarantee to 0.4874384688.

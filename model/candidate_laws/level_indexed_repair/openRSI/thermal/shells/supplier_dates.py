@@ -42,13 +42,15 @@ def span(rows):
     return reduce
 
 
-def dates(w, m, arm, *, indexed=False):
+def dates(w, m, arm, *, indexed=False, filled=None, triples=30, free=False):
     pilot = {
         i: 2 * (k // 3)
         for k, i in enumerate(i for i, x in enumerate(w[K]) if x % 8 < 3)
     }
-    assert len(pilot) == 90
-    vacant = F["A"]["NEAR"] - ({arm} if indexed else {arm, L})
+    assert len(pilot) == 3 * triples
+    if filled is None:
+        filled = {arm} if indexed else {arm, L}
+    vacant = F["A"]["NEAR"] - set(filled)
 
     @cache
     def at(u, i):
@@ -58,7 +60,10 @@ def dates(w, m, arm, *, indexed=False):
             t, row = at(v, j)
             return t + 1, plus(row, {(v, u): 1})
         if u == K:
-            return pilot[i], {}
+            # For the free pilot, (-1,j) is the deviation at triple j+1.
+            # Only the origin of this book has been fixed.
+            tick = pilot[i] // 2
+            return pilot[i], {(-1, tick): 1} if free and tick else {}
         assert i > 0
         return at(u, i - 1)
 

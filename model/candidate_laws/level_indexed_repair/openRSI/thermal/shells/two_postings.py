@@ -159,7 +159,7 @@ def minimum(rows, rev):
         assert not any(correct(ks, 1) for ks in combinations(cols, 2))
 
 
-def reduced(base, links, slots, filled):
+def reduced(base, links, slots, filled, triples=18):
     # A continuously supplied sender. Compute the required budget in parallel.
     active = {K: 3}
     jobs = Counter()
@@ -169,7 +169,7 @@ def reduced(base, links, slots, filled):
     match = {}
     received = 0
     required = 0
-    for step in range(1, 37):
+    for step in range(1, 2 * triples + 1):
         incoming = defaultdict(list)
         for u, n in active.items():
             assert 1 <= n <= 3
@@ -196,7 +196,7 @@ def reduced(base, links, slots, filled):
                 active[u] = len(arr) - owes
         if step % 2 == 0:
             active[K] = 3
-    assert jobs[K] == 54
+    assert jobs[K] == 3 * triples
     return words, match, first, required
 
 
