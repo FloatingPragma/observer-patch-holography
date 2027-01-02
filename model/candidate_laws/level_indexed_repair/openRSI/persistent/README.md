@@ -2,13 +2,15 @@
 
 **[PC-014213](https://openrsi.foundation/openrsi-physics/commons/p/PC-014213/) · 2a and 2b · 1 January 2027.** Each observer has a record of some of the questions in a history. Other observers may have recorded other questions. When can their chronological combination be used to assign probabilities to every coarse alternative?
 
-We give a sharp growth criterion for **arbitrary finite outcome counts** with commuting persistent record measurements, including unsharp ones. If event $i$ has $d_i\ge2$ outcomes before the last test, set $N=\prod_i d_i$. With error budget $\epsilon$ per earlier question on its original family, the worst probability-sum discrepancy has order
+We give a sharp growth criterion for **arbitrary finite outcome counts** with commuting persistent record measurements, including unsharp ones, **when the size of the last test is unrestricted**. If event $i$ has $d_i\ge2$ outcomes before the last test, set $N=\prod_i d_i$. With error budget $\epsilon$ per earlier question on its original family, the worst probability-sum discrepancy has order
 $$
  \sqrt{N\epsilon}+N\epsilon .
 $$
 The constants are independent of the list of alphabet sizes. Thus a uniform guarantee of vanishing discrepancy is equivalent to $N\epsilon\to0$. This is a result for the specified chronological refinement. It does not settle the unrestricted problem for records that later interventions can disturb, or judge all alternative notions of a common refinement.
 
 [Which of the earlier records must be the most accurate?](UNEQUAL.md) gives each record its own error and weight and covers a last test with few outcomes.
+
+[Repeated unequal outcome counts](ALPHABETS.md) answer the first open question of that note. Limiting the number of answers at the last test can change the accuracy threshold by an unbounded factor. [Alternating families](FRAGMENTS.md) attain the new order with separate copies of the labels and errors that can be perfectly correlated.
 
 [Denis Titov, PCR-5060](https://github.com/OpenRSI-Foundation/physics-commons/issues/5060) established the binary version with a binary terminal test in the lower example. We use his [first-error strategy and conditional padding](https://github.com/DTitovAI/physics-commons-research/blob/f94c58e162b78e5370866eb8f3c48b0e0281fb2f/pc-14213-persistent-records/proof.md). The change in the upper proof is to estimate the error **before replacing the current event**, so that even a very large current alphabet costs no extra factor. The lower construction uses a Fourier measurement with a growing terminal alphabet. We do not establish the nonbinary lower bound with only two terminal outcomes.
 
