@@ -57,15 +57,15 @@ def loops(arms, turn):
         assert (source[a + 1] - turn, source[b] - turn) == expected
 
 
-def onward(books, k, turn):
-    """Take first next send along 19 -> 8 -> 21 -> 38 -> 23, starting at K."""
+def onward(books, k, turn, path):
+    """Take the next payment at each stop after K, ending at 23."""
     pos = [i for i, x in enumerate(books[19]) if x == 8][k - 1]
     assert books[19][:pos].count(-8) == turn
-    for a, b in ((19, 8), (8, 21), (21, 38), (38, 23)):
+    for a, b in zip(path[:-1], path[1:], strict=True):
         i = books[a].index(-b, pos + 1)
         ordinal = books[a][:i].count(-b)
         pos = [j for j, x in enumerate(books[b]) if x == a][ordinal]
-    # Return the rank on 38 -> 23 and how many 40 payments already arrived.
+    # Return the rank on the last link and how many 40 payments already arrived.
     return ordinal, books[23][:pos].count(40)
 
 
@@ -87,13 +87,16 @@ def pair(ordinary, reversed_row, orders):
             issues = tuple(x for x in books[u] if x < 0)
             assert issues == (-42, -42, -leaf) * 200
             assert not any(h == u for h, _, _ in row[6])
-        samples.append((tag, arm, onward(books, k, turn)))
-    (z, a, (i, m)), (other, b, (j, n)) = samples
+        via38 = onward(books, k, turn, (19, 8, 21, 38, 23))
+        via10 = onward(books, k, turn, (19, 8, 3, 10, 23))
+        samples.append((tag, arm, via38, via10))
+    (z, a, (i, m), (k1, m1)), (other, b, (j, n), (k2, n1)) = samples
     assert z == other
     for (x, y), (rx, ry) in zip(a, b, strict=True):
         assert y == ry and [g[::-1] for g in x] == rx
     assert i == j and n == m + 1 and n - turn in (3, 4)
-    return z, n - turn
+    assert k1 == k2 and n1 == m1 + 1 and n1 - turn in (3, 4)
+    return z, n - turn, n1 - turn
 
 
 def controls():
@@ -119,9 +122,37 @@ def controls():
     for e in (Q(0), Q(1, 100), Q(1, 2)):
         assert last(e) == 16 + 4 * e
 
+    # Three terms at the last 21 return relative to the T-2 anchor.
+    assert (4 * 3 + 4, 4 + 4 + 4, 2 * 4) == (16, 12, 8)
+    # Sample the angle proof with rational projections, using 2/7
+    # as a strict lower bound for 1 - 1/sqrt(2).
+    c = Q(2, 7)
+    assert 2 * (1 - c) ** 2 > 1
+    for a, b, h in (
+        (1, 0, 1),
+        (0, 1, 1),
+        (0, 0, 1),
+        (3, 4, 5),
+        (-4, 3, 5),
+        (20, 21, 29),
+        (119, 120, 169),
+    ):
+        x, y = Q(a, h), Q(b, h)
+        assert x * x + y * y <= 1
+        d = x - y
+        for gamma in (Q(1, 2), Q(2, 3), Q(99, 100)):
+            loss = (1 - gamma) * (1 - x)
+            gaps = [
+                (D + slack) / gamma - D
+                for D, slack in ((d, loss), (-d, 0))
+                if D + slack >= 0
+            ]
+            assert max(gaps) >= (1 - gamma) ** 2 * c / gamma
+
 
 def main():
     outcomes = Counter()
+    opposite = Counter()
     matched = Counter()
     for rows, orders in (
         (T["records"](), T["plan"]),
@@ -153,12 +184,16 @@ def main():
                         ]
                     matched[name, priority] += 1
             if not key[0]:
-                outcomes[pair(r, lookup[(True, *key[1:])], orders)] += 1
+                z, via38, via10 = pair(r, lookup[(True, *key[1:])], orders)
+                outcomes[z, via38] += 1
+                opposite[via10] += 1
     assert outcomes == {(1, 3): 32, (1, 4): 56, (0, 3): 96, (0, 4): 168}
     assert matched == {
         (name, rev): 88 for name in ("blank", "opposite") for rev in (False, True)
     }
     print("Matched 8 and 21 books and grants", dict(sorted(matched.items())))
+    assert opposite == {3: 96, 4: 256}
+    print("Opposite arm at 23 by offset", dict(sorted(opposite.items())))
     controls()
     print("352 priority pairs. At 23 by tag and offset", dict(sorted(outcomes.items())))
 
