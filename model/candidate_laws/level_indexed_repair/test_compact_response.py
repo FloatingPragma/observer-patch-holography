@@ -74,3 +74,13 @@ def test_delivery_window():
 
 def test_delayed_payer_choice():
     run_path(str(LAW / "openRSI/thermal/payer_choice.py"))["check"]()
+
+
+def test_transfer_clocks_and_directions():
+    for name in (
+        "pulses/headline.py",
+        "pulses/meter.py",
+        "two_signals/headline.py",
+        "whole_pair.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal" / name))["check"]()

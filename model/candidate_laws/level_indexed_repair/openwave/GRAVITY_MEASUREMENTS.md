@@ -1,5 +1,11 @@
 # Measuring fall, clock rates and pulse directions
 
+[One receiver](../openRSI/thermal/pulses/METER.md) bounds two donors’ combined purchases to within 164/9 units between clearances. Both work meters agree exactly on complete turns. A clock comparison that passes on every direct contact fails on longer paths in 20 of 24 programs.
+
+[Observers 21 and 38](../openRSI/thermal/pulses/README.md) receive the predicted dominant frequencies on every short repeating program. Grouping the same purchases preserves the counts but changes 18 of 24 peaks. In every unequal program one gap on each receipt clock contains two gaps of the other. Even allowing variable delivery delays, neither a fixed conversion between the two counts nor the strongest frequency suffices to calibrate elapsed time.
+
+[Observer 23](../openRSI/thermal/two_signals/README.md) records a different arrival order and final contact for a marked payment when the initial purchases change. A flat relay arrangement passes both tests. On a [whole Level 0 sphere](../openRSI/thermal/WHOLE_PAIR.md) two local intervals reverse order across single releases even when both local journals match. These are separate experiments. A common independently weighed source, measured proper times and free signal bearings remain open.
+
 [Observers 8 and 3](../openRSI/thermal/PAYER_CHOICE.md) share their history up to the donor choice. Neither gets a grant. At reversed priority the same payer lists give opposite causal orders of the second receipts. A common start removes a relative offset assumption.
 
 [Two dispatches at 23](../openRSI/thermal/DELIVERY.md) fall inside 63 receipt gaps at 19. Their deliveries to 40 span 142 gaps. In a serial timing comparison even precise receipt dates admit equal delays when dispatch times are free.
