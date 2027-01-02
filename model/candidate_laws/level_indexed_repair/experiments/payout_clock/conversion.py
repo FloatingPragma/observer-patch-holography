@@ -132,16 +132,38 @@ def control(trials, n, p, q):
     return z / half
 
 
+def local_ratio(trials, n, p, q):
+    """Sharp D on O using the first raw mark instead of the controller's cut."""
+    row = trials[0]
+    for i in (0, 1):
+        a = row.steps[2 + 6 * i]
+        assert a[-2:] == (-40, -10)
+        assert Counter(a[:-1]) == Counter({-10: 1, -38: 1, -40: 1, 38: 3, 10: 1})
+    c = row.steps[4]
+    assert Counter(c) == Counter({-10: 1, -38: 1, -40: 1, 38: 2, 40: 1})
+    assert Counter(c[c.index(40) + 1:]) == Counter({-10: 1, -38: 1, -40: 1, 38: n})
+    h = 3 * (p + q)
+    k = Q(6, n + 4)
+    assert 1 <= k <= Q(6, 5)
+    assert (Q(3, 2) - k) * h > k * p
+    scale = n + 4
+    x = 2 * p
+    cost = {-10: 0, -38: 0, -40: 0, 38: x, 10: x, 40: scale * h - 8 * x}
+    boundary(trials, p, q, cost, [n * x, 2 * x, (n + 1) * x], scale, False)
+    return 1 - 2 * k * p / h
+
+
 def check():
     floors = []
     for n, trials in enumerate(SOURCE["check"](), 1):
         evidence(trials, n)
         for p, q in PRICES:
-            floors.append((limits(trials, n, p, q), control(trials, n, p, q)))
+            floors.append((limits(trials, n, p, q), control(trials, n, p, q),
+                           local_ratio(trials, n, p, q)))
     return floors
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    print("Reply fractions exceed", *check())
+    print("Bounds on reply fractions and the raw ratio", *check())

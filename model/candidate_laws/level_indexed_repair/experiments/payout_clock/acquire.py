@@ -13,8 +13,14 @@ BATCHES = [(left, right, x) for left, right in (
     (5140, 5140), (5150, 5153), (6151, 5153), (5150, 6147)
 ) for x in (0, 1)] + [(5150, 5153, 2)]
 
+TWINS = [batch for m in (30, 150, 210, 330) for batch in (
+    (8*m, 8*m, 8*m, 8*m, 0, m), (7*m, 8*m, 8*m, 7*m, 3*m, 0)
+)]
 
-def capture():
+
+def capture(twins=False):
+    peers = (21, 38, 10, 3, 8, 19) if twins else (21, 38, 10)
+    batches = TWINS if twins else BATCHES
     for path, digest in SOURCE["PLAN"]["sha256"].items():
         assert sha256((SOURCE["LAW"] / path).read_bytes()).hexdigest() == digest
     sky = SOURCE["SKY"]
@@ -48,8 +54,8 @@ def capture():
                  int(bank.progress[0]) % 2, [u % 2 for u in homes]]
         offset = cuts(bank)
         records = [key, start]
-        for grants in BATCHES:
-            batch = {int(idx[u]): n for u, n in zip((21, 38, 10), grants, strict=True)}
+        for grants in batches:
+            batch = {int(idx[u]): n for u, n in zip(peers, grants, strict=True)}
             trial = reserve(bank, batch)
             advance_reserved(trial, batch, reverse=reverse)
             assert trial.settled and not trial.remaining
@@ -69,11 +75,13 @@ def capture():
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. Use --record only for a new file.")
-    target = HERE / "purchases.json.gz"
-    raw = json.dumps(capture(), separators=(",", ":")).encode()
-    if sys.argv[1:]:
+    args = sys.argv[1:]
+    if not __debug__ or args not in ([], ["--record"], ["--twins"], ["--twins", "--record"]):
+        raise SystemExit("Enable assertions. Optional --twins then --record for a new file.")
+    twins = "--twins" in args
+    target = HERE / ("twins.json.gz" if twins else "purchases.json.gz")
+    raw = json.dumps(capture(twins), separators=(",", ":")).encode()
+    if "--record" in args:
         with target.open("xb") as f:
             f.write(compress(raw, mtime=0))
     assert raw == decompress(target.read_bytes())

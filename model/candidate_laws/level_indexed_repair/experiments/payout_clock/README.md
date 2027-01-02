@@ -4,8 +4,8 @@
 Ask observer 23 to time the fourth, fifth and tenth payouts that pay
 observer 40. Two ways to date those same completions both respect the
 payment order. One predicts that the short interval takes **less than 18%**
-of half the long interval. The other requires **more than 95%** when
-the two-unit control is included. This comparison needs neither synchronized
+of half the long interval. The other requires **more than 23/39**
+(about 59%) using only the marks 40 receives. This comparison needs neither synchronized
 origins nor a chosen transmission delay.
 
 These are predictions for an independent clock. The records contain the
@@ -13,7 +13,8 @@ payments and carried counts. They give no independent duration. The final
 law remains open.
 
 [Forecast](PLAN.md) · [Native books](purchases.json.gz) · [Reader](records.py) ·
-[Clock bounds](CONVERSION.md) · [Detector proof](SPECTRUM.md)
+[Clock bounds](CONVERSION.md) · [Detector proof](SPECTRUM.md) ·
+[Four identical books](TWINS.md) · [Finite memory](MEMORY.md)
 
 ## 2b · What the two observers agree on
 
@@ -57,7 +58,9 @@ and $R_j$ for receipt at 40. Compare
 D=\frac{2(V_5-V_4)}{V_{10}-V_4}.
 ```
 
-At 40 charge $p$ per receipt and $q$ per advance of the mark above 121.
+At 40 charge $p$ per receipt and $q$ per advance above the first mark
+received, 120. Separately test a supplied reference of 121, the count
+at 19 at the cut. At that cut 40 held only 119.
 Test $(p,q)=(20,19)$ and $(79,77)$ separately. Use a constant conversion
 of units within and across the three purchases. Origins are free.
 
@@ -65,28 +68,40 @@ of units within and across the three purchases. Origins are free.
   [relay rule](../../openRSI/thermal/shells/RELAY_MARK.md) at $\theta=1$.
   Since each issue to 40 occurs at cumulative issue count $3j-2$, removing
   subsequent issues in the same payout gives $V_j=R_j-4p/9$ in one choice
-  of origins. The mark at 23 agrees with the clipped mark reaching 40.
-  It is recoverable in the replay and by comparing the paired records.
-  A local instrument needs access to it. Each return fits between its
+  of origins. Use the same reference at both ends. The raw marks at
+  23 agree with the marks reaching 40.
+  The replay and paired records check those counts.
+  A local instrument needs access to them. Each return fits between its
   receipt and the next completion. Now $D=p/[3(p+q)]<0.18$.
 * **At 23 price each signed entry by its peer and direction.** Allow
   six arbitrary positive prices common to the purchases. The denominator
   is one full repeat. The numerator includes twice the price of receiving
-  the reply from 40. The [sharp lower bounds on that price](CONVERSION.md)
-  imply $D>0.95$ on O at both priorities for either price at 40.
-  The bounds on the price need not be sharp for $D$.
+  the reply from 40. [Timing the issues](CONVERSION.md#three-stops-with-no-supplied-mark-reference)
+  gives $D>23/39$ on O for both priorities and both price choices.
+  With the supplied 121 and all three purchases, the reply price alone
+  implies $D>0.95$. This stronger threshold requires the extra reference.
 
 Time the three stops on a separate line and propagate its errors to $D$.
-An interval wholly between 0.18 and 0.95 excludes both proposals under
+An interval wholly between 0.18 and 23/39 excludes both proposals under
 these assumptions. Counting the assigned prices again cannot decide.
 A change of calibration across preparations would require a new test.
+
+## Does a longer signed history suffice?
+
+In [three further pairs](TWINS.md) a change of grants leaves four
+complete signed books identical. With either price at 40 the same three
+replies at 23 require disjoint interval ratios across the pair. Even
+an arbitrary deterministic clock on those books fails. A
+[bounded message](MEMORY.md) can carry the extra information needed
+to compute the marked dates. This concerns the input to a proposed
+clock. It gives no independent measurement of those dates.
 
 ## 2a · What a microscopic reader would need
 
 Suppose a fixed passive instrument run autonomously from identical
 preparations must give the payout size with certainty at each launch.
 Under signed entry prices the [least numbers of occupied energies](SPECTRUM.md)
-are **1027 in O, five in X and two in Y**. Under the relay rule, 54 suffice at the first price and 72 at the second. The constructions
+are **1027 in O, five in X and two in Y**. Under the relay rule with the supplied reference, 54 suffice at the first price and 72 at the second. The constructions
 allow different initial preparations for O, X and Y. These bounds concern
 the entire hypothetical instrument. They measure neither a particle
 energy nor a rest mass. Observer 40 alone cannot tell which preparation
@@ -101,6 +116,8 @@ python -IBS records.py
 python -IBS conversion.py
 python -IBS spectrum.py
 python -IBS relay.py
+python -IBS twins.py
+python -IBS memory.py
 ```
 
 [Acquisition](acquire.py) uses the [same service and opening](../../openRSI/thermal/shells/EXTRA_TEN.md)

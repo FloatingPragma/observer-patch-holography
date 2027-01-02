@@ -13,10 +13,10 @@ HERE = Path(__file__).parent / "experiments" / "payout_clock"
 def test_signed_prices_and_last_replies():
     clocks = run_path(str(HERE / "conversion.py"))
     assert clocks["check"]() == [
-        (Q(1467, 1579), Q(76212, 80003)),
-        (Q(231183, 240007), Q(52002, 53335)),
-        (Q(1523, 1579), Q(1536, 1579)),
-        (Q(235595, 240007), Q(236544, 240007)),
+        (Q(1467, 1579), Q(76212, 80003), Q(23, 39)),
+        (Q(231183, 240007), Q(52002, 53335), Q(116, 195)),
+        (Q(1523, 1579), Q(1536, 1579), Q(77, 117)),
+        (Q(235595, 240007), Q(236544, 240007), Q(155, 234)),
     ]
 
 
@@ -40,3 +40,19 @@ def test_mark_clock_cannot_hide_a_changed_size():
     # conflict at identical nominal dates.
     with pytest.raises(AssertionError):
         relay["compare"](trials, 20, 19, 54, 3, (0, 0, 0))
+
+
+def test_identical_books_force_distinct_clock_ratios():
+    twins = run_path(str(HERE / "twins.py"))
+    assert twins["check"]() == [(30, 145), (150, 723), (210, 1013), (330, 1592)]
+
+
+def test_small_tags_and_false_wraps():
+    memory = run_path(str(HERE / "memory.py"))
+    assert memory["check"]() == {4: 34, 8: 0, 32: 0}
+    advance = memory["advance"]
+    for local in range(32):
+        for d in range(-15, 16):
+            assert advance(10, 3, local, (local + d) % 32, 32) == max(0, d)
+        for d in range(31):
+            assert advance(40, 23, local, (local + d) % 32, 32) == d

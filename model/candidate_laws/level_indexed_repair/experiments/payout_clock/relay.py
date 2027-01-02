@@ -10,7 +10,9 @@ COUNT = SOURCE["COUNT"]
 def marks_at_launch(opening, rev, grants, words, raw):
     """Independently recover the mark at 23. No date from the replay."""
     r = SOURCE["A"]["W"]["Replay"](opening, rev, 21, grants[0], 38, grants[1])
-    r.stock[10] += grants[2]
+    peers = (10,) if len(grants) == 3 else (10, 3, 8, 19)
+    for u, count in zip(peers, grants[2:], strict=True):
+        r.stock[u] += count
     marks = []
     for _ in range(1 + sum(map(len, words))):
         if not any(r.stock.values()):
@@ -20,11 +22,11 @@ def marks_at_launch(opening, rev, grants, words, raw):
         # Door zero on an issue at 23 goes to 40. An intake cannot
         # occur in the same visit, so this is also the completion mark.
         if 0 in r.words[23][old:]:
-            marks.append(max(0, r.known[23][0] - r.start[0]))
+            marks.append(r.known[23][0])
     assert r.start[0] == 121
     assert not any(r.stock.values()) and r.report() == (words, raw)
-    assert marks == [max(0, v - 121) for v in raw[1]]
-    return marks
+    assert marks == raw[1] and marks[0] == 120
+    return [max(0, v - 121) for v in marks]
 
 
 def compare(trials, p, q, modulus, scale, shifts):
@@ -50,20 +52,32 @@ def compare(trials, p, q, modulus, scale, shifts):
     return reader
 
 
+def local(rows, p, q):
+    """Use only the first received mark as reference, no controller count."""
+    for row, raw in rows:
+        dates = [p * i + q * (value - raw[0]) for i, value in enumerate(raw[:COUNT])]
+        assert all(t - s >= p for s, t in zip(dates, dates[1:]))
+        assert Q(2 * (dates[4] - dates[3]), dates[9] - dates[3]) == Q(p, 3 * (p + q))
+        assert all((40 in step) == (i % 3 == 1) for i, step in enumerate(row.steps[:COUNT]))
+
+
 def check():
     common = {}
     for key, opening, *cases in SOURCE["read"]():
-        trials = []
+        trials, direct = [], []
+        assert opening[1][list(SOURCE["A"]["D"]).index(40)][0] == 119
         for grants, words, raw in cases:
             if grants[:2] == [5150, 5153]:
                 row, _ = SOURCE["measured"](words, key[0])
                 marks = marks_at_launch(opening, key[0], grants, words, raw)
                 assert grants[2] == len(trials)
                 trials.append((row, marks))
+                direct.append((row, raw[1]))
         assert len(trials) == 3
         for p, q, modulus, scale, shifts in (
             (20, 19, 54, 3, (0, 1, 2)), (79, 77, 72, 1, (0, 1, 3))
         ):
+            local(direct, p, q)
             result = compare(trials, p, q, modulus, scale, shifts)
             assert common.setdefault(modulus, result) == result
     return common

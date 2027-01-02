@@ -125,7 +125,7 @@ every completion before delivery and each return after the receipt
 that prompts it, separately at both price choices.
 
 **What changes with the carried mark?** On the [relay dates](README.md)
-the advances at 23 equal those at 40. Let $t$ be time since launch one.
+with the supplied reference of 121, the advances at 23 equal those at 40. Let $t$ be time since launch one.
 The following slot assignments work with one reader per price.
 Use shifts $(0,1,2)$ for O, X, Y at 20 and 19 and $(0,1,3)$ at 79 and
 77. At the first price take $3t$ plus the shift modulo 54. At the

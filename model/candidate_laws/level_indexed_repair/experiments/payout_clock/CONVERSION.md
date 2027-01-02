@@ -71,6 +71,57 @@ slightly upward. Equivalently use the positive integer
 $V_2=p/2$ leaves slack. Strict feasible points approaching either
 boundary and their convex combinations attain the open interval.
 
+## Three stops with no supplied mark reference
+
+At the cut 19 has reached 121. Observer 40 holds 119 for 19, then
+receives 120 three times followed by 123. Charging the advance above
+121 uses a supplied reference. Instead take the first received mark
+as the local zero. Each jump now counts three, including the first.
+Observer 23 also reads 120 at the first launch. [The replay](relay.py)
+compares both **raw** lists before any subtraction.
+
+With this local rule, consider $D=2(V_5-V_4)/(V_{10}-V_4)$ on O.
+The following bounds are sharp even with O alone. Each remains sharp
+when the same table must also work in X and Y.
+
+| Priority | $(20,19)$ | $(79,77)$ |
+|---|---:|---:|
+| Ordinary | $D>23/39$ | $D>116/195$ |
+| Reversed | $D>77/117$ | $D>155/234$ |
+
+**Proof.** Put $W=T/2$ and $C=V_5-V_4=s+2x+z$. Thus $D=C/W$.
+The replies to receipts one and four each leave cost $s+nx$
+through the next completion. In O this gives
+$V_2>s+nx-\min(0,\alpha)$. For $i=0,1$ the issue to 40 in launch
+$3+6i$ occurs at $V_2+iT+s+3x+y$. It is followed by one issue to 10.
+The matched receipt at 40 occurs at $2p+2iH$. Combining gives
+
+```math
+2s+(n+4)x-(x-y)<2p-i\tau+\min(0,\alpha).
+```
+
+Write $k=6/(n+4)$. Then
+
+```math
+\begin{aligned}
+W-C &= 2s+6x-\tfrac32(x-y)\\
+&< 2kp+(\tfrac32-k-ki)\tau
+ +(2-2k)s+k\min(0,\alpha)+(2k-3)\alpha .
+\end{aligned}
+```
+
+Here $x-y=2\alpha-\tau$. Since $1\le k\le6/5$, the terms involving
+$s$ and $\alpha$ together are nonpositive. Choose $i=0$ for
+$\tau\le0$ and $i=1$ otherwise. After division by $W=H+\tau/2$
+the upper bound is largest at zero since $(3/2-k)H>kp$.
+Hence $D>1-2kp/H$.
+
+For the limit take $x=y=2p/(n+4)$, $z=H-8x$, $s=0$ and set $V_2$
+to $nx,2x,(n+1)x$ in O, X, Y respectively. [The integer test](conversion.py)
+checks all payments and returns weakly. Mix with a strict interior
+point as above. The marked alternative still predicts $D=p/H$
+since both intervals start after the first jump.
+
 ## A sharp lower bound for the reply
 
 The table gives the **infimum of $z/(T/2)$**. These fractions apply
