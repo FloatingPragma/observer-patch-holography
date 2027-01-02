@@ -47,3 +47,7 @@ def test_probe_transit_times():
 
 def test_minimum_probe_speed():
     run_path(str(THERMAL / "shells/coast.py"), run_name="__main__")
+
+
+def test_same_launches_across_purchases():
+    run_path(str(THERMAL / "shells/scan.py"))["check"]()
