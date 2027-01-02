@@ -1,0 +1,11 @@
+# Predictions before the new purchases
+
+**2a · OW-03 · Level-indexed repair v0.1.** The 96 passive openings, their loop currents and the earlier twelve-job bids are public. We used the first Level 202 panel's [earlier bids](../../CLOCK_BILLS.md) to design this test. This plan precedes the new native purchases in the working session. It is a prediction for new jobs on known preparations.
+
+Keep both bounded Level 202 placements and both intake priorities. Start copies at the ends of the intakes containing U's P5 and P6. Continue the original to clearance without intervening. Compare all enrolled books byte for byte with the [passive archive](../../passive.json.gz).
+
+1. **Old job.** Run the unchanged [three-buyer job](../../CAPTURE.md) on a copy. Use $2-$ bill at P5 to predict the [phase step](../README.md). Expect 18 matches in 96 per panel. Only seven of those matches should end with all three unable to pay again.
+2. **Full turns.** On a fresh copy ask X, C, D, V in that order to pay three jobs apiece. Admit a grant only on refusal and retry. At each stop expect the bill to equal $10-x-d-v$, where the lower-case letters count spendable units from the local books. Each buyer should regain its original door with final spendable counts $(1,1,0,0)$. Repeat the job at that endpoint for a price of eight. On a third copy give one grant to V before the first request. Predict one fewer refusal with identical paid contacts.
+3. **Turn prediction.** Subtract the two original full-turn bills together from 12. Predict the phase step to be $i$ to this power for every pair of adjacent marks from P5 through S10 on the untouched original. Each panel should have 37 pairs of bills totalling 12, five totalling 11 and 54 totalling 10. The individual X,C,D prices alone on both copies should leave a collision between the first and last rates. Compare P5 and P6 separately for a phase prediction. At either mark a six-grant bill should correspond to $+1$ and a five-grant bill to $-1$.
+
+All four panels repeat one set of openings. The pricing convention, three-job order and sampling at intake closure are supplied. The test asks how much work these buyers can replace at those stops. It does not infer an absolute energy scale.
