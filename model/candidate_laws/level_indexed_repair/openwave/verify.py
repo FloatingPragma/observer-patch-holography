@@ -519,6 +519,7 @@ def run():
         "../openRSI/thermal/shells/two_falls.py",
         "../openRSI/thermal/shells/ingress.py",
         "../openRSI/thermal/shells/reports.py",
+        "../openRSI/thermal/shells/next_pair.py",
         "../openRSI/thermal/shells/triads.py",
         "../openRSI/thermal/shells/warning.py",
         "../openRSI/thermal/shells/both.py",

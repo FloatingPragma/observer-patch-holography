@@ -17,6 +17,7 @@ def test_three_observers():
         "thermal/shells/two_falls.py",
         "thermal/shells/ingress.py",
         "thermal/shells/reports.py",
+        "thermal/shells/next_pair.py",
         "thermal/shells/triads.py",
         "thermal/shells/trit.py",
     ):

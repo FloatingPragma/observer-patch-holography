@@ -20,6 +20,8 @@
 
 **How much slack lets 40 do without a report?** A finite detector energy ceiling at 19 gives [two exact thresholds](thermal/shells/REPORTS.md) between four, three and one choices at 40. Without that ceiling any positive slack suffices. On the separate six readings at 23, [42 additional entries](thermal/shells/INGRESS.md) have only one payment in, from 23’s own earlier book.
 
+**Can the minimum six-answer detector at 23 continue?** [The next two answers](thermal/shells/NEXT_PAIR.md) are distinct from each other and all six earlier ones. Either six-stop minimum fails at any later dates. A longer wait lets the eight-stop cost approach those bounds. With two more single steps the increased minima are exact.
+
 **Can every pair fit fixed delays while the three observers together cannot?** [19, 23 and 40](thermal/shells/TRIADS.md) give seven such cases on 1486 command one. The eighth fits all six delays. Reading two signed entries at 23 gives a [sharp energy cost](phase_marks/SIX_READINGS.md) for the same interval under a passive detector hypothesis. [A three-answer detector at 19](thermal/shells/TRIT.md) separately constrains two returns timed by 40.
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
