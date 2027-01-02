@@ -4,6 +4,10 @@
 
 **Which return arrives first?** [The six-observer cycle](phase_marks/ORDER.md) has 524,832 complete comparisons, all compatible with stationary and freely separating flat fits. A three-probe prediction uses only local order. With common wavefront labels [two probes](phase_marks/PILOT.md) can distinguish the sign of a plane profile under the stated hypotheses.
 
+**When is one tick easiest (PC-005056)?** The sharp dimension bound holds for [a long gap anywhere](first_tick/SHARP.md) and [all words with at most two changes](first_tick/SWITCH.md#every-binary-record-with-at-most-three-runs). This settles the comparison at complexity d plus one for those families. On all 704 settings [observer 19](first_tick/BOOK.md) records a test at complexity 19.
+
+**Can a sponsor keep proper time?** On 1486 the [order at 23](clock/burst/README.md) tests 40 even with a full [local memory](clock/burst/GAIN.md). Three receipts at 19 rule out a [common schedule](clock/threshold/README.md) across blank controls. Pilot control survives.
+
 **What do 19 and 40 lose by keeping only two bits (PC-005650)?** On 1486 the [fixed measurement](phase_marks/LEVELS.md) needs three quantum levels for the bits and four when 40 keeps the original count. An unrestricted classical side record defeats both bounds. On a separate preparation [six marks at 19](phase_marks/FIVE.md) test a clock against the response at 23.
 
 **Who reaches 52 first?** The [earlier grant](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/race/reserve_clock/README.md) puts 33 before 35 on all nine settings. With equal flight times and matching prompt responses, the two trigger delays differ by at least one flight. Allowing 35 extra handling reopens the inference.
