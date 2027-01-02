@@ -34,6 +34,8 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 
 [A finite energy ceiling at 19](REPORTS.md) gives exact delay tolerances for needing four, three or one possible reports at 40. [The six readings at 23](INGRESS.md) add 42 signed entries to the first reading’s past. Their single incoming payment comes from 23 itself.
 
+[Matched returns](SINGLE_LAGS.md) let 23 test the delay of a double payout using three singles. The note gives the precision needed to distinguish two clocks at 40 and a stricter limit for counting occupied energies.
+
 [Every third payment](FIRST_PERIOD.md) tests which mark advances the clock at 40. A [phase comparison with errors](TAIL_CLOCK.md) uses a frequency range measured at 23. Both use completed payouts.
 
 [Payouts at 23](LAUNCH_CLOCK.md) distinguish purchases with identical endpoint books. [Nine payments](TWO_GAPS.md) exclude a single exceptional gap for two detectors with at most six occupied energies each. [The first receipt gap at 40](FIRST_GAP.md) gives a [sharp spectral test](TWO_TURNS.md) even with unknown spacings.

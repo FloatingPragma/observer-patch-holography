@@ -4,7 +4,7 @@
 
 The [two questions at U](PAIR_ERRORS.md) motivated the pair test. Those questions merely relabel four openings. An encoder allowed to send the opening as a classical message can answer both. Here the two programs use incompatible bases. The device, quantum probabilities and trusted calibration are supplied. There is no photonic run or claim that U implements this device.
 
-**Extension.** The [support calculation](WALSH_SIX.md) extends the sharp inequalities from $\kappa\ge7$ to $\kappa\ge6$, with a probability table separated only by the stronger family. The argument below for the earlier range remains independent.
+**Extension.** The [support calculation](WALSH_SIX.md) extends the sharp inequalities from $\kappa\ge7$ to $\kappa\ge6$, with a probability table separated only by the stronger family. A [second extension](WALSH_FURTHER.md) reaches $\kappa\ge23/4$. The argument below for the earlier range remains independent.
 
 ## What Alice and Bob compare
 
@@ -137,7 +137,7 @@ $$
  w=\frac{2r^2}{3(1+r^2)-2r}.
 $$
 
-For $0<r<1$ the first decreases and the second increases. Above $\eta_7$ the inequalities still apply. The [extension](WALSH_SIX.md) gives the sharp threshold up to $\eta_6$. Beyond that efficiency this argument gives bounds only.
+For $0<r<1$ the first decreases and the second increases. Above $\eta_7$ the inequalities still apply. The [first extension](WALSH_SIX.md) and the [shifted test](WALSH_FURTHER.md) give the sharp threshold up to $\eta_{23/4}\simeq0.693829285$. Beyond that efficiency this argument gives bounds only.
 
 ## Finite trial design
 
@@ -145,7 +145,7 @@ Preselect $\kappa=7$ and one million independent trials. Score a missing report 
 
 The range is 10.5, so the systematic shift is at most 0.0105. Hoeffding's one-sided radius 0.02 has risk below 0.001 since $2\cdot10^6(0.02/10.5)^2>7$. As $s=(\sqrt{417}-15)/8<0.678$, a mean above **0.7085** suffices. A synthetic example with 780,000 reports including 3,900 outside and 220,000 missing scores 0.73905. These counts illustrate sensitivity only.
 
-Run `python3 -IBS walsh_loss.py` here. The [exact replay](walsh_loss.py) checks the overlap cases, numerical margins, all 96 transformations and the full effects and pair probabilities at five rational values of r, including zero. It also checks the trial arithmetic. The inequalities for the continuum follow from the argument above.
+Run `python3 -IBS walsh_loss.py` here. The [exact replay](walsh_loss.py) checks the overlap cases, numerical margins, all 96 transformations and the full effects and pair probabilities at six rational values of r, including zero. It also checks the trial arithmetic. The inequalities for the continuum follow from the argument above.
 
 [pc]: https://openrsi.foundation/openrsi-physics/commons/p/PC-005650/
 [theory]: https://doi.org/10.1103/PhysRevLett.129.190401

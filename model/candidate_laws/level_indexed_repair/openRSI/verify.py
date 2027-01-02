@@ -419,6 +419,7 @@ def main():
     run("thermal/shells/next_pair.py")
     run("thermal/shells/first_period.py")
     run("thermal/shells/tail_clock.py")
+    run("thermal/shells/single_lags.py")
     run("thermal/shells/launch_clock.py")
     run("thermal/shells/two_gaps.py")
     run("thermal/shells/first_gap.py")
@@ -504,6 +505,7 @@ def main():
     run("commands/mix.py")  # Also checks orders_read.py
     run("commands/pair_errors.py")
     run("commands/walsh_loss.py")
+    run("commands/walsh_further.py")
     run("commands/late.py")
     run("commands/marks.py")
     run("commands/readers.py")

@@ -12,6 +12,8 @@
 
 **Does a small timing error erase the need for information (OW-26 and OW-27)?** The [number of reports needed at 40](../openRSI/thermal/shells/REPORTS.md) drops from four to three to one under a finite detector budget. [Tracing the six readings at 23](../openRSI/thermal/shells/INGRESS.md) identifies one incoming and one outgoing payment across the additional past. Neither a calibrated budget nor physical energy coverage follows from these counts.
 
+**Can the size of a payout affect delivery (OW-26 and OW-27)?** [Three singles and a double](../openRSI/thermal/shells/SINGLE_LAGS.md) let 23 check the change using the midpoint of two local dates and a bound on the single delays. Timing the existing returns would also need a bound on variation of the return leg.
+
 **Does the first clock interval matter (OW-26 and OW-27)?** A [binary payout question](../openRSI/thermal/shells/FIRST_PERIOD.md) tests how 40 treats a mark that predates the purchase. With at most six occupied energies and exact later timing, a [phase discrepancy of at least five sixths of a turn](../openRSI/thermal/shells/TAIL_CLOCK.md) follows for a separate payout test. Neither premise is certified by the order of payments.
 
 **What can 40 test in one receipt gap (OW-26 and OW-27)?** Between its [first two receipts](../openRSI/thermal/shells/FIRST_GAP.md), 23 gives four distinct answers. At most two pilot cycles would put [at least a seventh of the spectral probability outside the proposed band](../openRSI/thermal/shells/TWO_TURNS.md) for certain answers. A [different question at 23](../openRSI/thermal/shells/LAUNCH_CLOCK.md) tests how [two timing changes](../openRSI/thermal/shells/TWO_GAPS.md) can replace many occupied levels. The time, frequency and source measurements remain open.

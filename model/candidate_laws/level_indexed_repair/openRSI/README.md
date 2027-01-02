@@ -20,6 +20,8 @@
 
 **How much slack lets 40 do without a report?** A finite detector energy ceiling at 19 gives [two exact thresholds](thermal/shells/REPORTS.md) between four, three and one choices at 40. Without that ceiling any positive slack suffices. On the separate six readings at 23, [42 additional entries](thermal/shells/INGRESS.md) have only one payment in, from 23’s own earlier book.
 
+**Can 23 test the transfer delay?** [Three single payouts](thermal/shells/SINGLE_LAGS.md) leave a double payout for a check. Their replies identify the round trips to time. The two proposed clocks at 40 separate under much looser timing bounds than a test of the number of occupied energies requires.
+
 **Does one old mark affect the clock test?** [Every third receipt](thermal/shells/FIRST_PERIOD.md) at 40 can require two, four or eleven occupied energies at 23 under different timing assumptions. With a measured spectral width, [a separate test with errors](thermal/shells/TAIL_CLOCK.md) predicts how far the first six gaps must depart from the later timing.
 
 **Can the same clock dates explain two different purchases?** [Payouts at 23](thermal/shells/LAUNCH_CLOCK.md) change while both endpoint histories agree. For a detector with at most six occupied energies, [eight payments admit one exceptional interval and nine exclude it](thermal/shells/TWO_GAPS.md) with fixed transfer. [Four distinct answers in the first receipt gap](thermal/shells/FIRST_GAP.md) also bound [how much of the spectrum a slow reference misses](thermal/shells/TWO_TURNS.md) without assuming equal intervals.
@@ -140,7 +142,7 @@
 
 **Can U detect a change of preparation?** [Six paired reports](commands/PAIR_ERRORS.md) admit a three-level fit when prepared as pairs. Mixtures of four repeatable inputs require worst joint error at least 1/6 through the same size message. A reader given the selected member can test whether the output reveals its partner.
 
-**What if the memory can send classical records and skip trials (PC-005650)?** [Two complementary bases](commands/WALSH_LOSS.md) give a sharp efficiency bound and a [sharp noise threshold through 69.26% efficiency](commands/WALSH_SIX.md). The photonic test requires calibrated mixtures and includes every missing report. The U replays give no such device.
+**What if the memory can send classical records and skip trials (PC-005650)?** [Two complementary bases](commands/WALSH_LOSS.md) give a sharp efficiency bound and a [sharp noise threshold through 69.38% efficiency](commands/WALSH_FURTHER.md). The photonic test requires calibrated mixtures and includes every missing report. The U replays give no such device.
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 

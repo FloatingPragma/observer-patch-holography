@@ -8,6 +8,8 @@
 
 The [attaining device](WALSH_LOSS.md#a-memory-attaining-the-bound) now gives the exact visibility threshold through $\eta_6\simeq0.69264607$, up from $\eta_7\simeq0.68878724$. Its endpoint visibility is $v_6\simeq0.99576613$. At zero loss this score excludes $v>1-4(1-s_6)/18\simeq0.92876655$, weaker than the [lossless bound in Corollary 8.4](https://www.everythingequation.com/research/sounding-the-source/section-8) $8/9$. The new exclusions concern selective erasures.
 
+[A stronger test](WALSH_FURTHER.md) keeps the same observations and extends the sharp scores to $\kappa\ge23/4$. The calculation below stands independently.
+
 **A distinguishing probability table.** For a target with isotropic noise take $\eta=0.6921$ and $L_{\rm out}=0.0014$, equivalently individual error $w=0.0021$ and $v=1-4w/(3\eta)$. The score at six is 0.6795, above $s_6$. At seven it is 0.6774, below $s_7$. No $\kappa\ge7$ inequality of that family excludes the table. The device attaining the bound at seven has $w_7<0.0021$, so its score starts higher and decreases more slowly. This is an exact probability comparison. A finite experiment would have to resolve the small margin including all errors.
 
 ## A test on the actual three-dimensional support
@@ -88,4 +90,4 @@ Thus $UU^\dagger \le cI+2VV^\dagger $, which gives the claim since $P+Q=2I-UU^\d
 
 This proves the score bound. The original equality construction uses the same positive root and works for all $\kappa\ge6$. In its parameter $r$, the new endpoint is $r_6=(18-\sqrt{304})/10$. The original monotonicity and noise mixing give the full interval claimed above.
 
-Run `python3 -IBS walsh_loss.py` here for the finite inequalities, endpoint brackets, separating probabilities and five examples of the device, including $r=1/18$ in the new range. No physical run or derivation of these devices from repair is assumed.
+Run `python3 -IBS walsh_loss.py` here for the finite inequalities, endpoint brackets, separating probabilities and six examples of the device, including $r=1/18$ in the new range. No physical run or derivation of these devices from repair is assumed.

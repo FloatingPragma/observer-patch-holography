@@ -136,7 +136,7 @@ def standard_branch(r):
     s = rate
     if r:
         k = (1 - r * r) / (3 * r - r * r)
-        assert k >= 6
+        assert k >= Q(23, 4)
         s -= k * wrong
         assert 2 * s * s + (3 * k / 2 - 3) * s + 1 - k == 0 and 2 * s > Q(4, 3)
         assert (1 - r) / (1 + r) == 1 - 2 * (1 - s) / k
@@ -206,7 +206,7 @@ def twirl(r):
 def check():
     geometry()
     cost_extension()
-    for r in (Q(0), Q(1, 50), Q(1, 24), Q(1, 22), Q(1, 18)):
+    for r in (Q(0), Q(1, 50), Q(1, 24), Q(1, 22), Q(1, 18), Q(1, 17)):
         twirl(r)
     # A synthetic design point with all attempts retained.
     trials = 10**6
