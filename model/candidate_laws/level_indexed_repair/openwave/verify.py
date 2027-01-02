@@ -781,6 +781,8 @@ def run():
         "../openRSI/thermal/shells/job_count.py",
         "../openRSI/thermal/shells/pulse_return.py",
         "../openRSI/thermal/shells/echo_sweep.py",
+        "../openRSI/thermal/shells/pilot_bearings.py",
+        "../openRSI/thermal/shells/mixed_phase.py",
         "../openRSI/thermal/shells/one_payment.py",
         "../openRSI/thermal/shells/intervening.py",
         "../openRSI/thermal/shells/reversal.py",

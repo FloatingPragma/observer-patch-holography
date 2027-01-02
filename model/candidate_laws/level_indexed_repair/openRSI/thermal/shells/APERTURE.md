@@ -31,11 +31,11 @@ From the earlier signed words reconstruct the next door and initial vacancies. O
 | 1116 | 16 | 51 on its inner rim |
 | 1580 | 11 | 51 on its inner rim |
 
-Index every launch by the first launch with an identical report. **The entire index vector agrees across purchases** within each group at fixed priority, even using only signed contact slots at rim workers with a neighbour outside the group. The actual messages may change. Comparing individual workers with north, 106 have different partitions for low and 67 for inside.
+Index every launch by the first launch with an identical report. **The entire index vector agrees across purchases** within each group at fixed priority, even using only signed contact slots at rim workers with a neighbour outside the group. The actual messages may change. Comparing individual workers in the union of the three groups with north, 106 have different partitions for low and 67 for inside.
 
 For any common distribution of launches the probabilities of the classes are therefore unchanged, as is their entropy. Pooling whole groups takes the common refinement and preserves this conclusion. Earlier records in each group distinguish the purchases since the 145 interior workers start and end full, so their issues less receipts recover the admissions. If the purchase is also random and included in the history, its entropy adds equally at each centre and cancels in both contrasts.
 
-Thus the north less low **even** response vanishes in this reader where both source accounts require a positive one. This excludes the Shannon entropy of the stated reports alone, or orthogonal labels with zero additional entropy inside each sector. It leaves other preparations, entropy within sectors and independently justified boundary corrections open. The contact disks still require a physical volume interpretation.
+Before top-up, for this launch ensemble, both the even and odd responses vanish for each purchase difference. For north less low both source accounts require a positive even response. The odd responses in the table have opposite signs. This excludes the Shannon entropy of the stated reports alone, or orthogonal labels with zero additional entropy inside each sector. It leaves other preparations, entropy within sectors and independently justified boundary corrections open. The contact disks still require a physical volume interpretation.
 
 ## A control that can change the reading
 

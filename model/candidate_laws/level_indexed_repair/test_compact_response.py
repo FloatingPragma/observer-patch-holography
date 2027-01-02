@@ -243,5 +243,7 @@ def test_work_areas_and_pulse_returns():
         "job_count.py",
         "pulse_return.py",
         "echo_sweep.py",
+        "pilot_bearings.py",
+        "mixed_phase.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
