@@ -26,6 +26,7 @@ CLOCKS = HERE / "openwave/anchor_test/full_opening/exits/rhythm/clocks"
         HERE / "openRSI/thermal/shells/nested_gaps.py",
         HERE / "openRSI/thermal/shells/one_vote.py",
         HERE / "openRSI/thermal/shells/common_rates.py",
+        HERE / "openRSI/thermal/shells/relative_gain.py",
         HERE / "openRSI/thermal/shells/credit_balls.py",
         HERE / "openRSI/thermal/shells/laps.py",
         HERE / "openRSI/community/feedback/insertion.py",

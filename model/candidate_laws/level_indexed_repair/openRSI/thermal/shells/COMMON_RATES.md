@@ -11,6 +11,8 @@ The first family requires Q shorter. The second requires Q longer. A threshold o
 
 [All payment chains](common_rates.json.gz) · [Acquisition](acquire_common_rates.py) · [Exact certificates](common_rates.py) · [Local reports](NESTED_GAPS.md) · [A different opening of the same patch](CREDIT_BALLS.md)
 
+[Allowing a different fixed gain at each station](RELATIVE_GAIN.md) removes the simple reversal. Comparing 30Q with 41P still separates the two families.
+
 ## What the books supply
 
 Start with bounded Level 202, opening 1477, placement zero, stock one, after joint clearance of 8,192 each at 732 and 2124. Release a single unit on a fresh copy at any worker except A = 5170 and B = 4720. Replaying the next door at every payer selects exactly 520 of 6,424 releases with at least two receipts at each station. All **229,132 payments** on these paths agree with native service under both priorities and traversals. With one or zero readings at a station a free offset always permits its placement, so the remaining releases cannot restrict the rates here.
