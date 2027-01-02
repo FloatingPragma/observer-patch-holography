@@ -10,7 +10,7 @@ Several observers ask questions about one quantum system at successive times, an
 
 - an upper bound in which every record enters with its own error and its own weight, and a lower bound for each record by itself
 - examples for every list of numbers of answers and for every number of final answers, including a last yes-no question
-- a weaker sufficient condition when few final answers occur. If a question after the first has more answers than the last question, the product $N$ can be replaced by the largest weight, which is smaller than $N$. In the example $N=10000$, and the largest weight is 1000. If no question after the first has more answers than the last question, the largest weight equals $N$, and the product criterion remains.
+- a weaker sufficient condition when few final answers occur. If a question after the first has more answers than the last question, the product $N$ can be replaced by the largest weight, which is smaller than $N$. In the example $N=10000$, and the largest weight is 1000. If no question after the first has more answers than the last question, the largest weight equals $N$, and this note gives no weaker condition.
 
 ## What the observers record and compare
 
@@ -453,7 +453,7 @@ No measurement on the repair law enters this note. [The journal rule](../../SPEC
 
 ## What is open
 
-1. Theorem 2 gives the largest violation up to a factor of the order $1/\rho\le8m$. It is open whether $\rho$ can be replaced by an absolute constant for all numbers of outcomes. The example needs strings of measurements for which Lemma 2 is attained up to a constant. Lemma 3 provides them if the least common multiple or the sum of the numbers $d_{j+1},\dots,d_m$ is at most a constant times $M_j$.
+1. Theorem 2 gives the largest violation up to a factor of the order $1/\rho\le8m$. An absolute constant cannot take the place of $\rho$. [A later note](ALPHABETS.md) shows this for the numbers $a$ and then $(a,a+1)$ repeated $r$ times, the last test included. For $a\ge4$ and sufficiently large $r$ the largest violation there has the order $\sqrt{N\varepsilon/a}+N\varepsilon/a$, while the largest $A_j$ is $N\varepsilon$. The best factor for a given list is open, and so is whether the loss can grow with $m$ as far as $1/\rho\le8m$ allows. Our example needs strings of measurements for which Lemma 2 is attained up to a constant. Lemma 3 provides them if the least common multiple or the sum of the numbers $d_{j+1},\dots,d_m$ is at most a constant times $M_j$.
 2. The optimal constants are unknown in general.
 3. The theorems concern the worst case. The violation for a particular or a typical system can be much smaller.
 4. For records that are protected against some of the later events only, Chen determined the possible powers of $\varepsilon$ for fixed numbers of outcomes. The dependence on the numbers of outcomes is open in these cases.
