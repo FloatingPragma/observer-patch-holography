@@ -552,6 +552,8 @@ def run():
         "../openRSI/thermal/shells/ingress.py",
         "../openRSI/thermal/shells/reports.py",
         "../openRSI/thermal/shells/next_pair.py",
+        "../openRSI/thermal/shells/interval_action.py",
+        "../openRSI/thermal/shells/linear_wait.py",
         "../openRSI/thermal/shells/fourth_wait.py",
         "../openRSI/thermal/shells/extra_ten.py",
         "../openRSI/thermal/shells/ten_delays.py",

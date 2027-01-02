@@ -22,7 +22,7 @@ def read(r):
     return ends, [(book[i - 2], book[i - 1], book[:i].count(40) % 2) for i in ends]
 
 
-def check():
+def check(inspect_window=None):
     data = A["read"]()
     ext = C["read"](HERE / "external.json.gz", C["EXT"]["DIGEST"])
     seen = {}
@@ -72,6 +72,8 @@ def check():
                         (a, b) == (n, cut) and (s, m) == report
                         for a, b, _, s, m in late
                     )
+                if inspect_window is not None:
+                    inspect_window(ends, labels, edges)
                 count += 1
     assert count == 28
     assert len(set(seen.values())) == len(set(map(frozenset, seen.values()))) == 8

@@ -4,6 +4,8 @@
 
 [Original and delayed grants](external.json.gz) · [Simultaneous grants](extra_ten.json.gz) · [Reader](common_window.py) · [Sharp clock theorem](../../phase_marks/TWELVE.md)
 
+**Follow-up.** With just these thirteen samples there is a [stronger bound for long waits](LINEAR_WAIT.md). Asking at all completed updates in the enclosing interval gives a [one-station test](INTERVAL_ACTION.md) with a larger bound. An [external drive](DRIVEN_SIGN.md) explains why the energy accounting matters.
+
 ## One question in every preparation
 
 Use command one at first clearance, zero shift and route, thresholds 113 and 118. Give $N$ units each to 21 and 38, with $N=40$ or $60$. Count the following seven trials in each receipt priority at each amount.

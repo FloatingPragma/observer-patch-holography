@@ -20,6 +20,8 @@
 
 **How much slack lets 40 do without a report?** A finite detector energy ceiling at 19 gives [two exact thresholds](thermal/shells/REPORTS.md) between four, three and one choices at 40. Without that ceiling any positive slack suffices. On the separate six readings at 23, [42 additional entries](thermal/shells/INGRESS.md) have only one payment in, from 23’s own earlier book.
 
+**Can 19 test an action without knowing 23's clock rate?** [A single interval](thermal/shells/INTERVAL_ACTION.md) encloses several blocks of distinguishable answers. The test needs independent coverage of the action in that region. [An uncounted drive](thermal/shells/DRIVEN_SIGN.md) defeats a mean energy bound. For fewer samples [one late answer](thermal/shells/LINEAR_WAIT.md) gives a sharp asymptotic correction.
+
 **Can the two outer stations miss a change of preparation?** [One unit at 10](thermal/shells/EXTRA_TEN.md) preserves both books and can permit [six constant delays](thermal/shells/TEN_DELAYS.md). At 23 [twelve completed updates](thermal/shells/COMMON_WINDOW.md) give a common test across 28 trials, using the [sharp clock cost](phase_marks/TWELVE.md). In the original purchase [one more observer](thermal/shells/FOURTH_WAIT.md) bounds the cost of two later readings.
 
 **What can 23 measure without stopping inside a payment group?** [Ten completed updates](thermal/shells/COMMITTED.md) have different answers with one extra bit from 23's own receipts. [The cost at arbitrary dates](phase_marks/TEN.md) predicts [a later return](thermal/shells/REVISIT.md) for the pair alone and rules out the minimum with the extra bit. [A common step](thermal/shells/SHARING.md) gives an exact dimension and energy comparison across eight preparations.
