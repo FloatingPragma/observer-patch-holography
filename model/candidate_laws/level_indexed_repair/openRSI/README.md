@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How can H take a payment when B hears nothing?** [Local counts of signed entries](commands/TICKS.md) release 108 waiting permissions at H on a mounted comparison. Advancing the next payment changes V’s record in 210 runs with no difference at U. The counts transfer across all 1,848 commands on four preparations.
+
 **Can C predict U with one clock comparison?** [The V mark at C](commands/MARKS.md) completes the prediction of all 1,776 later answers on 912 replays. In 24 comparisons the entire earlier sequence of marks and the signed entries at C agree. One new tick separates the outcomes.
 
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.

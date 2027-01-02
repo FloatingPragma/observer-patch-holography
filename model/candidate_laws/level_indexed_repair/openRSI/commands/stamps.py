@@ -111,7 +111,7 @@ def read_w(book, C, D, k, stamp):
     return (3 * k - 1 - stamp) // 3
 
 
-def play(make, a, seats, rev, word):
+def play(make, a, seats, rev, word, release=None):
     b = make(a)
     u, c, z, h, v, d, w = seats[:7]
 
@@ -145,6 +145,10 @@ def play(make, a, seats, rev, word):
         if op in "LJG":
             limits[w] = 1
         payers = OLD["permissions"](b, 0, limits)
+        if op == "G" and release is not None:
+            out[k] = release(b, seats, k, payers)
+            mark()
+            continue
         if op == "G":
             # Stop at the actual kth B issue to C, before C's receipt can be used.
             cut = payers.index(z) + 1
