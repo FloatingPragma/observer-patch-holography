@@ -4,6 +4,8 @@
 
 [Collider replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=resting-pair) · [Initial plan](PLAN.md) · [Second selection and predictions](SECOND_PLAN.md) · [Timing and returns](TIMING.md) · [A second measurement at D](../relative/funded/README.md)
 
+**A subsequent [test of 120 changed releases](rim/README.md) gave 79 joint successes.** All clock intervals passed. A single bill cannot predict the currents over that larger domain.
+
 ## The comparison
 
 Use opening 54, 71 or 84 on the two bounded Level 202 patches. A is 64784 and B is 65248. They share neighbour 65161 and have no direct link. Clear the laboratory with six vacant sites, the three neighbours of 64791 and the three neighbours of 65201. At each donor choose either a complete turn paid by three grants, filling its three neighbours, or one grant directly at each of the two neighbours other than the target. All other holdings and ready doors match after preparation.
@@ -19,7 +21,7 @@ On another copy admit one common budget, the [passive release](../../PASSIVE.md)
 | B | 3 | (−1,0), (0,−1), (1,0), (0,1) | 15 | 89 |
 | Both | 2 | (−1,0), (1,0), (−1,0), (1,0) | 16 | 90 |
 
-Let $g$ be four minus the measured bill. With the [earlier phase table](../README.md#fix-one-detector-on-a-reference-and-a-single-launch), the observed pairs give $Z_{n+1}=i^g Z_n$. There are **576 matching raw pairs** on 48 releases, including both receipt priorities. The repetitions use the same designs. The blank first misses the raw prediction at P11, A alone at P12. B alone and both pass through S12, the last mark tested. No controller keeps the current running. The common release budget supplies the surrounding activity.
+Let $g$ be four minus the measured bill. With the [earlier phase table](../README.md#fix-one-detector-on-a-reference-and-a-single-launch), the observed pairs give $Z_{n+1}=i^g Z_n$. There are **576 matching raw pairs** on 48 releases, including both receipt priorities. The repetitions use the same designs. The blank first misses the raw prediction at P11, A alone at P12. At P12 the A pair still maps to the expected phase +1. Its phase first misses at S12. B alone and both pass through S12, the last mark tested. No controller keeps the current running. The common release budget supplies the surrounding activity.
 
 The [timing check](TIMING.md) uses six steady controls, no new duration fit. It reconstructs the return through C, X, H, X and C using the relay books while withholding the corresponding U receipt. One of four routes on each blank required a revised proof. Its total is fixed even though a relay's wait and the next passage are separately ambiguous. The table's route numbers are the measured results. A [new test](RIM_PLAN.md) fixes those numbers before varying the surrounding release.
 
