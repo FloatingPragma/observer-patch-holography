@@ -2,6 +2,8 @@
 
 **2a and 2b · OW-27 · bounded Level 202 opening 1486.** Observers 21 and 38 send to each other every third receipt. Neither receives a grant. Other observers can predict the strongest frequency in each incoming train when 3 and 10 repeat a short pattern of purchases. Group the same purchases by buyer and the count still works, but the frequency often changes.
 
+**Can the meter recover both amounts?** [One fixed test](SINGLE.md) after a known launch gave exact answers at either receiver on [64 native comparisons](PROBES.md). [Observers 8 and 23](PAIR.md) can use a shorter test together. On the first test [one more payer at 38](FACTS.md) resolves an ambiguity in separate predictions for the pair.
+
 **How many purchases can the meter miss?** The [sharp admission bounds](ADMISSIONS.md) are seven units from launch, fourteen on an arbitrary interval with three possible earlier reports and fifteen with a binary report. Even the complete signed interval can be identical with thirty extra purchases.
 
 ## What did the receivers hear?

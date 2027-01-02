@@ -2,6 +2,8 @@
 
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
+**Can both observers deliver light launched almost tangentially (OW-26 and OW-27)?** Under square-root durations and one static vacuum band the [two exposures at 19 and 40](../openRSI/thermal/shells/OPTICS.md) exclude two successes at sine 0.997 even with 1% duration errors. A [calibration at one mix](../openRSI/thermal/shells/DOUBLE.md) predicts ratios of release readings. On a separate preparation either receiver [recovers both donor amounts exactly](../openRSI/thermal/pulses/PROBES.md) with a known follow-up. Physical energy, pulse and trajectory calibrations are open.
+
 **What can a receiver infer about the supply of work (OW-26 and OW-27)?** From the launch on 1486 each of 21 and 38 can count purchases to [within seven units](../openRSI/thermal/pulses/ADMISSIONS.md). The minimum worst error on a later interval is fourteen with a three-valued initial report and fifteen with one bit. The conversion to gravitating energy remains open.
 
 **Can 22 decide what W will receive next (OW-03)?** [Two delivered clock marks at W](anchor_test/full_opening/release/late/FRONT.md) distinguish a late donor choice. A later unit at 22 changes W's next answer. With [a separate reader registration](anchor_test/full_opening/release/late/DUAL.md) a laboratory at 22 makes W repeat or invert its early answer from three entries in 22's journal. The controller supplies work and needs [one earlier direction bit](anchor_test/full_opening/release/late/FRESH.md).

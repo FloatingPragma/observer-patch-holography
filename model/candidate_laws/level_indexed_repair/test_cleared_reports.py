@@ -1,0 +1,21 @@
+"""Observer reports on the cleared 1486 opening."""
+
+from pathlib import Path
+from runpy import run_path
+
+THERMAL = Path(__file__).parent / "openRSI/thermal"
+
+
+def test_admission_totals():
+    for reader in ("admissions", "single", "pair"):
+        run_path(str(THERMAL / "pulses" / (reader + ".py")))["check"]()
+
+
+def test_two_receivers():
+    for reader in ("probes", "facts"):
+        run_path(str(THERMAL / "pulses" / (reader + ".py")))["check"]()
+
+
+def test_two_releases():
+    for reader in ("headline", "double", "optics"):
+        run_path(str(THERMAL / "shells" / (reader + ".py")), run_name="__main__")
