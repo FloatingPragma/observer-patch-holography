@@ -1,10 +1,10 @@
 """Native command-one purchases. Use --record only for an absent archive."""
+from argparse import ArgumentParser
 from gzip import compress, decompress
 from hashlib import sha256
 import json
 from pathlib import Path
 from runpy import run_path
-import sys
 
 HERE = Path(__file__).resolve().parent
 SHELLS = HERE.parents[1] / "openRSI/thermal/shells"
@@ -14,13 +14,17 @@ BATCHES = [(left, right, x) for left, right in (
 ) for x in (0, 1)] + [(5150, 5153, 2)]
 
 TWINS = [batch for m in (30, 150, 210, 330) for batch in (
-    (8*m, 8*m, 8*m, 8*m, 0, m), (7*m, 8*m, 8*m, 7*m, 3*m, 0)
+    (8 * m, 8 * m, 8 * m, 8 * m, 0, m), (7 * m, 8 * m, 8 * m, 7 * m, 3 * m, 0)
 )]
 
 
-def capture(twins=False):
-    peers = (21, 38, 10, 3, 8, 19) if twins else (21, 38, 10)
-    batches = TWINS if twins else BATCHES
+WORKERS = (21, 38, 10, 3, 8, 19, 23, 40)
+SINGLE = [tuple(1463 if v == u else 0 for v in WORKERS) for u in WORKERS]
+PANELS = {"purchases": BATCHES, "twins": TWINS, "single": SINGLE}
+
+
+def capture(batches):
+    peers = WORKERS[:len(batches[0])]
     for path, digest in SOURCE["PLAN"]["sha256"].items():
         assert sha256((SOURCE["LAW"] / path).read_bytes()).hexdigest() == digest
     sky = SOURCE["SKY"]
@@ -75,13 +79,18 @@ def capture(twins=False):
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    if not __debug__ or args not in ([], ["--record"], ["--twins"], ["--twins", "--record"]):
-        raise SystemExit("Enable assertions. Optional --twins then --record for a new file.")
-    twins = "--twins" in args
-    target = HERE / ("twins.json.gz" if twins else "purchases.json.gz")
-    raw = json.dumps(capture(twins), separators=(",", ":")).encode()
-    if "--record" in args:
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    parser = ArgumentParser(description=__doc__)
+    panels = parser.add_mutually_exclusive_group()
+    panels.add_argument("--twins", action="store_const", const="twins", dest="panel")
+    panels.add_argument("--single", action="store_const", const="single", dest="panel")
+    parser.set_defaults(panel="purchases")
+    parser.add_argument("--record", action="store_true")
+    args = parser.parse_args()
+    target = HERE / (args.panel + ".json.gz")
+    raw = json.dumps(capture(PANELS[args.panel]), separators=(",", ":")).encode()
+    if args.record:
         with target.open("xb") as f:
             f.write(compress(raw, mtime=0))
     assert raw == decompress(target.read_bytes())

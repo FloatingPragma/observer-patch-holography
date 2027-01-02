@@ -49,7 +49,7 @@ def test_identical_books_force_distinct_clock_ratios():
 
 def test_small_tags_and_false_wraps():
     memory = run_path(str(HERE / "memory.py"))
-    assert memory["check"]() == {4: 34, 8: 0, 32: 0}
+    assert memory["check"]() == {4: 50, 8: 4, 16: 0, 32: 0}
     advance = memory["advance"]
     for local in range(32):
         for d in range(-15, 16):

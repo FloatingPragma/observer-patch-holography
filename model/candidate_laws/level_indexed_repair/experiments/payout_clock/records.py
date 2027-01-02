@@ -52,9 +52,11 @@ def launches(book):
 
 def replay(rev, opening, grants, words, raw):
     """Check all eight books with the payment recurrence, including the tail."""
-    left, right, plus = grants
+    left, right, *rest = grants
     replica = A["W"]["Replay"](opening, rev, 21, left, 38, right)
-    replica.stock[10] += plus
+    peers = (10, 3, 8, 19, 23, 40)
+    for u, count in zip(peers[:len(rest)], rest, strict=True):
+        replica.stock[u] += count
     # Each nonempty transfer consumes a recorded issue. At most
     # one empty half-visit can separate successive nonempty ones.
     for _ in range(1 + sum(map(len, words))):

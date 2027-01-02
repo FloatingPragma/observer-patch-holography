@@ -5,7 +5,7 @@ The [paired purchases](TWINS.md) require information beyond the
 four signed books if 23 is to keep time with the proposed marked
 clock at 40. Here is a local way to carry the required count. Five
 bits per tag suffice on the specified network for arbitrary finite
-funding after the cut. Three bits sufficed on the purchases we tested.
+funding after the cut. Three bits worked on the first two panels and failed on the next.
 The final law remains open.
 
 This is a lossless encoding of one comparison, proposed as an
@@ -107,7 +107,8 @@ before a proposed future visit.
 ## 2a · Readout and controls
 
 Run `python -IBS memory.py` here. On the [long purchases](README.md)
-and [paired purchases](TWINS.md) it matches issues to receipts by
+and [paired purchases](TWINS.md), then the [single grants](SOURCE_PLAN.md),
+it matches issues to receipts by
 ordinal on each directed contact. It compares every advance with a
 separate full-count calculation and checks the latter against the
 native clipped marks at 40. Any topological ordering of the directed
@@ -116,7 +117,7 @@ the two addresses and residues. The full values never enter its
 update.
 
 The same rule with modulus eight reproduces every advance on all
-34 trials across the two priorities. Modulus four fails somewhere
+34 initial trials across the two priorities. Modulus four fails somewhere
 in **each** trial. This tests that decoder, without a lower bound
 on other encodings. A different attempted shortcut samples only
 the clipped count modulo four at launches at 23. Taking the least
@@ -133,3 +134,38 @@ supplied reference. This comparison need not retain marks from
 before the cut. It does not reconstruct the raw opening numbers. The encoding predicts the information
 available for a clock. It does not choose the price of an advance,
 supply a physical oscillator or measure proper time.
+
+## Which payments break the three-bit reader?
+
+Give all 1463 units to one station at first clearance, once for each
+worker at each priority. The [predictions](SOURCE_PLAN.md) held.
+Funding 8 or 19 alone defeats the three-bit reader in each priority.
+The other six choices pass. This adds 16 [native trials](single.json.gz)
+to the first 34. Modulus 16 passes all 50. Modulus four fails in
+every trial. These numbers count entire purchases with at least one
+mismatch anywhere in the service.
+
+There are two distinct limitations.
+
+* **Previous count and incoming residue.** When 19 gets the whole grant,
+  40 has clipped count 32 after receipt five and reads 40 at receipt six.
+  When 21 and 38 get 5140 each, 40 has count 32 after receipt 34 and
+  reads 32 at receipt 35. The peer and previous count are identical.
+  Both arriving residues modulo eight are zero. No decoder using just
+  those inputs can be exact. The receipt ordinal would distinguish
+  this pair.
+* **Reading an increment from a single symbol.** At 40 the observed
+  advances across the three panels are 0, 1, 2, 3, 4, 5, 6, 8, 9,
+  10 and 12. An instrument that maps just one symbol to the exact
+  advance needs at least eleven symbols, even if the sender may
+  change its encoding. Within this class, using the residue difference
+  as the symbol, four bits are necessary and sufficient on the tested
+  panels. This bound allows neither an extra history nor a trial label
+  at decoding. The five-bit result above has a wider domain.
+
+Run `python -IB acquire.py --single` with the native service to repeat
+the panel under both traversals. The SHA-256 of the decompressed
+archive is
+`14879f9344fdf38cf41229c580b5cce5cd3ac6acbd947eacef7a64b868d7b745`.
+The [reader](memory.py) checks the predictions, the two independent
+counts and the full signed books against the payment recurrence.

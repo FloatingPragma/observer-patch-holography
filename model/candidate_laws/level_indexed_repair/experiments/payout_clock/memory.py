@@ -1,11 +1,15 @@
 """An alternative finite tag for one carried count, checked on directed payments."""
 from graphlib import TopologicalSorter
+from gzip import decompress
+from hashlib import sha256
+import json
 from pathlib import Path
 from runpy import run_path
 
 TWINS = run_path(str(Path(__file__).with_name("twins.py")))
 SOURCE = TWINS["SOURCE"]
 A = TWINS["A"]
+DIGEST = "14879f9344fdf38cf41229c580b5cce5cd3ac6acbd947eacef7a64b868d7b745"
 
 
 def advance(u, v, local, tag, modulus):
@@ -26,7 +30,7 @@ def compare(words, raw, rev):
     current = dict.fromkeys(books, 0)
     full, tags = {}, {}
     shown = []
-    sizes = (4, 8, 32)
+    sizes = (4, 8, 16, 32)
     registers = {m: dict.fromkeys(books, 0) for m in sizes}
     mismatch = {}
     for e in TopologicalSorter(graph).static_order():
@@ -50,16 +54,41 @@ def compare(words, raw, rev):
             tags[e] = {m: r[u] for m, r in registers.items()}
     assert shown == [max(0, f - 121) for f in raw[1]]
     assert 32 not in mismatch
-    return set(mismatch)
+    return mismatch
+
+
+def single():
+    raw = decompress(Path(__file__).with_name("single.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == DIGEST
+    return json.loads(raw)
 
 
 def check():
+    base = SOURCE["read"]()
+    workers = run_path(str(Path(__file__).with_name("acquire.py")))["WORKERS"]
     failures = []
-    for panel in (SOURCE["read"](), TWINS["read"]()):
-        for key, _, *rows in panel:
-            for _, words, raw in rows:
-                failures.append(compare(words, raw, key[0]))
-    return {m: sum(m in f for f in failures) for m in (4, 8, 32)}
+    jumps = set()
+    for panel in (base, TWINS["read"](), single()):
+        for row, original in zip(panel, base, strict=True):
+            key, opening, *cases = row
+            assert row[:2] == original[:2]
+            if len(cases[0][0]) == 8:
+                assert len(cases) == len(workers)
+            for i, (grants, words, raw) in enumerate(cases):
+                f = compare(words, raw, key[0])
+                failures.append(f)
+                shown = [0] + [max(0, v - 121) for v in raw[1]]
+                jumps.update(v - u for u, v in zip(shown, shown[1:]))
+                if len(grants) == 8:
+                    assert grants == [1463 * int(u == workers[i]) for u in workers]
+                    SOURCE["replay"](key[0], opening, grants, words, raw)
+                    assert (8 in f) == (workers[i] in (8, 19))
+                    if workers[i] == 19:
+                        assert shown[5:7] == [32, 40]
+                elif grants == [5140, 5140, 0]:
+                    assert shown[34:36] == [32, 32]
+    assert jumps == {0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12}
+    return {m: sum(m in f for f in failures) for m in (4, 8, 16, 32)}
 
 
 if __name__ == "__main__":
