@@ -32,6 +32,8 @@ def run():
         "anchor_test/full_opening/exits/rhythm/read.py",
         "anchor_test/full_opening/exits/rhythm/cycles.py",
         "anchor_test/full_opening/exits/rhythm/arrival.py",
+        "anchor_test/full_opening/exits/rhythm/relative.py",
+        "anchor_test/full_opening/exits/rhythm/anywhere.py",
         "anchor_test/full_opening/exits/range/timing/read.py",
         "anchor_test/full_opening/exits/range/marks/read.py",
         "anchor_test/full_opening/exits/lattice/loops/read.py",
