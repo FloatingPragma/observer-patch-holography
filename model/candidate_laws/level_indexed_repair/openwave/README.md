@@ -96,6 +96,10 @@
 
 **Can fixed flight times calibrate a single relay (OW-26 and OW-27)?** On [complete Level 4](../openRSI/thermal/shells/REISSUE_TIMES.md) any strictly increasing dates on one book extend after an overall dilation, even with every flight prescribed. Two specific relay waits at 25 can take any positive lengths in common flight units. The joint lower bound on the spread remains in force.
 
+**Does the same duration imply the same answer (OW-03 and OW-27)?** Seven [new receipts at 6118](../openRSI/thermal/shells/ONE_MORE.md) expose two different readings at the same conditional date. Remembering who paid first suffices at constant duration per payment. A separate bound tests once-per-receipt memory with no duration calibration.
+
+**Who decides the next recorded reply at 6118 (OW-03 and OW-27)?** With [a guaranteed closing issue](../openRSI/thermal/shells/SECOND_DIAL.md), a private change at 6369 reverses 13 of 89 answers per priority. [Two repeat transfers](../openRSI/thermal/shells/RECIPROCAL_SECTORS.md) and [five more loops](../openRSI/thermal/shells/FIVE_RINGS.md) show how the clock bounds depend on timing. At 5170 [two delayed launches](../openRSI/thermal/shells/SECTOR_RACES.md) test whether a common lag works with a proposed sector clock.
+
 **Does a different rule for the two purchases still test the clock (OW-03, OW-26 and OW-27)?** The [change of payer on 5401](../openRSI/thermal/shells/PRIORITY_TIE.md) forces a 5 to 9 timing ratio if priority enters only to break the late tie. A freely running three-level clock at those stops has a positive error floor. An independent echo calibration gives the same ratio under group timing and transfer assumptions.
 
 **Can one purchase at 4720 distinguish clocks (OW-03, OW-26 and OW-27)?** On 3508 the early payer differs from 4505. [Using the proposed prices for pairs of sectors](../openRSI/thermal/shells/PRICE_LIMIT.md) to explain that answer puts the last share of credits 330–335 on 4947 below 115/403. [Contact counts and local exchange prices](../openRSI/thermal/shells/THREE_STATIONS.md) predict 11/34. An independent measurement of the share remains open.

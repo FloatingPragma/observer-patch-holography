@@ -2,6 +2,8 @@
 
 **2a · [PC-004369](https://openrsi.foundation/openrsi-physics/commons/p/PC-004369/) · [Exact check](flag_laws.py) · [Transport certificates](signed_weights.json.gz)**
 
+[Changing one mask class](SWITCHES.md) improves the two-index bound below to 0.4819984760.
+
 In the [perfect-word experiment](COMPRESSED.md) every allowed Bell test on **at most three copies** is local through the following rates. Each equation has exactly one root in the displayed interval.
 
 | Number of indices | Equation for p | Interval |

@@ -2,6 +2,10 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**What does the first payer tell the observer?** On [seven new receipt stops](thermal/shells/ONE_MORE.md) the sector and a return comparison defeat a common clock reset. Resetting by first payer instead fits all the joint readings in minimum dimension 43 for constant duration per through payment.
+
+**Can a local sector test determine fringe contrast (PC-015017)?** At 6118 [two stops at the same credit](thermal/shells/FIVE_RINGS.md) separate candidate clocks. [A private change at 6369](thermal/shells/SECOND_DIAL.md) changes 13 answers on identical prior local records. Inferring two zero contrasts requires that the clock alone answer the prepared instrument at the echo dates. The fringe measurement remains open.
+
 **Can a second transition protect the clock comparison (PC-015017)?** With [four simultaneous probes](thermal/shells/TRACE_CLOCK.md) the phase survives arbitrary common mixing of two excited levels with a fixed trace. Three binary detections can give identical results for opposite phases. An uncontrolled scalar shift still imitates a gravitational delay.
 
 **Which new reading could decide between clocks?** At 4720 a [single paid answer on 3508](thermal/shells/PRICE_LIMIT.md) separates two predictions for the last share of credits 330–335 on 4947. The answer and the chains are recorded. The duration fraction needs a separate probe. [Adding observer 4097](thermal/shells/EQUAL_STOPS.md) fixes the common scale up to units in one clock family and gives three equal waits with three sector readings at 5170.
@@ -55,6 +59,8 @@
 **Can every pair fit fixed delays while the three observers together cannot?** [19, 23 and 40](thermal/shells/TRIADS.md) give seven such cases on 1486 command one. The eighth fits all six delays. Reading two signed entries at 23 gives a [sharp energy cost](phase_marks/SIX_READINGS.md) for the same interval under a passive detector hypothesis. [A three-answer detector at 19](thermal/shells/TRIT.md) separately constrains two returns timed by 40.
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
+
+**How much does the order of the calls help (PC-004369)?** For two indices, [switching the alignment of one word](community/three_rates/SWITCHES.md) gives exact local simulations on at most three copies up to a root between 0.4819984760 and 0.4819984761. The known Bell violation starts above 0.4945918942. Larger copy budgets remain open.
 
 **Can one simulate the actual flags directly (PC-004369)?** [Decreasing flag probabilities](community/three_rates/FLAG_LAWS.md) and [two more ways to remove a sign call](community/three_rates/DELETION.md) guarantee Bell locality through 0.4771786398 at two indices and 0.4638911241 at any finite index count for three copies. The exact limits of this construction leave room for other simulations.
 
