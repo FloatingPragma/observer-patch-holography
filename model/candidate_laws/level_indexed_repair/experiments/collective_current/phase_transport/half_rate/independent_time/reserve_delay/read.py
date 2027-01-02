@@ -79,8 +79,10 @@ def date(run, u, i):
 def reading(run, row, edge, mode):
     (u, v, _), (i, j) = edge
     kind = () if mode == "link" else row[3][v, j]
-    if mode == "every" or (mode == "first" and (u, v) == (A, D)):
+    if mode in ("every", "receiver") or (mode == "first" and (u, v) == (A, D)):
         kind += (i == 1,)
+    if mode == "receiver":
+        kind += (j == 1,)
     return {date(run, v, j): 1, date(run, u, i): -1, (0, u, v, kind): -1}
 
 
@@ -345,8 +347,70 @@ def contrast_witness(rows, mount, proofs):
         })
 
 
-def matched_check(raw, mount, proofs):
+def short_path(rows, mount):
+    """Two signed paths to the same X response, with six shared durations."""
+    x, p, q = 1576, 1641, 1646
+    if mount.startswith("202"):
+        at = LAB["layout"](202, False)[1]
+        assert [at[u] for u in (x, p, q)] == [65266, 65277, 65278]
+    difference = Counter()
+    for arm in (0, 1):
+        run = (0, arm)
+        row = rows[run]
+        paths = (
+            (A, x, 1, 1, 1), (x, p, 1, 1, 2), (p, q, 1, 2, 2),
+            (q, p, 2, 2, 3), (p, x, 2, 3, 3), (A, x, 2, 2 + arm, 3),
+        )
+        for n, (u, v, k, i, j) in enumerate(paths):
+            assert row[2][u, v, k] == (i, j)
+            eq = reading(run, row, ((u, v, k), (i, j)), "receiver")
+            for key, value in eq.items():
+                difference[key] += value * (-1 if arm else 1) * (-1 if n == 5 else 1)
+    difference.subtract(span((0, 0), A))
+    difference.update(span((0, 1), A))
+    difference.update(span((0, 1), A, 2))
+    assert not any(difference.values())
+
+
+def receiver_dates(rows, mount, witness):
+    """A positive fit of every interior match, even the omitted one."""
+    durations = {}
+    for run, row in rows.items():
+        dates = witness[f"{mount.split('/')[0]}/{run[1]}"]
+        assert len(dates) == 41
+        for seq in dates.values():
+            assert len(seq) == EXTENDED and all(isinstance(t, int) for t in seq)
+            assert all(a < b for a, b in zip(seq, seq[1:]))
+        assert dates[str(A)][:3] == ([2, 7, 11] if run[1] else [2, 11, 19])
+        assert dates[str(D)][:3] == [6, 12, 16]
+        for (u, v, _), (i, j) in row[2].items():
+            if not i:
+                continue
+            kind = (u, v, row[3][v, j], i == 1, j == 1)
+            duration = dates[str(v)][j - 1] - dates[str(u)][i - 1]
+            assert duration > 0 and durations.setdefault(kind, duration) == duration
+
+
+def later_gap(rows):
+    """No measurement involving the first D response enters either arm."""
+    limited = {}
+    for run, row in rows.items():
+        edges = {k: (i, j) for k, (i, j) in row[2].items()
+                 if (k[0], i) != (D, 1) and (k[1], j) != (D, 1)}
+        limited[run] = row[:2] + (edges, row[3])
+    pivots = basis(limited, limited, "receiver", CUT, False, paired=True)
+    for i in (1, 2):
+        contrast = span((0, 0), A, i)
+        contrast.subtract(span((0, 1), A, i))
+        contrast.subtract(span((0, 0), D, 2))
+        assert forced(contrast, pivots)
+
+
+def matched_check(raw, mount, proofs, witness):
     rows = matched_rows(raw, mount)
+    short_path(rows, mount)
+    receiver_dates(rows, mount, witness)
+    later_gap(rows)
     contrast_witness(rows, mount, proofs)
     old, aimed = (0, 0), (0, 1)
     for run, row in rows.items():
@@ -395,6 +459,7 @@ if __name__ == "__main__":
     assert sha256(paired_data).hexdigest() == "1bdfbce995d04ce2c5b28b1e44a8c30ae6ebdc8c35a52b1c908769d795227334"
     paired_archive = json.loads(paired_data)
     contrasts = json.loads(gzip.decompress((HERE / "contrast.json.gz").read_bytes()))
-    assert len(paired_archive) == 12 and len(contrasts) == 4
+    witness = json.loads(gzip.decompress((HERE / "receiver.json.gz").read_bytes()))
+    assert len(paired_archive) == 12 and len(contrasts) == len(witness) == 4
     for place in ("5/0", "202/0", "202/1"):
-        matched_check(paired_archive, place, contrasts)
+        matched_check(paired_archive, place, contrasts, witness)
