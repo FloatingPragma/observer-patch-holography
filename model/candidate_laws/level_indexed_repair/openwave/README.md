@@ -4,6 +4,10 @@
 
 **Can the clock comparison change at fixed cost (OW-03/27)?** [Observer 18](anchor_test/full_opening/exits/rhythm/second_flow/README.md) predicts the counts of 38 workers on repeating blocks. [Moving the same funding](anchor_test/full_opening/exits/rhythm/second_flow/FUEL.md) changes both clock readings between marked payments while preserving every directed total. A separate [loop test](anchor_test/full_opening/exits/lattice/repeat/README.md) shows how a choice of detector can give any of 64 exact frequency fits on six patterns and fail on every transfer.
 
+**Can the same clock time both returns (OW-03/27)?** [The local comparisons](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/README.md) give a conditional [eight-state fit](anchor_test/full_opening/exits/rhythm/second_choice/echoes/parallel/SECTORS.md) at 5170. [A single bit](anchor_test/full_opening/exits/rhythm/second_choice/FRINGE.md) there limits the qubit description at 4720.
+
+**What travels with the pulses (OW-03/30)?** [Two directions](anchor_test/full_opening/exits/lattice/spatial_test/MODES.md) predict three later readings on the stated window. [Matching pulse records](anchor_test/full_opening/exits/rhythm/frequency/released/DETECTOR.md) can differ by three bids in the work test.
+
 **Which payments predict both purchases (OW-03/27)?** [The order on an untouched copy](anchor_test/full_opening/exits/rhythm/second_choice/echoes/TRANSFER.md) predicts all 1,420 payer identities. A formula using four counts fails on changed preparations. [Local echoes](anchor_test/full_opening/exits/rhythm/second_choice/echoes/README.md) compare 3,414 intervals given common dates for grouped events and transferable durations.
 
 **How far does the work calibration transfer (OW-02/03/30)?** [One launch](anchor_test/full_opening/exits/rhythm/frequency/released/README.md) gives the predicted pulse rate on seven starts. Reordering one at fixed work halves the rate. On a separate preparation [the measured shift reverses](anchor_test/full_opening/exits/lattice/spatial_test/RETURN_PHASE.md) when the donor changes, but the square fails the positivity test for a Euclidean spectrum.
