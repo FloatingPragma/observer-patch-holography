@@ -4,6 +4,8 @@
 
 The [local calculation](PROOF.md) uses three calibrations and no external dates. The [interval proof](INTERVALS.md) gives error bounds with separated grants. The [clock calibration](PHASE.md) identifies every positive table of prices on two successive receipt slots that passes the turn comparison. A [pair of distant sources](ORDER.md) tests what the order of receipts adds to the response.
 
+The [test without a steady payer](returns/README.md) recovers missed intervals by comparing several books. It also checks [whether a work cost can date individual replies](returns/RULER.md) when the order of receipt changes.
+
 ## 2a · What 3 can measure without a later grant
 
 On placement 1, station 3 is at home 1, lane 1. Its doors lead to 6, 12 and 0, on lane 0 at homes 3, 6 and 0. Begin with one resident per worker. Give the listed stations an extra supply once. Let the law settle the entire sphere. Use the actual ordered issues and receipts on 3's book. Measure turns there by issues on door zero. A credit counts an incoming payment. At any worker the number spent means issues less receipts.
