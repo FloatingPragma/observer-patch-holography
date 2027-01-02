@@ -12,7 +12,7 @@
 
 **Can U keep its prediction with an earlier payment (OW-03)?** [The eager controller](../openRSI/commands/eager/README.md) uses two delivered marks on the installed lanes and keeps U’s 1,152 later answers. It requires a preset program. H and V can distinguish the schedules.
 
-**What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The equality test](../openRSI/first_tick/peak/HALF.md) resolves the quarter band, bringing the total to 610 strict cases, six exact ties and 293 open pairs. The records themselves are driven by payments from 8.
+**What is the best autonomous tick prediction (OW-03)?** The [exact first-tick probability](../openRSI/first_tick/peak/README.md) through twice the available memory gives a strict comparison on [14 full records](../openRSI/first_tick/peak/RECORDS.md) for every device size through 18. [The equality test](../openRSI/first_tick/peak/HALF.md) resolves the quarter band. [A bound on the remaining outputs](../openRSI/first_tick/peak/REMAINDER.md) adds 60 strict cases, bringing the total to 670 strict, six exact ties and 233 open pairs. The records themselves are driven by payments from 8.
 
 **How can 19 check the exposure limit (OW-27)?** [Time a different round trip](../openRSI/clock/returns/LOOPLIGHT.md) and subtract the local hold at 8. The two first-light frequency ratios then bound the exposure even if 8 changes transmitters. Reserve a final round trip and the two payments from 21. First-light readings are open.
 

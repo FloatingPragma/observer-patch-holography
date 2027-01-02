@@ -8,7 +8,7 @@ $$
 
 Here $P_d$ is the largest probability of the specified record over fixed output and transition rules and initial distributions on d states. D is the number of states needed for certainty. The right side uses the complexity of the **whole** record. For the [shorter segment](../BOOK.md) it would be 19. Here it ranges from 48 to 81.
 
-**Counting all memory sizes below D.** The first test below gives 295 strict comparisons. The [first cut](CUTS.md) adds 151 strict and 156 allowing equality. The [second cut](HIGH.md) adds 14 strict. The [half-probability argument](HALF.md) settles equality in all 156 cases, giving **610 strict, six ties and 293 open** among 909 word and memory pairs. All ties established so far use one fair choice at a revisited state.
+**Counting all memory sizes below D.** The first test below gives 295 strict comparisons. The [first cut](CUTS.md) adds 151 strict and 156 allowing equality. The [second cut](HIGH.md) adds 14 strict. The [half-probability argument](HALF.md) settles equality in all 156 cases, giving 610 strict and six ties. [A cut after a prefix](REMAINDER.md) adds 60 more strict cases. This gives **670 strict, six ties and 233 open** among 909 word and memory pairs. All ties established so far use one fair choice at a revisited state.
 
 The [replay](records.py) uses the [same books and turn counter](../../two_states/clock.py) for level-indexed repair v0.1, bounded Level 202, seed 1486. This is a retrospective comparison on the local receipt index of observer 19. Each predictor may know the setting at initialization. Each later request is identical, with no outside information. The actual receiver continues to receive traffic from 8. The comparison concerns that record queried from a separate autonomous predictor. The settings supply no sampling probabilities, physical time unit or independent oscillator.
 
@@ -34,6 +34,8 @@ All five positions of 1 are specified by $(i,i+1,i+19,b,e)$, counting from one. 
 | 42 | 71 | 78 | 64 | 78 | 20, 26, 27 | 28–31 |
 
 ## A lower bound for the comparison tick
+
+For $D>2d$ the best value in this construction is now known [in closed form](INTERSECT.md#consequence-for-the-equal-block-construction). The exhaustive lower-bound calculation below still applies.
 
 Use the enhanced multicyclic construction in [Appendix B](https://arxiv.org/abs/2104.02467). Try each block length $1\le k\le d$. Use $n=\lfloor d/k\rfloor$ successive blocks of k states and then a tail of $d-nk$ states. Shorten the first pass by starting z states into the first block, where $0\le z<k$ and $z\equiv d-D\pmod k$. Put $m=(D-d+z)/k$.
 
