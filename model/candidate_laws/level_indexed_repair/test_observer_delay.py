@@ -231,3 +231,8 @@ def test_bearing_track():
 def test_pulse_windows():
     base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
     run_path(str(base / "focus.py"))["check"]()
+
+
+def test_three_receipt_clocks():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "dates.py"))["check"]()
