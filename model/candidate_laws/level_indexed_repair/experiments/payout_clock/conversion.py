@@ -153,7 +153,34 @@ def local_ratio(trials, n, p, q):
     return 1 - 2 * k * p / h
 
 
+def short_test():
+    """Only the first nine launches enter the two local detector comparisons."""
+    for n, (key, opening, first, *_) in enumerate(SOURCE["A"]["read"](), 1):
+        grants, words, raw = first
+        assert grants == [21, 40, 38, 40, 10, 0] and key[0] == (n == 2)
+        SOURCE["replay"](key[0], opening, [40, 40, 0], words, raw)
+        row, _ = SOURCE["measured"](words, key[0])
+        assert len(row.steps) == 12
+        assert raw[1][:9] == [120] * 3 + [123] * 3 + [126] * 3
+        assert row.returns[:3] == (1, 4, 7)
+        assert row.steps[2] == row.steps[6] == row.steps[8]
+        assert row.steps[2][-2:] == (-40, -10)
+        assert Counter(row.steps[2][:-1]) == Counter({-10: 1, -38: 1, -40: 1, 38: 3, 10: 1})
+        for i in (1, 4, 7):
+            step = row.steps[i]
+            assert step.count(40) == 1 and step[-1] == -40
+            if i != 7:
+                assert Counter(step[step.index(40) + 1:]) == Counter({-10: 1, -38: 1, -40: 1, 38: n})
+        a = Counter({-10: 3, -38: 3, -40: 3, 38: 7, 10: 1, 40: 1})
+        assert Counter(sum(row.steps[2:5], ())) == a
+        assert Counter(sum(row.steps[5:8], ())) == a + Counter({10: 1}) - Counter({38: 1})
+        c = Counter({-10: 1, -38: 1, -40: 1, 38: 2, 40: 1})
+        assert Counter(row.steps[4]) == c
+        assert Counter(row.steps[5]) == c + Counter([10]) - Counter([40])
+
+
 def check():
+    short_test()
     floors = []
     for n, trials in enumerate(SOURCE["check"](), 1):
         evidence(trials, n)

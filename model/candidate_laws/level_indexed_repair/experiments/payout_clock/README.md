@@ -96,6 +96,11 @@ agree at all endpoint receipts in O, X and Y at 5150 and 5153
 while giving $D=1/6$ and $7/9$ in O at 23. The [origin comparison](RATES.md#a-third-clock-can-still-disagree)
 shows what else an observer could measure.
 
+The [two detector comparisons](PROBE.md) need only nine launches
+in a smaller purchase. For each clock a different pair of intervals
+must give identical response distributions. The independent probe
+is a proposed experiment.
+
 ## Does a longer signed history suffice?
 
 In [three further pairs](TWINS.md) a change of grants leaves four
