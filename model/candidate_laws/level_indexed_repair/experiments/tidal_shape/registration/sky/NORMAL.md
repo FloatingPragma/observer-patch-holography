@@ -57,10 +57,10 @@ Put $w=\log N$ as a function of radar range. Then $dw/dL$ is $dN/dz$, and $d^2w/
 In a Maxwell description, write E and M for the **total** electric and magnetic readings in local orthonormal units with energy density $(|E|^2+|M|^2)/2$. Since $p_i=\rho-E_i^2-M_i^2$, the contribution to B is exactly $\kappa(E_z^2+M_z^2)$. This includes interference. The other contributions to B, including any balance error, must have nonnegative sum throughout. A count of arrivals alone gives no such guarantee. A ray travelling normally can have positive intensity and zero contribution to B. The [paired contacts at 10](../../../../openRSI/phase_marks/COHERENT.md) do not establish a normal component over a segment.
 
 Have supported receivers between radar ranges r and s report their signed normal electric readings to 19. Use a common orientation and static calibration. Suppose the absolute value of their integral $\int_r^s\sqrt{\kappa}\, E_z\,dL$ is at least J after bounding measurement, coverage and quadrature error, with $0\le r<s<L$. No specified field profile or lower bound at every point is needed. Since $w\ge0$, integrating $d^2w/dL^2\ge\kappa E_z^2$ and applying Cauchy’s inequality gives
-$
+$$
  \boxed{-d^2L/dt^2\big|_{\rm release}\ge J^2/(s-r),\qquad
  \log N(L)\ge(L-s)J^2/(s-r).}
-$
+$$
 This also bounds the log sine ratio under the same area sign condition. A zero signed integral leaves cancellation possible.
 
 **Check on the curved example.** At $k=1$ a static electric component $\sqrt\kappa E_z=1/(2a^2)$ has constant flux per planar coordinate area. Its contribution $1/(4a^4)$ stays below $1-\tan^2 z$, leaving positive residual B. The residual stress is allowed in this example. At $r=0,s=1/10,L=1/5$ one can use $J=1/20$. The lower bounds are $1/40$ and $1/400$ respectively. This exercise supplies the component to test the implication. The signed transfer books contain no such integral.

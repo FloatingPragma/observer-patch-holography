@@ -15,7 +15,9 @@ CHART = LAB["RIG"]["chart"]
 TARGET = HERE / "sealed.json.gz"
 
 
-def capture(width):
+def capture(width, launches=17, read_slots=None):
+    if read_slots is None:
+        read_slots = LAB["RIG"]["roster"]
     from continuation import reserve, advance_reserved
 
     rig = LAB["prepare"](width)
@@ -40,7 +42,7 @@ def capture(width):
 
     def name(u):
         if str(u) not in roster:
-            roster[str(u)] = LAB["RIG"]["roster"](mesh, u)
+            roster[str(u)] = read_slots(mesh, u)
         return str(u)
 
     def book(before, after):
@@ -103,7 +105,7 @@ def capture(width):
                 panelread[str(n)] = seal(start, bank, readers[n])
         bank = pulse
         shots = []
-        for _ in range(17):
+        for _ in range(launches):
             nxt = rig["fund"](bank, [visitor])
             shots.append(dict(books=book(bank, nxt), close=seal(bank, nxt, [visitor])))
             bank = nxt

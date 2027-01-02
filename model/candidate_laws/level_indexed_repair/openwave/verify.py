@@ -283,6 +283,8 @@ def run():
         "../openRSI/community/phase_cuts.py",
         "../openRSI/community/forecast.py",
         "../openRSI/community/buyer.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/clock_readout/returns.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/clock_readout/binding.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/check.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/phase/compare.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/source_normalization/closing/series/clocks.py",

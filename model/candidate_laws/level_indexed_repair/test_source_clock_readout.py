@@ -15,3 +15,11 @@ def test_source_and_clock_counts():
 
 def test_formation_reports():
     run_path(str(HERE / "reports.py"))["verify"]()
+
+
+def test_work_from_one_clock():
+    run_path(str(HERE / "returns.py"))["check"]()
+
+
+def test_spherical_binding_controls():
+    run_path(str(HERE / "binding.py"))["check"]()
