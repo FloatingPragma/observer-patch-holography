@@ -4,6 +4,8 @@
 
 **Can the clock comparison change at fixed cost (OW-03/27)?** [Observer 18](anchor_test/full_opening/exits/rhythm/second_flow/README.md) predicts the counts of 38 workers on repeating blocks. [Moving the same funding](anchor_test/full_opening/exits/rhythm/second_flow/FUEL.md) changes both clock readings between marked payments while preserving every directed total. A separate [loop test](anchor_test/full_opening/exits/lattice/repeat/README.md) shows how a choice of detector can give any of 64 exact frequency fits on six patterns and fail on every transfer.
 
+**Which payments predict both purchases (OW-03/27)?** [The order on an untouched copy](anchor_test/full_opening/exits/rhythm/second_choice/echoes/TRANSFER.md) predicts all 1,420 payer identities. A formula using four counts fails on changed preparations. [Local echoes](anchor_test/full_opening/exits/rhythm/second_choice/echoes/README.md) compare 3,414 intervals given common dates for grouped events and transferable durations.
+
 **How far does the work calibration transfer (OW-02/03/30)?** [One launch](anchor_test/full_opening/exits/rhythm/frequency/released/README.md) gives the predicted pulse rate on seven starts. Reordering one at fixed work halves the rate. On a separate preparation [the measured shift reverses](anchor_test/full_opening/exits/lattice/spatial_test/RETURN_PHASE.md) when the donor changes, but the square fails the positivity test for a Euclidean spectrum.
 
 **Does a qubit describe both observers (OW-03)?** With one extra unit at 4720, [5170's first payer](anchor_test/full_opening/exits/rhythm/second_choice/REMOTE.md) gives different rates on two pools where the qubit requires equality.
