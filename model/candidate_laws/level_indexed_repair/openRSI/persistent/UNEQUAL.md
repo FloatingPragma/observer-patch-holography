@@ -131,7 +131,7 @@ By case 4, $Q\varepsilon\to0$ is sufficient for $\Delta\to0$ under the condition
 
 **Without condition (i).** Take two qubits in the state $(|00\rangle+|11\rangle)/\sqrt2$. Event 1 measures $Z$ on the first qubit, event 2 measures $X$ on the second qubit, and the last test measures $Z$ on the second qubit. The record of event 1 is $Z$ on the first qubit, and the record of event 2 is $X$ on the first qubit. Both records have error zero on the families $\lbrace1\rbrace$ and $\lbrace2,T\rbrace$, which are exactly consistent, and both satisfy condition (ii). They do not commute with each other. For outcomes $a$, $b$, $k$ in $\lbrace0,1\rbrace$ the branch vector is $(-1)^{b(a+k)}|a\rangle|k\rangle/(2\sqrt2)$. For $a=k$ the two vectors with $b=0,1$ are equal. The coarse alternative $a=k$ consists of two such pairs, which are orthogonal to each other, and each pair contributes $1/2-1/4=1/4$ to $D$. Hence $\Delta\ge1/2$ at error zero.
 
-**Without condition (ii).** Let $\psi=d^{-1/2}\sum_b|b\rangle$, let the event and its record both be the measurement in the basis of the vectors $|b\rangle$, and let $T_1$ be the projection onto $\psi$. The record has error zero, and the set of all pairs $(b,1)$ has $D=1-1/d$. Examples of this kind with records in separate systems are due to [Titov, PCR-2818](https://github.com/OpenRSI-Foundation/physics-commons/issues/2818).
+**Without condition (ii).** Let $\psi=d^{-1/2}\sum_b|b\rangle$, let the event and its record both be the measurement in the basis of the vectors $|b\rangle$, and let $T_1$ be the projection onto $\psi$. The event is the only member of its family, and the last test forms a family of its own. The record has error zero on the family of the event, and the set of all pairs $(b,1)$ has $D=1-1/d$. Examples of this kind with records in separate systems are due to [Titov, PCR-2818](https://github.com/OpenRSI-Foundation/physics-commons/issues/2818).
 
 ## Two lemmas
 
@@ -243,8 +243,7 @@ For small errors there is a better bound. Let $X_j'=\sum_gR_g\Xi_gu_x$ with $g=(
 
 ```math
 \begin{aligned}
-\Vert X_j-X_j'\Vert^2&=\sum_{g',x}\Vert\Xi_gR_g(R_x\psi-u_x)\Vert^2\\
-&\le4G_{j-1}\sum_x\Vert R_x\psi-u_x\Vert^2\le4G_{j-1}\,\omega_j^2 .
+\Vert X_j-X_j'\Vert^2&=\sum_{g',x}\Vert\Xi_gR_g(R_x\psi-u_x)\Vert^2\\ &\le4G_{j-1}\sum_x\Vert R_x\psi-u_x\Vert^2\le4G_{j-1}\,\omega_j^2 .
 \end{aligned}
 ```
 
@@ -258,9 +257,7 @@ because $\sum_bP^j_b=1$. The operator $C_b-C_a$ is a sum over strings with coeff
 
 ```math
 \begin{aligned}
-\Vert X_j'\Vert^2&=\sum_{g',x,a}\Vert R_gR^j_a\Xi_gu_x\Vert^2\\
-&\le(d_j-1)G_j\sum_{g',x}\sum_{a\ne b}\Vert R_gR^j_aP^j_bu_x\Vert^2\\
-&\le(d_j-1)G_j\sum_{x,b}\Vert(1-R^j_b)P^j_bu_x\Vert^2\le(d_j-1)G_j\varepsilon_j .
+\Vert X_j'\Vert^2&=\sum_{g',x,a}\Vert R_gR^j_a\Xi_gu_x\Vert^2\\ &\le(d_j-1)G_j\sum_{g',x}\sum_{a\ne b}\Vert R_gR^j_aP^j_bu_x\Vert^2\\ &\le(d_j-1)G_j\sum_{x,b}\Vert(1-R^j_b)P^j_bu_x\Vert^2\le(d_j-1)G_j\varepsilon_j .
 \end{aligned}
 ```
 
@@ -332,8 +329,7 @@ In the second case fewer than $n_i$ vectors lie in no group in step $i$. Choose 
 
 ```math
 \begin{aligned}
-q&=\ell_j\max\lbrace1,\lfloor M_j/\ell_j\rfloor\rbrace,&\nu&=1,\\
-q&=\max\lbrace K,2H_j\rbrace,&\nu&=\tfrac12 .
+q&=\ell_j\max\lbrace1,\lfloor M_j/\ell_j\rfloor\rbrace,&\nu&=1,\\ q&=\max\lbrace K,2H_j\rbrace,&\nu&=\tfrac12 .
 \end{aligned}
 ```
 
@@ -391,8 +387,7 @@ The events $i>j$ satisfy $P^i_0\psi=\psi$, because $\chi$ is orthogonal to $\eta
 
 ```math
 \begin{gathered}
-z_{a,k}=\alpha\,\delta_{a,0}+\beta\,e^{-i\theta_k}\zeta_{a,k},\qquad|\zeta_{a,k}|=1,\\
-\alpha^2=\frac{1-p}{2\kappa},\qquad \beta^2=\frac12\cdot\frac p{Ls}\cdot\frac1L\cdot\frac1{qW}=\frac p{2Lqn}.
+z_{a,k}=\alpha\,\delta_{a,0}+\beta\,e^{-i\theta_k}\zeta_{a,k},\qquad|\zeta_{a,k}|=1,\\ \alpha^2=\frac{1-p}{2\kappa},\qquad \beta^2=\frac12\cdot\frac p{Ls}\cdot\frac1L\cdot\frac1{qW}=\frac p{2Lqn}.
 \end{gathered}
 ```
 

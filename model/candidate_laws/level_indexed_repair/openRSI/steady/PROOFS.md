@@ -38,7 +38,7 @@ So pairwise steadiness is decided by integer arithmetic. A steady word over two 
 Let $r\ge1$ and let $x=(x_X)$ be positive numbers, one for each letter. We say that $w$ is *feasible for* $r$ *with* $x$ if there are real numbers $t_1\le t_2\le\dots\le t_N$ such that
 
 ```math
-x_X\le t_j-t_i\le r\,x_X\qquad\text{for each letter $X$ and each interval $(i,j)$ of $X$.}
+x_X\le t_j-t_i\le r\,x_X\qquad\text{for each letter }X\text{ and each interval }(i,j)\text{ of }X\text{.}
 ```
 
 In this case $S(w)\le r$. To see this, replace $t_h$ by $t_h+\delta h$ and let $\delta\to0$.
@@ -153,8 +153,7 @@ For $j\ne i,i+1$ we say that $U_j$ *spans* the run $i$ if $\alpha_j < a_i$ and $
 
 ```math
 \begin{aligned}
-R_{i,i+1}&\le3R_{ij}R_{j,i+1}&&\text{if }m\ge3,\\
-R_{i,i+1}&\le k_i\le2R_{ij}&&\text{if }m\le2.
+R_{i,i+1}&\le3R_{ij}R_{j,i+1}&&\text{if }m\ge3,\\ R_{i,i+1}&\le k_i\le2R_{ij}&&\text{if }m\le2.
 \end{aligned}
 ```
 
