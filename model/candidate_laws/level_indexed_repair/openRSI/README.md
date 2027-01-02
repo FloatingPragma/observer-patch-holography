@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**How much memory do two repeated answers save?** [The final seven contacts at 10](phase_marks/LAST.md) cost at least 364 or 183 in units of πℏ at dimensions 183 or 184. Both bounds are attained. A 185-dimensional example costs less than 6. [A bound for uneven gaps](phase_marks/MANY.md) also limits [what 19 and 40 can enclose](phase_marks/ENCLOSED.md). Finite passive instruments only.
+
 **How can H take a payment when B hears nothing?** [Local counts of signed entries](commands/TICKS.md) release 108 waiting permissions at H on a mounted comparison. Advancing the next payment changes V’s record in 210 runs with no difference at U. The counts transfer across all 1,848 commands on four preparations.
 
 **Can C predict U with one clock comparison?** [The V mark at C](commands/MARKS.md) completes the prediction of all 1,776 later answers on 912 replays. In 24 comparisons the entire earlier sequence of marks and the signed entries at C agree. One new tick separates the outcomes.
