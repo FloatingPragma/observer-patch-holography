@@ -12,6 +12,8 @@
 
 **Must 40 know the relative durations at 10?** [A uniform lottery over eight flips](phase_marks/SAMPLING.md) suffices for a conditional energy test with uniform stops within each flip. A second lottery handles timing biases under interval-mean energy ceilings.
 
+**Can extra payments make a receipt come sooner?** [A late decision at 10](phase_marks/RELAY_DELAY.md) changes the order at 23 while preserving the entire recorded payment past of a return from 38. Two candidate clocks disagree on the sign of the change at 10.
+
 **Can 40 check the funding at 10?** [Five separate grants at 23](phase_marks/DISTANCE.md) suffice. The count at 40 and its next five increases identify the deficit and predict the two neighbours’ balance reading given the marked stop.
 
 **Can 3 and 23 measure the proposed source?** [The balance at 10](phase_marks/BALANCE_METER.md) follows from the two relay records on a stopped copy plus a one-unit probe. Delaying grants can change all sixteen endpoint answers while preserving every payment.
