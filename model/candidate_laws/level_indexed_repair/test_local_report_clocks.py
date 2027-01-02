@@ -55,6 +55,7 @@ CLOCKS = HERE / "openwave/anchor_test/full_opening/exits/rhythm/clocks"
         HERE / "openRSI/community/three_rates/any_indices.py",
         HERE / "openRSI/community/three_rates/deletion.py",
         HERE / "openRSI/community/three_rates/flag_laws.py",
+        HERE / "openRSI/community/three_rates/switches.py",
         HERE / "openRSI/community/feedback/three_menus.py",
         HERE / "openRSI/community/feedback/second_test.py",
         HERE / "openRSI/community/feedback/cylinders.py",
