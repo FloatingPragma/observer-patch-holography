@@ -38,3 +38,11 @@ def test_joint_grants(monkeypatch):
 def test_central_work():
     for f in ("imbalance.py", "central.py"):
         run_path(str(LAW / "openRSI/thermal" / f))["check"]()
+
+
+def test_sender_hold():
+    run_path(str(LAW / "openRSI/phase_marks/reset_clock.py"))["check"]()
+
+
+def test_oblique_echoes():
+    run_path(str(SHAPE / "radar.py"))["check"]()
