@@ -136,5 +136,6 @@ def test_local_gravity_comparisons():
         "dual_volume.py",
         "amplitude.py",
         "cycles.py",
+        "two_cuts.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()

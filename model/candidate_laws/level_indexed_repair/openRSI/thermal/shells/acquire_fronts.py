@@ -15,7 +15,7 @@ KEYS = [(pr, 0, 0, c, 113, 118) for pr in (False, True) for c in (0, 1)]
 
 
 def capture(panel_name="fronts"):
-    command = 0 if panel_name in ("reserve", "phase", "cycles") else 1
+    command = 0 if panel_name in ("reserve", "phase", "cycles", "two_cuts") else 1
     keys = [k for k in KEYS if panel_name == "fronts" or k[3] == command]
     for name, digest in PLAN["sha256"].items():
         assert sha256((LAW / name).read_bytes()).hexdigest() == digest, name
@@ -112,6 +112,34 @@ def capture(panel_name="fronts"):
             ]
         elif panel_name == "cycles":
             records = [exchange(3, x, 10, 1040 - x, 104) for x in (2, 3, 4, 317, 723)]
+        elif panel_name == "two_cuts":
+            records = []
+            slot = 5 if key[0] else 3
+            for x in range(1041):
+                if x % 260 == 0:
+                    print(key[0], reverse, x, flush=True)
+                trial = exchange(3, x, 10, 1040 - x, 5)
+                cuts = []
+                for words, raw in trial[2:]:
+                    a, b = (bytes.fromhex(words[j]).count(slot) for j in (1, 4))
+                    donor = bytes.fromhex(words[6])
+                    debit = sum(donor.count(k) for k in range(3))
+                    digest = sha256(
+                        json.dumps([words, raw], separators=(",", ":")).encode()
+                    ).hexdigest()
+                    cuts.append(
+                        [
+                            a,
+                            b,
+                            debit,
+                            len(donor) - debit,
+                            len(raw[0]),
+                            len(raw[1]),
+                            digest,
+                        ]
+                    )
+                keep = x in (0, 1, 2, 3, 5, 6, 10, 11, 58, 59, 317, 723)
+                records.append([x, cuts, trial if keep else None])
         elif panel_name in ("both", "two"):
             n = 3120 if panel_name == "both" else 1820
             records = [exchange(a, n, b, n, 1) for a in (3, 21) for b in (10, 38)]
@@ -152,6 +180,7 @@ if __name__ == "__main__":
         "--reserve",
         "--phase",
         "--cycles",
+        "--two_cuts",
     ):
         name = args.pop(0)[2:]
     if not __debug__ or args not in ([], ["--record"]):

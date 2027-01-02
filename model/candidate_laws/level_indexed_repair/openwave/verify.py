@@ -566,6 +566,7 @@ def run():
         "../openRSI/thermal/shells/dual_volume.py",
         "../openRSI/thermal/shells/amplitude.py",
         "../openRSI/thermal/shells/cycles.py",
+        "../openRSI/thermal/shells/two_cuts.py",
         "../openRSI/thermal/shells/cost.py",
         "../openRSI/thermal/shells/route.py",
         "../openRSI/thermal/shells/overlap.py",
