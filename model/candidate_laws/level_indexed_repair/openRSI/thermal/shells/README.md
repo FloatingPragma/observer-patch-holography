@@ -4,6 +4,10 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[An eighth purchase](TRANSFER_EIGHT.md) breaks two fitted clocks at 40's receipts 142 and 151. [Refitting the sixteen prices](REFIT_EIGHT.md) gives incompatible bounds on the period. [One extra case](ONE_MORE_PRICE.md) restores the eight fits and changes the prediction for receipt 7. [Four clearances](OPPOSITE_CUTS.md) on another grant reverse the order of two durations with equal marginal counts.
+
+[Six sector readings](FREE_SECTOR.md) test a three-level clock against a sharp price threshold. [Two local fringes](RECIPROCAL.md) require no shared transition or station gain. At 23 a [half-frequency pilot](HALF_GAP.md) would distinguish an exact midpoint from a class of two-energy explanations on command one. [Ten events](DOUBLE_WINDOW.md) show when 40 could have received a payment before 23 finished paying.
+
 [Receipt 7](CONTRAST_SWITCH.md) between 6 and 8 on 40 predicts a launch comparison and, for two proposed clocks, **zero versus full interference** using the same gate events. [Two stopped copies](FOUR_LEVELS.md) per setting require less energy width if restarted. [A full word](DARK_HOLDS.md) needs many more levels. The proper durations and passive clock remain to be measured.
 
 [Nine complete blocks](PRICE_RANK.md) force a relative error above 0.25% for nonnegative prices by phase and mark advance under a square-root target. [Two delivery paths](TWO_LINKS.md) impose a minimum variation of delay. [Changing the command](PAYOUT_LAG.md) gives a separate test of reciprocal delays at payout completion.
