@@ -14,7 +14,7 @@ For example with 18 states, the exact values at uses 19, 20, 24 and 36 are $c_{1
 
 [Qian](https://github.com/OpenRSI-Foundation/physics-commons/issues/7752) obtained the dimension bound $c_d$ at all $N>d$. [Zhang and Cui](https://github.com/OpenRSI-Foundation/physics-commons/issues/9178) compared arbitrary words through deterministic complexity four. Here the exact benchmark for $d<N\le2d$ is attained by the enhanced multicyclic family in [arXiv:2104.02467, Appendix B](https://arxiv.org/abs/2104.02467). This proves optimality on that band. The comparison for all words of deterministic complexity N remains open in general. Beyond the band we give a strict ceiling, leaving the exact value open in general.
 
-**Comparing records.** The [weighted theorem](WEIGHTED.md) gives the [single-tick comparison](WAITS.md) on this band for every binary word with at most two changes of bit. The [three-run table](ATTAIN.md) decides exactly when equality holds. For longer words the [suffix tests](CUTS.md) and [second cut](HIGH.md) apply directly to full records.
+**Comparing records.** The [four-run proof](FOUR.md) including [one missing state](FOUR_SINGLE.md) gives the single-tick comparison on this band for every binary word with at most three changes of bit. The [three-run table](ATTAIN.md) decides exactly when equality holds. For longer words the [suffix tests](CUTS.md), [second cut](HIGH.md) and [half-probability lemma](HALF.md) decide 616 comparisons on full records at 19.
 
 [Exact replay](check.py) · [Several-jump polynomial](several.py) · [The small jump sum](CYCLES.md) · [First 100 answers at 19](RECORDS.md)
 

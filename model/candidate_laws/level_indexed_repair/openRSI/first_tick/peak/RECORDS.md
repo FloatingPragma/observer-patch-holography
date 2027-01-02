@@ -8,7 +8,7 @@ $$
 
 Here $P_d$ is the largest probability of the specified record over fixed output and transition rules and initial distributions on d states. D is the number of states needed for certainty. The right side uses the complexity of the **whole** record. For the [shorter segment](../BOOK.md) it would be 19. Here it ranges from 48 to 81.
 
-**Counting all memory sizes below D.** The first test below gives 295 strict comparisons. The [first cut](CUTS.md) adds 151 strict and 156 allowing equality. The [second cut](HIGH.md) adds 14 strict. Together this gives 460 strict, 156 with equality undecided and 293 open among 909 word and memory pairs.
+**Counting all memory sizes below D.** The first test below gives 295 strict comparisons. The [first cut](CUTS.md) adds 151 strict and 156 allowing equality. The [second cut](HIGH.md) adds 14 strict. The [half-probability argument](HALF.md) settles equality in all 156 cases, giving **610 strict, six ties and 293 open** among 909 word and memory pairs. All ties established so far use one fair choice at a revisited state.
 
 The [replay](records.py) uses the [same books and turn counter](../../two_states/clock.py) for level-indexed repair v0.1, bounded Level 202, seed 1486. This is a retrospective comparison on the local receipt index of observer 19. Each predictor may know the setting at initialization. Each later request is identical, with no outside information. The actual receiver continues to receive traffic from 8. The comparison concerns that record queried from a separate autonomous predictor. The settings supply no sampling probabilities, physical time unit or independent oscillator.
 

@@ -42,6 +42,8 @@ def run():
         "../openRSI/first_tick/peak/records.py",
         "../openRSI/first_tick/peak/weighted.py",
         "../openRSI/first_tick/peak/attain.py",
+        "../openRSI/first_tick/peak/four.py",
+        "../openRSI/first_tick/peak/half.py",
         "../openRSI/first_tick/peak/cuts.py",
         "../openRSI/first_tick/peak/high.py",
         "../openRSI/first_tick/device.py",
