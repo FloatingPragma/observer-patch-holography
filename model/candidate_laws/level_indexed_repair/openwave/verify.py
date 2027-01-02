@@ -340,6 +340,7 @@ def run():
         "../openRSI/phase_marks/doors.py",
         "../openRSI/phase_marks/echo.py",
         "../openRSI/phase_marks/history.py",
+        "../openRSI/phase_marks/payday.py",
         "../openRSI/phase_marks/five.py",
         "../openRSI/phase_marks/flights.py",
         "../openRSI/phase_marks/order.py",

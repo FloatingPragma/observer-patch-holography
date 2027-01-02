@@ -377,6 +377,7 @@ def main():
     run("phase_marks/doors.py")
     run("phase_marks/echo.py")
     run("phase_marks/history.py")
+    run("phase_marks/payday.py")
     run("phase_marks/five.py")
     run("phase_marks/flights.py")
     run("phase_marks/order.py")

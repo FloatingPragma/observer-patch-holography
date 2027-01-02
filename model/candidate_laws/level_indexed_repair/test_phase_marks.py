@@ -116,3 +116,7 @@ def test_predict_the_return_at_p():
 
 def test_history_retained_by_the_clock():
     run_path(str(HERE / "history.py"))["check"]()
+
+
+def test_price_the_echo_on_two_books():
+    run_path(str(HERE / "payday.py"))["check"]()
