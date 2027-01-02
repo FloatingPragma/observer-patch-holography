@@ -82,7 +82,20 @@ $$
  \boxed{\frac{T-r}{s-r}\ge\frac1{196bP}>\frac{270}{49}.}
 $$
 
-Both the unit and origin of 8's clock cancel. This needs no measured conversion to 19's clock. It still needs the period hypothesis at 19, free motion throughout at 8 and the direction and window checks of the sky fit. With uncertain readings retain every admissible sky solution and interval. An upper bound at or below $270/49$ for all of them would exclude the joint account. The archive supplies neither proper dates nor bearings. The replay changes the unit and origin on synthetic readings, retaining both an allowed ratio and a deliberately incompatible one.
+**Keeping the earlier growth gives a stronger test.** The causal order gives $u_3\le u(r)\le u_4<u_{198}\le u(s)\le u_{199}$ even with arbitrary waits. Thus $194P\,Y(s)\le s-r\le196P\,Y(r)$. Keep the starting value $q_{152}=q(\tau_{152})$ when integrating $2q$ over the last 46 periods. We get
+$$
+ 92q_{152}+2116x\le2,\qquad
+ -\log Y(s)\le q_{152}+47x\le 1/46+24x .
+$$
+Since $Y(s)=b(T-s)$, $Y(r)\le1$ and $x<1/1080$, it follows that
+$$
+ \boxed{\frac{T-r}{s-r}=1+\frac{Y(s)}{b(s-r)}
+ > 1+\frac{1080}{196}\left(1-\frac1{46}-\frac{24}{1080}\right)
+ =\frac{7064}{1127}>\frac{25}{4}.}
+$$
+Here $e^{-a}\ge1-a$ was used for the lower bound. This simple threshold need not be optimal. For example an inferred $T-r$ of 1200 ticks at $s-r=195$ passes the first comparison but fails this one. These are supplied scale checks.
+
+Both the unit and origin of 8's clock cancel. This needs no measured conversion to 19's clock. It still needs the period hypothesis at 19, free motion throughout at 8 and the direction and window checks of the sky fit. With uncertain readings retain every admissible sky solution and interval. An upper bound at or below $25/4$ for all of them would exclude the joint account. The archive supplies neither proper dates nor bearings. The replay changes the unit and origin on synthetic readings, retaining all three decisions on the weaker and stronger comparisons.
 
 ## What is sharp and how to test motion
 
