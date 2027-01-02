@@ -63,6 +63,8 @@ Generally use starting date e, lower step $10-2e$, upper step $40+4e$, and marks
 
 ## Can the readings decide motion?
 
+The [free relay comparison](VELOCITY.md) gives a separate test from the deadlines at 19 alone. With an independent lower bound on exposure it can exclude every free launch speed and direction. It requires no choice of clock at 8.
+
 At $e=1$ even the corrected dates leave a choice. Use units of a 19 period. Take the three observers initially at rest on a transverse line, with each link of length $1/200$. A flat account leaves $1/60$ between each bounding pair of dates. There is room for ordered launches within $1/240$ after the previous receipt and for nonnegative waits. The first issues at 19 can start earlier.
 
 A second account uses $F(u)=1+10^{-7}\max(0,u)$ with 19 and 21 supported. At 8 choose either supported motion or free motion from early rest. Identify the corrected dates as proper readings in each proposal. For a nonnegative reading t, supported null coordinates are both $(\exp(bt)-1)/b$ with $b=10^{-7}$. For free 8 they are $t/(1-bt)$ and t. All relevant dates are below 103. Each coordinate differs from its flat value by at most $103^2/(10^7-103)$. Even subtracting twice this error and the launch allowance from $1/60$ leaves more than $1/200$ in each coordinate. Hence causal deliveries still fit. The pulse and distances are supplied controls.

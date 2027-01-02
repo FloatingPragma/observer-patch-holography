@@ -241,3 +241,8 @@ def test_three_receipt_clocks():
 def test_changed_grant_clock():
     base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
     run_path(str(base / "grant.py"))["check"]()
+
+
+def test_unknown_launch_speed():
+    base = Path(__file__).parent / "experiments/tidal_shape/registration/sky"
+    run_path(str(base / "velocity.py"))["check"]()
