@@ -147,3 +147,22 @@ def test_three_echo_prices_and_recoil():
     base = work / "turnaround/interval_clocks/carried_source/exterior_balance"
     for path in ("recoil/nested/read.py", "three_readers/range/read.py"):
         run_path(str(base / path))["check"]()
+
+
+def test_passive_recoil_excursions():
+    work = next(p for p in RACE.parents if p.name == "work_chart")
+    base = work / "turnaround/interval_clocks/carried_source/exterior_balance"
+    run_path(str(base / "recoil/after16/read.py"))["check"]()
+
+
+def test_wider_arrival_comparison():
+    base = Path(__file__).parent / (
+        "experiments/collective_current/phase_transport/half_rate/independent_time"
+    )
+    run_path(str(base / "paired_arrival/read.py"))["check"]()
+
+
+def test_source_receipt_at_248():
+    work = next(p for p in RACE.parents if p.name == "work_chart")
+    base = work / "turnaround/interval_clocks/carried_source/exterior_balance"
+    run_path(str(base / "three_readers/origin/read.py"))["check"]()
