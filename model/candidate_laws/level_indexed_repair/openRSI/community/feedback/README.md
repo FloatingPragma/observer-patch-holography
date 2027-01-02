@@ -2,6 +2,8 @@
 
 **2a · Partial result for [Physics Commons PC-4369](https://openrsi.foundation/openrsi-physics/commons/p/PC-004369/) · [Record probabilities](blocks_selection.py) · [Influence graphs](blocks.py)**
 
+[A necessary and sufficient table test at half success](PRIOR.md) · [Which sign queries can help?](PENDING.md)
+
 [Mutual influence at arbitrary copy number](INSERTION.md) · [Failure records and a five-copy example](CYLINDERS.md)
 
 Suppose that Bob can use an earlier answer to change a later question. How many copies of the experiment must influence each other before Alice and Bob can record a Bell violation?
