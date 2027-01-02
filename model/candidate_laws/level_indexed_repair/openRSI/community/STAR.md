@@ -258,7 +258,7 @@ We have $G_{s}^{2}+F_{s}^{2}=I$. Moreover $G_{s}-F_{s}=(\cos\theta_{s}-\sin\thet
 
 Let $z=(\prod_{i}z_{i})^{1/n}$, which also lies in $[0,1/2]$. Hölder's inequality gives $(\prod_{i}(1-z_{i}))^{1/n}+z\le1$. So the expression is at most $g(z)=(1-z)^{n/2}+(2^{n/2}-1)z^{n/2}$. For $n\ge2$ the function $g$ is convex on $[0,1/2]$, and $g(0)=g(1/2)=1$. ∎
 
-**Theorem 4.** Let $P$ be the correlation of a quantum star network with $n\ge2$ sources. Let the relay succeed at a rate $0 < \eta\le2^{-n/2}$ and fail without information. Then the full correlations of $P_{\eta}$ are $n$-local if and only if they are local, that is, if and only if $P$ satisfies (b). If $P$ is unbiased, the same holds for the complete table $P_{\eta}$. For every $n\ne3$ the constant $2^{-n/2}$ is optimal. For every $\eta$ with $2^{-n/2} < \eta\le1$ there is a quantum star network with an unbiased local correlation $P$ for which $P_{\eta}$ is not $n$-local.
+**Theorem 4.** Let $P$ be the correlation of a quantum star network with $n\ge2$ sources. Let the relay succeed at a rate $0 < \eta\le2^{-n/2}$ and fail without information. Then the full correlations of $P_{\eta}$ are $n$-local if and only if they are local, that is, if and only if $P$ satisfies (b). If $P$ is unbiased, the same holds for the complete table $P_{\eta}$. For $n\ne3$ the constant $2^{-n/2}$ is optimal: for every $n\ne3$ and every $\eta$ with $2^{-n/2} < \eta\le1$ there is a quantum star network with $n$ sources and with an unbiased local correlation $P$ for which $P_{\eta}$ is not $n$-local.
 
 **Proof of the first part.** Let $A_{x}$ for laboratory $i$ be the difference of its two measurement operators at setting $x$. Let $\sigma_{i,s}$, $u_{i}(s)$ and $v_{i}(s)$ be the quantities of Lemma 1 for $\rho_{i}$. Then
 
