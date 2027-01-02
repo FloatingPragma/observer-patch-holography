@@ -193,3 +193,9 @@ def test_registration_error_floor():
 def test_receipt_crossings():
     base = Path(__file__).parent / "experiments/tidal_shape/registration"
     run_path(str(base / "crossings.py"))["check"]()
+
+
+def test_paired_local_entropy():
+    base = Path(__file__).parent / "experiments/cut_variance/nested_sources/annular_balance/regional_algebra/stock/reference/sector/free_arrival/overlap/environment"
+    run_path(str(base / "pair/pair.py"))["check"]()
+    run_path(str(base / "delivered/read.py"))["check"]()
