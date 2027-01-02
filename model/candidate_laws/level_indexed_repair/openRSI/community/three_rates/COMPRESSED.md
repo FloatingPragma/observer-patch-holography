@@ -11,6 +11,8 @@ The [analytic bound](THREE_LOWER.md) gave $0.44063405$ at two indices. The [seco
 
 The proof replaces all the different index choices by **one sign demand per successful copy** after fixing auxiliary random signs. A finite transport then simulates each reduced list of demands. We certify every required transport by nonnegative integers, using the same distribution of Alice tables across all Bob settings.
 
+A [second split by policy order](CORNERS.md) raises the two-index result to 0.4760369624. See [all index counts](ANY_INDICES.md) for further improvements.
+
 ## The record to reproduce
 
 On each copy Alice asks $(i,b)$, $i\in[k]$, $b\in\{0,1\}$. Bob enters a sign word $y$ and receives a flag with success probability $p$. He then chooses $j$ and gets a fair sign $z$ on success, a dummy on failure. Given his record, Alice's sign is $z y_j^b$ on a successful match $i=j$ and fair otherwise.
