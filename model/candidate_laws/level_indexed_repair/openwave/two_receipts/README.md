@@ -6,6 +6,8 @@ Using the last **two** payers together with the last two signed contacts, observ
 
 [Settings](settings.json) · [Calibration](calibration.json.gz) · [Single tests](singles.json.gz) · [Reader](read.py) · [Native renewal](capture.py) · [Single-flight experiment](../free_persistence/README.md)
 
+**Follow-up.** [When must worker 9 keep its last unit?](SILENCE.md) The same forecasts follow after erasing all visit lengths and both starting lanes from the calibration evidence.
+
 ## What was kept separate
 
 Use placement 1, stock four at the opening, all 38 working registers and the same collectors as the [earlier experiment](../free_persistence/README.md). Take each opening to clearance. Count receipts on the individual worker's clock. Reconstruct holdings by adding grants and receipts to the opening balance and subtracting issues. Each worker now has one unit and the full label mask. Read the next door from the last debit.
