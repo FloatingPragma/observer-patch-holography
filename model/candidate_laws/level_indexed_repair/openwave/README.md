@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Can a rhythm predict a price and a signal arrival (OW-03/30)?** [Observer 32](anchor_test/full_opening/exits/rhythm/README.md) reports 60° per grant saved in all 72 priced releases at 1744. The [first detectable changes](anchor_test/full_opening/exits/rhythm/ARRIVAL.md) match all 72 further comparisons. The period also occurs on the blank and the joint table fails at 519. [A collective detector](anchor_test/full_opening/exits/lattice/loops/README.md) gives a correct pair forecast but fails reflection positivity.
+
 **Can a blind operator select a second measurement (OW-03/30)?** [A delivered clock mark](anchor_test/full_opening/exits/switch/RELAY.md) lets observer 9 read an individual choice or the relative timing of two choices. All 42 signed entries at 9 stay the same. [The timing bounds](anchor_test/full_opening/exits/free_clock/BOUNDS.md) limit which calibrations could carry the next free flight. No rest frequency or massive dispersion has been inferred.
 
 **Can two stationary changes buy three receipts elsewhere (OW-02)?** [Worker 16](anchor_test/full_opening/exits/README.md) gives an exact 2,1,1,0 price table on one of 19 eligible pairs in the primary test and 33 of 665 in the wider survey. [Free interruptions](anchor_test/full_opening/exits/SURVEY.md) preserve the local response away from the two sites. The pilot failed a competing bid.
