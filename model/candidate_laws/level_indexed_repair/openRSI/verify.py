@@ -406,6 +406,8 @@ def main():
     run("thermal/shells/double.py")
     run("thermal/shells/optics.py")
     run("thermal/shells/cuts.py")
+    run("thermal/shells/pilots.py")
+    run("thermal/shells/roles.py")
     run("thermal/pulses/admissions.py")
     run("thermal/pacing.py")
     run("thermal/past_93.py")

@@ -23,3 +23,11 @@ def test_two_releases():
 
 def test_unmarked_exposures():
     run_path(str(THERMAL / "shells/cuts.py"))["check"]()
+
+
+def test_direct_pulses_and_acknowledgements():
+    run_path(str(THERMAL / "shells/pilots.py"))["check"]()
+
+
+def test_flight_time_at_extreme_purchases():
+    run_path(str(THERMAL / "shells/roles.py"))["check"]()

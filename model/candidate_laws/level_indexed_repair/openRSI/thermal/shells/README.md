@@ -4,6 +4,8 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate contrast. The [31 round trips](ACKNOWLEDGEMENTS.md) give a test even with waits. At 0 and 1040 [two different clocks](ROLES.md) fit the carried marks through all three laps.
+
 [One payer bit at 8 or 23](CUTS.md) suffices to recognize the blocks on an unmarked record, with a prediction for at least 17 more payments at the adjacent end. The same reading rejects a change of schedule.
 
 [Two releases and two light signals](OPTICS.md) give a rejection test without choosing the inner station. [Complementary exposures](DOUBLE.md) put the third clock on one observer and give predictions from one balanced calibration.

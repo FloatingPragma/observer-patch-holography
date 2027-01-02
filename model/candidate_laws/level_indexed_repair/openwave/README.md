@@ -2,6 +2,8 @@
 
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
+**Can 40 test the proposed rate contrast on its own clock (OW-26 and OW-27)?** With transferable local readings at 312 and 728, the first 31 [round trips](../openRSI/thermal/shells/ACKNOWLEDGEMENTS.md) must vary by a factor over 38.58. [Eight receipts each](../openRSI/thermal/shells/PILOTS.md) already exclude fixed direct flights. At 0 and 1040 [causal schedules with waits](../openRSI/thermal/shells/ROLES.md) retain two distinct calibrations.
+
 **Who supplies the clock boundaries (OW-26 and OW-27)?** On 1486 [two independent readers](../openRSI/thermal/shells/CUTS.md) recover the purchases while at least 17 payments to the adjacent station still lie ahead. The two end stations can then locate the cuts for the release test. Which durations agree with independent pulse spacings remains open.
 
 **Can both observers deliver light launched almost tangentially (OW-26 and OW-27)?** Under square-root durations and one static vacuum band the [two exposures at 19 and 40](../openRSI/thermal/shells/OPTICS.md) exclude two successes at sine 0.997 even with 1% duration errors. A [calibration at one mix](../openRSI/thermal/shells/DOUBLE.md) predicts ratios of release readings. On a separate preparation either receiver [recovers both donor amounts exactly](../openRSI/thermal/pulses/PROBES.md) with a known follow-up. Physical energy, pulse and trajectory calibrations are open.
