@@ -384,6 +384,7 @@ def main():
     run("phase_marks/sampling.py")
     run("phase_marks/last_unit.py")
     run("phase_marks/complement.py")
+    run("phase_marks/six_gaps.py")
     run("phase_marks/tick_stop.py")
     run("phase_marks/loss.py")
     run("phase_marks/enclosed.py")

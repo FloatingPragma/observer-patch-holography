@@ -2,6 +2,8 @@
 
 **Can a different opening predict the same flight (OW-04)?** [Fifty-five releases with 18 or 19 deposits](two_receipts/README.md) determine all 38 single tracks at both priorities on opening 5007 for a bounded local memory. Tests at worker 19 distinguish rules that also remember a third payer.
 
+**How many positions can one receiver distinguish (OW-03)?** On [whole opening 5007](anchor_test/full_opening/release/early/README.md), W hears two alternating payers. Its response to a single probe has least period six in receipt counts. Five grouping bits with six possible delays distinguish 36 positions even at fixed remaining receipt count. A later question rules out an exact return and strengthens the [clock cost](../openRSI/phase_marks/SIX_GAPS.md).
+
 **Who pays alongside W after a single release (OW-03)?** On opening 5007, [the intake containing observer 2's sixth receipt](anchor_test/full_opening/release/CONTROL.md) identifies the other payers at 22 and 28 on three bids with identical journals at W. The rule fails on a fourth bid. The intake containing observer 13's eleventh receipt distinguishes all three outcomes on the twelve bids sharing W's complete word.
 
 **Does the 39-issue signal survive release (OW-03)?** [23 predicts a later gap at 8](../openRSI/thermal/BURSTS.md) on a choice of single or repeated funding. On preparation 0 [the eight contact books](../openRSI/thermal/ANYTIME.md) for the repeated drive force at least 15 interventions in the first cleared turn. They still leave ten grant-dependent bits free.

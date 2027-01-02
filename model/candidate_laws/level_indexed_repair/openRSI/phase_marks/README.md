@@ -2,6 +2,7 @@
 
 **2 January 2027 · Bounded Level 202, seed 1486.** Two experiments use the same [repair law](../../SPEC.md) and opening with different choices of purchases. Keep the two sets of trials separate.
 
+* **Separate test on whole Level 0 opening 5007, 2a and 2b.** [Six clock intervals](SIX_GAPS.md) between readings of W cost at least 5πℏ in mean excitation times duration for the closed autonomous interpretation. The [late intake](../../openwave/anchor_test/full_opening/release/early/README.md) rules out exact return at the sixth interval.
 * **2a and 2b.** [One delayed unit at 10](LAST_UNIT.md) leaves all seven books outside 3 identical while changing which source events reach 19. The original 102 and 103 releases test [the cost of opposite inputs](COMPLEMENT.md). One unoccupied level lets a common drive reproduce any final unitary at arbitrarily small mean cost. A [random tick](TICK_STOP.md) or a [calibrated loss flag](LOSS.md) could test the cost independently.
 * **2a and 2b.** [Random stops within eight flips](SAMPLING.md) retain an energy test with arbitrarily fast control. It requires a matched unread parity measurement and a calibrated sampling rule. Run `python3 -IBS sampling.py`.
 * **2a and 2b.** [Five grants at 23](DISTANCE.md) let 40 read the total admitted at 10. The record kept before the probes changes which tests work. Run `python3 -IBS leaf_distance.py` here.
