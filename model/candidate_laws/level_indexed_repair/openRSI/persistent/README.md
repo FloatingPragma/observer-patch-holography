@@ -8,6 +8,8 @@ $$
 $$
 The constants are independent of the list of alphabet sizes. Thus a uniform guarantee of vanishing discrepancy is equivalent to $N\epsilon\to0$. This is a result for the specified chronological refinement. It does not settle the unrestricted problem for records that later interventions can disturb, or judge all alternative notions of a common refinement.
 
+[Which of the earlier records must be the most accurate?](UNEQUAL.md) gives each record its own error and weight and covers a last test with few outcomes.
+
 [Denis Titov, PCR-5060](https://github.com/OpenRSI-Foundation/physics-commons/issues/5060) established the binary version with a binary terminal test in the lower example. We use his [first-error strategy and conditional padding](https://github.com/DTitovAI/physics-commons-research/blob/f94c58e162b78e5370866eb8f3c48b0e0281fb2f/pc-14213-persistent-records/proof.md). The change in the upper proof is to estimate the error **before replacing the current event**, so that even a very large current alphabet costs no extra factor. The lower construction uses a Fourier measurement with a growing terminal alphabet. We do not establish the nonbinary lower bound with only two terminal outcomes.
 
 ## What is compared?
