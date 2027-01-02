@@ -1,6 +1,6 @@
 # OW-04 · Registration review, 2 January 2027
 
-**G0 passed. Award and package release on HOLD.** The master checklist below applies to a future result request. A checked item records a pass for the historical comparison at the scope in the table. No mark is requested. [Scope](DESIGN.md) · [Evidence and prior mark](PIN.md) · [Reviewer](REVIEW.md) · [Viewer and detector](CONTROLS.md) · [Source digests](PREREG.json) · [Release manifest](MANIFEST.sha256)
+**HOLD for registration, release and award.** [Earlier G0 review](https://github.com/FloatingPragma/observer-patch-holography/blob/a041f65db02afca7be51b2c7f982ee832e21617f/openwave/4/level_indexed_repair/REVIEW.md) covers the previous draft. [G0 passed on the revised terms](REVIEW.md). The master checklist below applies to a future result request. A checked item records a pass for the historical comparison at the scope in the table. No mark is requested. [Scope](DESIGN.md) · [Evidence and prior mark](PIN.md) · [Reviewer](REVIEW.md) · [Viewer and detector](CONTROLS.md) · [Source digests](PREREG.json) · [Release manifest](MANIFEST.sha256)
 
 ### Identify the submission
 
@@ -273,11 +273,11 @@ For a theorem-backed claim, trace each published clause to the conclusion it req
 | E6 / 04 / free persistence | PASS | check.py directly runs the pinned author reader with the archived inputs. | Codex, 2027-01-02 ICT |
 | F1 / 04 / free persistence | OPEN | REVIEW.json covers the registration text. There is no result filing. | Codex, 2027-01-02 ICT |
 | F2 / 04 / free persistence | OPEN | REVIEW.json binds the proposed registration diff and body. No award diff reviewed. | Codex, 2027-01-02 ICT |
-| F3 / 04 / free persistence | OPEN | G0 review only, no signed full award verdict. | Codex, 2027-01-02 ICT |
+| F3 / 04 / free persistence | OPEN | Revised G0 passed for reproduction only. Award audit pending. | Codex, 2027-01-02 ICT |
 | F4 / 04 / free persistence | OPEN | No owner release or upstream filing. | Codex, 2027-01-02 ICT |
 
 ### Decision and release
 
-The project review of the design is recorded in [REVIEW.json](REVIEW.json). The owner is the filer. The G6 audit of an award request and the Atlas explanation are outstanding. No upstream PR or decision. The registration diff, independent design review and actual RER results are distinct artifacts.
+[Review history](REVIEW.json) separates the earlier decision from the current reviewed hashes. The owner is the filer. The G6 audit of an award request and the Atlas explanation are outstanding. No upstream PR or decision. The registration diff, independent design review and actual RER results are distinct artifacts.
 
-The available checks gave 31 passes in model/evaluation/test_scorecard.py, reader style OK and 131 custody files intact. The candidate's openwave directory collected zero pytest tests. Its checks are runnable scripts. The evaluation generator, assessment files, private-link and docs-policy tools named in E5 are absent on this source revision. E5 remains open. Both Lean and the candidate readers have direct commands in the linked evidence.
+At the previous review the available checks gave 31 passes in model/evaluation/test_scorecard.py, reader style OK and 131 custody files intact. The candidate's openwave directory collected zero pytest tests. Its checks are runnable scripts. The evaluation generator, assessment files, private-link and docs-policy tools named in E5 are absent on this source revision. E5 remains open. Both Lean and the candidate readers have direct commands in the linked evidence.

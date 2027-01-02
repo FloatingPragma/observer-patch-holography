@@ -1,4 +1,8 @@
-"""Verify the local packet and replay the published pilot in a clean directory."""
+"""Verify the local packet and replay the published pilot in a clean directory.
+
+PREREG.json lists the files hashed for the bounded replay. A fresh native
+acquisition requires the full law subtree at the pinned RER commit.
+"""
 
 from hashlib import sha256
 import json
@@ -7,6 +11,7 @@ import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from time import monotonic
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
@@ -23,6 +28,10 @@ def verify():
         assert digest(HERE / filename) == expected, filename
     review = json.loads((HERE / "REVIEW.json").read_text())
     assert terms["source_commit"] == review["source_commit"]
+    assert review["openwave"] == terms["upstream_commit"]
+    assert review["row"] == "HOLD" and not review["filed"]
+    # The earlier pass is historical. It never certifies the revised hashes.
+    assert review["previous_review"]["sha256"] != review["sha256"]
     for name, expected in review["sha256"].items():
         if name == "PR.md after Proposed registration text":
             body = (
@@ -51,14 +60,24 @@ def verify():
             target.parent.mkdir(exist_ok=True, parents=True)
             shutil.copyfile(original, target)
         work = dest / "openwave/free_persistence"
+        deadline = monotonic() + terms["plan"]["timeout_seconds"]
         result = subprocess.run(
             [sys.executable, "-IBS", "headline.py"],
             cwd=work,
             check=True,
             capture_output=True,
-            timeout=terms["plan"]["timeout_seconds"],
+            timeout=deadline - monotonic(),
         )
         assert result.stdout == (work / "RECEIPT.json").read_bytes()
+        batches = subprocess.run(
+            [sys.executable, "-IBS", "read.py"],
+            cwd=work / "batches",
+            check=True,
+            capture_output=True,
+            timeout=deadline - monotonic(),
+        )
+        assert sha256(batches.stdout).hexdigest() == terms["batch_stdout_sha256"]
+        print(batches.stdout.decode(), end="")
         if len(sys.argv) == 2:
             # Only copy the roadmap. Never write to the upstream checkout.
             root = Path(sys.argv[1]).resolve()
@@ -84,7 +103,7 @@ def verify():
                 check=True,
             )
     print(
-        "Hashes and exact OW-04 pilot receipt verified. No upstream or award run performed."
+        "Hashes, OW-04 pilot receipt and batch reconstruction verified. No upstream or award run performed."
     )
 
 

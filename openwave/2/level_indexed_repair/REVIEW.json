@@ -1,19 +1,40 @@
 {
   "date": "2027-01-02",
   "auditor": "Independent Codex review within the project",
-  "scope": "G0 reproduction registration only",
+  "scope": "Revised G0 reproduction registration only",
   "design": "PASS",
   "row": "HOLD",
   "expected_mark": "⚠️",
   "award_audit": "Pending",
   "filed": false,
-  "source_commit": "90c78de09b4849237585fbd6484879d43efdcbb7",
+  "source_commit": "a041f65db02afca7be51b2c7f982ee832e21617f",
   "openwave": "3cb321c0dd9043a0a992f0fa19955de76ae9b6f5",
   "sha256": {
-    "registration.patch": "46f638019e6328d9a09c1753fda56a995152bedecdcdc4d8ea71cec2acf3e836",
-    "PR.md after Proposed registration text": "ca1330674fc56655b9c60fef97fd737e2a53aa318d9bfc53f8c6a491b84c1db1",
-    "DESIGN.md": "6da9667d2b303c2fefcd2e1e981d42cde85fca1636cebd35fffeddae92a354da",
-    "PREREG.json": "1c1b0a07ba1749e9375358447abe93d6924a32e82728cefcfcc619d82ef1f311"
+    "registration.patch": "fb0b8375e8139588d4d4f35d9480ef761255cca7a27397ff2b7dffaf9e27b9c1",
+    "PR.md after Proposed registration text": "be75f14b8749b5a6b5b63bfeddb05ef1bee393455c14f00e3edffa13add0cbfc",
+    "DESIGN.md": "f24bfcb153a54a35608afcdedd0a1f981dcffe1987223a81a1dfbe4713365513",
+    "PREREG.json": "37afa3c79902984bdbc75301c3a18e2d4e9546e360ab58601cb61c5e9fd7a970"
   },
-  "dependency": "Exact OW-04 registration roadmap edit first"
+  "previous_packet_commit": "a041f65db02afca7be51b2c7f982ee832e21617f",
+  "previous_review": {
+    "date": "2027-01-02",
+    "auditor": "Independent Codex review within the project",
+    "scope": "G0 reproduction registration only",
+    "design": "PASS",
+    "row": "HOLD",
+    "expected_mark": "⚠️",
+    "award_audit": "Pending",
+    "filed": false,
+    "source_commit": "90c78de09b4849237585fbd6484879d43efdcbb7",
+    "openwave": "3cb321c0dd9043a0a992f0fa19955de76ae9b6f5",
+    "sha256": {
+      "registration.patch": "46f638019e6328d9a09c1753fda56a995152bedecdcdc4d8ea71cec2acf3e836",
+      "PR.md after Proposed registration text": "ca1330674fc56655b9c60fef97fd737e2a53aa318d9bfc53f8c6a491b84c1db1",
+      "DESIGN.md": "6da9667d2b303c2fefcd2e1e981d42cde85fca1636cebd35fffeddae92a354da",
+      "PREREG.json": "1c1b0a07ba1749e9375358447abe93d6924a32e82728cefcfcc619d82ef1f311"
+    },
+    "dependency": "Exact OW-04 registration roadmap edit first"
+  },
+  "dependency": "Exact OW-04 registration roadmap edit first",
+  "pre_review_manifest_sha256": "1bcb9e0c8bee290dceab0ca7fc820b482bb3c90bc0dc2e726f50a77b2fc1a536"
 }

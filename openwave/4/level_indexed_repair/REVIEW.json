@@ -1,18 +1,38 @@
 {
   "date": "2027-01-02",
   "auditor": "Independent Codex review within the project",
-  "scope": "G0 reproduction registration only",
+  "scope": "Revised G0 reproduction registration only",
   "design": "PASS",
   "row": "HOLD",
   "expected_mark": "⚠️",
   "award_audit": "Pending",
   "filed": false,
-  "source_commit": "f4ef9ef1ab62459e72512c3aae33247c9ddab0c3",
+  "source_commit": "a041f65db02afca7be51b2c7f982ee832e21617f",
   "openwave": "3cb321c0dd9043a0a992f0fa19955de76ae9b6f5",
   "sha256": {
-    "registration.patch": "29a7db6c2ba1c56cd72de69bbf055019d70415a258f03c3ada70355bbeb33f52",
-    "PR.md after Proposed registration text": "1b4b75cdb385e8ac6a1b1d35b545bc8fd122bf11409e6bc6a384bcb77c0f8ccf",
-    "DESIGN.md": "c131c0cd5d2b7431f02f3dec84fd69beb08e5fb4ce759d80d5695c7cb0000756",
-    "PREREG.json": "476597112745c68999891aa901ab2d0fe9ea82efddad5613cef75f0657ee84e1"
-  }
+    "registration.patch": "96ee3045eb4d49f965aa85d6451ae8fb1b2bde4b212f3f85d93239eff8a9c0b1",
+    "PR.md after Proposed registration text": "86219b96684c82461bcaf66f280eedcbca5b592bf4fce8d9ac8e1488e1adbb1f",
+    "DESIGN.md": "282cf5c01b4bb75567a09b14821df59f61fac527d64bf7ff7d7d25d94ad7f425",
+    "PREREG.json": "d79c11a901f8cecd5c19a5142fcc69b3471ba92663a32035122896573b57baf6"
+  },
+  "previous_packet_commit": "a041f65db02afca7be51b2c7f982ee832e21617f",
+  "previous_review": {
+    "date": "2027-01-02",
+    "auditor": "Independent Codex review within the project",
+    "scope": "G0 reproduction registration only",
+    "design": "PASS",
+    "row": "HOLD",
+    "expected_mark": "⚠️",
+    "award_audit": "Pending",
+    "filed": false,
+    "source_commit": "f4ef9ef1ab62459e72512c3aae33247c9ddab0c3",
+    "openwave": "3cb321c0dd9043a0a992f0fa19955de76ae9b6f5",
+    "sha256": {
+      "registration.patch": "29a7db6c2ba1c56cd72de69bbf055019d70415a258f03c3ada70355bbeb33f52",
+      "PR.md after Proposed registration text": "1b4b75cdb385e8ac6a1b1d35b545bc8fd122bf11409e6bc6a384bcb77c0f8ccf",
+      "DESIGN.md": "c131c0cd5d2b7431f02f3dec84fd69beb08e5fb4ce759d80d5695c7cb0000756",
+      "PREREG.json": "476597112745c68999891aa901ab2d0fe9ea82efddad5613cef75f0657ee84e1"
+    }
+  },
+  "pre_review_manifest_sha256": "5cba5a3781a70d72b75d317b10eb2a6d82916426409100d03ba37174d07584d1"
 }

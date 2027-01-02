@@ -1,4 +1,8 @@
-"""Verify the local packet and replay the published pilot in a clean directory."""
+"""Verify the local packet and replay the published pilot in a clean directory.
+
+PREREG.json lists the files hashed for the bounded replay. A fresh native
+acquisition requires the full law subtree at the pinned RER commit.
+"""
 
 from hashlib import sha256
 import json
@@ -24,6 +28,10 @@ def verify():
         assert digest(HERE / filename) == expected, filename
     review = json.loads((HERE / "REVIEW.json").read_text())
     assert terms["source_commit"] == review["source_commit"]
+    assert review["openwave"] == terms["upstream_commit"]
+    assert review["row"] == "HOLD" and not review["filed"]
+    # The earlier pass is historical. It never certifies the revised hashes.
+    assert review["previous_review"]["sha256"] != review["sha256"]
     for name, expected in review["sha256"].items():
         if name == "PR.md after Proposed registration text":
             body = (
