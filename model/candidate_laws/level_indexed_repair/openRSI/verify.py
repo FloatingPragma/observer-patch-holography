@@ -301,6 +301,10 @@ def main():
     run("phase_marks/beam.py")
     run("phase_marks/kicks.py")
     run("phase_marks/tri.py")
+    run("commands/orders.py")
+    run("commands/order_limit.py")
+    run("commands/mix.py")  # Also checks orders_read.py
+    run("commands/late.py")
     run("community/forks/comparison/colours.py")
     run("community/forks/comparison/memory.py")
     run("community/forks/comparison/calls.py")

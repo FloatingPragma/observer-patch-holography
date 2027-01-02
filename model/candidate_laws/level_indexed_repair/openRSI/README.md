@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
+
 **Can 23 spend what 19 reads?** [A spare job](phase_marks/BEAM.md) predicts the excess on 2,112 probe reports and misses 64 reports on another preparation. Across 40 fresh settings, each successful early purchase removes just the selected excess. [The momentum test](phase_marks/KICKS.md) identifies two contacts per station. A [separate free triangle](phase_marks/TRIANGLE.md) could determine a sign without calibrating clock rates.
 
 **Which return arrives first?** [The six-observer cycle](phase_marks/ORDER.md) has 524,832 complete comparisons, all compatible with stationary and freely separating flat fits. A three-probe prediction uses only local order. With common wavefront labels [two probes](phase_marks/PILOT.md) can distinguish the sign of a plane profile under the stated hypotheses.
