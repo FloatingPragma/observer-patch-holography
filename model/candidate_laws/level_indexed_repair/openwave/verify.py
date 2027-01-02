@@ -32,6 +32,8 @@ def run():
         "quiet_doors/unbatched.py",
         "clock_crossing/straight.py",
         "clock_crossing/allowance.py",
+        "../experiments/tidal_shape/displaced.py",
+        "../experiments/tidal_shape/displaced_records.py",
         "../openRSI/complexity_five/two.py",
         "../openRSI/complexity_five/tick.py",
         "../openRSI/complexity_five/three.py",

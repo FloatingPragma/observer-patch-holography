@@ -25,6 +25,8 @@ for one more track. The [fixed link at 2035](three/PAYER.md)
 shows why the identity of those tracks matters even when the
 same inferred ratio repeats on larger spheres.
 
+[Three turns](RIGIDITY.md) test the exterior profile under radial and tangential null convergence. [Two equal balls](DISPLACED.md) test the strength and predict a tangential ray’s first hit. The record replay shows why the order of two receipts matters.
+
 This is a proposed measurement in an effective Lorentzian account.
 The [four-clock experiment](../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/sky/joint/CLOCKS.md)
 establishes receipt offsets. It supplies neither the two null
