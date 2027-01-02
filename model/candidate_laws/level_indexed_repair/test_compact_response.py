@@ -126,6 +126,11 @@ def test_transfer_gravity_clocks():
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
 
+def test_stored_work_and_stationary_comparison():
+    for name in ("load.py", "intervening.py", "reversal.py"):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
 def test_hidden_source_and_timed_probe():
     for name in (
         "profiles.py",
