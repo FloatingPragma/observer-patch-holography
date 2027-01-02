@@ -2,6 +2,8 @@
 
 **2a and 2b · OPH-15 calibration.** Before revealing the two last doors, give the scorer only the four outer replies. This fixes a sharp ceiling on the uncertainty of the pair. The [new F and A47 comparisons](DENSE.md) and [D1 and D47](FRAMES.md) attain it exactly. D2 misses it despite agreeing with D47 on the complete local report table at 33 and all mean work predictions. The difference is measurable on the matched issue books.
 
+**Follow-up.** [Crossing the purchases at three leaves](CROSSED.md) realizes two independent changes at fixed local tables and tests when unsigned reports alone give the ceiling.
+
 [Replay](together.py) · [Local predictions](LOCAL.md) · [One-centre ceiling](MASKS.md#3-the-common-first-variation) · [Reference law](../../../../SPEC.md)
 
 ## A ceiling for a connected group of observers

@@ -2,6 +2,10 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**OPH research premise**
+
+**Unification is impossible for the observers.** In OPH there is no pre-existing spacetime container for observers to describe. Observers reconstruct two effective descriptions from their shared records. Quantum field theory must fit their microscopic observations. General relativity in 3+1 dimensions must fit their macroscopic observations. Wherever both descriptions apply, observers must agree on the predictions for the same measurements after accounting for their perspectives, information and units.
+
 An experiment can close the exact premise of the finite implication for the row on the same law and domain. A complete chain earns its predicted reading even below direct detector resolution. [Premise closure](../AGENTS.md#closing-a-physical-premise)
 
 **Cosmology starts with what a late observer measures today.** Keep three histories distinct. The **repair history** includes events that may precede the observer’s emergence. The **observer’s history** contains the measurements and comparisons it records on its own clock, including any traces of those earlier events. A **cosmological history** is an effective reconstruction that explains those readings and predicts others. OPH has no global clock that turns repair order into cosmic time. See [how to test an early-universe claim](../AGENTS.md#emergent-universe-and-observer-clocks).

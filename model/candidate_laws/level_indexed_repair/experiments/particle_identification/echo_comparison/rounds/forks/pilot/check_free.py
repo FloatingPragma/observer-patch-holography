@@ -67,6 +67,15 @@ def audit():
 
             assert cases["317"]["end"] == ([10, 156, 59] if full else [7, 148, 52])
             if full:
+                # Outside the supplied menu, a single grant can mimic the pair.
+                _, single, _ = P["bare"](census, arm, 96)
+                pair = cases["139+317"]["books"]
+                assert single["215"] == pair["215"]
+                for books, clocks in ((single, start), (pair, prepared)):
+                    marks = P["history"](roster, books, clocks)[215]
+                    assert [(v, r[0], r[71]) for v, r in marks] == [
+                        (170, 156, 57), (260, 156, 57), (264, 156, 59)
+                    ]
                 assert cases["317"]["books"]["215"] == "040203000501"
             else:
                 assert sum(len(w)//2 for w in cases["317"]["books"].values()) == 20

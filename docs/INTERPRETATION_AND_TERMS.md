@@ -1,5 +1,9 @@
 # Interpretation and terms
 
+**OPH research premise**
+
+**Unification is impossible for the observers.** In OPH there is no pre-existing spacetime container for observers to describe. Observers reconstruct two effective descriptions from their shared records. Quantum field theory must fit their microscopic observations. General relativity in 3+1 dimensions must fit their macroscopic observations. Wherever both descriptions apply, observers must agree on the predictions for the same measurements after accounting for their perspectives, information and units.
+
 **Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
 
 How to read OPH, and what its words mean. The [basis](BASIS.md) states the

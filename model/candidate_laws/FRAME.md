@@ -2,6 +2,10 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**OPH research premise**
+
+**Unification is impossible for the observers.** In OPH there is no pre-existing spacetime container for observers to describe. Observers reconstruct two effective descriptions from their shared records. Quantum field theory must fit their microscopic observations. General relativity in 3+1 dimensions must fit their macroscopic observations. Wherever both descriptions apply, observers must agree on the predictions for the same measurements after accounting for their perspectives, information and units.
+
 **Test the premise that the theorem actually uses.** An observer comparison closes that premise when it establishes it on the same law, calibration and domain. A complete finite chain establishes the predicted comparison even below direct detector resolution. [Premise closure](../../AGENTS.md#closing-a-physical-premise)
 
 **THE SIMULATION STATE IS NOT THE UNIVERSE. A UNIVERSE IS HOW AN OBSERVER SUBJECTIVELY AND EFFECTIVELY DESCRIBES HIS RECORDS ON THE SETTLED SPHERE.**

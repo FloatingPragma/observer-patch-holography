@@ -92,11 +92,20 @@ def section(assessments=None, *, template=False, archived=False, reference_law=F
     return "\n".join(lines)
 
 
+def research_premise():
+    """Use the same research instruction in new compact and expanded cards."""
+    text = (LAWS / "REQUIREMENTS.md").read_text(encoding="utf-8")
+    heading = "**OPH research premise**"
+    start = text.index(heading + "\n\n")
+    return text[start:text.index("\n\n", start + len(heading) + 2)]
+
+
 def compact_template(name):
     lines = [
         f"# {name} scorecard", "",
         "**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE "
         "AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**", "",
+        research_premise(), "",
         HEADING, "",
         "The [requirements and evidence guide](../REQUIREMENTS.md) gives each full criterion. "
         "Use Open, Partial or Conditional on any row. A proof from the supplied simulator architecture "
@@ -163,6 +172,8 @@ def template(name=None, *, reference_law=False):
     return f"""{title}
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+{research_premise()}
 
 Record the measurement alongside the exact premise it closes. When every premise in the finite chain is discharged on the same law and domain, record the predicted reading even below detector resolution. [Premise closure]({root}/AGENTS.md#closing-a-physical-premise)
 

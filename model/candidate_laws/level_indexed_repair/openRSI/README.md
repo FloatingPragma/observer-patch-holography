@@ -2,6 +2,10 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Who reaches 52 first?** The [earlier grant](../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/source_profile/exterior_flights/bearings/two_stars/race/reserve_clock/README.md) puts 33 before 35 on all nine settings. With equal flight times and matching prompt responses, the two trigger delays differ by at least one flight. Allowing 35 extra handling reopens the inference.
+
+**Can P predict intake 63 or 64?** [The eighteenth grant](../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/pause/eighteen/README.md) gives 01 at both chosen contacts. All 312 clocks of minimum size and width still fit the payment order. None predicts this answer with one flight per grant.
+
 **How well can four states predict a clock (PC-005056)?** [For every finite binary word](four_states/README.md) requiring more than four states for certainty, the four-state maximum is at most $4/11<1/e$. After P uses seven answers to learn the phase, the [next 57](four_states/RECORDS.md) have probability at most 1/1296 under that model. Four states can predict the other branch exactly.
 
 **Can a detector assign a later mark to an earlier receipt?** [Two early zeros at 9 and 12](sorkin/README.md) exclude both later inputs of a common positive three-receipt response. [PC-012616](sorkin/PULSES.md) distinguishes a change caused by Gaussian sampling from a negative probability caused by removing the sampling.
@@ -143,6 +147,8 @@
 **Can 33 transfer one entropy calibration?** [Two variations at A](community/forks/comparison/CAP.md) fix one gain. Under the stated bound, all four work comparisons agree. Requiring all four to attain the same ceiling fails for every gain.
 
 **Can five distances and a return frequency predict a sixth distance?** At 33 two angles fit. [The entropy increase from A2 to D2](community/forks/comparison/DIRECT.md) excludes the obtuse angle at D if the two settings share the stated volume and entropy bound. [Four midpoint tests](community/forks/comparison/SIXTH.md) resolve all eight pooled work comparisons. The physical boundary remains open.
+
+**Which joint readings does an entropy comparison need?** [Twelve schedules](community/forks/comparison/CROSSED.md) isolate a mixed pair and the five-link probability at unchanged local tables. Under two checked payment balances, unsigned readings give the ceiling. Four first derivatives are forced in the stated variables.
 
 **Can clock changes alone preserve the incoming directions at 33 and 38?** [Seven surveys](community/forks/comparison/SEVEN.md) exclude this for two opposite signals with transparent transfer. [Signed readings](community/forks/comparison/PROJECTION.md) admit changing local directions, and each observer can predict their turn ratio. [Two shorter intervals](community/forks/comparison/TICKS.md) distinguish the compatible counters. [Allowing a small change in propagation direction](community/forks/comparison/BEND.md) restores a fit with fixed incoming bearings.
 
