@@ -133,6 +133,7 @@ def test_hidden_source_and_timed_probe():
         "prediction.py",
         "shield.py",
         "receiver_843.py",
+        "brackets.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
