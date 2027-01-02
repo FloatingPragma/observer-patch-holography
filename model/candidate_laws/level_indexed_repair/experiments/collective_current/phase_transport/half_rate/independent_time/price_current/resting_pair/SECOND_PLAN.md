@@ -1,0 +1,15 @@
+# A second pair of paid preparations
+
+**2a and 2b · OW-02 and OW-03 · 2 January 2027.** The [original plan](PLAN.md) failed. H alone did not give the expected slow current on any of the five first-patch settings. Both together changed the grouping as expected but the two raw currents missed the table. Keep those arms as controls.
+
+## Selection disclosed before mounting
+
+Using the same 166 enrolled stations on the first Level 202 mounting, subtract one unit at site A or add one at B relative to each of the five slow openings. Require a steady grouping at U on subtraction, a half turn on addition, and a quarter turn on swapping the unit from A to B. Require different sites. We found 191 such opening and site triples in a projection of the early directional payments. Testing the two **raw currents** through S10 on those candidates gave six successes. A was 64784 or 65255 and B was 65248, on openings 54, 71 and 84. Only 64784 and 65248 are not neighbours. Keep that pair. This selects the apparatus for the result. Reproducing the selected phase relationship cannot be counted as a discovery on blind data.
+
+## Predictions to check
+
+Use the same algorithm as for Y and H. Independently fill the two vacancies by full turns at 64791 and 65201. Use direct grants at the other two recipients as the blank for each turn. Weigh the occupied sites at rest by finding the least grants for exactly one job at each in their first service, holding the outcome and end capacity fixed. Relative to the standard release, admit one extra unit at B as part of the common budget. Run to clearance without subsequent commands. On copies with missing captures supply those units only after clearance. Require full restoration of the holding, door and directed payment totals from release.
+
+At both placements and both receipt priorities test all four preparations on 54, 71 and 84. Predict bills 4, 3, 3 and 2 for neither, A alone, B alone and both. From the saving predict steps 1, i, i and −1 at every mark P5 to S10 using the fixed detector. Use the same signs for both single arms, −1 at P5. Check the full raw pairs and continue until the first observed failure or S12. Include openings 1, 12 and 3 as transfer controls without restricting their results. The first placement, ordinary priority, supplied the exploratory inputs. Neither the other priority nor the other mounting is an independent population of preparations.
+
+**Additional tests on the chosen settings.** Predict that the earlier timing calibration from six steady releases also times each P and S gap here and that the four return forecasts from P6 work without refitting. The seven-request D,D,C,X,D,C,D job on separate copies should end in refusal on the blank and the double and succeed on both singles at P5 and P6. The last paid D job on the singles should reach C if the current four-buyer bill is five, Y if six. Test zero or one remaining replacement at either trap after clearance against the terminal workload selected by both filled. Keep any shortfall and any other funding that can meet it. A grant supplies the same work unit only by the declared calibration.
