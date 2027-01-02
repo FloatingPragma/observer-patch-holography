@@ -850,6 +850,7 @@ def run():
         "../openRSI/thermal/shells/twin_return.py",
         "../openRSI/thermal/shells/two_books.py",
         "../openRSI/thermal/shells/coast_bound.py",
+        "../openRSI/thermal/shells/dispatch_clock.py",
         "../openRSI/thermal/shells/one_payment.py",
         "../openRSI/thermal/shells/intervening.py",
         "../openRSI/thermal/shells/reversal.py",

@@ -307,3 +307,7 @@ def test_passive_returns_and_coast_calibration():
         "coast_bound.py",
     ):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_shared_dispatch_clock():
+    run_path(str(LAW / "openRSI/thermal/shells/dispatch_clock.py"))["check"]()

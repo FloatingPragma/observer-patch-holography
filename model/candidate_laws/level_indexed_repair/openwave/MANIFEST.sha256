@@ -3996,7 +3996,7 @@ b74c083dc3a5baffe91c130d8b7c6d09b4c994e56b83c65c5263c0ac4e90fc89  ../experiments
 35e489f104d834cb99d6fde094c94a600a015e82106d1d91139e056f1f9c5134  ../openRSI/thermal/rate_transfer.py
 4dc8b7358987ade11f71b8ea7ee9d80aa84b5dbe5ac743add1a0787f458ea358  ../openRSI/thermal/acquire_split_rates.py
 a66c0690eddd0a380a69e12bb584e84ea52a4d0c38715bee3eb79c39e58c0eda  ../openRSI/thermal/split_rates.json.gz
-8aaba2744e2ea9712a3461d13c5b4ff58db4860001be4d0cecb6b216da47f207  ../test_compact_response.py
+51243289be8cf320e13e788c00dd6a05c86499514e2e33144236ea1e6a5ebab6  ../test_compact_response.py
 5770596cc53c92fb048cc5594d7d2cac611a1bd0d4e62f65fd2d8a4dc8ab029e  free_persistence/batches/README.md
 f2912b4fa3d9b58fdcc0b5cb7fc7610f12cc06ac9bebaa5e41740443a7be8fb7  free_persistence/batches/PLAN.md
 76d91f2eb02d58f7e64454f6cedca02ef52b5d33f61713e7f4391bfb517d76b2  free_persistence/batches/read.py
@@ -5275,3 +5275,9 @@ c2d0453795a0a947bb5e244d48931603f6a0562df82a7bbd723d27b2384e1965  ../openRSI/the
 c913527fda847c37231cac3a478ff689193044b7b22c07b53d30054a1127516e  ../openRSI/thermal/shells/twin_return.py
 1c5f8381c7df5fdf50325b5f4fe28b7cce1b02f7d55405a22ad0a4dcf06eea0e  ../openRSI/thermal/shells/two_books.py
 a99f5fd76c0b863e146705710b02f3a92a8a0c596a6ae44e28f06fdfc5790a00  ../openRSI/thermal/shells/coast_bound.py
+6eb86b850987498811c9f01bc903f718eb0afb475eeae218719517b5a84982e6  ../openRSI/thermal/shells/DISPATCH_PLAN.md
+5a366fe48c42961ff5e6e92d54b7958c9fb2b9dd4f6c6e0cdd106f1e6eb17c98  ../openRSI/thermal/shells/DISPATCH_CLOCK.md
+0a20f227eb123b988b8fecefd42eed84dcc4ddc55f6573ff74e5a4348e6854f8  ../openRSI/thermal/shells/dispatch_clock.py
+a961d595d97571eb2ce44c618f60e4ab24388c63b8e589ce224c53890fc9b833  ../openRSI/thermal/shells/acquire_dispatch_clock.py
+bb31af59999d05898cb87dc71830be409ba3443da8e95bea81251bf6004140c8  ../openRSI/thermal/shells/dispatch_clock.json.bz2
+352ecd2c05b9dddf4c54b1551ba32aff2958198a6c94c2317e015987b4101867  ../openRSI/thermal/shells/local_order.json.bz2
