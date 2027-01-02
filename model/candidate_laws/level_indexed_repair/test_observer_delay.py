@@ -50,6 +50,7 @@ def test_marked_return_and_local_ratios():
 
 
 def test_gateway_clocks_on_the_same_paths():
+    # Each script starts its own replay. Some pass a verifier to a shared driver.
     for name in ("gateways.py", "tariffs.py", "transfer_clock.py", "full_clock.py", "curvature.py", "single.py"):
         run_path(str(RACE / name), run_name="__main__")
 

@@ -27,8 +27,11 @@ def record(
     transfers=None,
     arms=None,
     turn=(),
+    grant_at=None,
+    later=(),
 ):
     assert readers[0] % 2 == 0 and readers[1] % 2 == 1
+    assert grant_at is not None or not later
     physical = LAB["prepare"](202, seed=1477)
     stock = np.zeros_like(physical.stock)
     stock[list(LAB["layers"](physical))] = 1
@@ -95,7 +98,19 @@ def record(
                     funds[payer] -= amount
                 funds[recipient] += amount
             assert min(funds.values()) >= 0
-            result = clear(cut, funds)
+            active = cut
+            for home, receipt, amount in (() if grant_at is None else (grant_at, *later)):
+                # Fund the response on the marked receipt, before the next service.
+                assert active.credit[ix[home]] < receipt and amount > 0
+                grants = keyed(funds)
+                active = LAB["reserve"](active, grants)
+                LAB["advance_reserved"](active, grants, limit=0)
+                while active.credit[ix[home]] < receipt:
+                    assert not active.settled
+                    active.advance(limit=1, reverse=reverse)
+                assert active.credit[ix[home]] == receipt
+                funds = {home: amount}
+            result = clear(active, funds)
             rows = {
                 str(ix[h]): result.words(h)[start[h] :].tobytes().hex()
                 for h in np.flatnonzero(result.credit + result.debit != start)

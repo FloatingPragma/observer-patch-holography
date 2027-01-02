@@ -1,0 +1,5 @@
+# Can waiting hide a shared location?
+
+**Level-indexed repair v0.1 · 2b · Complete Level 0.** The final law remains open. This addition to the [seven-reader plan](GEOMETRY_PLAN.md) precedes collection of 63454. The proposed seven-reader exclusion needs a qualification. A line fits the planned table if two observers may occupy one point. Put 12, 3, 6, 9, 4 and 17 at coordinates −2, −1, 0, 1, 2 and 3. Place 21 at zero with a unit wait whenever it reports or relays. Take zero waits elsewhere.
+
+Add 22 as an eighth reader. Keep all earlier predictions. Against columns 3, 9, 21, 17 the predicted extra row of reciprocal group intervals is 3, 3, 1, 5. Check every pair on a separate native registration in both orders and priorities. This makes 21 an intermediate reader between 22 and 6. Check whether the extra comparisons eliminate the shared position even with arbitrary positive scales at the stations, a separate nonnegative reporting delay and a separate nonnegative relay delay per station. Test both a model that treats the measured group intervals as exact and a model that knows only the group in which the reply arrived.
