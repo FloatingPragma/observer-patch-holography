@@ -13,6 +13,7 @@ DIGEST = "0023dca44f801d38840bf2aab7af9f533796fc04a6a03c04fd24b0db992a8a09"
 
 
 T = run_path(str(HERE / "timing.py"))
+J = run_path(str(HERE / "joint.py"))
 HOLD = "8eca41852647d5183630a40faffc5a02009cc4f293f5e9c1c63b41e1fd3cedac"
 
 
@@ -216,6 +217,7 @@ def check():
                     count["new"] += 1
                 paths[k].add(tuple(path))
                 spans[k].add(span)
+                J["forecasts"](path, B["indices"](path))
                 reading = T["observe"](path, books, marks)
                 assert all(T["tables"](reading))
                 training.add(reading[2:])
@@ -243,6 +245,9 @@ def check():
         for x, y in zip(records[left][2:], records[right][2:], strict=True):
             assert all(x[2:-1].count(h) == y[2:-1].count(h) for h in SELECTED)
     T["proof"](records)
+    extra, extra_spans = J["check"](
+        B, contacts, pulses, menu[LABEL][3], rows, sources[LABEL]["sink"]
+    )
     journals = load(
         "rotation/prefixes.json.gz",
         "6d6c5808086878197e98507fd281adfbf39c68fe1d55f5593298fcc316c2091a",
@@ -289,9 +294,13 @@ def check():
                 assert T["duration"](leg, T["SIX"]) == 6 * sum(
                     v in SELECTED for v in leg[2:-1]
                 )
+            J["forecasts"](path, B["indices"](path))
             held_paths.add(tuple(path))
             held_spans.add(tuple(path[ids[0] : ids[-1] + 1]))
             count["hold"] += 1
+    assert len(extra) == 71 and len(extra_spans) == 25
+    assert len(extra - set.union(*paths) - held_paths) == 5
+    assert not extra_spans - set.union(*spans) - held_spans
     assert len(training) == 70 and len(seen) == 36
     assert count["hold"] == 3927 and len(held_paths - set.union(*paths)) == 578
     assert len(held_spans - set.union(*spans)) == 20 and len(paid - training) == 14

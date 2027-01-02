@@ -5,7 +5,9 @@ At receipt 44, observer 65 can predict the order in which three observers
 will be paid again. For a timing account the same report is useful even
 if 65 saves just one bit, whether observer 8 has reached receipt 56.
 It lowers the smallest possible ceiling on handling delays from **32 to
-10** times the shortest flight. Both ceilings are sharp under the model
+10** times the shortest flight for 65 alone. [Requiring agreement
+with reader 3](JOINT.md) raises the minimum to 32. A single table
+there works for 3, 21 and 65. Both ceilings are sharp under the model
 below. Neither is a measurement of how long a transfer takes.
 
 [Preparation](../RADAR.md) · [Order forecast](PLAN.md) · [Last test](PREDICT.md)
