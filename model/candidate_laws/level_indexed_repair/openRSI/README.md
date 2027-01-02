@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**When does comparison beat the local clock?** At 19 and 40 the [matched payment histories](thermal/PAST_93.md) first differ at receipt 94. The carried mark first differs at 96. Earlier readings at 8 test a proposed clock calibration and give a conditional release bound at 19.
+
 **What can 19 predict before the last grant?** [Two receipts of 19](thermal/RELEASE_19.md) enclose opposite decisions at 8 in separate trials. A comparison of the drive on two preparations bounds the action even with time-dependent controls. A local release prediction follows under the stated energy and geometry hypotheses.
 
 **Which payer comes next?** At 90, [a periodic fit predicts 63 but the next payer is 125](steady/PAYERS.md). Each pair still fits. On the complete sphere, ten registrations at 27 bound how much the delays of regular signals must vary.
