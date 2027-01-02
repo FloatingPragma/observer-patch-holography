@@ -357,6 +357,7 @@ def run():
         "../openRSI/phase_marks/doors.py",
         "../openRSI/phase_marks/many.py",
         "../openRSI/phase_marks/fall.py",
+        "../openRSI/phase_marks/resets.py",
         "../openRSI/phase_marks/enclosed.py",
         "../openRSI/phase_marks/last.py",
         "../openRSI/phase_marks/shared.py",
