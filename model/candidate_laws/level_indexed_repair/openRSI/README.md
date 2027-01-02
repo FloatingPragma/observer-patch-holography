@@ -20,6 +20,8 @@
 
 **How much slack lets 40 do without a report?** A finite detector energy ceiling at 19 gives [two exact thresholds](thermal/shells/REPORTS.md) between four, three and one choices at 40. Without that ceiling any positive slack suffices. On the separate six readings at 23, [42 additional entries](thermal/shells/INGRESS.md) have only one payment in, from 23’s own earlier book.
 
+**What can 23 measure without stopping inside a payment group?** [Ten completed updates](thermal/shells/COMMITTED.md) have different answers with one extra bit from 23's own receipts. [The cost at arbitrary dates](phase_marks/TEN.md) predicts [a later return](thermal/shells/REVISIT.md) for the pair alone and rules out the minimum with the extra bit. [A common step](thermal/shells/SHARING.md) gives an exact dimension and energy comparison across eight preparations.
+
 **What would fix the last two waits at 23?** [Eight arbitrary dates](phase_marks/EIGHT.md) and [two independent enclosures](thermal/shells/EIGHT_DATES.md) constrain the detector before either station releases a probe. A low budget fixes both waits. [Imperfect answers](thermal/shells/NOISY_PAIRS.md) admit a separate deadline test. In [new native trials](thermal/shells/EXTERNAL.md), changing when one unit enters at 40 changes the seventh answer even with the same past through the sixth.
 
 **Can the minimum six-answer detector at 23 continue?** [The next two answers](thermal/shells/NEXT_PAIR.md) are distinct from each other and all six earlier ones. Either six-stop minimum fails at any later dates. A longer wait lets the eight-stop cost approach those bounds. With two more single steps the increased minima are exact.

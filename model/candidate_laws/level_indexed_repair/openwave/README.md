@@ -6,6 +6,8 @@
 
 **Does a small timing error erase the need for information (OW-26 and OW-27)?** The [number of reports needed at 40](../openRSI/thermal/shells/REPORTS.md) drops from four to three to one under a finite detector budget. [Tracing the six readings at 23](../openRSI/thermal/shells/INGRESS.md) identifies one incoming and one outgoing payment across the additional past. Neither a calibrated budget nor physical energy coverage follows from these counts.
 
+**Can the clock test use completed updates alone (OW-26 and OW-27)?** [Ten readings](../openRSI/thermal/shells/COMMITTED.md) at 23 use a pair and the parity of receipts from 40. [Two external deadlines](../openRSI/thermal/shells/REVISIT.md) constrain the cost of the next answer. Physical dates, detector and source coverage remain premises.
+
 **Can two stations test the duration of eight readings (OW-26 and OW-27)?** [Local receipt intervals](../openRSI/thermal/shells/EIGHT_DATES.md) at 19 and 40 enclose all eight readings at 23. The conditional excitation bound sharpens a test of two releases. [A timing intervention](../openRSI/thermal/shells/EXTERNAL.md) shows why the instrument must account for its controller. Physical dates and source coverage remain open.
 
 **Can one detector reproduce the next two signed pairs at 23 (OW-26 and OW-27)?** [Two later entries](../openRSI/thermal/shells/NEXT_PAIR.md) reject both six-stop minima for a fixed passive detector. Even at the higher minimum the mean success on the next two questions cannot exceed half. The physical clock and source calibration remain open.
