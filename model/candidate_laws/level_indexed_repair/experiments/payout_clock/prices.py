@@ -55,6 +55,7 @@ def equal_packets(paths):
         assert at_b[3142] == at_b[5873]
         for h, entries in cases:
             legs["repeats"](paths[h], entries, links, sink, hand, book, bool(rev))
+    return data
 
 
 def price_bounds(paths):

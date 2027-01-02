@@ -104,6 +104,14 @@ placed in the intervening intervals. Equal durations for
 all six repeated legs hold because the corresponding
 payment lengths and numbers of local gaps agree.
 
+All 43 equations of this form have the same two free
+coefficients. The two counts of payments agree on each
+row and both sides span three local gaps. This also shows
+why the offset survives. Comparing the third receipts and
+then the sixth leaves the same difference in local ordinals.
+Six independent scalar equalities are necessary to reduce
+eight real coefficients to two by linear equalities alone.
+
 ## One ratio for calibration and one to reserve
 
 At B divide the duration from credit 332 to 333 by that
@@ -130,6 +138,8 @@ for r with its predicted range and map the endpoints to s.
 A disjoint reading for s rules out the combined premises
 at that resolution. The matching reports alone do not time
 a leg. Neither ratio has been measured here.
+A [different clock](TURNS.md) respects the same repeated
+legs yet predicts changes in opposite directions.
 
 Run `python -IBS prices.py`. It checks the original repeated
 legs on both priorities and the comparison above. The

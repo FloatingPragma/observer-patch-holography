@@ -103,6 +103,24 @@ cancel the price difference separately. A common time
 unit, a stable response and physical time along other
 paths remain to be tested.
 
+## Why the same prices matter
+
+Let repeat receipts cost **twice** the first receipt at
+each station. Give first receipts price one on the variable
+loops and two thirds elsewhere. These are fixed station
+prices chosen after inspection. Only 4471 and 4466 on
+the trees also occur on a variable loop, and each occurs
+twice on each tree. For a tree of L payments the score is
+
+$$
+6+\tfrac23[(L/2-2)+2(L/2-3)]=L+\tfrac23.
+$$
+
+The loops cost $L-2$ and $L+2$. Every bracket survives,
+even with zero switch delay. A fixed reference within
+each pair still permits a monotone response. This test
+cannot exclude rates that vary from station to station.
+
 ## Separate prices for two and three receipts
 
 Even without a common repeat price, give each interior

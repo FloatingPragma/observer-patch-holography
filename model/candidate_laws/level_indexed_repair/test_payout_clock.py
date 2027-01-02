@@ -153,3 +153,10 @@ def test_six_repeated_routes_constrain_visit_prices():
 def test_one_switch_with_an_unknown_delay():
     ring = run_path(str(HERE / "ring.py"))
     assert ring["check"]() == ((Q(277, 19916), Q(53, 4979)), Q(1, 383), Q(4, 761))
+
+
+def test_three_observers_share_the_middle_of_their_trips():
+    turns = run_path(str(HERE / "turns.py"))
+    assert turns["check"]() == (43, 9, Q(1, 82))
+    # First issue, return to payer, then a turn through both other doors.
+    assert turns["flags"]([1, 2, 1, 3, 1, 4])[::2] == [0, 0, 1]

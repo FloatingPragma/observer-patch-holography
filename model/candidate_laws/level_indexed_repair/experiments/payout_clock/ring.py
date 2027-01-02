@@ -61,16 +61,36 @@ def panel(near, reverse, rows):
     assert high == (low[0]+4, *low[1:])
     # Charge j+x_j for a station receiving j times, with x_1 = 0.
     # Each returned row (a,b) gives |a*x_2+b*x_3+delay| < 2.
-    return [(observed["tree", j][1]-low[1], observed["tree", j][2]) for j in range(2)]
+    return [(observed["tree", j][1]-low[1], observed["tree", j][2]) for j in range(2)], routes
+
+
+def panels():
+    """Recover the same trips and bounds on both priorities."""
+    groups = []
+    for near, source in ((False, ("ring", LONG)), (True, ("near", SHORT))):
+        normal, flipped = F["read"](*source)
+        result = panel(near, False, normal)
+        assert result == panel(near, True, flipped)
+        groups.append(result)
+    return groups
 
 
 def check():
-    constraints = []
-    for near, source in ((False, ("ring", LONG)), (True, ("near", SHORT))):
-        normal, flipped = F["read"](*source)
-        rows = panel(near, False, normal)
-        assert rows == panel(near, True, flipped)
-        constraints.extend(rows)
+    groups = panels()
+    constraints = [row for rows, _ in groups for row in rows]
+    # Let the visit prices change with the station. Even b=2 then fits.
+    trees, loops = (set().union(*(routes[kind, j][1:-1] for _, routes in groups
+                                 for j in (0, 1))) for kind in ("tree", "loop"))
+    assert trees & loops == {4471, D["SWITCH"]}
+    for _, routes in groups:
+        def score(key):
+            counts_here = Counter(routes[key][1:-1])
+            return sum((2*n-1)*(1 if v in loops else Q(2, 3)) for v, n in counts_here.items())
+
+        for j in (0, 1):
+            value = score(("tree", j))
+            assert score(("loop", 0)) < value < score(("loop", 1))
+            assert value - (score(("loop", 0)) + 2) == Q(2, 3)
 
     (a, b), (c, d) = constraints[:2]
     det = a*d-b*c

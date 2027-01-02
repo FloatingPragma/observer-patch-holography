@@ -18,6 +18,13 @@ law remains open.
 
 ## What can two receivers calibrate?
 
+On bounded Level 202 opening 1477, [three observers](TURNS.md)
+can compare ratios without agreeing on a clock origin.
+If the unchanged parts of their trips take the same time,
+one observer's change predicts the order at the others.
+Charging for a turn changes a prediction even when the
+counts of every directed contact stay fixed.
+
 On the complete Level 4 sphere [4452 compares two trips](NESTED.md).
 At 4468 the same two trips form part of a longer route. Ten
 readings fix an additive scale that predicts 44 others. Each
@@ -231,6 +238,7 @@ python -IBS gaps.py
 python -IBS loops.py
 python -IBS prices.py
 python -IBS ring.py
+python -IBS turns.py
 ```
 
 [Acquisition](acquire.py) uses the [same service and opening](../../openRSI/thermal/shells/EXTRA_TEN.md)
