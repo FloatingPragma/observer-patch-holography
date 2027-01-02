@@ -1,6 +1,6 @@
 # Five arrival comparisons set the clock ratios
 
-**2a and 2b · Level-indexed repair v0.1, bounded Level 202, seed 1486.** In the [eight-observer fit](FIT.md), the two sponsors can start with different unknown rates. Four changes of receipt order force the same period at both sponsors and set their relative start. A fifth sets the workers’ recovery interval. These are exact results **within a timing model**. They leave a continuous choice of how to split travel from handling.
+**2a and 2b · Level-indexed repair v0.1, bounded Level 202, seed 1486.** In the [eight-observer fit](FIT.md), the two sponsors can start with different unknown rates. With equal flights and equal handling, four changes of receipt order force the same period at both sponsors and set their relative start. A fifth sets the workers’ recovery interval. These are exact results **within a timing model**. They leave a continuous choice of how to split travel from handling.
 
 [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=five-ties) · [Signed books](three_probes.json.gz) · [Checks](ties.py) · [Chart](fit.py) · [Preparation](THREE_PROBES.md)
 
@@ -16,7 +16,7 @@ Thus a pair of arrivals exchanging order upon priority reversal identifies a coi
 
 ## Four coincidences
 
-Match the first payments by sender and recipient, counting on each receiving book from one. These reversals occur in all 96 matched pairs of direct settings. Read them before any of the six further grants.
+Match the first payments by sender and recipient, counting on each receiving book from one. These reversals occur in all 96 matched pairs of direct settings. The 96 pairs repeat one opening through these receipts. Read them before any of the six further grants.
 
 | Receiver | Receipts | Payers in ordinary order | Equality of sending dates |
 |---|---|---|---|
@@ -27,7 +27,18 @@ Match the first payments by sender and recipient, counting on each receiving boo
 
 Flights to the same receiver cancel. The first payment from 19 to 8 continues through 21 to 38. Each is fresh, so 38 sends at $3D$. At 23, the first issue back to 40 occurs at $\delta+D$. The next burst pays 10 and 38 at $x=\delta+D+\max(B,W)$ by the first coincidence. Meanwhile 8 uses 19’s second payment to pay 3, which pays 10. The coincident intake at 10 lets 10 pay 23 after handling. For the last row trace the other branch from 23 through 38 and 21 to 8. Their previous issues at $3D$ and $2D$ account for the two possible recovery delays.
 
-The second and third rows give $\max(A,W)=B$. Hence $W\le B$. Substituting in the third gives $B=2D$. The first then gives $\delta=D$ and $x=4D$. The fourth gives $A=2D$ as well. No initial cross-observer rate equality was needed.
+The first three rows give $\max(A,W)=B$. Hence $W\le B$. Substituting in the third gives $B=2D$. The first then gives $\delta=D$ and $x=4D$. The fourth gives $A=2D$ as well. No initial cross-observer rate equality was needed.
+
+**Why the link assumption matters.** The first four reversals alone also work at unequal periods. Set $A=W=1600$, $B=1610$, $\delta=790$ and all handling times to 400. Flights cost 400 in both directions except 23–10 costs 405, 3–8 costs 402 and 10–3 costs 403. The four arrival comparisons, in table order, are
+
+| Receiver | One path | Other path |
+|---|---:|---:|
+| 23 | $2400+400$ | $790+1610+400$ |
+| 10 | $2400+402+400+403$ | $3200+405$ |
+| 23 | $3605+400+405$ | $790+3220+400$ |
+| 8 | $4800+400$ | $3200+4(400)+400$ |
+
+Here 23 pays after its first arrival at 1190, then at 3200 after both next arrivals at 2800. This is a control on those four comparisons only. Testing further receipts can distinguish the fits.
 
 ## A prediction at 3
 

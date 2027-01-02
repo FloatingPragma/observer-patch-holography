@@ -37,19 +37,19 @@ Keep both reporting rules. Use the following pairs of thresholds at 8 and 23. Ea
 | $1,1$ | (113 or 114,118), gap three | (113 or 114,119), gap three | ½ | 0 |
 | $1,-1$ | (113 or 114,118), gap one | (113 or 114,119), gap one | ½ | 1 |
 
-Here *one current* means the other **net** contribution vanishes. Its links can still carry payments. For each row the two fractions equal
+Here *one current* means the other **net** contribution vanishes. Its links can still carry payments. For these chosen thresholds the two fractions equal
 
 $$
 \Pr(P=1)=\frac{A^2}{A^2+B^2},\qquad
 \Pr(Z=1)=\frac{(A-B)^2}{2(A^2+B^2)}.
 $$
 
-These are the separate predictions of the first-component and difference projectors on the normalized real vector $(A,B)$. The 128 balanced pairs agree exactly, using both routes, both receipt priorities, two sets of thresholds and four shifts. These are deterministic enumerations of related settings. Equal weights are essential to the fractions.
+These are the separate predictions of the first-component and difference projectors on the normalized real vector $(A,B)$. The 128 balanced pairs agree exactly, using both routes, both receipt priorities, two sets of thresholds and four shifts. They repeat the four-row table 32 times on related settings. Equal weights are essential to the fractions.
 
 **Three checks on scope.**
 
 * On the lower current alone, 40 sees 37 or 39, both scored zero. The raw count distinguishes the two gaps. The two-mode formulas concern the named binary readings. They do not reproduce every accessible detail of a single-current trial.
-* On 32 further controls use the [blank](PAIRED_PROBE.md) at (114,117). It has $A,B=1,0$ and $Z=0$ for **both** gaps. The inferred vector alone cannot predict a reading across changes of the preparation and probe protocol.
+* At [(113,117)](THRESHOLDS.md) the same native protocol gives $(A,B)=(1,0)$ yet both answers are zero on all 32 settings. On 32 further controls use the [blank](PAIRED_PROBE.md) at (114,117). It has $A,B=1,0$ and $Z=0$ for **both** gaps. The inferred vector alone cannot predict a reading across changes of the preparation and probe protocol.
 * Stop copies on 19's receipts 41, 42 and 43. Its remaining spending limits are 401, 396 and 391, independent of either measured sign. The difference between reports supplies no independent energy calibration.
 
 ## What can describe both answers on one run?
@@ -59,6 +59,10 @@ At the stated weights, order the four joint outcomes by $(P,Z)$. Each row of the
 **Three dimensions suffice.** In four coordinate directions indexed by the outcomes, take the subspace whose coordinates sum to zero. For a row supported on outcomes $i,j$, prepare $(e_i-e_j)/\sqrt 2$. Project the four coordinate effects onto the subspace. They sum to its identity and return exactly the observed probabilities.
 
 **Two dimensions cannot suffice.** Each effect vanishes on two distinct preparations. Those preparations have different output distributions, so their supports together span at least two dimensions. A positive effect that vanishes on both is zero in dimension two. All four effects have positive readings somewhere.
+
+**One bit with a shared coin.** Allow the preparation and detector to share a fair coin independent of the chosen row. On heads choose between 00 and 11. On tails choose between 01 and 10. Each allowed edge contains one corner of each pair. Send the bit selecting its corner. This reproduces the balanced table. The isolated dimension bound excludes such a shared register.
+
+For a classical bit this explanation also has a test. Fix all random choices independent of the row. The decoder can return at most two corners. To hit all four edges these must be opposite corners. Their parity is the same. Thus with zero errors the probability of odd parity must agree across the four rows. Even with errors the largest parity difference is bounded by the sum of the four probabilities of landing outside the designated edge. Indeed the deterministic assignments missing any edge have at most that total weight. A 2 to 1 bias on one edge moves its parity probability by $1/6$. No single classical bit with preparation-independent shared randomness then suffices for the exact table.
 
 **Change one weight.** Keep the same records but give one member of the first pair twice the weight of its partner. Keep all other pairs balanced. Even three dimensions now fail. In dimension three the same nulls force each nonzero effect to have rank one. The two unused effects on any preparation have different supports, since otherwise their columns of probabilities would be proportional. This forces each preparation to have rank one as well. The matrix of inner products between the four preparation vectors and four effect vectors must then have rank at most three. Its squared absolute entries are the four observed distributions.
 
