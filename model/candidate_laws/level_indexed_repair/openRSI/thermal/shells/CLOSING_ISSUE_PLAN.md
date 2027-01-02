@@ -1,0 +1,5 @@
+# Close the answer on 6118's own book
+
+**2a and 2b · OW-03 and OW-27.** In the [first test](SECOND_DIAL_PLAN.md) seven paid words end with no later issue. A completed simulation can report an absence there. The local observer still lacks an event closing its question. On the same 89 cuts preselect the first of the two departures whose target differs from 6369. Give that target two extra units upon receipt of this payment, before it next issues. Keep the two departures of 6118 and the rule asking whether 6369 returns before 6118 issues again. The prescribed neighbour has a door back to 6118. It should pay through that door, supplying a local endpoint for **all** 89 questions. No scheduler time enters the recorded answer.
+
+I expect the same answers as the full archive comparison, now with at least one return and one following issue everywhere. Check both priorities and both service traversals. Record both 6118 and the selected neighbour. Use the first test as the unfunded control. The instrument uses a prepared neighbour. The possible explanation by the previous payments to 6369 remains live.
