@@ -4,7 +4,7 @@
 
 At half success in [Titov's perfect-word experiment](https://github.com/DTitovAI/physics-commons-research/blob/cff1292a442a4bbcc01730b22a27619b3090fbe2/pc-4369-locality-cutoff/proof.md) there is an **equivalence**. Testing independent fair Alice tables against every deterministic Bob policy suffices and is necessary for operational locality. The necessity applies even though an ordinary Bell model may let each Alice answer depend on her entire setting vector.
 
-The equivalence holds at each finite copy budget. A time-ordered model requires a common success on a word to match every relative sign $A_{i0}A_{i1}$, since the later question is still free. Thus success events for distinct words must be disjoint, giving $p\le2^{-k}$. Independent fair tables attain equality by matching the whole word and returning $A_{j0}$. One failed extension would give a finite Bell violation, with an explicit interval of success rates below $1/2$. Earlier [finite-budget](https://github.com/OpenRSI-Foundation/physics-commons/issues/4711) and [recursive-policy](https://github.com/OpenRSI-Foundation/physics-commons/issues/3280) constructions use common Alice tables for sufficiency. We do not know whether all the extensions exist.
+The equivalence holds at each finite copy budget. A time-ordered model requires a common success on a word to match every relative sign $A_{i0}A_{i1}$, since the later question is still free. Thus success events for distinct words must be disjoint, giving $p\le2^{-k}$. Independent fair tables attain equality by matching the whole word and returning $A_{j0}$. One failed extension would give a finite Bell violation, with an explicit interval of success rates below $1/2$. Earlier [finite-budget](https://github.com/OpenRSI-Foundation/physics-commons/issues/4711) and [recursive-policy](https://github.com/OpenRSI-Foundation/physics-commons/issues/3280) constructions use common Alice tables for sufficiency. The [three-copy experiment](THREE_TEST.md) now supplies a failed extension for every word length at least two.
 
 ## The finite question
 
@@ -66,7 +66,7 @@ $$
 $$
 Necessity follows by conditional Jensen using the weights. If the weights fail for one policy, let $f$ be the maximum over its separating scores. The left side is at least $F(1/2)$ and the right side is $B$.
 
-For fixed $f$ the maximum is a finite backward recursion. A copy is unopened, pending with its word, failed, or finished with $(j,y_j,z)$. At a terminal list take $f$ of the product of the indicated answer laws. Otherwise maximize over all unopened copies and words the average of the failure and pending continuations, and over all pending copies and indices the average of the two sign continuations. The next unused coin is independent of the whole past. This includes every ordering of calls and all sign feedback. It remains to bound these values for **all** scores and budgets or find a strict reversal on the true product data.
+For fixed $f$ the maximum is a finite backward recursion. A copy is unopened, pending with its word, failed, or finished with $(j,y_j,z)$. At a terminal list take $f$ of the product of the indicated answer laws. Otherwise maximize over all unopened copies and words the average of the failure and pending continuations, and over all pending copies and indices the average of the two sign continuations. The next unused coin is independent of the whole past. This includes every ordering of calls and all sign feedback. The [three-copy experiment](THREE_TEST.md) now gives a strict reversal on the true product data.
 
 ## Restrictions on a possible violation
 
@@ -100,7 +100,7 @@ $$
 $$
 For the lower bound run two policies independently and use all tensor products of one score from each family. Nonnegativity makes their maximum factor on the product points on both sides. For the upper bound, condition the uniform prior on just the matching entries of the $s$ successes in each record. This costs a factor $4^s$ and gives mean point $q_e$. Jensen bounds $m_e f(q_e)$ by $2^{s-n}$ times the prior mean of $f(D_A)$ restricted to that event, without renormalizing. For fixed $A$ and fixed success set at most one record is eligible. Replay the policy with those flags and the forced signs from $A$. Summing over subsets gives the claimed bound.
 
-In particular **any subexponential upper bound on $r_n$** at fixed $k\ge2$ would force $r_n=1$ at every budget by independent repetition. This would settle PC-004369 negatively because the time-ordered threshold $2^{-k}$ is strictly lower. Conversely an exponential advantage along repetitions would reflect a finite failed extension. The ratios here compare convex prices to the uniform table average. The calibration terms are needed separately to infer a Bell violation.
+Any subexponential upper bound on $r_n$ would force $r_n=1$ at every budget by independent repetition. For $k\ge2$ the [three-copy violation](THREE_TEST.md#tolerance-and-growth-under-repetition) now forces $r_n\ge(3424/3423)^{\lfloor n/3\rfloor}$ instead.
 
 ## Why a joint check matters
 

@@ -34,6 +34,9 @@ CLOCKS = HERE / "openwave/anchor_test/full_opening/exits/rhythm/clocks"
         HERE / "openRSI/community/feedback/prior.py",
         HERE / "openRSI/community/feedback/quadratic.py",
         HERE / "openRSI/community/feedback/pending.py",
+        HERE / "openRSI/community/feedback/three_test.py",
+        HERE / "openRSI/community/feedback/three_menus.py",
+        HERE / "openRSI/community/feedback/second_test.py",
         HERE / "openRSI/community/feedback/cylinders.py",
     ),
 )

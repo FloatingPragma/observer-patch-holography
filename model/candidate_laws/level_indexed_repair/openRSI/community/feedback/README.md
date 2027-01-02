@@ -2,6 +2,8 @@
 
 **2a · Partial result for [Physics Commons PC-4369](https://openrsi.foundation/openrsi-physics/commons/p/PC-004369/) · [Record probabilities](blocks_selection.py) · [Influence graphs](blocks.py)**
 
+**Three copies are necessary and sufficient** at half success. The [six-setting experiment](THREE_TEST.md) gives $3/2$ against the local bound $95/64$. The [second experiment](SECOND_TEST.md) extends the conclusion down to $p>0.4945918942$ within the range through one half. The general sequential locality problem remains open.
+
 [A necessary and sufficient table test at half success](PRIOR.md) · [Which sign queries can help?](PENDING.md)
 
 [Mutual influence at arbitrary copy number](INSERTION.md) · [Failure records and a five-copy example](CYLINDERS.md)
