@@ -237,8 +237,7 @@ Then $\mathrm{Tr}\sigma_{s}G_{s}=u_{s}\cos\theta_{s}+v_{s}\sin\theta_{s}$ is the
 
 ```math
 \begin{aligned}
-K^2&=O_0^2\otimes G_0^2+O_1^2\otimes G_1^2+O_0O_1\otimes[G_0,G_1],\\
-R^2&=O_0^2\otimes F_0^2+O_1^2\otimes F_1^2-O_0O_1\otimes[F_0,F_1].
+K^2&=O_0^2\otimes G_0^2+O_1^2\otimes G_1^2+O_0O_1\otimes[G_0,G_1],\\ R^2&=O_0^2\otimes F_0^2+O_1^2\otimes F_1^2-O_0O_1\otimes[F_0,F_1].
 \end{aligned}
 ```
 
