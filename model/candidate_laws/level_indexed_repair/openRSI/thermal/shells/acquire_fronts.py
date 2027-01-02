@@ -71,6 +71,13 @@ def capture(panel_name="fronts"):
             records = [exchange(a, n, b, n, 1) for a in (3, 21) for b in (10, 38)]
             if panel_name == "two":
                 records.append(exchange(3, n, 10, 780, 1))
+        elif panel_name in ("drift", "three"):
+            sizes = (
+                ((40, 120), (80, 240), (160, 480), (40, 40))
+                if panel_name == "drift"
+                else ((120, 360), (120, 240), (80, 160), (40, 240))
+            )
+            records = [exchange(a, x, 10, y, 1) for x, y in sizes for a in (3, 21)]
         else:
             records = [exchange(3, x, 10, 1040 - x, 3) for x in range(0, 1041, 104)]
             if key[3] == 1:
@@ -91,7 +98,7 @@ def capture(panel_name="fronts"):
 if __name__ == "__main__":
     args = sys.argv[1:]
     name = "fronts"
-    if args and args[0] in ("--both", "--two"):
+    if args and args[0] in ("--both", "--two", "--drift", "--three"):
         name = args.pop(0)[2:]
     if not __debug__ or args not in ([], ["--record"]):
         raise SystemExit("Use assertions. --record creates an absent file only.")

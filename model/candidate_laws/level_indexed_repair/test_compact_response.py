@@ -109,3 +109,17 @@ def test_overlapping_gravity_clocks():
 def test_two_bit_gravity_clocks():
     for name in ("both.py", "cost.py", "route.py", "overlap.py", "price.py"):
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
+def test_transfer_gravity_clocks():
+    for name in (
+        "drift.py",
+        "pulses.py",
+        "prefixes.py",
+        "three.py",
+        "forty.py",
+        "startup.py",
+        "bypass.py",
+        "one_station.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
