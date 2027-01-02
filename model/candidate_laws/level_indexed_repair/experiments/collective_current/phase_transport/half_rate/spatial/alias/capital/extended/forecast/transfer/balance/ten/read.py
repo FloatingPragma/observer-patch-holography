@@ -94,6 +94,7 @@ def check():
     for key in ("---", "f--", "o--", "b--", "bbb", "bb-", "--b"):
         assert sum(item[0] for item in table[key]) == (66 if key == "--b" else 68)
     print("Settings by long and short bill", sorted(counts.items()))
+    return table
 
 
 if __name__ == "__main__":
