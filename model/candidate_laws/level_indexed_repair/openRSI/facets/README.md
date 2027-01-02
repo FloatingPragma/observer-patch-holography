@@ -1,16 +1,16 @@
 # Every nontrivial tight bipartite causal inequality has a finite quantum process violation
 
-**Answer to [Physics Commons PC-091397, issue 13863](https://github.com/OpenRSI-Foundation/physics-commons/issues/13863) · Yes.** Alice and Bob can each use one local instrument per setting. The joint distribution of their reported answers strictly violates the given facet of the convex hull of the two laboratory orders. This holds with any finite, setting-dependent answer counts, including silent settings. The construction uses real rational matrices of polynomial dimension. All trials count.
+**Answer to [Physics Commons PC-091397, issue 13863](https://github.com/OpenRSI-Foundation/physics-commons/issues/13863) · Yes.** Alice and Bob can each use one local instrument per setting. The joint distribution of their reported answers strictly violates the given facet of the convex hull of the two laboratory orders. This holds with any finite, setting-dependent answer counts, including silent settings. The construction uses real rational matrices of polynomial dimension. Every trial contributes to the reported table. No answer is discarded.
 
-[Construction in Python](construct.py) · [Direct matrix checks](check.py) · [All 1,332 nontrivial facets in the proposal](YU_CHECK.md) · [Independent argument by separation](COMPLETION.md)
+[Construction in Python](construct.py) · [Complete matrices on two examples and selected asymmetric blocks](check.py) · [Answer tables for all 1,332 nontrivial facets in the proposal](YU_CHECK.md) · [Second argument by separation](COMPLETION.md)
 
 The theorem concerns the process matrices in the question. It supplies a process and instruments for each inequality. It does not establish a physical implementation of these operations on [level-indexed repair](../../SPEC.md).
 
 ## Idea of the proof
 
-Translate the score into a loss. Two simple ordered strategies both attain the causal minimum. In either order the first party gives a uniform answer and the second uses a reply chosen from a zero-loss cell. We construct a process whose answer table contains large multiples of both strategies and a small contribution from the zero-loss cells themselves, with a little uniform noise.
+Translate the score into a loss. Two simple ordered strategies both attain the causal minimum. In either order the first party answers uniformly over fine labels and the second uses a reply chosen from a zero-loss cell. Grouping four fine labels into three reported answers, for instance, need not give uniform reported probabilities. We construct a process whose answer table contains large multiples of both strategies and a small contribution from the zero-loss cells themselves, with a little uniform noise.
 
-The difficulty is making all output blocks positive while preserving the process trace identities. Different settings use mutually unbiased bases. In a block that labels both settings and both answers, projection onto the corresponding two basis vectors cancels all other settings. We can therefore raise the operator on the orthogonal complement without changing the desired contribution. The two ordered strategies arise from extra local registers that restore the partial traces. The three terms in the answer table need not be processes separately.
+The difficulty is making all output blocks positive while preserving the process trace identities. Different settings use mutually unbiased bases. In a block that labels both settings and both answers, the other settings cancel in the compression onto the corresponding pair of basis vectors. Matrix elements connecting this subspace to its orthogonal complement can remain. The penalty in §4 controls them. We can therefore raise the operator on the orthogonal complement without changing the desired contribution. The two ordered strategies arise from extra local registers that restore the partial traces. Three input sectors contribute the four terms of the answer table in §5. Only the whole process is required to satisfy the normalization identities.
 
 ## 1. What tightness gives
 
@@ -29,7 +29,7 @@ L_{xy}(a,b)=\max\lbrace r_{xy}(a),c_{xy}(b)\rbrace ,\qquad \sum_y r_{xy}(a)=s_x,
 For completeness, in Alice-first order the minimum is $\sum_x\min_a\sum_y r_{xy}(a)$, by choosing Bob's reply conditionally. The same argument holds in reverse. Each order is spanned by its deterministic strategies, since the first answer and the conditional replies can be sampled in advance.
 
 * The causal polytope has full dimension relative to normalized tables. Changing only one second reply produces a difference of cells in a single row of a setting block. The reverse order gives column differences. These span the zero-sum subspace of every block.
-* Every cell occurs in some saturating deterministic strategy. Otherwise the facet lies in the hyperplane where that probability vanishes. By full dimension and codimension one it would just impose positivity. A cell in a one-cell block already occurs with certainty.
+* Every cell occurs in some saturating deterministic strategy. Otherwise the facet lies in the hyperplane where that probability vanishes. By full dimension and codimension one, the two supporting affine forms would coincide up to a positive factor on normalized tables. This would merely impose positivity, contradicting $S>0$. A cell in a one-cell block already occurs with certainty.
 * A cell at saturation must realize the minimum in its row or column. This gives the maximum formula. Both orders must attain S. Otherwise every cell would be a minimum in one direction, allowing the opposite order to attain zero.
 * For a positive row minimum, take a column of minimum zero in the same block. Their intersection can occur at saturation only with Alice first. Thus that Alice answer minimizes the sum of its row minima. An answer with all row minima zero already minimizes that sum. This proves the equal sums for every answer. Interchange parties for the column sums.
 
@@ -95,7 +95,7 @@ Hence the compression of the QQ numerator is $(\delta+mnuv)P$. The two projectio
 \delta h^2-2Hhk+(K-H)k^2=(\sqrt\delta h-Hk/\sqrt\delta)^2\ge0 .
 ```
 
-This works even for pairs of outgoing labels with zero target weight.
+The bound drops the nonnegative contributions $mnuv\,h^2$ and $(1+\delta)k^2$. It works even for pairs of outgoing labels with zero target weight.
 
 **Trace and normalization.** Before division by Z, every block has trace $1+\delta+K(1-1/m+1-1/n)+K/m+K/n=Z$. Thus the full trace is the product of the output dimensions.
 
@@ -133,22 +133,24 @@ A total variation error $\epsilon_{xy}$ in a reported table costs at most $\epsi
 
 ## 6. Reproducing the result
 
-The [proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/13863), [Yu's partial theorem](https://github.com/OpenRSI-Foundation/physics-commons/issues/13894) and [Cao's weighted graph construction](https://github.com/OpenRSI-Foundation/physics-commons/issues/16544) motivated this test. Our [earlier menu construction](../menus/README.md) gives a larger margin on one family. The present proof uses the full row and column minima and has no matching hypothesis.
+The [proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/13863) already gives qubit violations for the answer tables of all 1,332 nontrivial facets in its fourteen scenarios. [Yu](https://github.com/OpenRSI-Foundation/physics-commons/issues/13894) gives the facet test underlying §1. [Cao](https://github.com/OpenRSI-Foundation/physics-commons/issues/16544) constructs violations for weighted menus and studies more general losses. See also our [earlier menu construction](../menus/README.md). Our contribution is a construction and proof for every nontrivial facet. The compression in §4 selects a zero cell in each block and the two flags realize the full row and column minima without a matching hypothesis. The [second proof](COMPLETION.md) shares §1, the bases, the instruments and the flags.
 
-From this directory run **python3 -IBS check.py**. The [reader](check.py) checks the input projectors, normalized instruments, positive semidefiniteness of every process block by rational elimination, trace, all three process identities, each fine probability by contraction and each reported probability after grouping. Removing both the penalty and its flag contributions fails positivity on each example.
+From this directory run **python3 -IBS check.py**. For the two examples below the [reader](check.py) checks the input projectors, normalized instruments, positive semidefiniteness of every process block by rational elimination, trace, all three process identities, each fine probability by contraction and each reported probability after grouping. Removing both the penalty and its flag contributions fails positivity on each example.
 
 | Settings per side | Answers by setting | Bound S | Expected loss | Strict improvement |
 |---|---|---:|---:|---:|
 | 3 | 2,1,1 | 1 | 65162/65165 | 3/65165 |
 | 3 | 3,3,3 | 6 | 522744/87131 | 42/87131 |
 
-Each has wire dimensions 7,12,7,12 and 144 diagonal output blocks of size 49. The first is the two-silent-settings example from the proposal in loss coordinates. At the active setting each answer pays on one of the two opposite silent settings. In the second, a cyclic example following [Yu §7](https://github.com/hmyuuu/OP/blob/63abf921fa599d45a8c69017823810c09f0e8b6f/problems/op-0091-tight-bipartite-causal-inequalities/proof.md), each answer pays on **two** remote settings. For indices modulo three use
+Each has wire dimensions 7,12,7,12 and 144 diagonal output blocks of size 49. The first is the two-silent-settings example from the proposal in loss coordinates. Exchange Alice's binary answer labels. In the proposal's notation the score $a_1-a_2-b_1+b_2$ then equals two minus our loss. Here it reaches $1+3/65165$ at bound one. The proposal reports $\sqrt{2}$ with qubits. The general construction proves existence and its margin scales as $S\delta/H^2$ for large H. At the active setting each answer pays on one of the two opposite silent settings. In the second, a cyclic example following [Yu §7](https://github.com/hmyuuu/OP/blob/63abf921fa599d45a8c69017823810c09f0e8b6f/problems/op-0091-tight-bipartite-causal-inequalities/proof.md), each answer pays on **two** remote settings. For indices modulo three use
 
 ```math
 L_{xy}(a,b)=\max\lbrace [(y+x-a)\bmod 3<2],[(x-y-b)\bmod 3<2]\rbrace .
 ```
 
 Here each block has one zero cell. Each first answer pays in exactly two of the three blocks. In Yu's facet test the positive minima in each block are tied. Equality of all two-term sums fixes a single common value along every row of blocks and every column, leaving one degree of freedom. This is a facet.
+
+The reader also checks the bases for q equal to 2, 4 and 8. For a binary guessing game with two extra silent settings on one side it tests both orientations, $(m,n)=(16,4)$ and $(4,16)$. It checks all instrument flags and compares every entry of six selected output blocks out of 512 per orientation with §3. It also checks positivity, trace and the fine probability by contraction on those blocks. The five-setting cyclic example checks only the loss formula.
 
 **Use a supplied inequality.** With this directory on the Python path import [construct.py](construct.py). Use zero-based indices and exact integer or rational coefficients.
 
@@ -163,7 +165,7 @@ bob = w.choi(1, 0, 0)
 block = w.block(0, 0, 0, 0)          # output labels (0,0) and (0,0)
 ```
 
-The Choi dictionaries give the input matrices for the indicated diagonal output positions. Missing and off-diagonal blocks are zero. Large matrices need only be requested one block at a time. The constructor checks the sufficient loss identities and bound. Facet certification is separate. The [external comparison](YU_CHECK.md) checks the grouped prediction and score on the proposal's complete small enumeration.
+The Choi dictionaries give the input matrices for the indicated diagonal output positions. Missing and off-diagonal blocks are zero. Large matrices need only be requested one block at a time. The constructor checks the sufficient loss identities and bound. Facet certification is separate. Run **python3 -IBS check_yu.py** for the [offline comparison](YU_CHECK.md) of grouped answer tables and scores on the proposal's complete small enumeration.
 
 **Sparse scores.** The command line also accepts the proposal verifier's JSON input. Use integer coefficients or quote fractions. Indices start at zero. [silent.json](silent.json) gives the first example with score equal to minus loss and bound −1.
 

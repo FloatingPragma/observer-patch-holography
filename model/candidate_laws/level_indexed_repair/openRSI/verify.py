@@ -27,7 +27,7 @@ def main():
         out = args.export or Path(tmp) / "examples"
         run("cuts/verify.py", *opts, "--export", out)
         run("cuts/audit.py", out)
-    run("facets/check.py")
+    run("facets/check_yu.py")
     run("menus/signed_arrows.py")
     run("menus/example.py")
     run("complexity_five/two.py")
@@ -621,6 +621,8 @@ def main():
     run("community/planes_pair.py")
     run("community/planes.py")
     run("community/feedback/blocks.py")
+    run("community/feedback/insertion.py")
+    run("community/feedback/cylinders.py")
     run("community/feedback/blocks_selection.py")
     run("community/bilocal.py")
     run("community/star.py")

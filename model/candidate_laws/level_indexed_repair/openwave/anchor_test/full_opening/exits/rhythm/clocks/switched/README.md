@@ -4,6 +4,8 @@
 
 [Native signed pages](books.json.gz) · [Acquire](acquire.py) · [Replay](read.py) · [Complete discharge](whole.py) · [Full totals and signed book digests](totals.json)
 
+[Three original payments](THREE.md) · [Equal counts on different placements](CROSSING.md) · [A clock with one bit of memory](ONE_BIT.md) · [Two carried reports on another supply](../rays/README.md)
+
 ## A prediction from two payers
 
 Take the settled complete Level 0 opening with seed 1744, placement 1 and stock four. In one batch give 2,199 units each to 0, 10, 12, 14, 16, 17, 22, 24 and a ninth worker x. Add nothing later. Compare the two intake priorities separately. This is a new preparation on the [same law](../../../../../../../SPEC.md). It differs from the [two loaded sites](../../frequency/README.md) and the [gap test](../PHASES.md).

@@ -1,0 +1,31 @@
+"""Replay local reports, duration tests and complete Bell records."""
+
+from pathlib import Path
+from runpy import run_path
+import sys
+
+import pytest
+
+HERE = Path(__file__).resolve().parent
+CLOCKS = HERE / "openwave/anchor_test/full_opening/exits/rhythm/clocks"
+
+
+@pytest.mark.parametrize(
+    "path",
+    (
+        CLOCKS / "switched/three.py",
+        CLOCKS / "switched/crossing.py",
+        CLOCKS / "switched/one_bit.py",
+        CLOCKS / "rays/read.py",
+        CLOCKS / "rays/transfer.py",
+        CLOCKS / "rays/long.py",
+        CLOCKS / "rays/old_flow.py",
+        CLOCKS / "rays/optics.py",
+        CLOCKS / "rays/join.py",
+        HERE / "openRSI/community/feedback/insertion.py",
+        HERE / "openRSI/community/feedback/cylinders.py",
+    ),
+)
+def test_local_reports_and_measurements(path, monkeypatch):
+    monkeypatch.setattr(sys, "argv", [str(path)])
+    run_path(str(path), run_name="__main__")

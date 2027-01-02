@@ -1,4 +1,4 @@
-"""Cross-check construct.py on the pinned proposal's 14 scenarios. See YU_CHECK.md."""
+"""Check 1,332 answer tables using a local enumeration or the pinned verifier."""
 
 import argparse
 import ast
@@ -144,6 +144,7 @@ def check_table(make, A, B, ray, S, loss):
     # In these fourteen scenarios q is 2 or 4; there are q^2 fine answers.
     assert max(A + B) <= 3 and max(len(A), len(B)) <= 5
     m, n = (4 if len(side) <= 3 else 16 for side in (A, B))
+    assert (w.m, w.n) == (m, n)
     normal = m * n * (1 + w.delta + 2 * w.K)
     weighted = 0
     total = Q(0)
@@ -161,6 +162,7 @@ def check_table(make, A, B, ray, S, loss):
             for i, j in product(range(A[x]), range(B[y]))
             if loss[x][y][i][j] == 0
         )
+        assert w.chosen[x][y] == (u, v)
         terms = counts(m, n, A[x], B[y], u, v)
         for a, b in product(range(A[x]), range(B[y])):
             z = block[a][b]
@@ -179,8 +181,16 @@ def check_table(make, A, B, ray, S, loss):
     return -slack
 
 
-def replay(path, make):
-    yu, cases = proposal(path)
+def replay(path, make, check=None):
+    if path is None:
+        yu = run_path(str(HERE / "local_facets.py"))
+        cases = list(yu["cases"]())
+        print("Local integer enumeration")
+    else:
+        yu, cases = proposal(path)
+        print("Pinned external enumeration")
+    if check is not None:
+        check()
     digest = sha256()
     count = facets = 0
     minima = []
@@ -201,7 +211,14 @@ def replay(path, make):
         digest.hexdigest()
         == "75cd0f6850b7b6e3d7a2dcc4e2c52b7d9e08bc0b060ac4a8e3a4e7c61b86f20b"
     )
-    print(len(cases), "scenarios,", facets, "facets,", count, "strict violations.")
+    print(
+        len(cases),
+        "scenarios,",
+        facets,
+        "facets,",
+        count,
+        "answer tables with strict violation.",
+    )
     print("Nontrivial ray digest", digest.hexdigest())
 
 
@@ -210,6 +227,11 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "verifier", type=Path, help="Path to the exact pinned verify_proposal.py"
+        "verifier",
+        nargs="?",
+        type=Path,
+        help="Optional exact pinned verify_proposal.py",
     )
-    replay(parser.parse_args().verifier, run_path(str(HERE / "construct.py"))["make"])
+    args = parser.parse_args()
+    tests = run_path(str(HERE / "check.py"))
+    replay(args.verifier, tests["make"], tests["check"])

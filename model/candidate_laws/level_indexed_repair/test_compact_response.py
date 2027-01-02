@@ -126,6 +126,18 @@ def test_transfer_gravity_clocks():
         run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
 
 
+def test_hidden_source_and_timed_probe():
+    for name in (
+        "profiles.py",
+        "moments.py",
+        "prediction.py",
+        "shield.py",
+        "receiver_843.py",
+        "brackets.py",
+    ):
+        run_path(str(LAW / "openRSI/thermal/shells" / name))["check"]()
+
+
 def test_radial_response_and_offset_controls():
     for name in (
         "radial.py",
