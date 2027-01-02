@@ -2,6 +2,8 @@
 
 **[Physics Commons PC-005056](https://openrsi.foundation/openrsi-physics/commons/p/PC-005056/) · 2 January 2027 · partial solution.** An observer asks for the same binary output repeatedly. A classical machine has four internal states and a single time-independent stochastic rule. It can correlate its output with its change of state. There is no external sequence of instructions.
 
+**Update.** [The sharp bound](sharp/README.md) improves this theorem to 1024/3125 and settles the four-state comparison at complexity five. The earlier proof and results remain below.
+
 **Theorem.** If no four-state machine can produce the specified finite word with certainty, the largest probability with which any such machine can produce the word is
 $$
 P_4(w)\le 4/11<1/e.
@@ -212,4 +214,4 @@ No state can supply the required score, the final contradiction.
 
 ## Scope
 
-The argument gives $P_4(w)\le4/11<1/e$ for every word of deterministic complexity greater than four. [Both comparisons](RECORDS.md#the-one-tick-comparison-on-these-records) hold for the measured slow words at every smaller size. The general argument leaves open the sharper threshold $(4/5)^5$ for all non-tick words, the one-tick comparison at every complexity, or a uniform result at five or more states.
+The argument gives $P_4(w)\le4/11<1/e$ for every word of deterministic complexity greater than four. [Both comparisons](RECORDS.md#the-one-tick-comparison-on-these-records) hold for the measured slow words at every smaller size. The [sharp four-state proof](sharp/README.md) now attains the threshold $(4/5)^5$. The [five-state result](../five_states/README.md) gives $4/11$. The one-tick comparison at arbitrary complexity remains open.
