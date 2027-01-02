@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can 23 spend what 19 reads?** [A spare job](phase_marks/BEAM.md) predicts the excess on 2,112 probe reports and misses 64 reports on another preparation. Across 40 fresh settings, each successful early purchase removes just the selected excess. [The momentum test](phase_marks/KICKS.md) identifies two contacts per station. A [separate free triangle](phase_marks/TRIANGLE.md) could determine a sign without calibrating clock rates.
+
 **Which return arrives first?** [The six-observer cycle](phase_marks/ORDER.md) has 524,832 complete comparisons, all compatible with stationary and freely separating flat fits. A three-probe prediction uses only local order. With common wavefront labels [two probes](phase_marks/PILOT.md) can distinguish the sign of a plane profile under the stated hypotheses.
 
 **What can four states do (PC-005056)?** [The sharp ceiling](four_states/sharp/README.md) is 1024/3125 on every binary word that needs at least five states for certainty. A single tick on use five attains it. [Exact interval checks](four_states/sharp/INTERVAL.md) finish the last two words.

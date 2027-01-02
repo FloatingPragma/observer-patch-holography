@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Do the payments carry momentum (OW-26 and OW-27 calibration)?** [Spending one available job](../openRSI/phase_marks/BEAM.md) at 23 removes one excess at 19. If the [matched contacts](../openRSI/phase_marks/KICKS.md) carry positive lightlike momentum, the combined signal impulse at one of six stations has magnitude at least half the sum of the two momentum magnitudes. [Three tidal readings at 10](../openRSI/phase_marks/KICKS.md#three-local-tidal-readings) would test the source. Stress, clocks and free motion remain open.
+
 **What if the observers move apart (OW-26 and OW-27)?** [A free launch and a stationary fit](../openRSI/phase_marks/ORDER.md) give the same 704 sets of contacts on 1486. One independent clock on three issues at 19 would distinguish their gap ratios. A proposed free triangle can instead use six local orders.
 
 **Which payer is predictable with four states (OW-03)?** At both placements P uses seven answers to identify a phase. The [sharp clock theorem](../openRSI/four_states/sharp/README.md#what-changes-for-observer-p) gives a probability below 0.000406 for all 57 subsequent S answers on each measured phase. Four states can reproduce the F answers with certainty.

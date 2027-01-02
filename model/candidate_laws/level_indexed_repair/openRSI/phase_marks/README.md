@@ -7,4 +7,7 @@
 * **2b.** [What would two free probes resolve?](FLIGHTS.md) Under the stated hypotheses six flights with calibrated phase tags fix the constant normalized tidal strength. The worked examples are synthetic. The probes, their free motion, the pilot and the independently calibrated source remain to be obtained on the same records.
 * **2b.** [Local order around a cycle](ORDER.md) tests all 704 settings. Stationary observers and freely separating receivers in flat space both fit. Three probes can distinguish a curved example using only local orders. [Two probes](PILOT.md) suffice with common wavefront labels. Run `python3 -IBS order.py` for these comparisons.
 
+* **2a and 2b.** [Spending the spare job](BEAM.md) at 23 removes a selected report excess at 19 on fresh copies. [Two contacts at each station](KICKS.md) give a sharp [bound on recoil](HEX.md) if these payments carry lightlike momentum. Three local tidal traces at 10 could test that interpretation. Run `python3 -IBS beam.py` and `python3 -IBS kicks.py`.
+* **2b.** [A triangle with one longitudinal side](TRIANGLE.md) would test the sign of a plane profile with a short-loop control and six local orders. Run `python3 -IBS tri.py` for two exact synthetic checks.
+
 Run `python3 -IBS levels.py`, `python3 -IBS five.py` and `python3 -IBS flights.py` in this directory. The first two reread the acquisitions. The third checks exact inequalities for the proposed measurement. None selects an elapsed time by treating update order as a clock.

@@ -22,3 +22,17 @@ def test_order_on_ring_and_free_paths():
     functions = run_path(str(HERE / "order.py"))
     functions["probes"]()
     functions["ring"]()
+
+
+def test_spending_at_23():
+    run_path(str(HERE / "beam.py"), run_name="__main__")
+
+
+def test_contacts_and_three_tidal_traces():
+    run_path(str(HERE / "kicks.py"))["check"]()
+
+
+def test_longitudinal_triangle():
+    triangle = run_path(str(HERE / "tri.py"))
+    for positive in (True, False):
+        triangle["check"](positive)
