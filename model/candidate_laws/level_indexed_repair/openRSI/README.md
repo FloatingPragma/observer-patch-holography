@@ -14,6 +14,8 @@
 
 **Can C predict U with one clock comparison?** [The V mark at C](commands/MARKS.md) completes the prediction of all 1,776 later answers on 912 replays. In 24 comparisons the entire earlier sequence of marks and the signed entries at C agree. One new tick separates the outcomes.
 
+**Can U detect a change of preparation?** [Six paired reports](commands/PAIR_ERRORS.md) admit a three-level fit when prepared as pairs. Mixtures of four repeatable inputs require worst joint error at least 1/6 through the same size message. A reader given the selected member can test whether the output reveals its partner.
+
 **Can U reverse a change in its next answer?** [Two commands](commands/RUN.md) give opposite answers at the same payment count on two openings. A third command permits [all 24 permutations](commands/MIX.md). Earlier journals remain distinguishable. [Admitting all 42 reports](commands/ORDER_LIMIT.md) blocks the same order effect. [One of three later questions](commands/LATE.md) has a sharp three-level ceiling of $5/6$ classically and $7/8$ with a quantum message. These are conditional memory bounds.
 
 **When must a probe come back to 19?** A [normal launch](clock/returns/APEX.md) turns a partial field measurement into a return deadline on one clock. In a static comparison two angles at different speeds can also predict a clock ratio. All the surveyed planar links together can miss this response.

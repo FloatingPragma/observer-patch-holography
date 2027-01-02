@@ -376,6 +376,7 @@ def run():
         "../openRSI/commands/orders.py",
         "../openRSI/commands/order_limit.py",
         "../openRSI/commands/mix.py",
+        "../openRSI/commands/pair_errors.py",
         "../openRSI/commands/late.py",
         "../openRSI/commands/marks.py",
         "../openRSI/commands/readers.py",

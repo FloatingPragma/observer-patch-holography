@@ -396,6 +396,7 @@ def main():
     run("commands/orders.py")
     run("commands/order_limit.py")
     run("commands/mix.py")  # Also checks orders_read.py
+    run("commands/pair_errors.py")
     run("commands/late.py")
     run("commands/marks.py")
     run("commands/readers.py")
