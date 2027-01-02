@@ -452,6 +452,7 @@ def run():
         "../openRSI/thermal/delivery_window.py",
         "../openRSI/thermal/payer_choice.py",
         "../openRSI/thermal/pulses/headline.py",
+        "../openRSI/thermal/pulses/admissions.py",
         "../openRSI/thermal/pulses/meter.py",
         "../openRSI/thermal/two_signals/headline.py",
         "../openRSI/thermal/whole_pair.py",

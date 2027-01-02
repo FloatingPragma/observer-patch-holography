@@ -8,6 +8,8 @@ $$
 
 measures the total purchases to within **164/9 work units**, however long the exposure. At 21 count 38 and 8 instead. Neither observer needs the initial or final door positions, dispatch dates, number of purchases, another journal or intervening clearance marks. Both need the exposure boundaries and the allowed donors. Every receipt increases this reading. Its increments measure work. A separate test below asks whether they can also serve as elapsed time.
 
+**With a calibrated launch, [the optimal estimate](ADMISSIONS.md) has error at most seven units from launch.** For unknown earlier history the interval counts alone give error fifteen. Saving one of three possible reports at the first cut reduces this to fourteen. These estimates address total purchases. The timing comparison below retains the original positive linear increments.
+
 ## Finite proof
 
 For the individual amounts $X$ bought at 3 and $Y$ at 10, observer 38 uses the first two rows of this table. Observer 21 swaps the two donor names. All entries use ninths of a unit.

@@ -2,6 +2,8 @@
 
 **2a and 2b · OW-27 · bounded Level 202 opening 1486.** Observers 21 and 38 send to each other every third receipt. Neither receives a grant. Other observers can predict the strongest frequency in each incoming train when 3 and 10 repeat a short pattern of purchases. Group the same purchases by buyer and the count still works, but the frequency often changes.
 
+**How many purchases can the meter miss?** The [sharp admission bounds](ADMISSIONS.md) are seven units from launch, fourteen on an arbitrary interval with three possible earlier reports and fifteen with a binary report. Even the complete signed interval can be identical with thirty extra purchases.
+
 ## What did the receivers hear?
 
 The [plan](PLAN.md) fixed the links, tests, controls and threshold before the mixed runs. Each observer marks a one on receiving from the other and a zero on every other receipt. The numbers below are cycles per receiver receipt. Each entry gives the strongest Fourier bin divided by the length of that book.
