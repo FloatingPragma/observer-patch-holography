@@ -29,6 +29,8 @@ def run():
         "quiet_doors/read.py",
         "quiet_doors/history.py",
         "quiet_doors/unbatched.py",
+        "clock_crossing/straight.py",
+        "clock_crossing/allowance.py",
         "../openRSI/complexity_five/two.py",
         "../openRSI/complexity_five/tick.py",
         "../openRSI/complexity_five/three.py",
