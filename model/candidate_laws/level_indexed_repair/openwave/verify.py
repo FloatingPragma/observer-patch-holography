@@ -781,6 +781,7 @@ def run():
         "../openRSI/thermal/shells/payer_transfer.py",
         "../openRSI/thermal/shells/twelve.py",
         "../openRSI/thermal/shells/two_pilots.py",
+        "../openRSI/thermal/shells/listener.py",
         "../openRSI/thermal/shells/second_pilot.py",
         "../openRSI/thermal/shells/three_stations.py",
         "../openRSI/thermal/shells/equal_stops.py",
