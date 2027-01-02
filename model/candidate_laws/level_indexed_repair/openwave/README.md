@@ -14,6 +14,8 @@
 
 **Does a small timing error erase the need for information (OW-26 and OW-27)?** The [number of reports needed at 40](../openRSI/thermal/shells/REPORTS.md) drops from four to three to one under a finite detector budget. [Tracing the six readings at 23](../openRSI/thermal/shells/INGRESS.md) identifies one incoming and one outgoing payment across the additional past. Neither a calibrated budget nor physical energy coverage follows from these counts.
 
+**Can 40 test the delays (OW-26 and OW-27)?** [Two receipt gaps at 40 and one at 23](../openRSI/thermal/shells/TEN_DELAYS.md#two-intervals-at-40-test-six-constant-delays) check the six constant delays on the purchase with the extra unit. Equal gaps at 40 exclude those six constants.
+
 **Which clocks can all three observers keep (OW-26 and OW-27)?** With 23 dating completed payouts by receipt count, [three receipts at 40](../openRSI/thermal/shells/RETURN_PRICES.md) exclude both proposed prices at a stationary conversion. Letting 23 [also price the latest mark of 19](../openRSI/thermal/shells/RELAY_MARK.md) restores both. A phase reading at 23 remains to be taken.
 
 **Can the size of a payout affect delivery (OW-26 and OW-27)?** [Three singles and a double](../openRSI/thermal/shells/SINGLE_LAGS.md) let 23 check the change using the midpoint of two local dates and a bound on the single delays. Timing the existing returns would also need a bound on variation of the return leg.

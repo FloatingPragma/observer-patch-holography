@@ -55,6 +55,18 @@ SIX = (
 EIGHT = (80, (), SIX[2], (0, 4, *SIX[3][2:]), SIX[4])
 
 
+# The two new sharp points also control the gap spread at 40.
+HALF = (*FIVE[:4], (1, 15, 27, 41, 53, 67))
+# Scale by three so that the uniform period at 40 stays integral.
+EVEN = (
+    240,
+    (),
+    tuple(3 * x for x in FIVE[2]),
+    tuple(3 * x for x in FIVE[3]),
+    tuple(3 + 40 * i for i in range(6)),
+)
+
+
 def date(chart, u, i):
     """i counts receipts at u starting at one, after the purchase cut."""
     period, initial, a, b, c = chart
@@ -102,6 +114,14 @@ def test_routes(edges, extra, rev):
             assert edges[19, 23][d] == e
             assert edges[40, 19][b] == d
 
+        # Only two gaps of 40 are needed, even for reversed priority.
+        assert edges[23, 40][4] == 2 and edges[23, 40][13] == 5
+        assert edges[23, 19][3] == 2 and edges[23, 19][13] == 5
+        assert edges[19, 40][2] == 4 and edges[19, 40][5] == 7
+        assert edges[40, 19][1] == 2 and edges[40, 19][4] == 5
+        if not rev:
+            assert edges[40, 23][1] == 3 and edges[40, 23][4] == 13
+
 
 def signed_dates(r, chart):
     """Check all paths between the three signed books in quarter units."""
@@ -126,6 +146,40 @@ def signed_dates(r, chart):
         latest[event] = dated.get(event, bound)
 
 
+def gap_spread(r, edges, count):
+    # Normalize each chart by its receipt floor at 23.
+    choices = (
+        ((UNIFORM, 4, 4, 0, 4), (EIGHT, 4, 8, 4, 0))
+        if r.rev
+        else (
+            (UNIFORM, 4, 4, 0, 8),
+            (EVEN, 12, 15, 0, 12),
+            (HALF, 4, 5, 2, 2),
+            (SIX, 4, 6, 4, 0),
+        )
+    )
+    for chart, floor, upper, spread, total in choices:
+        signed_dates(r, chart)
+        ds = check_chart(chart, edges, count, floor, upper)
+        widths = {key: max(v) - min(v) for key, v in ds.items()}
+        assert sum(widths.values()) == total
+        gaps = [
+            date(chart, 40, j + 1) - date(chart, 40, j) for j in range(1, count[40])
+        ]
+        assert max(gaps) - min(gaps) == gaps[0] - gaps[3] == spread
+        assert date(chart, 23, 4) - date(chart, 23, 3) == floor
+        assert abs(spread - floor) <= widths[23, 40] + widths[23, 19] + widths[40, 19]
+        if r.rev:
+            assert total == max(0, floor - spread, 2 * floor - upper)
+        else:
+            assert abs(spread - floor) <= widths[23, 40] + widths[40, 23]
+            assert total == max(0, floor - spread, 3 * floor - 2 * upper) + max(
+                0, 5 * floor - 4 * upper
+            )
+        if chart in (HALF, EVEN):
+            assert {k: w for k, w in widths.items() if w} == {(23, 40): total}
+
+
 def verify(r, extra):
     edges, latest = T["advances"](r)
     test_routes(edges, extra, r.rev)
@@ -145,6 +199,7 @@ def verify(r, extra):
     }
     if not extra:
         return
+    gap_spread(r, edges, count)
     vertices = (
         ((4, UNIFORM), (8, EIGHT)) if r.rev else ((4, UNIFORM), (5, FIVE), (6, SIX))
     )
@@ -189,7 +244,7 @@ def induction(opening, rev, extra):
         for u in ROLES:
             i, j = before[worker][u], after[worker][u]
             assert i >= (8 if u == 23 else 1) and j == i + STEP[u]
-            for chart in (ORIGINAL, EXTRA_UNIT, UNIFORM, FIVE, SIX, EIGHT):
+            for chart in (ORIGINAL, EXTRA_UNIT, UNIFORM, FIVE, SIX, EIGHT, HALF, EVEN):
                 assert date(chart, u, j) - date(chart, u, i) == chart[0]
 
 
@@ -213,6 +268,7 @@ def check():
             verify(r, extra)
     print("20 native trials. Same endpoint dates. Minimum S falls from 3 to 0.")
     print("All six widths can vanish at gap ratios 3/2 ordinary and 2 reversed.")
+    print("Joint gap limits pass at every vertex for both priorities.")
 
 
 if __name__ == "__main__":

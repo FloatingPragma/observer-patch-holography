@@ -2,7 +2,7 @@
 
 **2a and 2b · OW-26 and OW-27 · bounded Level 202 opening 1486.** On the [simultaneous purchases](extra_ten.py), observers 19 and 40 can keep **all their signed entries, carried marks and even assigned dates** while a change at 23 takes the least sum of three delay widths from $3\tau$ to zero. Here $\tau>0$ is a lower bound on the gaps between receipts at 23. The dates are a feasibility certificate. The [native books](extra_ten.json.gz) give no elapsed times.
 
-One more clock comparison can still exclude six constant delays in the changed trial. **For all six to be constant, the longest receipt gap at 23 must be at least $3/2$ times the shortest under ordinary priority and at least twice the shortest under reversed priority.** Both factors are sharp. The proof below gives the exact cost in delay variation for tighter clocks.
+One more clock comparison can still exclude six constant delays in the changed trial. **For all six to be constant, the longest receipt gap at 23 must be at least $3/2$ times the shortest under ordinary priority and at least twice the shortest under reversed priority.** Both factors are sharp. [Two intervals at 40](#two-intervals-at-40-test-six-constant-delays) test a further prediction. The first gap at 40 must exceed the fourth by exactly the interval from receipt 3 to receipt 4 at 23. The proof gives the exact cost in delay variation for tighter clocks.
 
 ## What changes at 23
 
@@ -71,6 +71,76 @@ Consider only the purchase with the extra unit. In addition to the floor $\tau$,
 
 Take convex combinations of corresponding dates between neighbouring rows of the same priority. Order remains strict, the upper gap bound interpolates, and each width is a maximum of linear differences, hence convex. The lower bound is linear on each such segment, proving equality throughout. Use the final row of each priority for larger ceilings and rescale for other floors. In particular $S=0$ is possible even for a uniform clock at 23. That clock excludes six constants through the **other** directions.
 
+## Two intervals at 40 test six constant delays
+
+Keep the extra unit at 10. Write $B_j=t_{40}(j)$ and $C_s=t_{23}(s)$ for **receipt dates**. These delays start at the receipt whose news travels. A delay measured from [completion of a payout](RELAY_MARK.md) answers another question.
+
+At 40 compare only the first and fourth gaps. At 23 compare one local interval. Set
+
+```math
+ G=(B_2-B_1)-(B_5-B_4),\qquad H=C_4-C_3\ge\tau.
+```
+
+**If all six delays are constant, $G=H$.** Thus 40 must read a longer first gap than fourth gap by exactly one measured interval at 23. A stationary translation of units is required. At 40 both pairs have unchanged marks within the gap. Every [fixed price per receipt and per advance](RETURN_PRICES.md) gives $G=0$, raw or clipped, irrespective of the prices. This excludes the six constants jointly with any such clock on X. It also excludes them with a uniform receipt clock at 40.
+
+Here are the fresh advances used on **both priorities**. Read each column vertically as a separate link.
+
+| $23\to40$ | $23\to19$ | $40\to19$ | $19\to40$ |
+|---|---|---|---|
+| $4\to2$ | $3\to2$ | $1\to2$ | $2\to4$ |
+| $13\to5$ | $13\to5$ | $4\to5$ | $5\to7$ |
+
+Within each row subtract the second delay from the sum of the first and third. The results are $B_2-B_1-H$ and $B_5-B_4$. Thus
+
+```math
+ |G-H|\le W_{23,40}+W_{23,19}+W_{40,19}.
+```
+
+On ordinary priority $40_1\to23_3$ and $40_4\to23_{13}$ are fresh. Adding these to the first column gives the same two values. Hence $|G-H|\le W_{23,40}+W_{40,23}$ there.
+
+**A second check on both priorities.** Sum the second and fourth columns, then subtract the first. The results are $B_4-B_2+H$ and $B_7-B_5$. Thus
+
+```math
+ |(B_7-B_5)-(B_4-B_2)-H|
+ \le W_{23,19}+W_{19,40}+W_{23,40}.
+```
+
+At equal intervals of 40 each test costs at least $\tau$ in the indicated widths. They overlap and cannot be added.
+
+### Sharp cost with both clocks constrained
+
+Keep $\tau\le C_{s+1}-C_s\le U$ and require $G\le V$ for some $V\ge0$. The least sum $L$ of all six widths is
+
+```math
+ \min L=\begin{cases}
+ \max(0,\tau-V,3\tau-2U)+[5\tau-4U]_+ &\text{ordinary},\\[2pt]
+ \max(0,\tau-V,2\tau-U)&\text{reversed}.
+ \end{cases}
+```
+
+This minimum is **unchanged** if the restriction on $G$ is strengthened to a bound $V$ on the longest minus shortest consecutive gap anywhere at 40. In particular, for equal intervals at 40 it is $\tau+[5\tau-4U]_+$ on ordinary priority and $\tau$ on reversed priority. For the lower bounds use $H\ge\tau$ above. On ordinary priority the two widths bounding $|G-H|$ are exactly the first pair in the previous round-trip argument, disjoint from its second pair.
+
+**Attainment.** Normalize to $\tau=1$. The [exact lists](ten_delays.py) give the following points. In each case the full spread at 40 equals $G$.
+
+| Priority | List | Upper gap at 23 | Spread at 40 | Sum of widths |
+|---|---|---:|---:|---:|
+| Ordinary | UNIFORM | 1 | 0 | 2 |
+| Ordinary | EVEN | $5/4$ | 0 | 1 |
+| Ordinary | HALF | $5/4$ | $1/2$ | $1/2$ |
+| Ordinary | SIX | $3/2$ | 1 | 0 |
+| Reversed | UNIFORM | 1 | 0 | 1 |
+| Reversed | EIGHT | 2 | 1 | 0 |
+
+In the original units of FIVE, HALF replaces the dates at 40 by $(1,15,27,41,53,67)$. EVEN instead uses $1+40k/3$ for $k=0,\ldots,5$. Both retain the dates of 19 and 23. The reader scales EVEN by three to check integers throughout. Only $W_{23,40}$ is nonzero in either new assignment.
+
+Take convex combinations of corresponding dates **after** normalizing each list. Let $u=U-1$ in these units. On ordinary priority put $s=\min(1,V,2u)$.
+
+* For $u\le1/4$ use weights $1-4u,4u-2s,2s$ on UNIFORM, EVEN and HALF.
+* For $u>1/4$ and $s\le1/2$ use weights $1-2s,2s$ on EVEN and HALF.
+* For $s>1/2$ use weights $2-2s,2s-1$ on HALF and SIX.
+
+On reversed priority use weight $\min(1,V,u)$ on EIGHT and the rest on UNIFORM. The combinations preserve strict order and meet both gap bounds. By convexity of every width the totals are at most the displayed lower bounds, proving equality. Rescale all dates for other floors.
+
 ## Why every larger purchase follows
 
 Run `python3 -IBS ten_delays.py` here. For both priorities and both preparations it compares every signed book and both raw carried mark streams with the 20 [native trials](extra_ten.json.gz) at 40 through 120 in steps of 20. The replay adds the extra unit to 10's available balance before resuming the [payment rule](warning.py). The [mark reconstruction](triads.py) checks the two endpoint series against the matched payments.
@@ -79,4 +149,4 @@ For each preparation compare $N=40$ after 39 half-services and $N=60$ after 65. 
 
 Raising both purchases by the same amount changes only the unspent donor balances through those cuts. Hence the remaining service at $N+20$ after 65 repeats that at $N$ after 39. Maxima and increments commute with the index shifts, so every later fresh advance has unchanged delay, including those using a receipt from before the cut. The prefix through 65 is covered by the 60-unit check. Both endpoints have 18 postings at the earlier cut and 30 at the later one in both preparations, so equality of their entries and marks through clearance also propagates. Iteration proves the result for the integer rule, subject to storage limits for direct trials.
 
-The assignments give compatible times on the stated records. Measuring or deriving which gaps the observers actually use remains open. A bound inferred from only the two endpoint books cannot substitute for the third observer's record in the release test.
+The assignments give compatible times on the stated records. Measuring or deriving which gaps the observers actually use remains open. To test the six constants with the extra unit, time gaps 1 and 4 at 40 and compare their difference with gap 3 at 23. Equality is necessary. With measured errors propagate uncertainty in the unit conversion and all three readings through the width bounds. A bound inferred from only the two endpoint books cannot substitute for the third observer's record in the release test.

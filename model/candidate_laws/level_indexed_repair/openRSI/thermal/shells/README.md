@@ -38,6 +38,8 @@ At 312 and 728 the [direct pulse comparison](PILOTS.md) sharply limits the rate 
 
 [A finite energy ceiling at 19](REPORTS.md) gives exact delay tolerances for needing four, three or one possible reports at 40. [The six readings at 23](INGRESS.md) add 42 signed entries to the first reading’s past. Their single incoming payment comes from 23 itself.
 
+[Two gaps at 40](TEN_DELAYS.md#two-intervals-at-40-test-six-constant-delays) test whether six delays can stay constant on X. Their difference must equal one gap at 23.
+
 [Three returns and receipts](RETURN_PRICES.md) constrain the prices at 40 if 23 dates by count. A [three-observer construction](RELAY_MARK.md) instead lets 23 price the mark of 19. The midpoint at 23 tests which delivery rule and which quantum clocks can account for the readings.
 
 [Matched returns](SINGLE_LAGS.md) let 23 test the delay of a double payout using three singles. The note gives the precision needed to distinguish two clocks at 40 and a stricter limit for counting occupied energies.
