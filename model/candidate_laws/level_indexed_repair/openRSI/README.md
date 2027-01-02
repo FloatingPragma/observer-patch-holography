@@ -2,6 +2,8 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Which agreed orders of events fit into one spacetime?** [All of them](orders/README.md), if only finitely many events lie between any two. One flat spacetime carries every such order, in every dimension from 2+1 on, and so does one metric on ℝ⁴ that satisfies the dominant and the strong energy condition. So an agreed order alone does not select a geometry. Some finite orders do exclude some classes of spacetimes. Fifteen events with the relations of the complete graph on five vertices fit into no 2+1 dimensional spacetime whose space is a plane or a sphere. On the bounded Level 202 patch this order cannot occur, because the contact graph is planar. Theorems on partial orders. Durations and distances stay free.
+
 **How much does a mass raise the entropy of a wave packet in a ball?** Observers inside a ball compare a wave packet of a free field with the vacuum. [Two bounds for every mass](ball/README.md) hold for the relative entropy of the two states. The lower one is the massless formula with the mass term added to the energy density. A packet of energy E that starts inside the radius ρ has an entropy between π(R² − ρ²)E/R and 2πRE in a ball of radius R, with ħ = c = 1. Theorems on a free scalar field in flat spacetime. Whether level-indexed repair has such a field is open.
 
 **Can the clocks tell one purchase from 26?** [At 19 and 40](thermal/PACING.md) all 156 payments and carried marks agree. At 8 the books differ at entry 35. A repeatability test constrains the rate change, with a control at six times the budget.

@@ -615,6 +615,7 @@ def main():
     run("steady/check.py")
     run("correction/check.py")
     run("ball/check.py")
+    run("orders/check.py")
     run("switch/selection.py")
     run("switch/drift.py")
     run("switch/common.py")
