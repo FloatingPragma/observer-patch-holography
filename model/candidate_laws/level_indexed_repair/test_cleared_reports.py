@@ -59,3 +59,27 @@ def test_exchange_spread_on_two_direct_books():
 
 def test_bearings_across_eight_clocks():
     run_path(str(THERMAL / "shells/bearings.py"))["main"]()
+
+
+def test_early_mark_thresholds():
+    run_path(str(THERMAL / "shells/early.py"))["check"]()
+
+
+def test_partial_turn_cancellation():
+    run_path(str(THERMAL / "shells/cancel.py"))["check"]()
+
+
+def test_one_unit_source_reading():
+    run_path(str(THERMAL / "shells/hidden.py"))["check"]()
+
+
+def test_one_bit_with_simultaneous_starts():
+    run_path(str(THERMAL / "shells/boundaries.py"))["check"]()
+
+
+def test_clock_marks_on_eighteen_purchases():
+    run_path(str(THERMAL / "shells/small.py"))["check"]()
+
+
+def test_two_local_tidal_ratios():
+    run_path(str(THERMAL / "shells/two_readings.py"))["main"]()

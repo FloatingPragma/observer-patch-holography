@@ -4,6 +4,8 @@
 
 [Plan before acquisition](PLAN.md) · [Inputs](PREREG.json) · [Records](records.json.gz) · [Reader](headline.py)
 
+[One extra payment](HIDDEN.md) lets 19 distinguish 520 from 521 after identical endpoint records. [Two tidal ratios](TWO_READINGS.md) would predict the other 86 on the original eleven purchases. [Three extra purchases](CANCEL.md) already exclude strictly increasing count clocks under the same geometry. The [order test](BOUNDARIES.md) requires an extra distinction under simultaneous starts. [The mark at 8](EARLY.md) meets both forecast thresholds. On [eighteen purchases](SMALL.md) two marks suffice for the clock using counts corrected for partial turns.
+
 [The direct payments between 21 and 38](EXCHANGES.md) need a delay spread above 162 on the common clock interpretation. A [separate light train](BEARINGS.md) compares clock ratios with bearing ratios at the same two stations and at 8, 21 and 3.
 
 [Eight clocks across eleven purchases](SCAN.md) predict a factor 7/6 for pulse spacing from 21 to 38 and raise the sharp minimum speed of the 312 and 728 crossings to about 0.76527. Adding just the 208 and 832 clocks already excludes two successful crossings at 0.6.

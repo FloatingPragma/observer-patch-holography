@@ -14,6 +14,8 @@
 
 **Can an observer see a relay delay change in advance (OW-27 and OW-26)?** At 23 [two signs predict both endpoints](../openRSI/thermal/shells/WARNING.md) on balanced exposures of 40, 60, 80 and every further multiple of 20 per side. An intake after payment 90 on the 347 and 300 trial warns before 40 sees its first different mark on 92. This predicts receipt order. Elapsed time and gravity remain open.
 
+**Can a source be read without observing its gravitational pull (OW-26 and OW-27)?** [Observer 19 distinguishes two net fractions at 3](../openRSI/thermal/shells/HIDDEN.md) on a follow-up purchase. Three hypotheses predict distinct changes in the original cloud tide. [Unfunded observers alone](../openRSI/thermal/shells/CANCEL.md) rule out extending the stationary description with strictly increasing functions of own receipt counts.
+
 **Which clock and direction readings agree on a direct link (OW-27)?** On 312 [two pulses from 8 to 3](../openRSI/thermal/shells/BEARINGS.md) test a gap in the allowed arrival angles. Matching payments between 21 and 38 [requires highly variable delivery times](../openRSI/thermal/shells/EXCHANGES.md) under the same duration rule and clocks determined by signed pasts.
 
 **What changes if those clocks must fit every purchase (OW-26 and OW-27)?** The [eight-observer comparison](../openRSI/thermal/shells/SCAN.md) excludes two successful 0.6 crossings when 208 and 832 are included. Use 0.8 to test the predicted excess flight time on all eleven settings.

@@ -28,6 +28,8 @@
 
 **How long does a relay predict both observers?** On opening 1486 command one [two readings at 23](thermal/shells/WARNING.md) guarantee 4k comparisons for arbitrary purchases of at least 40k+8 units per side. The bound is sharp. A local sign at 23 can warn of a failure one receipt before 40 can tell. No physical duration was supplied by the order alone.
 
+**Can 19 tell which fraction of the payments at 3 was supplied there?** After 520 or 521, [a one-unit probe](thermal/shells/HIDDEN.md) lets 19 recover the fraction on this pair. Its original book and marks are identical. [Two local surveys with releases](thermal/shells/TWO_READINGS.md) would predict the other 86 ratios on the original eleven purchases. [Partial turns](thermal/shells/CANCEL.md) limit the domain of count clocks.
+
 **Can the 21 and 38 payments double as steady clock signals?** [Across nine settings](thermal/shells/EXCHANGES.md) at least one direct issue-to-receipt delay must exceed another in its own stream by a factor over 162 if identical signed pasts have equal elapsed readings and the full exposures use square-root clocks. [An oblique light train](thermal/shells/BEARINGS.md) would test the rates separately.
 
 **Which extra comparisons could change the prediction?** On 1486 the [same two launches under a wider calibration](thermal/shells/SCAN.md) require a speed above 0.76527 times light speed across all eleven settings. The eight recorded totals also fix the only common power within the stated clock family.
