@@ -85,6 +85,8 @@ The remaining tests use four scores. In each row the lower bound on the expectat
 | A, 010 | $q_3+r q_6$ | $x+ra$ | $\min(a+r p_{\mathrm A},F(a,r))$ | $d+r p_{\mathrm D}$ | $v+r p_{\mathrm C}$ | $\max(r,c+rb)$ |
 | D, 0 | $q_3+r q_4$ | $u+rd$ | $a+r p_{\mathrm A}$ | $F(d,r)$ | $v+r q_4(\mathrm C)$ | $c+rb$ |
 
+At $r=0$ B cannot be the active term in any of the four rows, since $c=b(1-b)\le1/4<x$. The table retains the B bounds for the weighted scores.
+
 For the D entry of the last row, $(1-p_{\mathrm D})(d+r q_4(\mathrm D))\le F(d,r)$ since $q_4(\mathrm D)\le p_{\mathrm D}$. For the second row at C the expression is affine in $m$ at fixed upper bound for $b$. Its maximum uses the upper endpoint of $m$ when that bound exceeds $r$, otherwise $x$.
 
 ## 0110111

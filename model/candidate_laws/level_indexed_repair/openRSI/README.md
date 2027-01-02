@@ -12,6 +12,12 @@
 
 **Which return arrives first?** [The six-observer cycle](phase_marks/ORDER.md) has 524,832 complete comparisons, all compatible with stationary and freely separating flat fits. A three-probe prediction uses only local order. With common wavefront labels [two probes](phase_marks/PILOT.md) can distinguish the sign of a plane profile under the stated hypotheses.
 
+**Is one tick easiest with two states at every complexity (PC-005056)?** [Yes, at every length](two_states/README.md). The [equality list](two_states/EQUALITY.md) includes seven families up to complement for complexities five and above. On [704 records at 19](two_states/CLOCK.md), optimizing the initial tick leaves at most one chance in ten for the next observed bit.
+
+**Can fixed delays conceal a clock change?** Two late returns on [496 priority pairs](clock/returns/STATIC.md) exclude every direction of the positive plane with proper sponsors and fixed calibrated registration lags on unit links. [Four workers](clock/returns/UNEQUAL.md) suffice even with unequal lengths if the total time to respond stays at half a period and the workers use proper timers.
+
+**Must B wait for the whole service to end?** [Eager replies](commands/eager/README.md) on the V and P placement preserve all 1,152 later answers at U. B pays immediately on 108 previously silent releases. An order control changes U’s own signed record while retaining both answers.
+
 **Is one tick easiest at complexity five (PC-005056)?** [Yes, for every smaller memory](complexity_five/README.md). The bounds are 256/3125, 4/27, 1/4 and 1024/3125. A [three-level quantum predictor](complexity_five/PREDICTORS.md) beats the four-state classical ceiling on six answers at P and then favors the wrong seventh answer.
 
 **Can the registered payments hide a delay?** [A change of delivery time](clock/returns/ECHO.md) can preserve all proper intervals in the books. Comparing first light with registration at 8 and 21 would distinguish the two specified accounts. [288 further settings](clock/returns/MENU.md) retain the required pair of sends, with a tighter bound on 21’s recovery in 128.
