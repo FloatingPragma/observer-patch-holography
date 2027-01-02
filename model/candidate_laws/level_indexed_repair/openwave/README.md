@@ -14,6 +14,10 @@
 
 **Can the other books date the next seven intakes at 11 (OW-03/30)?** [A funded pilot](anchor_test/full_opening/exits/lattice/spatial_test/PILOT.md) gives exact forecasts for both incoming streams on 856 starts. The [proof](anchor_test/full_opening/exits/lattice/spatial_test/PILOT_PERIOD.md) carries them forward 21 ticks. A late intervention breaks the forecasts.
 
+**Can changing the emission times explain two reversed orders (OW-26 and OW-27)?** [Two signals](../openRSI/thermal/shells/TWO_ORDERS.md) trade places at both listeners. Even with [unchanged first suppliers](../openRSI/thermal/shells/FIXED_SUPPLIERS.md) the first payer at 4865 predicts the switch. [An earlier calibration](../openRSI/thermal/shells/SUPPLIER_TRANSFER.md) fixes changes in three signed gaps under a regular pilot and grouped dispatch. [Intervening waits](../openRSI/thermal/shells/SUPPLIER_DATES.md) account for the reversal.
+
+**Which parts of the earlier interval comparison depend on the clock (OW-03 and OW-27)?** [Two postings](../openRSI/thermal/shells/TWO_POSTINGS.md) predict both gaps. [Outgoing payments](../openRSI/thermal/shells/ISSUE_GAPS.md) give another comparison. A [phase check](../openRSI/thermal/shells/PHASE_GUARD.md) and a [bounded return test](../openRSI/thermal/shells/BOUNDED_SCAN.md) specify additional readings that would constrain the clock.
+
 **What does one stored unit change at two receivers (OW-26 and OW-27)?** On [one pulse with no further grants](../openRSI/thermal/shells/LISTENER.md), the interval expands at 4224 and contracts at 4228. A common change in source spacing alone fails for fixed increasing calibrations. The later return can include feedback.
 
 **Can the clock predict the response on a new preparation (OW-03 and OW-27)?** [Equal first payers and equal through counts](../openRSI/thermal/shells/PAYER_TRANSFER.md) allow two answers at 6118. At [pilot tick 16](../openRSI/thermal/shells/TWO_PILOTS.md) even the matching records at 6100 leave the answer open. A local receipt fixes the launch comparison. [One extra unit at 6122](../openRSI/thermal/shells/SECOND_PILOT.md) changes a subsequent count at 6118.

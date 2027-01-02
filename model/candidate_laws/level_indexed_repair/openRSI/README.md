@@ -2,6 +2,10 @@
 
 **2 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**What changes when the routes agree?** [Two reversed arrival orders](thermal/shells/TWO_ORDERS.md) persist with [unchanged first suppliers](thermal/shells/FIXED_SUPPLIERS.md). An [earlier set of pilot comparisons](thermal/shells/SUPPLIER_TRANSFER.md) predicts the signed gaps on a new placement. A [bounded strength scan](thermal/shells/BOUNDED_SCAN.md) would test the relative duration of two intervals with additional apparatus (PC-015017).
+
+**How far does the paired Bell bound extend (PC-004369)?** The threshold is exact for [adaptive policies with fixed word parity](community/three_rates/WORD_PARITY.md). A [restriction on the remaining call orders](community/three_rates/ORDER_CASES.md) and [unequal flag probabilities](community/three_rates/UNEQUAL_FLAGS.md) raise the unrestricted two-index three-copy guarantee to 0.4874384688.
+
 **Can two receivers distinguish a common change at the source?** The [two intervals on a single pulse](thermal/shells/LISTENER.md) change in opposite directions after adding one stored unit. The test uses the order of the marks at each receiver and leaves the units independent.
 
 **What happens on a new release?** The [first payer and twelve payments](thermal/shells/PAYER_TRANSFER.md) leave two answers at 6118. [Two clocks and a joint report](thermal/shells/TWO_PILOTS.md) distinguish the date of a stop from its answer. At the next return [one grant at 6122](thermal/shells/SECOND_PILOT.md) changes the count at 6118.
